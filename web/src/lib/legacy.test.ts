@@ -17,7 +17,7 @@ const rows: [string, string | null][] = [
 it.each(rows)("resolves %s without redirect chains", (path, target) => {
   for (const method of ["GET", "HEAD"]) {
     const response = match(path, method);
-    expect(response?.status).toBe(target ? 301 : 410);
+    expect(response?.status).toBe(target ? 301 : 404);
     expect(response?.headers.get("location")).toBe(target ? "http://localhost" + target : null);
     if (target) {
       expect([...paths, "/sitemap_index.xml"]).toContain(target);
@@ -33,10 +33,34 @@ it("leaves public pages and non-navigation requests alone", () => {
     expect(match(path)).toBeUndefined();
   }
   expect(match("/?p=12", "POST")).toBeUndefined();
-  expect(match("/?p=999999999")?.status).toBe(410);
   expect(match("/?s=wall+repair%26q%3Dother")?.headers.get("location")).toBe("http://localhost/search/?q=wall+repair%26q%3Dother");
   expect(match("/index.php?page_id=12&url=https://example.invalid")?.headers.get("location")).toBe("http://localhost/");
   expect(match("/?paged=2")?.headers.get("location")).toBe("http://localhost/blog/");
+});
+
+it("routes dated post feeds directly to their own article", () => {
+  const posts = paths.filter(path => /^\/\d{4}\/\d{2}\/\d{2}\//.test(path));
+  expect(posts.length).toBeGreaterThan(0);
+  for (const path of posts) {
+    for (const suffix of ["feed/", "feed"]) {
+      const response = match(path + suffix);
+      expect(response?.status).toBe(301);
+      expect(response?.headers.get("location")).toBe("http://localhost" + path);
+    }
+  }
+});
+
+it("serves the noindex 404 for missing WordPress references, including queries on the homepage", () => {
+  for (const path of ["/?p=999999999", "/?page_id=999999999", "/?cat=999999999", "/index.php?p=999999999",
+    "/comments/feed", "/comments/feed/rss2/", "/wp-commentsrss2.php", "/?feed=comments-rss2", "/?feed=comments-atom"]) {
+    for (const method of ["GET", "HEAD"]) {
+      const response = match(path, method);
+      expect(response?.status, path).toBe(404);
+      expect(response?.headers.get("location")).toBeNull();
+      expect(response?.headers.get("x-robots-tag")).toBe("noindex");
+      expect(response?.headers.get("x-middleware-rewrite")).toBe("http://localhost/404/");
+    }
+  }
 });
 
 it("normalizes each A1 variant and legacy alias in one step", () => {
@@ -50,7 +74,7 @@ it("normalizes each A1 variant and legacy alias in one step", () => {
   }
   for (const [path, target] of Object.entries(rules.paths)) {
     const response = match(path.endsWith("/") ? path.slice(0, -1) : path + "/");
-    expect(response?.status, path).toBe(target ? 301 : 410);
+    expect(response?.status, path).toBe(target ? 301 : 404);
     expect(response?.headers.get("location")).toBe(target ? "http://localhost" + target : null);
   }
   expect(match("/robots.txt/")?.headers.get("location")).toBe("http://localhost/robots.txt");

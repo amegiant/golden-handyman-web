@@ -2,7 +2,7 @@ import rules from "../../redirects.json";
 
 type Targets = Record<string, string | null>;
 
-// A string is a permanent same-origin destination, null means gone, and
+// A string is a permanent same-origin destination, null means not found, and
 // undefined passes through to the site's normal route (including real 404s).
 export function legacyTarget({ pathname, searchParams }: Pick<URL, "pathname" | "searchParams">) {
   if (Object.hasOwn(rules.paths, pathname)) return (rules.paths as Targets)[pathname];
