@@ -42,7 +42,7 @@ report will also compare structured data and image descriptions.
 - The public business email replaces the other mailbox shown on the legal
   pages. About uses the hours from the contact page and footer. Have the
   owner confirm the legal mailbox, hours and experience wording before
-  launch. The owner confirmed ten years of experience on December 20; About now says ten.
+  launch. On December 20 the owner confirmed ten years of experience (About now says ten), over 3,500 clients and the hours Monday–Saturday 8:30 AM–9:00 PM.
 - Only the nine reviewed public quotes are retained. Names, avatars, profile
   links, identifiers and external scripts are omitted. Source notes remain
   readable in native disclosure controls. No static rating or review total
