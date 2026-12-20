@@ -4,7 +4,8 @@
   --gold: #ffd129;
   --paper: #f4f5f1;
   --line: #dce0d9;
-  --accent-font: "Poppins", Arial, sans-serif;
+  /* The original product links include ↗, outside the Latin Poppins subset. */
+  --accent-font: "Poppins", Arial, "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
 }
 
 * { box-sizing: border-box; }

@@ -63,9 +63,12 @@ report will also compare structured data and image descriptions.
 - [The asset worksheet](assets-needed.csv) lists 114 external brand files
   referenced 190 times across 65 pages. Existing brand names and outbound
   links remain visible. The 112 original files that returned image data
-  have local PNG and WebP copies in 186 positions. Two permissions errors
-  leave four positions unresolved. Look for blank `local_file` cells.
-  The CSV contains public references with URL parameters removed.
+  have local PNG and WebP copies in 186 positions. The original files for
+  Amerock and Lifetime returned HTTP 403. Four placements use alternate
+  copies of those marks with the original alt attributes. Exact pixel
+  parity for these two files remains unverified. All 190 placements load
+  local files. The CSV maps historical references without URL parameters
+  to the copies used on the site.
   Each asset ID can use one file for all its rows. These are product
   references on existing service pages, separate from the 14 commercial
   location marks on the home page and the new partners directory.
