@@ -62,6 +62,14 @@
       "alt": ""
     },
     {
+      "src": "/media/brand-066.png",
+      "alt": "First Alert"
+    },
+    {
+      "src": "/media/brand-018.png",
+      "alt": "Kidde"
+    },
+    {
       "src": "/media/inline-6b7bb4af243e062b.webp",
       "alt": "X-Sense"
     }
@@ -433,7 +441,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-smoke-brands-title"><div class="gh-eyebrow">START WITH THE MODEL</div><h2 id="gh-smoke-brands-title">Smoke alarm brands and compatibility</h2>
 <p>First Alert, Kidde and X-Sense offer different smoke alarm models and power options. Share the exact model and existing setup. A matching brand name or mounting shape alone does not establish compatibility, especially within a connected system.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.firstalert.com/collections/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">First Alert</span></span><strong>First Alert</strong><small>Smoke alarm models ↗</small></a><a href="https://www.kidde.com/products/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Kidde</span></span><strong>Kidde</strong><small>Model and power options ↗</small></a><a href="https://www.x-sense.com/collections/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6b7bb4af243e062b.webp" alt="X-Sense" width="1775" height="240" loading="lazy" decoding="async" /></picture></span><strong>X-Sense</strong><small>Smoke alarm information ↗</small></a></div><p class="gh-hinge-brand-note">These official links help identify the product and instructions. We review the individual installation; listing a brand does not imply manufacturer authorization, certification or warranty service.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.firstalert.com/collections/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-066.webp"></source><img src="/media/brand-066.png" alt="First Alert" width="522" height="55" loading="lazy" decoding="async" /></picture></span><strong>First Alert</strong><small>Smoke alarm models ↗</small></a><a href="https://www.kidde.com/products/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-018.webp"></source><img src="/media/brand-018.png" alt="Kidde" width="282" height="282" loading="lazy" decoding="async" /></picture></span><strong>Kidde</strong><small>Model and power options ↗</small></a><a href="https://www.x-sense.com/collections/smoke-alarms" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6b7bb4af243e062b.webp" alt="X-Sense" width="1775" height="240" loading="lazy" decoding="async" /></picture></span><strong>X-Sense</strong><small>Smoke alarm information ↗</small></a></div><p class="gh-hinge-brand-note">These official links help identify the product and instructions. We review the individual installation; listing a brand does not imply manufacturer authorization, certification or warranty service.</p>
 </section>
 <h2 id="gh-topic-2675-4">Smoke detector installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Smoke Detector Installation cost in Denver?</h3>

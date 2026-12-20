@@ -7,14 +7,14 @@ city,/handyman-bow-mar/,,Bow Mar,no,photo
 city,/handyman-brighton/,,Brighton,no,photo
 city,/handyman-broomfield/,,Broomfield,no,photo
 city,/handyman-castle-pines/,,Castle Pines,no,photo
-city,/handyman-castle-rock/,,Castle Rock,no,photo (review replacement)
-city,/handyman-cherry-hills-village/,,Cherry Hills Village,no,photo (review replacement)
+city,/handyman-castle-rock/,,Castle Rock,no,photo
+city,/handyman-cherry-hills-village/,,Cherry Hills Village,no,photo
 city,/handyman-columbine-valley/,,Columbine Valley,no,photo
 city,/handyman-commerce-city/,,Commerce City,no,photo
 city,/handyman-denver/,,Denver,no,photo
 city,/handyman-edgewater/,,Edgewater,no,photo
 city,/handyman-elizabeth/,,Elizabeth,no,photo
-city,/handyman-englewood/,,Englewood,no,photo (review replacement)
+city,/handyman-englewood/,,Englewood,no,photo
 city,/handyman-federal-heights/,,Federal Heights,no,photo
 city,/handyman-foxfield/,,Foxfield,no,photo
 city,/handyman-glendale/,,Glendale,no,photo
@@ -143,7 +143,7 @@ city,/services/service-areas/greenwood-village/,,Greenwood Village,no,photo
 city-service,/services/service-areas/greenwood-village/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,Greenwood Village,yes,poster
 service,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,,yes,poster
 service,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,,yes,photo
-tv,/tv-mounting-in-the-denver-area/,/tv-mounting-in-the-denver-area/,,yes,photo (review replacement)
+tv,/tv-mounting-in-the-denver-area/,/tv-mounting-in-the-denver-area/,,yes,photo
 brand,/tv-mounting-in-the-denver-area/lg-tv-mounting/,/tv-mounting-in-the-denver-area/lg-tv-mounting/,,yes,poster
 brand,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,,yes,poster
 brand,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,,yes,poster

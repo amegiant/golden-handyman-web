@@ -60,6 +60,22 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-090.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-016.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-076.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-052.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -451,7 +467,7 @@
 </section>
 <section class="gh-stop-brand-reference" aria-labelledby="gh-stop-brands-title"><h2 id="gh-stop-brands-title">Door-stop brands we work with</h2>
 <p>We work with suitable stops and bumpers from National Hardware, Deltana, Ives and Baldwin. Their ranges include different mounting styles, lengths and finishes. Share the exact model or product link so we can check how it meets the door and attaches to the available surface.</p>
-<div class="gh-stop-brand-grid"><a href="https://www.national-hardware.com/sc/door-stops" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"></span><span class="gh-stop-brand-label">National Hardware</span><small>Door-stop styles and finishes ↗</small></a><a href="https://deltana.net/catalog/bumpers-and-stops" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"></span><span class="gh-stop-brand-label">Deltana</span><small>Baseboard, floor and hinge-pin options ↗</small></a><a href="https://www.iveshardware.com/en/products/door-stops-holders-silencers/floor-stops-and-holders.html" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"></span><span class="gh-stop-brand-label">Ives</span><small>Floor-stop models and templates ↗</small></a><a href="https://www.baldwinhardware.com/support/product-template" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"></span><span class="gh-stop-brand-label">Baldwin</span><small>Door-stop and bumper templates ↗</small></a></div><p>These official catalogs and templates are references for choosing compatible hardware. The brand and finish do not determine the installation position by themselves; the door’s swing, clearance and mounting instructions guide the final arrangement.</p>
+<div class="gh-stop-brand-grid"><a href="https://www.national-hardware.com/sc/door-stops" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-090.webp"></source><img src="/media/brand-090.png" alt="" width="522" height="313" loading="lazy" decoding="async" /></picture></span><span class="gh-stop-brand-label">National Hardware</span><small>Door-stop styles and finishes ↗</small></a><a href="https://deltana.net/catalog/bumpers-and-stops" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-016.webp"></source><img src="/media/brand-016.png" alt="" width="138" height="79" loading="lazy" decoding="async" class="gh-brand-ink" /></picture></span><span class="gh-stop-brand-label">Deltana</span><small>Baseboard, floor and hinge-pin options ↗</small></a><a href="https://www.iveshardware.com/en/products/door-stops-holders-silencers/floor-stops-and-holders.html" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-076.webp"></source><img src="/media/brand-076.png" alt="" width="150" height="33" loading="lazy" decoding="async" /></picture></span><span class="gh-stop-brand-label">Ives</span><small>Floor-stop models and templates ↗</small></a><a href="https://www.baldwinhardware.com/support/product-template" rel="noopener noreferrer"><span class="gh-stop-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-052.webp"></source><img src="/media/brand-052.png" alt="" width="524" height="58" loading="lazy" decoding="async" class="gh-brand-ink" /></picture></span><span class="gh-stop-brand-label">Baldwin</span><small>Door-stop and bumper templates ↗</small></a></div><p>These official catalogs and templates are references for choosing compatible hardware. The brand and finish do not determine the installation position by themselves; the door’s swing, clearance and mounting instructions guide the final arrangement.</p>
 </section>
 <h2 id="gh-topic-2039-5">Door stop installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Stop Installation cost in Denver?</h3>

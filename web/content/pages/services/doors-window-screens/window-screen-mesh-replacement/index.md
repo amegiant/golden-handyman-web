@@ -60,6 +60,22 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-093.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-048.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-032.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-068.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -446,7 +462,7 @@
 </section>
 <section class="gh-screen-brand-reference" aria-labelledby="gh-screen-brands-title"><h2 id="gh-screen-brands-title">Screening brands we work with</h2>
 <p>We work with suitable replacement screening from Phifer, Saint-Gobain ADFORS, M-D Building Products and Frost King. These brands offer window-screen materials or replacement components; the existing frame and retaining groove still determine which combination will fit.</p>
-<div class="gh-screen-brand-grid"><a href="https://www.phifer.com/screening/window-and-door/" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"></span><span class="gh-screen-brand-label">Phifer</span><small>Window-screen material options ↗</small></a><a href="https://www.adfors.com/insect-screen/screen-kits-and-accessories/screen-replacement-kits" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"></span><span class="gh-screen-brand-label">Saint-Gobain ADFORS</span><small>Replacement mesh and screen kits ↗</small></a><a href="https://mdbuildingproducts.com/products/fiberglass-screen" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"></span><span class="gh-screen-brand-label">M-D Building Products</span><small>Fiberglass replacement screening ↗</small></a><a href="https://www.frostking.com/products/window-screens-and-accessories" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"></span><span class="gh-screen-brand-label">Frost King</span><small>Replacement screening and spline ↗</small></a></div><p>Use these official product references to share a material you have in mind. We confirm the mesh type, dimensions and spline fit before the work. A product shown in a brand’s range is not a promise that every option suits your screen or is included in the estimate.</p>
+<div class="gh-screen-brand-grid"><a href="https://www.phifer.com/screening/window-and-door/" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-093.webp"></source><img src="/media/brand-093.png" alt="" width="1000" height="287" loading="lazy" decoding="async" /></picture></span><span class="gh-screen-brand-label">Phifer</span><small>Window-screen material options ↗</small></a><a href="https://www.adfors.com/insect-screen/screen-kits-and-accessories/screen-replacement-kits" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-048.webp"></source><img src="/media/brand-048.png" alt="" width="730" height="220" loading="lazy" decoding="async" /></picture></span><span class="gh-screen-brand-label">Saint-Gobain ADFORS</span><small>Replacement mesh and screen kits ↗</small></a><a href="https://mdbuildingproducts.com/products/fiberglass-screen" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-032.webp"></source><img src="/media/brand-032.png" alt="" width="100" height="52" loading="lazy" decoding="async" /></picture></span><span class="gh-screen-brand-label">M-D Building Products</span><small>Fiberglass replacement screening ↗</small></a><a href="https://www.frostking.com/products/window-screens-and-accessories" rel="noopener noreferrer"><span class="gh-screen-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-068.webp"></source><img src="/media/brand-068.png" alt="" width="520" height="183" loading="lazy" decoding="async" /></picture></span><span class="gh-screen-brand-label">Frost King</span><small>Replacement screening and spline ↗</small></a></div><p>Use these official product references to share a material you have in mind. We confirm the mesh type, dimensions and spline fit before the work. A product shown in a brand’s range is not a promise that every option suits your screen or is included in the estimate.</p>
 </section>
 <h2 id="gh-topic-2049-4">Window screen mesh replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Window Screen Mesh Replacement cost in Denver?</h3>

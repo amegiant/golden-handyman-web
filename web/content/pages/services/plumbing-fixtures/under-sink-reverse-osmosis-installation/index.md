@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-051.png",
+      "alt": "APEC Water"
+    },
+    {
+      "src": "/media/brand-075.png",
+      "alt": "iSpring"
+    },
+    {
+      "src": "/media/brand-108.png",
+      "alt": "Waterdrop"
     }
   ],
   "styles": [
@@ -446,7 +458,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-osmosis-brands-title"><div class="gh-eyebrow">CHECK THE EXACT SYSTEM</div><h2 id="gh-osmosis-brands-title">Under-sink RO brands and model requirements</h2>
 <p>APEC Water, iSpring and Waterdrop offer under-sink reverse osmosis equipment. Use the exact model specifications to review the cabinet footprint, faucet, drain and power requirements. A brand name alone does not confirm compatibility, filtration performance or what is included in installation.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.apecwater.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">APEC Water</span></span><strong>APEC Water</strong><small>RO systems and model information ↗</small></a><a href="https://www.ispringfilter.com/products/ispring-ro100-top-quality-5-stage-100-gpd-high-capacity-fast-flow-under-sink-reverse-osmosis-drinking-water-filtration-system-11-pure-to-waste-ratio-with-us-made-filters" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">iSpring</span></span><strong>iSpring</strong><small>Example under-sink RO model ↗</small></a><a href="https://www.waterdropfilter.com/collections/undersink-ro-systems" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Waterdrop</span></span><strong>Waterdrop</strong><small>Under-sink RO systems ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.apecwater.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-051.webp"></source><img src="/media/brand-051.png" alt="APEC Water" width="528" height="58" loading="lazy" decoding="async" /></picture></span><strong>APEC Water</strong><small>RO systems and model information ↗</small></a><a href="https://www.ispringfilter.com/products/ispring-ro100-top-quality-5-stage-100-gpd-high-capacity-fast-flow-under-sink-reverse-osmosis-drinking-water-filtration-system-11-pure-to-waste-ratio-with-us-made-filters" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-075.webp"></source><img src="/media/brand-075.png" alt="iSpring" width="280" height="73" loading="lazy" decoding="async" /></picture></span><strong>iSpring</strong><small>Example under-sink RO model ↗</small></a><a href="https://www.waterdropfilter.com/collections/undersink-ro-systems" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-108.webp"></source><img src="/media/brand-108.png" alt="Waterdrop" width="480" height="46" loading="lazy" decoding="async" /></picture></span><strong>Waterdrop</strong><small>Under-sink RO systems ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2316-4">Under-Sink Reverse Osmosis Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Under-Sink Reverse Osmosis Installation cost in Denver?</h3>

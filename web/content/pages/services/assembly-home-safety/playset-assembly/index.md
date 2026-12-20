@@ -64,6 +64,14 @@
     {
       "src": "/media/inline-35fbb22ff148f88d.webp",
       "alt": "Backyard Discovery"
+    },
+    {
+      "src": "/media/brand-023.png",
+      "alt": "Gorilla Playsets"
+    },
+    {
+      "src": "/media/brand-078.png",
+      "alt": "KidKraft"
     }
   ],
   "styles": [
@@ -430,7 +438,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-playset-brands-title"><div class="gh-eyebrow">IDENTIFY YOUR EXACT KIT</div><h2 id="gh-playset-brands-title">Playset brands and model information</h2>
 <p>Backyard Discovery, Gorilla Playsets and KidKraft offer different playset layouts and components. Share your exact model and instructions so we can review the kit, assembly condition and required location together.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.backyarddiscovery.com/collections/swing-sets-playsets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-35fbb22ff148f88d.webp" alt="Backyard Discovery" width="622" height="408" loading="lazy" decoding="async" /></picture></span><strong>Backyard Discovery</strong><small>Swing sets and playsets ↗</small></a><a href="https://gorillaplaysets.com/pages/assembly-manuals" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Gorilla Playsets</span></span><strong>Gorilla Playsets</strong><small>Model assembly manuals ↗</small></a><a href="https://www.kidkraft.com/collections/swing-sets" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">KidKraft</span></span><strong>KidKraft</strong><small>Outdoor swing sets ↗</small></a></div><p class="gh-hinge-brand-note">Official product and manual links help identify the kit. Assembly is assessed individually; these references do not imply manufacturer authorization or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.backyarddiscovery.com/collections/swing-sets-playsets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-35fbb22ff148f88d.webp" alt="Backyard Discovery" width="622" height="408" loading="lazy" decoding="async" /></picture></span><strong>Backyard Discovery</strong><small>Swing sets and playsets ↗</small></a><a href="https://gorillaplaysets.com/pages/assembly-manuals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-023.webp"></source><img src="/media/brand-023.png" alt="Gorilla Playsets" width="380" height="141" loading="lazy" decoding="async" /></picture></span><strong>Gorilla Playsets</strong><small>Model assembly manuals ↗</small></a><a href="https://www.kidkraft.com/collections/swing-sets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-078.webp"></source><img src="/media/brand-078.png" alt="KidKraft" width="370" height="149" loading="lazy" decoding="async" /></picture></span><strong>KidKraft</strong><small>Outdoor swing sets ↗</small></a></div><p class="gh-hinge-brand-note">Official product and manual links help identify the kit. Assembly is assessed individually; these references do not imply manufacturer authorization or certification.</p>
 </section>
 <section id="questions"><h2 id="gh-topic-2845-6">Questions about playset assembly</h2>
 <div class="gh-added-faq"><h3>How much does Playset Assembly cost in Denver?</h3>

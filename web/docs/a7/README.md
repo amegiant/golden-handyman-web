@@ -1,5 +1,24 @@
 # SEO parity check
 
+## Follow-up on images
+
+The [photo list](photos-needed.csv) now points to the restored originals.
+The [brand list](../a5/assets-needed.csv) uses a blank local file field for
+the two outstanding files, Amerock and Lifetime. Four placements still
+need the original files. The [media notes](../a5/README.md) cover the
+separate privacy exception for a mailbox with a visible number.
+The original reports below are historical snapshots. Do not request the
+restored files again or assume image parity from an unchanged file name.
+
+The local staging rerun after restoring photos and brand marks returned
+200 for all 181 original pages. The original comparison still blocks 121
+pages on the historical FAQ graph. Four of those also lack an external
+logo. All image alt checks passed. The remaining mailbox substitution is a
+separate visual difference on the gallery page. Compare the [About portrait](images/about-1440.png),
+[mobile portrait](images/about-portrait-390.png), [gallery](images/gallery-1440.png)
+and [mobile gallery](images/gallery-390.png). These screenshots show the
+local staging build. No source snapshot or live system was modified.
+
 ## Original A7 finding
 
 The [later structured-data comparison](../seo-3v/README.md) records additional FAQ differences. Use a fresh report for the [release decision](../launch.md).
@@ -14,7 +33,7 @@ Launch remains **blocked**. The December 20 public snapshot and the local build 
 
 The report also counts 5,355 third-party review widget image occurrences removed for privacy, nine sanitized author profiles, and 88 duplicate video posters whose actual fallback images are checked. Account details and external review images must stay out of the public content. The media substitutions in [A5](../a5/README.md) still require review even where the alternative text is unchanged.
 
-For an offline handoff use the two CSV files with a ZIP of approved images. Fill in `local_file` with a relative file name for each row. Never send a site backup, database, account export, credentials, contact data, faces, reflections showing people, house numbers or location metadata. If an approved image cannot truthfully use the old alternative text, leave the row unresolved for editorial review. Do not label a different image with the old text just to obtain a passing report.
+For an offline handoff use only unresolved CSV rows with a ZIP of approved images. Fill in `local_file` with a relative file name for each row. Never send a site backup, database, account export, credentials, contact data, faces, reflections showing people, house numbers or location metadata. If an approved image cannot truthfully use the old alternative text, leave the row unresolved for editorial review. Do not label a different image with the old text just to obtain a passing report.
 
 ## Run locally
 

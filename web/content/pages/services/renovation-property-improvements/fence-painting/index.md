@@ -64,6 +64,18 @@
     {
       "src": "/wp-content/uploads/2026/10/denver-outdoor-service-illustration-768x512.jpg",
       "alt": "Illustration of a wooden deck and painted fence"
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
+      "src": "/media/brand-002.png",
+      "alt": "Benjamin Moore"
+    },
+    {
+      "src": "/media/brand-053.png",
+      "alt": "BEHR"
     }
   ],
   "styles": [
@@ -458,7 +470,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-fence-painting-brands-title"><div class="gh-eyebrow">MATCH THE COATING TO THE FENCE</div><h2 id="gh-fence-painting-brands-title">Fence paint and coating brands</h2>
 <p>Sherwin-Williams, Benjamin Moore and BEHR provide exterior coating options and fence guidance. We review the exact product against the fence material, existing finish and intended appearance. These examples do not mean every coating works on every fence, and the selected product does not replace needed preparation or repairs.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-paint-wood-fence" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>Wood-fence paint guidance ↗</small></a><a href="https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/exteriors/painting-outdoor-fence" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Benjamin Moore</span></span><strong>Benjamin Moore</strong><small>Fence coating selection ↗</small></a><a href="https://www.behr.com/pro/products/exterior-products/exterior-paints-and-coatings/specialty-paints/behr-barn-and-fence-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">BEHR</span></span><strong>BEHR</strong><small>Barn &amp; Fence Paint ↗</small></a></div><p class="gh-hinge-brand-note">Links open manufacturer guidance and product details. Brand names do not imply a partnership, manufacturer authorization or a warranty on our work.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-paint-wood-fence" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>Wood-fence paint guidance ↗</small></a><a href="https://www.benjaminmoore.com/en-us/interior-exterior-paints-stains/how-to-advice/exteriors/painting-outdoor-fence" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-002.webp"></source><img src="/media/brand-002.png" alt="Benjamin Moore" width="372" height="60" loading="lazy" decoding="async" /></picture></span><strong>Benjamin Moore</strong><small>Fence coating selection ↗</small></a><a href="https://www.behr.com/pro/products/exterior-products/exterior-paints-and-coatings/specialty-paints/behr-barn-and-fence-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-053.webp"></source><img src="/media/brand-053.png" alt="BEHR" width="520" height="130" loading="lazy" decoding="async" /></picture></span><strong>BEHR</strong><small>Barn &amp; Fence Paint ↗</small></a></div><p class="gh-hinge-brand-note">Links open manufacturer guidance and product details. Brand names do not imply a partnership, manufacturer authorization or a warranty on our work.</p>
 </section>
 <h2 id="gh-topic-2613-6">Fence painting questions</h2>
 <div class="gh-added-faq"><h3>How much does Fence Painting cost in Denver?</h3>

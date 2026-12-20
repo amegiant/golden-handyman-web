@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-111.png",
+      "alt": "Whirlpool"
+    },
+    {
+      "src": "/media/brand-110.png",
+      "alt": "KitchenAid"
+    },
+    {
+      "src": "/media/brand-033.png",
+      "alt": "LG"
     }
   ],
   "styles": [
@@ -430,7 +442,7 @@
 <p>Include any known mounting damage, unusual cabinet depth or access restrictions. Keep the supplied bracket, hardware, template and instructions with the new appliance. We review what can be installed using suitable existing connections before scheduling; a request does not book a visit or confirm a price.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-microwave-brands-title"><div class="gh-eyebrow">MODEL-SPECIFIC FIT AND MOUNTING</div><h2 id="gh-microwave-brands-title">Over-the-range microwave brands</h2>
 <p>Whirlpool, KitchenAid and LG offer over-the-range models in different configurations. The brand name alone does not establish fit: provide the complete model number so mounting points, clearances, power requirements and the vent arrangement can be compared with your kitchen.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.whirlpool.com/kitchen/cooking/microwaves/over-the-range.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Whirlpool</span></span><strong>Whirlpool</strong><small>Over-the-range models ↗</small></a><a href="https://www.kitchenaid.com/major-appliances/microwaves/over-the-range.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">KitchenAid</span></span><strong>KitchenAid</strong><small>Microwave hood combinations ↗</small></a><a href="https://www.lg.com/us/over-the-range-microwave" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">LG</span></span><strong>LG</strong><small>Over-the-range microwave models ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.whirlpool.com/kitchen/cooking/microwaves/over-the-range.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-111.webp"></source><img src="/media/brand-111.png" alt="Whirlpool" width="520" height="156" loading="lazy" decoding="async" /></picture></span><strong>Whirlpool</strong><small>Over-the-range models ↗</small></a><a href="https://www.kitchenaid.com/major-appliances/microwaves/over-the-range.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-110.webp"></source><img src="/media/brand-110.png" alt="KitchenAid" width="521" height="55" loading="lazy" decoding="async" /></picture></span><strong>KitchenAid</strong><small>Microwave hood combinations ↗</small></a><a href="https://www.lg.com/us/over-the-range-microwave" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-033.webp"></source><img src="/media/brand-033.png" alt="LG" width="522" height="230" loading="lazy" decoding="async" /></picture></span><strong>LG</strong><small>Over-the-range microwave models ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2681-4">Microwave installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Over-the-Range Microwave Installation cost in Denver?</h3>

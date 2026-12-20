@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-081.png",
+      "alt": "Liberty"
+    },
+    {
+      "src": "/media/brand-103.png",
+      "alt": "Top Knobs"
+    },
+    {
+      "src": "/media/brand-072.png",
+      "alt": "Hickory Hardware"
     }
   ],
   "styles": [
@@ -448,7 +460,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-cabinet-handle-brands-title"><div class="gh-eyebrow">CABINET HARDWARE BRANDS</div><h2 id="gh-cabinet-handle-brands-title">Choose the fit as carefully as the finish</h2>
 <p>We work with suitable cabinet knobs and pulls from Amerock, Liberty, Top Knobs and Hickory Hardware. Share the exact model and measurements before ordering a full set. Each manufacturer offers different mounting sizes, projections and base shapes; the brand alone does not establish compatibility.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.amerock.com/cabinet-hardware/product-category%3Dcabinet-hardware/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Amerock</span></span><strong>Amerock</strong><small>Cabinet knobs and pulls ↗</small></a><a href="https://www.libertyhardware.com/collections/cabinet-hardware" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Liberty</span></span><strong>Liberty</strong><small>Cabinet hardware collections ↗</small></a><a href="https://www.topknobs.com/products/knobs-pulls.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Top Knobs</span></span><strong>Top Knobs</strong><small>Knobs and pulls by style and size ↗</small></a><a href="https://www.hickoryhardware.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Hickory Hardware</span></span><strong>Hickory Hardware</strong><small>Cabinet hardware and product details ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.amerock.com/cabinet-hardware/product-category%3Dcabinet-hardware/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Amerock</span></span><strong>Amerock</strong><small>Cabinet knobs and pulls ↗</small></a><a href="https://www.libertyhardware.com/collections/cabinet-hardware" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-081.webp"></source><img src="/media/brand-081.png" alt="Liberty" width="521" height="336" loading="lazy" decoding="async" /></picture></span><strong>Liberty</strong><small>Cabinet hardware collections ↗</small></a><a href="https://www.topknobs.com/products/knobs-pulls.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-103.webp"></source><img src="/media/brand-103.png" alt="Top Knobs" width="754" height="114" loading="lazy" decoding="async" /></picture></span><strong>Top Knobs</strong><small>Knobs and pulls by style and size ↗</small></a><a href="https://www.hickoryhardware.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-072.webp"></source><img src="/media/brand-072.png" alt="Hickory Hardware" width="640" height="181" loading="lazy" decoding="async" /></picture></span><strong>Hickory Hardware</strong><small>Cabinet hardware and product details ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2076-5">Cabinet handle replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Cabinet Handle Replacement cost in Denver?</h3>

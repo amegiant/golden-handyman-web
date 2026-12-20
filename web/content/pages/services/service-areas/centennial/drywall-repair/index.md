@@ -61,6 +61,30 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-006.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-019.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-047.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-058.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-048.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-014.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -307,7 +331,7 @@
 <p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
 <section class="gh-drywall-brand-reference" aria-labelledby="gh-drywall-brands-title"><h2 id="gh-drywall-brands-title">Drywall material brands we work with</h2>
 <p>We work with suitable repair and finishing materials from USG, DAP, 3M, CertainTeed, ADFORS and National Gypsum’s ProForm range. The product choice follows the damage, supporting surface and agreed finish; the same filler or patch is not right for every wall.</p>
-<div class="gh-drywall-brand-grid"><a href="https://www.usg.com/en-US/p/product/sheetrock-brand-dust-control-patch-and-repair-compound-380138" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">USG</span><small>Sheetrock patching and finishing materials ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">DAP</span><small>Spackling and wall-repair products ↗</small></a><a href="https://www.3m.com/3M/en_US/home-improvement-us/wall-repair/" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">3M</span><small>Wall-repair patches and fillers ↗</small></a><a href="https://www.certainteed.com/products/drywall-products/all-purpose-joint-compound" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">CertainTeed</span><small>Drywall joint-finishing compounds ↗</small></a><a href="https://www.adfors.com/drywall-finishing/patch-repair-products" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">ADFORS</span><small>FibaTape patch and reinforcement products ↗</small></a><a href="https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/setting-compounds-vs-ready-mix" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"></span><span class="gh-drywall-brand-label">National Gypsum</span><small>ProForm finishing-material guidance ↗</small></a></div><p>You do not need to choose or buy a repair kit before asking for an estimate. If you already have materials, share the product name and condition so we can discuss whether they suit the work.</p>
+<div class="gh-drywall-brand-grid"><a href="https://www.usg.com/en-US/p/product/sheetrock-brand-dust-control-patch-and-repair-compound-380138" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-006.webp"></source><img src="/media/brand-006.png" alt="" width="306" height="306" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">USG</span><small>Sheetrock patching and finishing materials ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="" width="176" height="186" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">DAP</span><small>Spackling and wall-repair products ↗</small></a><a href="https://www.3m.com/3M/en_US/home-improvement-us/wall-repair/" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-047.webp"></source><img src="/media/brand-047.png" alt="" width="521" height="92" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">3M</span><small>Wall-repair patches and fillers ↗</small></a><a href="https://www.certainteed.com/products/drywall-products/all-purpose-joint-compound" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-058.webp"></source><img src="/media/brand-058.png" alt="" width="520" height="120" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">CertainTeed</span><small>Drywall joint-finishing compounds ↗</small></a><a href="https://www.adfors.com/drywall-finishing/patch-repair-products" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-048.webp"></source><img src="/media/brand-048.png" alt="" width="730" height="220" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">ADFORS</span><small>FibaTape patch and reinforcement products ↗</small></a><a href="https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/setting-compounds-vs-ready-mix" rel="noopener noreferrer"><span class="gh-drywall-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-014.webp"></source><img src="/media/brand-014.png" alt="" width="520" height="199" loading="lazy" decoding="async" /></picture></span><span class="gh-drywall-brand-label">National Gypsum</span><small>ProForm finishing-material guidance ↗</small></a></div><p>You do not need to choose or buy a repair kit before asking for an estimate. If you already have materials, share the product name and condition so we can discuss whether they suit the work.</p>
 </section>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>

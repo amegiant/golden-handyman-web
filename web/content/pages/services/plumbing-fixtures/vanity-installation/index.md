@@ -62,8 +62,16 @@
       "alt": ""
     },
     {
+      "src": "/media/brand-073.png",
+      "alt": "IKEA"
+    },
+    {
       "src": "/media/inline-88ca7455a525fa78.webp",
       "alt": "KOHLER"
+    },
+    {
+      "src": "/media/brand-113.png",
+      "alt": "Wyndham Collection"
     }
   ],
   "styles": [
@@ -450,7 +458,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-vanity-brands-title"><div class="gh-eyebrow">MATCH THE COMPLETE UNIT</div><h2 id="gh-vanity-brands-title">Vanity brands and fit details</h2>
 <p>IKEA, KOHLER and Wyndham Collection offer bathroom vanity configurations with different cabinet layouts, sink positions and supplied components. Compare the exact model and instructions with your room and connections. Brand selection alone does not confirm wall support, plumbing compatibility or which installation tasks are included.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.ikea.com/us/en/cat/bathroom-vanities-20719/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">IKEA</span></span><strong>IKEA</strong><small>Bathroom vanities and components ↗</small></a><a href="https://www.kohler.com/en/products/vanities/shop-vanities" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Vanity models and dimensions ↗</small></a><a href="https://www.wyndhamcollection.com/collections/all-bathroom-vanities" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Wyndham Collection</span></span><strong>Wyndham Collection</strong><small>Vanities with model-specific tops ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.ikea.com/us/en/cat/bathroom-vanities-20719/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-073.webp"></source><img src="/media/brand-073.png" alt="IKEA" width="523" height="213" loading="lazy" decoding="async" /></picture></span><strong>IKEA</strong><small>Bathroom vanities and components ↗</small></a><a href="https://www.kohler.com/en/products/vanities/shop-vanities" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Vanity models and dimensions ↗</small></a><a href="https://www.wyndhamcollection.com/collections/all-bathroom-vanities" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-113.webp"></source><img src="/media/brand-113.png" alt="Wyndham Collection" width="520" height="238" loading="lazy" decoding="async" /></picture></span><strong>Wyndham Collection</strong><small>Vanities with model-specific tops ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2067-4">Bathroom vanity installation</h2>
 <p>Bathroom vanity installation depends on the cabinet, sink and top and on the existing water and drain positions. Send photos of the old and new vanity, the dimensions and the plumbing connections.</p>

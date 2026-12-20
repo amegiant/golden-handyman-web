@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
+      "src": "/media/brand-002.png",
+      "alt": "Benjamin Moore"
+    },
+    {
+      "src": "/media/brand-053.png",
+      "alt": "BEHR"
     }
   ],
   "styles": [
@@ -447,7 +459,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-office-painting-brands-title"><div class="gh-eyebrow">CHOOSE THE PRODUCT AND FINISH</div><h2 id="gh-office-painting-brands-title">Paint brands for agreed office surfaces</h2>
 <p>Sherwin-Williams, Benjamin Moore and BEHR offer interior paint options. For an office, the exact product line, existing surface and desired sheen matter alongside color. Share the paint label when matching an existing finish, and review preparation and return-to-use instructions for the chosen product. These examples do not imply a specialist commercial coating service.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.benjaminmoore.com/en-us/product-catalog" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Benjamin Moore</span></span><strong>Benjamin Moore</strong><small>Paint products and finishes ↗</small></a><a href="https://www.behr.com/products/paint/interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">BEHR</span></span><strong>BEHR</strong><small>Interior paint products ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.benjaminmoore.com/en-us/product-catalog" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-002.webp"></source><img src="/media/brand-002.png" alt="Benjamin Moore" width="372" height="60" loading="lazy" decoding="async" /></picture></span><strong>Benjamin Moore</strong><small>Paint products and finishes ↗</small></a><a href="https://www.behr.com/products/paint/interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-053.webp"></source><img src="/media/brand-053.png" alt="BEHR" width="520" height="130" loading="lazy" decoding="async" /></picture></span><strong>BEHR</strong><small>Interior paint products ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2106-4">Office painting</h2>
 <p>Office painting covers walls and rooms in offices and commercial spaces. Send photos of each room, the approximate size and the hours when work can be done.</p>

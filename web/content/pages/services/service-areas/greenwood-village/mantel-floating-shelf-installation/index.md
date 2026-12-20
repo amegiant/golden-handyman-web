@@ -61,6 +61,22 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-092.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-083.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-017.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-041.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -289,7 +305,7 @@
 <p>Provide the product, quantity, dimensions, intended load, wall details and Greenwood Village location. Contact accepts optional photos.</p>
 <section class="gh-mantel-brand-reference" aria-labelledby="gh-mantel-brands-title"><h2 id="gh-mantel-brands-title">Mantel and floating shelf brands we work with</h2>
 <p>We work with suitable supplied products from Pearl Mantels, Mantels Direct, Dogberry and Shelfology. Share the exact model and its mounting instructions: shelves with a similar appearance can use different cleats, rods or brackets.</p>
-<div class="gh-mantel-brand-grid"><a href="https://www.pearlmantels.com/installation.html" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"></span><span class="gh-mantel-brand-label">Pearl Mantels</span><small>Mantel and shelf installation references ↗</small></a><a href="https://www.mantelsdirect.com/collections/floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"></span><span class="gh-mantel-brand-label">Mantels Direct</span><small>Floating shelf models and dimensions ↗</small></a><a href="https://dogberrycollections.com/pages/how-to-install-dogberry-products" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"></span><span class="gh-mantel-brand-label">Dogberry</span><small>Wood mantel installation guidance ↗</small></a><a href="https://shelfology.com/pages/the-ultimate-guide-to-floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"></span><span class="gh-mantel-brand-label">Shelfology</span><small>Floating shelf and support systems ↗</small></a></div><p>These links lead to official product or installation references. Brand alone does not establish compatibility with your wall or fireplace. We review the selected item, support and location together before agreeing the work.</p>
+<div class="gh-mantel-brand-grid"><a href="https://www.pearlmantels.com/installation.html" rel="noopener noreferrer"><span class="gh-mantel-logo-cell gh-brand-backdrop" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-092.webp"></source><img src="/media/brand-092.png" alt="" width="525" height="43" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Pearl Mantels</span><small>Mantel and shelf installation references ↗</small></a><a href="https://www.mantelsdirect.com/collections/floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-083.webp"></source><img src="/media/brand-083.png" alt="" width="520" height="52" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Mantels Direct</span><small>Floating shelf models and dimensions ↗</small></a><a href="https://dogberrycollections.com/pages/how-to-install-dogberry-products" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-017.webp"></source><img src="/media/brand-017.png" alt="" width="500" height="115" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Dogberry</span><small>Wood mantel installation guidance ↗</small></a><a href="https://shelfology.com/pages/the-ultimate-guide-to-floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-041.webp"></source><img src="/media/brand-041.png" alt="" width="522" height="111" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Shelfology</span><small>Floating shelf and support systems ↗</small></a></div><p>These links lead to official product or installation references. Brand alone does not establish compatibility with your wall or fireplace. We review the selected item, support and location together before agreeing the work.</p>
 </section>
 <h2>Send the details for your Greenwood Village request</h2>
 <p>The estimate button opens the existing form for this service. Identify Greenwood Village and your city or ZIP in the request. Contact accepts optional photos. We review the details and agree on the work before it starts. A request does not confirm a price or appointment.</p>

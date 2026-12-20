@@ -64,6 +64,14 @@
     {
       "src": "/media/inline-42ff1fe0db32a204.webp",
       "alt": "National Hardware"
+    },
+    {
+      "src": "/media/brand-019.png",
+      "alt": "DAP"
+    },
+    {
+      "src": "/media/brand-094.png",
+      "alt": "Quartet"
     }
   ],
   "styles": [
@@ -451,7 +459,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-office-shop-brands-title"><div class="gh-eyebrow">MATCH MATERIALS TO THE TASK</div><h2 id="gh-office-shop-brands-title">Repair materials and workplace products</h2>
 <p>National Hardware, DAP and Quartet relate to different parts of a small repair list: compatible hardware, suitable patching materials and boards to be mounted. Share the exact product and existing surface. These examples do not establish suitability for every commercial application or expand the agreed repair scope.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.national-hardware.com/c/hinges" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-42ff1fe0db32a204.webp" alt="National Hardware" width="440" height="264" loading="lazy" decoding="async" /></picture></span><strong>National Hardware</strong><small>Hinges and model-specific hardware ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DAP</span></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.quartet.com/c/dry-erase-boards/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Quartet</span></span><strong>Quartet</strong><small>Boards and mounting specifications ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.national-hardware.com/c/hinges" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-42ff1fe0db32a204.webp" alt="National Hardware" width="440" height="264" loading="lazy" decoding="async" /></picture></span><strong>National Hardware</strong><small>Hinges and model-specific hardware ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="DAP" width="176" height="186" loading="lazy" decoding="async" /></picture></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.quartet.com/c/dry-erase-boards/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-094.webp"></source><img src="/media/brand-094.png" alt="Quartet" width="522" height="90" loading="lazy" decoding="async" /></picture></span><strong>Quartet</strong><small>Boards and mounting specifications ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2102-4">Office and shop repairs</h2>
 <p>Office and shop repairs bring several small jobs into one visit: loose hardware, wall damage, doors that stick, fixtures and fittings. Send a list of the tasks with photos, the type of space and the hours when work can be done.</p>

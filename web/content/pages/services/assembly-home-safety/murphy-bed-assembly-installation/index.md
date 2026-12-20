@@ -68,6 +68,10 @@
     {
       "src": "/media/inline-ce4179e6ea4ccf60.webp",
       "alt": "Lori Beds"
+    },
+    {
+      "src": "/media/brand-035.png",
+      "alt": "Night & Day Furniture"
     }
   ],
   "styles": [
@@ -441,7 +445,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-murphy-brands-title"><div class="gh-eyebrow">PLAN AROUND YOUR MODEL</div><h2 id="gh-murphy-brands-title">Wall-bed and cabinet-bed brands</h2>
 <p>Bestar, Lori Beds and Night &amp; Day Furniture offer different space-saving bed designs. A wall-mounted Murphy bed and a folding cabinet bed have different assembly, clearance and attachment requirements. Send the exact model; the brand name alone is not enough to confirm the work.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.bestar.com/pages/video-library" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-d42000cf058ca3b1.webp" alt="Bestar" width="225" height="63" loading="lazy" decoding="async" /></picture></span><strong>Bestar</strong><small>Wall-bed assembly guides ↗</small></a><a href="https://www.loribeds.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-ce4179e6ea4ccf60.webp" alt="Lori Beds" width="156" height="75" loading="lazy" decoding="async" /></picture></span><strong>Lori Beds</strong><small>Murphy bed systems ↗</small></a><a href="https://nightanddayfurniture.com/murphy-cabinet-collection/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Night &amp; Day Furniture</span></span><strong>Night &amp; Day Furniture</strong><small>Folding cabinet beds ↗</small></a></div><p class="gh-hinge-brand-note">These links help identify the product and its instructions. Work is reviewed by model and site conditions; the references do not imply manufacturer authorization or warranty service.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.bestar.com/pages/video-library" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-d42000cf058ca3b1.webp" alt="Bestar" width="225" height="63" loading="lazy" decoding="async" /></picture></span><strong>Bestar</strong><small>Wall-bed assembly guides ↗</small></a><a href="https://www.loribeds.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-ce4179e6ea4ccf60.webp" alt="Lori Beds" width="156" height="75" loading="lazy" decoding="async" /></picture></span><strong>Lori Beds</strong><small>Murphy bed systems ↗</small></a><a href="https://nightanddayfurniture.com/murphy-cabinet-collection/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-035.webp"></source><img src="/media/brand-035.png" alt="Night &amp; Day Furniture" width="768" height="670" loading="lazy" decoding="async" /></picture></span><strong>Night &amp; Day Furniture</strong><small>Folding cabinet beds ↗</small></a></div><p class="gh-hinge-brand-note">These links help identify the product and its instructions. Work is reviewed by model and site conditions; the references do not imply manufacturer authorization or warranty service.</p>
 </section>
 <h2 id="gh-topic-2310-4">Murphy Bed Assembly &amp; Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Murphy Bed Assembly and Installation cost in Denver?</h3>

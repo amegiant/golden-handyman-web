@@ -80,6 +80,18 @@
     {
       "src": "/wp-content/uploads/2026/11/05-wreath-closeup-tim-golden-hands-v2-768x576.jpg",
       "alt": "Close view of an illuminated holiday wreath on an exterior wall"
+    },
+    {
+      "src": "/media/brand-029.png",
+      "alt": "GE holiday lighting"
+    },
+    {
+      "src": "/media/brand-056.png",
+      "alt": "Brite Star"
+    },
+    {
+      "src": "/media/brand-044.png",
+      "alt": "Twinkly"
     }
   ],
   "styles": [
@@ -467,7 +479,7 @@
 <p>Use Get an Estimate to open our Contact form. Enter “Christmas Light Installation” in Project Details and attach photos using the optional Photos field. If you used the calculator, include the chosen method and quantities; its result is an estimate, not a booked appointment or final quote.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-christmas-brands-title"><div class="gh-eyebrow">CHECK THE EXACT LIGHT SET</div><h2 id="gh-christmas-brands-title">Seasonal lighting brands</h2>
 <p>GE holiday lighting, Brite Star and Twinkly offer seasonal light sets. Share the model or packaging so the intended indoor or outdoor use, supplied power components and attachment requirements can be reviewed. This service covers an agreed seasonal setup with customer-supplied lights; permanent lighting systems remain outside the scope.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.geholiday.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">GE holiday lighting</span></span><strong>GE holiday lighting</strong><small>Seasonal lights and product support ↗</small></a><a href="https://www.britestar.com/shop/christmas-lights" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Brite Star</span></span><strong>Brite Star</strong><small>Christmas light sets ↗</small></a><a href="https://twinkly.com/products/strings-multicolor" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Twinkly</span></span><strong>Twinkly</strong><small>Seasonal string lights ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.geholiday.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-029.webp"></source><img src="/media/brand-029.png" alt="GE holiday lighting" width="1500" height="1500" loading="lazy" decoding="async" /></picture></span><strong>GE holiday lighting</strong><small>Seasonal lights and product support ↗</small></a><a href="https://www.britestar.com/shop/christmas-lights" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-056.webp"></source><img src="/media/brand-056.png" alt="Brite Star" width="666" height="301" loading="lazy" decoding="async" /></picture></span><strong>Brite Star</strong><small>Christmas light sets ↗</small></a><a href="https://twinkly.com/products/strings-multicolor" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-044.webp"></source><img src="/media/brand-044.png" alt="Twinkly" width="528" height="264" loading="lazy" decoding="async" /></picture></span><strong>Twinkly</strong><small>Seasonal string lights ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2677-6">Christmas light installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Christmas Light Installation cost in Denver?</h3>

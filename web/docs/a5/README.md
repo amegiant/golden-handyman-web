@@ -47,23 +47,28 @@ report will also compare structured data and image descriptions.
   links, identifiers and external scripts are omitted. Source notes remain
   readable in native disclosure controls. No static rating or review total
   is inferred. The article byline uses the existing business name.
-- All 201 first-party upload paths have local files. `content/media.json`
+- All 201 original upload paths have local files. The About and Gallery
+  background photos add three paths from the original stylesheets. `content/media.json`
   also maps 35 inline images to local WebP. The company logo retains its
   original bytes. Golden Spark posters remain visible without video scripts.
   Where the old video poster and its fallback image duplicated each other,
   the new document renders a single image with the fallback alt.
-- [Ten paths](../../content/substitutions.json) serve reviewed alternatives
-  for the team image, reflections or address details. The project photo
-  used on the home page comes from the original gallery. The mailbox
-  alternative already had its number obscured on the public site. A service
-  illustration is explicitly labeled in the gallery. Alternative text
-  describes the displayed asset. The old background gallery links now have
-  descriptive image text.
+- The owner confirmed the public team photo and the existing photos with
+  faces or reflections. The original home image, its social preview, the
+  About portrait, both background photographs and the project photos are
+  local. The [one remaining substitution](../../content/substitutions.json)
+  uses the public mailbox photo with the number already concealed. Keep
+  the unmasked image out of the repository. Approval of the existing site
+  photos does not apply to new uploads or CRM records.
 - [The asset worksheet](assets-needed.csv) lists 114 external brand files
   referenced 190 times across 65 pages. Existing brand names and outbound
-  links remain visible. The external images are pending approved local
-  copies. The CSV contains public references with URL parameters removed.
-  Each asset ID can use one file for all its rows.
+  links remain visible. The 112 original files that returned image data
+  have local PNG and WebP copies in 186 positions. Two permissions errors
+  leave four positions unresolved. Look for blank `local_file` cells.
+  The CSV contains public references with URL parameters removed.
+  Each asset ID can use one file for all its rows. These are product
+  references on existing service pages, separate from the 14 commercial
+  location marks on the home page and the new partners directory.
 
 ## Safe input for the remaining images
 

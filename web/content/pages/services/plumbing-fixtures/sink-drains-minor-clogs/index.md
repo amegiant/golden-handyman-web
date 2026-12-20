@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-091.png",
+      "alt": "Keeney"
+    },
+    {
+      "src": "/media/brand-059.png",
+      "alt": "Danco"
+    },
+    {
+      "src": "/media/brand-107.png",
+      "alt": "Watco"
     }
   ],
   "styles": [
@@ -453,7 +465,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-drains-brands-title"><div class="gh-eyebrow">IDENTIFY THE PART BEFORE REPLACEMENT</div><h2 id="gh-drains-brands-title">Sink drain component brands</h2>
 <p>Keeney, Danco and Watco offer sink-drain components, including under-sink fittings and bathroom drain assemblies. These links help identify a part when replacement is appropriate. Dimensions, material, stopper design and overflow compatibility must match the actual sink; a brand or finish alone is not enough. A minor clog does not automatically require new parts.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.oatey.com/brands/keeney" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Keeney</span></span><strong>Keeney</strong><small>Under-sink drainage components ↗</small></a><a href="https://www.danco.com/product-category/bathroom/bathroom-sink/pop-up-drain-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Danco</span></span><strong>Danco</strong><small>Bathroom sink drain assemblies ↗</small></a><a href="https://www.watcomfg.com/Products/Watco_Manufacturing_lavatoy_drains/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Watco</span></span><strong>Watco</strong><small>Lavatory drain specifications ↗</small></a></div><p class="gh-hinge-brand-note">Official product links support part identification. They do not imply a manufacturer partnership or certification, and do not expand this service to main sewer or concealed pipework.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.oatey.com/brands/keeney" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-091.webp"></source><img src="/media/brand-091.png" alt="Keeney" width="714" height="751" loading="lazy" decoding="async" /></picture></span><strong>Keeney</strong><small>Under-sink drainage components ↗</small></a><a href="https://www.danco.com/product-category/bathroom/bathroom-sink/pop-up-drain-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-059.webp"></source><img src="/media/brand-059.png" alt="Danco" width="270" height="105" loading="lazy" decoding="async" /></picture></span><strong>Danco</strong><small>Bathroom sink drain assemblies ↗</small></a><a href="https://www.watcomfg.com/Products/Watco_Manufacturing_lavatoy_drains/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-107.webp"></source><img src="/media/brand-107.png" alt="Watco" width="360" height="432" loading="lazy" decoding="async" /></picture></span><strong>Watco</strong><small>Lavatory drain specifications ↗</small></a></div><p class="gh-hinge-brand-note">Official product links support part identification. They do not imply a manufacturer partnership or certification, and do not expand this service to main sewer or concealed pipework.</p>
 </section>
 <h2 id="gh-topic-2065-5">Sink Drains &amp; Minor Clogs questions</h2>
 <div class="gh-added-faq"><h3>How much does Sink Drain and Minor Clog cost in Denver?</h3>

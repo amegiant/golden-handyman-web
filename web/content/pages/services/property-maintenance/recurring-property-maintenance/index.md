@@ -66,6 +66,10 @@
       "alt": "Blum"
     },
     {
+      "src": "/media/brand-098.png",
+      "alt": "Schlage"
+    },
+    {
       "src": "/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png",
       "alt": "ClosetMaid"
     }
@@ -455,7 +459,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-property-brands-title"><div class="gh-eyebrow">IDENTIFY WHAT NEEDS ATTENTION</div><h2 id="gh-property-brands-title">Hardware and storage brands on your repair list</h2>
 <p>Brand and model details help identify an existing component when your list includes cabinet adjustment, ordinary door hardware or shelving. Blum, Schlage and ClosetMaid are examples for those specific tasks. Compatibility and the condition of the item still need review; this is not a blanket offer to repair every product from a brand.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a><a href="https://www.schlage.com/en/home/products/levers/all-levers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Schlage</span></span><strong>Schlage</strong><small>Door handles and model details ↗</small></a><a href="/services/assembly-home-safety/closetmaid-installation/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="ClosetMaid" width="186" height="38" loading="lazy" decoding="async" /></picture></span><strong>ClosetMaid</strong><small>Related shelving-system service ↗</small></a></div><p class="gh-hinge-brand-note">Blum and Schlage links open official product information; ClosetMaid opens our related service page. Brand names do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a><a href="https://www.schlage.com/en/home/products/levers/all-levers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-098.webp"></source><img src="/media/brand-098.png" alt="Schlage" width="525" height="128" loading="lazy" decoding="async" /></picture></span><strong>Schlage</strong><small>Door handles and model details ↗</small></a><a href="/services/assembly-home-safety/closetmaid-installation/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="ClosetMaid" width="186" height="38" loading="lazy" decoding="async" /></picture></span><strong>ClosetMaid</strong><small>Related shelving-system service ↗</small></a></div><p class="gh-hinge-brand-note">Blum and Schlage links open official product information; ClosetMaid opens our related service page. Brand names do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2100-4">Individual property maintenance</h2>
 <p>Individual property maintenance is for owners and managers who want small repairs handled as they come up. Send a list of the tasks with photos, the type of property and access details.</p>

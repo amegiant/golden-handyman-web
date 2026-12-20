@@ -60,7 +60,7 @@
   "images": [
     {
       "src": "/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg",
-      "alt": "Golden Spark TV mounting illustration"
+      "alt": "Wall-mounted television above a white fireplace mantel on a light-colored wall"
     }
   ],
   "styles": [
@@ -178,7 +178,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-cherry-hills-village-landing"><section class="gh-shell gh-cherry-hills-village-hero" aria-labelledby="cherry-hills-village-title"><div><span class="gh-cherry-hills-village-kicker">Plan the details that protect the finished surfaces</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Cherry Hills Village</span></nav><h1 id="cherry-hills-village-title">Handyman Services in Cherry Hills Village, CO</h1>
 <p class="gh-lead">For a finished interior, a loose fixture or new mounting point can require careful access and matching. Show the surfaces and tell us what must stay intact before we agree on drilling, patching or installation.</p>
 <p>Note fragile tile, custom trim, furniture to protect, or an access route you want us to use.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture class="illustration"><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg" alt="Golden Spark TV mounting illustration" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture><source type="image/webp" srcset="/media/tv-white-mantel-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above a white fireplace mantel on a light-colored wall" width="768" height="1024" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
 </section>
 <section class="gh-cherry-hills-village-section" aria-labelledby="cherry-hills-village-work"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#cherry-hills-village-work">Plan your Cherry Hills Village repair or installation</a></li><li><a href="#cherry-hills-village-faq">Before you request an estimate</a></li></ul>
 </nav><h2 id="cherry-hills-village-work">Plan your Cherry Hills Village repair or installation</h2>

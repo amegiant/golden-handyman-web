@@ -2,6 +2,43 @@ import { expect, test } from "@playwright/test";
 import { pages } from "./pages";
 import { business } from "../src/config/business";
 
+for (const [url, selector, file] of [
+  ["/", ".gh-hero-visual", "tim-golden-hands-hero-1672-1024x576.jpg"],
+  ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
+  ["/gallery/", ".gh-gallery-intro", "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"],
+] as const) {
+  test(`renders the original local photo on ${url}`, async ({ page, baseURL }) => {
+    await page.goto(url);
+    const image = page.locator(selector + " > picture img");
+    await expect(image).toBeVisible();
+    await expect(image).toHaveAttribute("src", new RegExp("/" + file.replace(".", "\\.") + "$"));
+    await image.evaluate(node => (node as HTMLImageElement).decode());
+    const current = new URL(await image.evaluate(node => (node as HTMLImageElement).currentSrc));
+    expect(current.origin).toBe(baseURL);
+    expect(current.pathname).toMatch(/^\/(?:media|enhance)\/.+\.webp$/);
+    expect((await image.boundingBox())!.height).toBeGreaterThan(140);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  });
+}
+
+for (const [slug, selector, property, value] of [
+  ["handyman-repairs/blind-installation", ".gh-brand-ink", "filter", "brightness(0)"],
+  ["tv-entertainment-setup/mantel-floating-shelf-installation", ".gh-brand-backdrop", "background-color", "rgb(38, 55, 46)"],
+  ["assembly-home-safety/baby-furniture-assembly", ".gh-baby-logo-cell img", "object-fit", "contain"],
+] as const) {
+  test(`respects the source brand treatment on ${slug}`, async ({ page }) => {
+    await page.goto("/services/" + slug + "/");
+    const entry = page.locator(selector).first();
+    await entry.scrollIntoViewIfNeeded();
+    await expect(entry).toBeVisible();
+    await expect(entry).toHaveCSS(property, value);
+    const logo = page.locator('img[src^="/media/brand-"]').first();
+    await logo.scrollIntoViewIfNeeded();
+    await logo.evaluate(node => (node as HTMLImageElement).decode());
+    expect((await logo.boundingBox())!.width).toBeLessThan(page.viewportSize()!.width);
+  });
+}
+
 for (const { name, url, heading } of pages) {
   test.describe(`${name} without JavaScript`, () => {
     test.use({ javaScriptEnabled: false });

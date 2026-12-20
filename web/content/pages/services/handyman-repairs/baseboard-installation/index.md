@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Baseboard-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-046.png",
+      "alt": "Woodgrain"
+    },
+    {
+      "src": "/media/brand-086.png",
+      "alt": "Metrie"
+    },
+    {
+      "src": "/media/brand-049.png",
+      "alt": "Alexandria Moulding"
     }
   ],
   "styles": [
@@ -429,7 +441,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-baseboard-brands-title"><div class="gh-eyebrow">CHOOSE THE PROFILE BEFORE FITTING</div><h2 id="gh-baseboard-brands-title">Baseboard and moulding brands</h2>
 <p>Woodgrain, Metrie and Alexandria Moulding offer trim profiles in different sizes and materials. Send the product link or profile number, height and thickness. For a partial replacement, the new piece needs to be compared with the existing trim rather than matched by brand alone.</p>
-<div class="gh-hinge-brand-grid"><a href="https://woodgrain.com/product_category/moulding/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Woodgrain</span></span><strong>Woodgrain</strong><small>Moulding profiles ↗</small></a><a href="https://www.metrie.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Metrie</span></span><strong>Metrie</strong><small>Trim and millwork options ↗</small></a><a href="https://www.alexandriamoulding.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Alexandria Moulding</span></span><strong>Alexandria Moulding</strong><small>Baseboard profiles and materials ↗</small></a></div><p class="gh-hinge-brand-note">Official product links help identify your selected trim. Product availability and matching are reviewed individually; these references do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://woodgrain.com/product_category/moulding/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-046.webp"></source><img src="/media/brand-046.png" alt="Woodgrain" width="521" height="141" loading="lazy" decoding="async" /></picture></span><strong>Woodgrain</strong><small>Moulding profiles ↗</small></a><a href="https://www.metrie.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-086.webp"></source><img src="/media/brand-086.png" alt="Metrie" width="521" height="114" loading="lazy" decoding="async" /></picture></span><strong>Metrie</strong><small>Trim and millwork options ↗</small></a><a href="https://www.alexandriamoulding.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-049.webp"></source><img src="/media/brand-049.png" alt="Alexandria Moulding" width="287" height="107" loading="lazy" decoding="async" /></picture></span><strong>Alexandria Moulding</strong><small>Baseboard profiles and materials ↗</small></a></div><p class="gh-hinge-brand-note">Official product links help identify your selected trim. Product availability and matching are reviewed individually; these references do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2014-4">Baseboard Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Baseboard Installation cost in Denver?</h3>

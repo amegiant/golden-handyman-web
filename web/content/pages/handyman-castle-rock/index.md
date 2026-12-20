@@ -60,7 +60,7 @@
   "images": [
     {
       "src": "/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg",
-      "alt": "Golden Spark over-the-range microwave installation illustration"
+      "alt": "Over-range microwave fitted above a stove"
     }
   ],
   "styles": [
@@ -267,7 +267,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-castle-rock-landing"><section class="gh-shell gh-castle-rock-hero" aria-labelledby="castle-rock-title"><div><span class="gh-castle-rock-kicker">Plan before hauling a heavy item into position</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Castle Rock</span></nav><h1 id="castle-rock-title">Handyman Services in Castle Rock, CO</h1>
 <p class="gh-lead">A boxed vanity, a large TV and a set of shelving all involve different handling and attachment. Tell us where each item is now and where it will go; we’ll confirm the work and any access considerations before quoting.</p>
 <p>Include the ZIP, the intended installation level, the number of steps and whether another person is needed to lift something safely.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture class="illustration"><source type="image/webp" srcset="/media/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg" alt="Golden Spark over-the-range microwave installation illustration" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture><source type="image/webp" srcset="/media/gallery-5-web-768x576.webp"></source><img src="/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg" alt="Over-range microwave fitted above a stove" width="768" height="576" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
 </section>
 <section class="gh-city-local gh-city-extra" aria-label="About handyman work in Castle Rock"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4366-1">Handyman work in Castle Rock</a></li><li><a href="#castle-rock-work">Plan your Castle Rock repair or installation</a></li><li><a href="#castle-rock-faq">Before you request an estimate</a></li><li><a href="#gh-topic-4366-4">Main handyman services in Castle Rock</a></li><li><a href="#gh-topic-4366-5">How booking works in Castle Rock</a></li><li><a href="#gh-topic-4366-6">Castle Rock handyman FAQ</a></li></ul>
 </nav><h2 id="gh-topic-4366-1">Handyman work in Castle Rock</h2>

@@ -62,6 +62,14 @@
       "alt": ""
     },
     {
+      "src": "/media/brand-088.png",
+      "alt": "Moen"
+    },
+    {
+      "src": "/media/brand-061.png",
+      "alt": "Delta"
+    },
+    {
       "src": "/media/inline-88ca7455a525fa78.webp",
       "alt": "Kohler"
     }
@@ -439,7 +447,7 @@
 <p>For a rental, confirm permission for permanent mounting before arranging the work. Have the curtain, liner, rings and supplied hardware available so the finished position can be reviewed. A request starts a discussion of scope and timing; it does not book a visit.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-shower-rod-brands-title"><div class="gh-eyebrow">MATCH THE ROD TO THE OPENING</div><h2 id="gh-shower-rod-brands-title">Shower curtain rod brands and mounting choices</h2>
 <p>Moen, Delta and Kohler offer shower curtain rod options with different mounting methods and adjustment ranges. These links help identify the model and instructions. A curved shape does not tell us whether a rod uses tension or fixed brackets; share the exact product before the mounting position is agreed.</p>
-<div class="gh-hinge-brand-grid"><a href="https://solutions.moen.com/Article_Library/Shower_Curtain_Rods_Identification_and_Installation" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Moen</span></span><strong>Moen</strong><small>Rod types and installation guides ↗</small></a><a href="https://www.deltafaucet.com/bathroom/product/42205.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Delta</span></span><strong>Delta</strong><small>Curved rod with fixed brackets ↗</small></a><a href="https://www.kohler.com/en/products/bathroom-accessories/shop-bathroom-accessories/expanse-curved-shower-rod-contemporary-design-9351" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="Kohler" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>Kohler</strong><small>Expanse curved shower rod ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://solutions.moen.com/Article_Library/Shower_Curtain_Rods_Identification_and_Installation" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-088.webp"></source><img src="/media/brand-088.png" alt="Moen" width="521" height="124" loading="lazy" decoding="async" /></picture></span><strong>Moen</strong><small>Rod types and installation guides ↗</small></a><a href="https://www.deltafaucet.com/bathroom/product/42205.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-061.webp"></source><img src="/media/brand-061.png" alt="Delta" width="521" height="142" loading="lazy" decoding="async" /></picture></span><strong>Delta</strong><small>Curved rod with fixed brackets ↗</small></a><a href="https://www.kohler.com/en/products/bathroom-accessories/shop-bathroom-accessories/expanse-curved-shower-rod-contemporary-design-9351" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="Kohler" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>Kohler</strong><small>Expanse curved shower rod ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2074-5">Shower Curtain Rod Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Shower Curtain Rod Installation cost in Denver?</h3>

@@ -70,6 +70,10 @@
       "alt": "Toilet tank before fill valve replacement with the old blue fill valve"
     },
     {
+      "src": "/media/brand-104.png",
+      "alt": "TOTO"
+    },
+    {
       "src": "/media/inline-ddeba422cb08c113.webp",
       "alt": "American Standard"
     },
@@ -472,7 +476,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-toilet-brands-title"><div class="gh-eyebrow">IDENTIFY THE FIXTURE AND ITS PARTS</div><h2 id="gh-toilet-brands-title">Toilet brands and model information</h2>
 <p>TOTO, American Standard and KOHLER offer different toilet configurations and model-specific components. For repair, the tank or fixture model helps identify suitable parts. For replacement, compare the rough-in, mounting, dimensions and supplied components. Brand familiarity does not establish fit, and wall-hung or powered models are not automatically covered by a standard replacement.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.totousa.com/products/toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">TOTO</span></span><strong>TOTO</strong><small>Toilet models and specifications ↗</small></a><a href="https://www.americanstandard-us.com/collections/toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-ddeba422cb08c113.webp" alt="American Standard" width="446" height="50" loading="lazy" decoding="async" /></picture></span><strong>American Standard</strong><small>Toilets and model information ↗</small></a><a href="https://www.kohler.com/en/products/toilets/shop-toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Toilet configurations and fit ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.totousa.com/products/toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-104.webp"></source><img src="/media/brand-104.png" alt="TOTO" width="520" height="117" loading="lazy" decoding="async" /></picture></span><strong>TOTO</strong><small>Toilet models and specifications ↗</small></a><a href="https://www.americanstandard-us.com/collections/toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-ddeba422cb08c113.webp" alt="American Standard" width="446" height="50" loading="lazy" decoding="async" /></picture></span><strong>American Standard</strong><small>Toilets and model information ↗</small></a><a href="https://www.kohler.com/en/products/toilets/shop-toilets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Toilet configurations and fit ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2057-6">Toilet repair and replacement</h2>
 <p>Toilet repair and replacement starts with the symptom. A running tank, a weak flush, a leak at the base or a toilet that rocks each point to a different fix. Send photos of the toilet, the tank parts and the floor around the base, and describe what happens when it flushes.</p>

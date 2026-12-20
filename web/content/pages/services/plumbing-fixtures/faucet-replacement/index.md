@@ -62,6 +62,14 @@
       "alt": ""
     },
     {
+      "src": "/media/brand-061.png",
+      "alt": "Delta"
+    },
+    {
+      "src": "/media/brand-088.png",
+      "alt": "Moen"
+    },
+    {
       "src": "/media/inline-88ca7455a525fa78.webp",
       "alt": "KOHLER"
     }
@@ -456,7 +464,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-faucet-brands-title"><div class="gh-eyebrow">CHOOSE THE MODEL, THEN CHECK THE FIT</div><h2 id="gh-faucet-brands-title">Kitchen and bathroom faucet brands</h2>
 <p>Delta, Moen and KOHLER offer kitchen and bathroom faucet models with different hole patterns, mounting dimensions and connection requirements. Send the exact product link or model number, not just the brand or finish. We review it against your existing sink and accessible connections; a brand match alone does not establish compatibility.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.deltafaucet.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Delta</span></span><strong>Delta</strong><small>Faucets and product information ↗</small></a><a href="https://www.moen.com/pages/kitchen" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Moen</span></span><strong>Moen</strong><small>Kitchen faucet options ↗</small></a><a href="https://www.kohler.com/en/products/bathroom-faucets/shop-bathroom-sink-faucets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Bathroom sink faucet options ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.deltafaucet.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-061.webp"></source><img src="/media/brand-061.png" alt="Delta" width="521" height="142" loading="lazy" decoding="async" /></picture></span><strong>Delta</strong><small>Faucets and product information ↗</small></a><a href="https://www.moen.com/pages/kitchen" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-088.webp"></source><img src="/media/brand-088.png" alt="Moen" width="521" height="124" loading="lazy" decoding="async" /></picture></span><strong>Moen</strong><small>Kitchen faucet options ↗</small></a><a href="https://www.kohler.com/en/products/bathroom-faucets/shop-bathroom-sink-faucets" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-88ca7455a525fa78.webp" alt="KOHLER" width="204" height="63" loading="lazy" decoding="async" /></picture></span><strong>KOHLER</strong><small>Bathroom sink faucet options ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2055-5">Faucet replacement and installation</h2>
 <p>Faucet replacement and installation start with the fixture and the sink. Send the product link, photos of the current faucet, the sink and the space under it, and tell us if the new faucet is already at the property.</p>

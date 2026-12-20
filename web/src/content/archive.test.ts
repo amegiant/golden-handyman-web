@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { load } from "cheerio";
@@ -41,9 +42,58 @@ it("keeps all article text server-readable and all media local and labeled", { t
   }
 });
 
+it("keeps the approved team photo in the hero, WebP source and social preview", () => {
+  const home = getPage("/")!;
+  const $ = load(renderMarkdown(home.body));
+  const photo = $(".gh-hero-visual picture");
+  const prefix = "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672";
+  const jpeg = prefix + "-1024x576.jpg";
+  const webp = "/media/tim-golden-hands-hero-1672-1024x576.webp";
+  expect(photo.find("source").attr("srcset")).toBe(webp);
+  expect(photo.find("img").attr("src")).toBe(jpeg);
+  expect(photo.find("img").attr("alt")).toBe("Promotional composition of three people beside a white van");
+  expect(home.openGraph["og:image"]?.map(url => new URL(url).pathname)).toEqual([prefix + ".jpg"]);
+  // Paths alone did not catch the previous substitute served under the same name.
+  const digest = (file: string) => createHash("sha256").update(readFileSync(join("public", file))).digest("hex");
+  expect(digest(jpeg)).toBe("a4d5ac0838b3e4072ace5a3d92fbccab1063fdd2b5c7951c04db9ad37c7982ee");
+  expect(digest(webp)).toBe("6c17749a907d2e11a89f947c286a9d929f694d593a248f495faca51627d5514e");
+  expect(digest(prefix + ".jpg")).toBe("6a53ebfb03941a4ad71fd116e7d72fdd66f4914d1a83589ba1a5cb6fcb071a0d");
+});
+
+it("keeps the original About and Gallery background photos in their own sections", () => {
+  for (const [path, selector, name] of [
+    ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
+    ["/about/", ".gh-about-benefits", "8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.jpeg"],
+    ["/gallery/", ".gh-gallery-intro", "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"],
+  ] as const) {
+    const $ = load(renderMarkdown(getPage(path)!.body));
+    const picture = $(selector + " > picture");
+    expect(picture).toHaveLength(1);
+    expect(picture.find("img").attr("src")).toBe("/wp-content/uploads/2024/12/" + name);
+    expect(picture.find("source").attr("srcset")).toBe("/media/" + name.split(".")[0] + ".webp");
+  }
+});
+
+it("maps only reviewed external brands to local images without source parameters", () => {
+  const assets: AssetIndex = JSON.parse(readFileSync("content/media.json", "utf8"));
+  const brands = Object.keys(assets).filter(key => key.startsWith("https://"));
+  const copies = new Set(brands.map(key => assets[key]!.src));
+  expect(copies.size).toBe(brands.length);
+  expect(copies.size).toBeGreaterThanOrEqual(112);
+  for (const key of brands) {
+    const url = new URL(key);
+    expect(key).toBe(url.origin + url.pathname);
+    expect(assets[key]!.src).toMatch(/^\/media\/brand-\d{3}\.png$/);
+    expect(assets[key]!.webp).toBe(assets[key]!.src.replace(/\.png$/, ".webp"));
+  }
+  const placed = paths.flatMap(path => getPage(path)!.images.map(i => i.src)).filter(src => src.startsWith("/media/brand-"));
+  expect(placed.length).toBeGreaterThanOrEqual(186);
+  expect(new Set(placed)).toEqual(copies);
+});
+
 it("resolves old and modern paths with no embedded EXIF, XMP or IPTC", { timeout: 60_000 }, async () => {
   const assets: AssetIndex = JSON.parse(readFileSync("content/media.json", "utf8"));
-  const old = Object.keys(assets).filter(key => !key.startsWith("inline:"));
+  const old = Object.keys(assets).filter(key => !key.startsWith("inline:") && !key.startsWith("https://"));
   expect(old.length).toBeGreaterThanOrEqual(203);
   for (const key of old) expect(assets[key]?.src).toBe(key);
   const files = new Set(Object.values(assets).flatMap(entry => [entry.src, entry.webp]));

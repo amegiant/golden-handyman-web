@@ -76,6 +76,22 @@
     {
       "src": "/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-096.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-030.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-020.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-063.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -468,7 +484,7 @@
 </section>
 <section class="gh-shelf-brand-reference" aria-labelledby="gh-shelf-brands-title"><h2 id="gh-shelf-brands-title">Shelving brands we work with</h2>
 <p>We install suitable shelves and mounting systems from these brands. Share the exact shelf, bracket or rail model, the wall location and what the shelves will hold so we can review the complete installation.</p>
-<div class="gh-shelf-brand-grid"><a href="/services/assembly-home-safety/closetmaid-installation/"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="" width="186" height="38" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">ClosetMaid</span></a><a href="/services/assembly-home-safety/ikea-furniture-assembly/"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/ikea-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/ikea-logo-commons.png" alt="" width="330" height="132" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">IKEA</span></a><a href="https://www.rubbermaid.com/home-organization/closet-systems/" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"></span><span class="gh-shelf-brand-label">Rubbermaid</span></a><a href="https://knapeandvogt.com/pages/shelving-brackets" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"></span><span class="gh-shelf-brand-label">Knape &amp; Vogt</span></a><a href="https://elfa.com/en/products" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"></span><span class="gh-shelf-brand-label">Elfa</span></a><a href="https://www.dolle-shelving.com/en/products/wall-shelves" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"></span><span class="gh-shelf-brand-label">DOLLE</span></a></div><p>Have another brand or a shelf with no label? Include its dimensions, hardware and instructions in your <a class="gh-request" href="#request-estimate">shelf installation request</a>. Brackets, rails and fasteners need to suit the specific shelf and supporting wall; brand names alone do not establish compatibility.</p>
+<div class="gh-shelf-brand-grid"><a href="/services/assembly-home-safety/closetmaid-installation/"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="" width="186" height="38" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">ClosetMaid</span></a><a href="/services/assembly-home-safety/ikea-furniture-assembly/"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/ikea-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/ikea-logo-commons.png" alt="" width="330" height="132" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">IKEA</span></a><a href="https://www.rubbermaid.com/home-organization/closet-systems/" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/brand-096.webp"></source><img src="/media/brand-096.png" alt="" width="521" height="207" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">Rubbermaid</span></a><a href="https://knapeandvogt.com/pages/shelving-brackets" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/brand-030.webp"></source><img src="/media/brand-030.png" alt="" width="446" height="313" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">Knape &amp; Vogt</span></a><a href="https://elfa.com/en/products" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/brand-020.webp"></source><img src="/media/brand-020.png" alt="" width="520" height="251" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">Elfa</span></a><a href="https://www.dolle-shelving.com/en/products/wall-shelves" rel="noopener noreferrer"><span class="gh-shelf-logo-cell"><picture><source type="image/webp" srcset="/media/brand-063.webp"></source><img src="/media/brand-063.png" alt="" width="523" height="202" loading="lazy" decoding="async" /></picture></span><span class="gh-shelf-brand-label">DOLLE</span></a></div><p>Have another brand or a shelf with no label? Include its dimensions, hardware and instructions in your <a class="gh-request" href="#request-estimate">shelf installation request</a>. Brackets, rails and fasteners need to suit the specific shelf and supporting wall; brand names alone do not establish compatibility.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2000-4">Shelf and shelving installation</h2>
 <p>Shelving installation depends on the shelf type, the wall and the items it will hold. Send the product link or dimensions, the number of shelves, the approximate item weight and a photo of the wall where they will go. Floating shelves, bathroom shelves and mantel shelves each need a mounting arrangement that suits the wall.</p>
