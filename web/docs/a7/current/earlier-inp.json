@@ -1,0 +1,92 @@
+[
+  {
+    "path": "/",
+    "median": 208,
+    "samples": [
+      208,
+      280,
+      160
+    ]
+  },
+  {
+    "path": "/handyman-denver/",
+    "median": 256,
+    "samples": [
+      344,
+      256,
+      152
+    ]
+  },
+  {
+    "path": "/services/service-areas/centennial/",
+    "median": 224,
+    "samples": [
+      168,
+      232,
+      224
+    ]
+  },
+  {
+    "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
+    "median": 200,
+    "samples": [
+      200,
+      296,
+      128
+    ]
+  },
+  {
+    "path": "/services/plumbing-fixtures/faucet-replacement/",
+    "median": 264,
+    "samples": [
+      336,
+      216,
+      264
+    ]
+  },
+  {
+    "path": "/services/drywall-repair/",
+    "median": 160,
+    "samples": [
+      208,
+      128,
+      160
+    ]
+  },
+  {
+    "path": "/tv-mounting-in-the-denver-area/",
+    "median": 168,
+    "samples": [
+      152,
+      216,
+      168
+    ]
+  },
+  {
+    "path": "/2026/10/09/loose-towel-bar-check-mount/",
+    "median": 232,
+    "samples": [
+      240,
+      200,
+      232
+    ]
+  },
+  {
+    "path": "/gallery/",
+    "median": 152,
+    "samples": [
+      112,
+      152,
+      168
+    ]
+  },
+  {
+    "path": "/contact/",
+    "median": 120,
+    "samples": [
+      120,
+      112,
+      160
+    ]
+  }
+]

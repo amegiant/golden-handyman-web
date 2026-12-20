@@ -1,5 +1,13 @@
 # SEO parity check
 
+## Current review
+
+The [latest comparison](current/README.md) covers both builds, all 181
+original paths, the visible FAQ text, page-level explanations and timings.
+The original comparison still blocks launch on 121 FAQPage differences.
+The separate visible-text check adds evidence for review without changing
+the strict result.
+
 ## Public pricing
 
 The [pricing amendment](pricing.md) lists the only approved pricing changes.
@@ -30,17 +38,17 @@ separate visual difference on the gallery page. Compare the [About portrait](ima
 and [mobile gallery](images/gallery-390.png). These screenshots show the
 local staging build. No source snapshot or live system was modified.
 
-## Original A7 finding
+## Historical A7 snapshot before asset recovery
 
 The [later structured-data comparison](../seo-3v/README.md) records additional FAQ differences. Use a fresh report for the [release decision](../launch.md).
 
 Download the [HTML report](seo-parity.html) to open offline or inspect the [JSON results](seo-parity.json). Both contain only public page paths, field labels, array positions and counts.
-Launch remains **blocked**. The December 20 public snapshot and the local build have 181 corresponding URLs. 111 pass the document checks. All original pages have the expected 200 status, metadata, heading order, internal links, linked images and core structured data. No page has fewer words. These checks do not prove that every sentence or every pixel is identical.
+The first A7 run blocked launch. It covered 181 URLs and 111 passed the original checks. The table records the image issues at that time. The [current review](current/README.md) supersedes these counts and includes the additional FAQ checks.
 
-| Outstanding item | Affected pages | Required input |
+| Original issue | Affected pages | Follow-up |
 | --- | ---: | --- |
-| 190 missing image placements | 65 | [114 brand assets](../a5/assets-needed.csv) with approved local files |
-| 5 alternative text changes | 5 | [Three original photo references](photos-needed.csv) requiring privacy review |
+| 190 missing image placements | 65 | [114 brand assets](../a5/assets-needed.csv) now stored locally, including two alternate copies |
+| 5 alternative text changes | 5 | [Three original photo references](photos-needed.csv) restored |
 
 The report also counts 5,355 third-party review widget image occurrences removed for privacy, nine sanitized author profiles, and 88 duplicate video posters whose actual fallback images are checked. Account details and external review images must stay out of the public content. The media substitutions in [A5](../a5/README.md) still require review even where the alternative text is unchanged.
 

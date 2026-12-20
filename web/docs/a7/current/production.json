@@ -1,0 +1,8053 @@
+{
+  "source": "inventory",
+  "summary": {
+    "total": 181,
+    "failed": 121,
+    "passed": 60,
+    "counts": {
+      "JSON-LD": 121
+    },
+    "media": {
+      "missing": 0,
+      "external": 0,
+      "changed": 0,
+      "withoutAlt": 0,
+      "widget": 5355,
+      "posters": 88
+    },
+    "profiles": 9,
+    "faq": {
+      "exact": 907,
+      "revised": 1,
+      "typography": 133,
+      "consolidated": 105,
+      "split": 19,
+      "added": 142,
+      "unmatched": 1
+    },
+    "priceChanges": 2,
+    "status": "BLOCKED"
+  },
+  "pages": [
+    {
+      "path": "/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1084,
+        "after": 1112
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 5,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 83,
+        "after": 20,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/09/loose-towel-bar-check-mount/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 645,
+        "after": 645
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 596,
+        "after": 596
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/09/window-screen-repair-replace-mesh/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 551,
+        "after": 551
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/10/toilet-refills-by-itself/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 784,
+        "after": 784
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/28/paint-touch-up-or-repaint-whole-wall/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 873,
+        "after": 873
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/10/28/rental-turnover-repair-scope-checklist/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1150,
+        "after": 1150
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/11/21/drafty-front-door-denver/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 863,
+        "after": 863
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/12/09/deck-restoration-denver-clean-sand-restain/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1630,
+        "after": 1630
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 7,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/2026/12/09/laminate-vs-lvp-flooring-denver/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1425,
+        "after": 1425
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 7,
+        "missing": [],
+        "changed": [],
+        "profiles": [
+          6
+        ],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/about/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 273,
+        "after": 275
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 5,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 7,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": [
+        "Payment options"
+      ]
+    },
+    {
+      "path": "/blog/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 620,
+        "after": 910
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/book-online/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 347,
+        "after": 708
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/category/bathroom-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 194,
+        "after": 194
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/category/blog/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 298,
+        "after": 298
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/category/drywall-repair/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 116,
+        "after": 116
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/category/window-screens/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 112,
+        "after": 112
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/contact/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 345,
+        "after": 398
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/gallery/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 27,
+        "after": 27
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 5,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 15,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-arvada/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1322,
+        "after": 1379
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-aurora/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1380,
+        "after": 1424
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-boulder/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 574,
+        "after": 631
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-bow-mar/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 580,
+        "after": 637
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-brighton/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 571,
+        "after": 628
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-broomfield/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1265,
+        "after": 1322
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-castle-pines/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 579,
+        "after": 636
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-castle-rock/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 986,
+        "after": 1043
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-cherry-hills-village/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 566,
+        "after": 623
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-columbine-valley/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 570,
+        "after": 627
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-commerce-city/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 573,
+        "after": 630
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-denver/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1637,
+        "after": 1684
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 1,
+        "consolidated": 0,
+        "split": 0,
+        "added": 6,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-edgewater/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 581,
+        "after": 638
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-elizabeth/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 572,
+        "after": 629
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-englewood/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1500,
+        "after": 1548
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-federal-heights/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 579,
+        "after": 636
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-foxfield/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 579,
+        "after": 636
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-glendale/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 569,
+        "after": 626
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-golden/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1696,
+        "after": 1738
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-highlands-ranch/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 946,
+        "after": 990
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-lakeside/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 572,
+        "after": 629
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-lakewood/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1360,
+        "after": 1417
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-littleton/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1505,
+        "after": 1562
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-lone-tree/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1587,
+        "after": 1644
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-morrison/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 582,
+        "after": 639
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-mountain-view/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 591,
+        "after": 648
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-northglenn/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 943,
+        "after": 1000
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-parker/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1382,
+        "after": 1439
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-sheridan/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 955,
+        "after": 1012
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-superior/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 559,
+        "after": 616
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-thornton/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 566,
+        "after": 623
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 6,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-westminster/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1190,
+        "after": 1247
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/handyman-wheat-ridge/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 997,
+        "after": 1054
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/privacy/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1162,
+        "after": 1162
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 863,
+        "after": 920
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 829,
+        "after": 897
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/academy-sports-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1192,
+        "after": 1253
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/amazon-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1093,
+        "after": 1153
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/article-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1065,
+        "after": 1125
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/ashley-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1101,
+        "after": 1161
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/baby-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1405,
+        "after": 1467
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/basketball-hoop-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1587,
+        "after": 1658
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/bed-frame-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1749,
+        "after": 1811
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 75,
+        "after": 11,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/bobs-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1105,
+        "after": 1165
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/bush-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1108,
+        "after": 1158
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/cabinet-child-locks/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1647,
+        "after": 1718
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/closet-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1624,
+        "after": 1686
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/closetmaid-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1059,
+        "after": 1118
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 5,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/costco-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1129,
+        "after": 1191
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1121,
+        "after": 1183
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/desk-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1584,
+        "after": 1645
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 75,
+        "after": 11,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/dicks-sporting-goods-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1108,
+        "after": 1170
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/dresser-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1365,
+        "after": 1434
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 67,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1595,
+        "after": 1666
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1903,
+        "after": 1977
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 1,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 83,
+        "after": 19,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/game-table-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1548,
+        "after": 1619
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/gazebo-pergola-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1601,
+        "after": 1673
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/grill-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1612,
+        "after": 1672
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/gym-equipment-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1552,
+        "after": 1623
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/ikea-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1102,
+        "after": 1162
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/ikea-pax-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1212,
+        "after": 1263
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/lowes-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1131,
+        "after": 1194
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/macys-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1069,
+        "after": 1129
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1555,
+        "after": 1628
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/office-depot-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1144,
+        "after": 1205
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/overhead-garage-storage-rack-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1474,
+        "after": 1545
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 2,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 65,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/playset-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1578,
+        "after": 1639
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/pottery-barn-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1171,
+        "after": 1232
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/prefabricated-shed-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1702,
+        "after": 1773
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/sams-club-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1193,
+        "after": 1256
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/sauder-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1070,
+        "after": 1120
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/smoke-detector-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1576,
+        "after": 1638
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/sofa-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1440,
+        "after": 1501
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/sunjoy-gazebo-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1075,
+        "after": 1124
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/target-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1156,
+        "after": 1216
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/trampoline-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1547,
+        "after": 1608
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/walmart-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1180,
+        "after": 1240
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/wardrobe-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1464,
+        "after": 1525
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 5,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/wayfair-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1145,
+        "after": 1205
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 5,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/weber-grill-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1086,
+        "after": 1136
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 6,
+        "after": 6,
+        "missing": [],
+        "changed": [
+          6
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/assembly-home-safety/west-elm-furniture-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1196,
+        "after": 1257
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 1,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 626,
+        "after": 683
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/deadbolt-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1848,
+        "after": 1903
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/door-closer-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1646,
+        "after": 1702
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/door-handle-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1842,
+        "after": 1898
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/door-hinge-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1717,
+        "after": 1773
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/door-stop-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1939,
+        "after": 1995
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/door-weatherstripping-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1916,
+        "after": 1972
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/sticking-door-adjustment/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1960,
+        "after": 2016
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/doors-window-screens/window-screen-mesh-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1832,
+        "after": 1889
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/drywall-repair/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1975,
+        "after": 2030
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 651,
+        "after": 718
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/baseboard-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1545,
+        "after": 1600
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/bath-shower-caulking/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1692,
+        "after": 1749
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/blind-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1823,
+        "after": 1878
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/curtain-rod-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1707,
+        "after": 1763
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 74,
+        "after": 10,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/house-number-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1595,
+        "after": 1651
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/interior-painting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1887,
+        "after": 1942
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/laminate-lvp-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1790,
+        "after": 1845
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [
+          6
+        ],
+        "revised": 0
+      },
+      "images": {
+        "before": 78,
+        "after": 14,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/mailbox-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1754,
+        "after": 1809
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/mirror-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1803,
+        "after": 1858
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 4,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/picture-hanging/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1868,
+        "after": 1923
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/handyman-repairs/shelf-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1890,
+        "after": 1945
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 75,
+        "after": 11,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 648,
+        "after": 705
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1727,
+        "after": 1783
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 5,
+        "typography": 5,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1734,
+        "after": 1790
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1688,
+        "after": 1744
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1661,
+        "after": 1716
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 1,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1562,
+        "after": 1609
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/range-hood-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1776,
+        "after": 1832
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 75,
+        "after": 11,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1685,
+        "after": 1742
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 633,
+        "after": 690
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/christmas-light-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1601,
+        "after": 1698
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 1
+      },
+      "images": {
+        "before": 75,
+        "after": 11,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": [
+        "Introduction",
+        "Calculation method",
+        "Rate",
+        "Estimator fields",
+        "H3 and FAQ",
+        "FAQPage"
+      ]
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 2145,
+        "after": 2202
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 1,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/fence-repair/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 2031,
+        "after": 2086
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/gate-repair/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1777,
+        "after": 1832
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 6,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/small-debris-removal/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1734,
+        "after": 1790
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 67,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 619,
+        "after": 676
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/bidet-attachment-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1786,
+        "after": 1842
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/faucet-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1901,
+        "after": 1956
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 2205,
+        "after": 2261
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/showerhead-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1848,
+        "after": 1903
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 2,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/sink-drains-minor-clogs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1780,
+        "after": 1838
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/toilet-repair-replacement/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 2027,
+        "after": 2084
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/toilet-unclogging/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 802,
+        "after": 829
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 4,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1660,
+        "after": 1717
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/plumbing-fixtures/vanity-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1730,
+        "after": 1785
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 588,
+        "after": 645
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/office-painting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1713,
+        "after": 1783
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/office-shelving-signs-boards/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1767,
+        "after": 1844
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/office-shop-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1753,
+        "after": 1825
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/recurring-property-maintenance/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1753,
+        "after": 1824
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/property-maintenance/rental-turnover-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1739,
+        "after": 1810
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 496,
+        "after": 502
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 5,
+        "after": 5,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/fence-painting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1751,
+        "after": 1829
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/interior-door-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1627,
+        "after": 1683
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/office-renovation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1814,
+        "after": 1869
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/selective-demolition/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1674,
+        "after": 1743
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 69,
+        "after": 5,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/renovation-property-improvements/wall-texture-finishing/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1819,
+        "after": 1889
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 673,
+        "after": 730
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1696,
+        "after": 1738
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/deck-repair-painting-staining/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1541,
+        "after": 1625
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/drywall-repair/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1723,
+        "after": 1799
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 73,
+        "after": 9,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/gazebo-pergola-assembly/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1440,
+        "after": 1524
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/laminate-lvp-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1396,
+        "after": 1480
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/mantel-floating-shelf-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1471,
+        "after": 1547
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/recurring-property-maintenance/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1413,
+        "after": 1497
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/rental-turnover-repairs/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1382,
+        "after": 1466
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 3,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/selective-demolition/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1593,
+        "after": 1645
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 69,
+        "after": 5,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/centennial/vanity-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1680,
+        "after": 1756
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 5,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 70,
+        "after": 6,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/greenwood-village/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1641,
+        "after": 1689
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 8,
+        "after": 8,
+        "missing": [],
+        "changed": [
+          8
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 4,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 3,
+        "after": 3,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/service-areas/greenwood-village/mantel-floating-shelf-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 1515,
+        "after": 1590
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 8,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 3,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 4,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 71,
+        "after": 7,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/tv-entertainment-setup/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 554,
+        "after": 611
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1751,
+        "after": 1824
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1804,
+        "after": 1877
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 72,
+        "after": 8,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/terms/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [],
+      "words": {
+        "before": 626,
+        "after": 626
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 4,
+        "after": 4,
+        "missing": [],
+        "changed": [],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 0,
+        "typography": 0,
+        "consolidated": 0,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 2,
+        "after": 2,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 0,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1974,
+        "after": 2046
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 7,
+        "typography": 3,
+        "consolidated": 1,
+        "split": 0,
+        "added": 1,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 77,
+        "after": 13,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 63,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1256,
+        "after": 1287
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 8,
+        "typography": 1,
+        "consolidated": 2,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 5,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1274,
+        "after": 1315
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 5,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1241,
+        "after": 1282
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 5,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1244,
+        "after": 1285
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 10,
+        "typography": 0,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 5,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
+      "oldStatus": 200,
+      "status": 200,
+      "failures": [
+        "JSON-LD"
+      ],
+      "words": {
+        "before": 1246,
+        "after": 1287
+      },
+      "links": [],
+      "linkedImages": [],
+      "schema": {
+        "before": 7,
+        "after": 7,
+        "missing": [],
+        "changed": [
+          7
+        ],
+        "profiles": [],
+        "duplicateIds": 0,
+        "contextChanged": false
+      },
+      "faq": {
+        "exact": 9,
+        "typography": 1,
+        "consolidated": 1,
+        "split": 0,
+        "added": 0,
+        "unmatched": [],
+        "revised": 0
+      },
+      "images": {
+        "before": 5,
+        "after": 4,
+        "missing": [],
+        "external": [],
+        "changed": [],
+        "widget": 0,
+        "posters": 1,
+        "withoutAlt": 0
+      },
+      "priceChanges": []
+    }
+  ],
+  "checks": [
+    {
+      "title": "A7 Public pricing",
+      "status": "PASS",
+      "detail": "Reviewed page copy, rates, FAQ, markup and llms.txt for prohibited time-based pricing.",
+      "paths": []
+    },
+    {
+      "title": "3b.1 Indexing and public URLs",
+      "status": "PASS",
+      "detail": "Production requires indexable HTML. Checked metadata, structured data, robots and maps for 182 pages.",
+      "paths": []
+    },
+    {
+      "title": "3b.2 Server HTML / reviews",
+      "status": "PENDING",
+      "detail": "0 pages with this block in raw HTML. Supply approved example paths to certify coverage.",
+      "paths": []
+    },
+    {
+      "title": "3b.2 Server HTML / jobs",
+      "status": "PENDING",
+      "detail": "0 pages with this block in raw HTML. Supply approved example paths to certify coverage.",
+      "paths": []
+    },
+    {
+      "title": "3b.2 Server HTML / price",
+      "status": "PENDING",
+      "detail": "0 pages with this block in raw HTML. Supply approved example paths to certify coverage.",
+      "paths": []
+    },
+    {
+      "title": "3b.2 Server HTML / photo",
+      "status": "PENDING",
+      "detail": "0 pages with this block in raw HTML. Supply approved example paths to certify coverage.",
+      "paths": []
+    },
+    {
+      "title": "3b.3 Single permanent redirect",
+      "status": "PASS",
+      "detail": "181 alternative page URLs and the sitemap alias must return 301 directly to a 200.",
+      "paths": []
+    },
+    {
+      "title": "3b.4 Deferred analytics",
+      "status": "PASS",
+      "detail": "No immediate vendor scripts or preloads. All ten pages met lab budgets with consent and local counter fixtures. Recheck authorized vendors separately.",
+      "paths": []
+    },
+    {
+      "title": "3b.5 Search agents and llms.txt",
+      "status": "PASS",
+      "detail": "Checked six named agents, wildcard rules and the public guide on https://golden-handyman.com.",
+      "paths": []
+    },
+    {
+      "title": "3v.1 Local business and services",
+      "status": "PASS",
+      "detail": "Validated structured data against the server-rendered documents.",
+      "paths": []
+    },
+    {
+      "title": "3v.1 Visible starting price and Offer",
+      "status": "PASS",
+      "detail": "Validated structured data against the server-rendered documents.",
+      "paths": []
+    },
+    {
+      "title": "3v.1 Internal breadcrumbs",
+      "status": "PASS",
+      "detail": "Validated structured data against the server-rendered documents.",
+      "paths": []
+    },
+    {
+      "title": "3v.1 Visible FAQ questions and answers",
+      "status": "PASS",
+      "detail": "Validated structured data against the server-rendered documents.",
+      "paths": []
+    },
+    {
+      "title": "3v.1 Blog post headline and publication",
+      "status": "PASS",
+      "detail": "Validated structured data against the server-rendered documents.",
+      "paths": []
+    }
+  ]
+}
