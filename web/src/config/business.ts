@@ -10,7 +10,7 @@ export const business = {
   phone,
   tel: `tel:${number}`,
   sms: `sms:${number}`,
-  email: "Timgoldenhandsllc@gmail.com",
+  email: "timgoldenhandsllc@gmail.com",
   address: {
     street: "6950 E Chenango Ave Unit 326",
     city: "Denver",
