@@ -50,7 +50,7 @@ test("keeps a partner referral across tabs, submits a demo request and records t
   const send = form.getByRole("button", { name: "Send partnership request" });
   await expect(send).toBeEnabled();
   await form.getByLabel("Company", { exact: true }).fill("Fixture company");
-  await form.getByLabel("Phone or email").fill("test@example.invalid");
+  await form.getByLabel("Email address").fill("test@example.invalid");
   await form.getByLabel("How should we reply?").selectOption("Email");
   await form.getByLabel("What does your company do?").fill("Test activity");
   await form.getByLabel("How many properties do you manage?").fill("0");
@@ -60,6 +60,8 @@ test("keeps a partner referral across tabs, submits a demo request and records t
   expect(submissions).toHaveLength(1);
   expect(submissions[0]).toContain('name="partnerCode"\r\n\r\nfixture-12');
   expect(submissions[0]).toContain('name="intent"\r\n\r\npartner');
+  expect(submissions[0]).toContain('name="email"\r\n\r\ntest@example.invalid');
+  expect(submissions[0]).toContain('name="reply"\r\n\r\nEmail');
   const layer = await captured(next);
   expect(layer).toContain('"event":"partner_apply"');
   expect(layer).not.toMatch(/test@example|Fixture company|fixture-12|estimate_submit|estimate_start/);

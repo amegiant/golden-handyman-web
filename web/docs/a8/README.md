@@ -40,7 +40,7 @@ Home reviews appear between the service shortcuts and project cards. CSS changes
 
 The commercial logos share a scrollable grayscale row. The original non-affiliation statement remains. The gallery and project rows use scroll snapping on small screens. Project photos fill their frames. The existing illustrations retain their original proportions.
 
-The estimate form accepts one contact method, reply preference, ZIP code, project details, optional name and up to five images. The photo picker works locally with JavaScript. It re-encodes JPEG, PNG or WebP input as JPEG, limits the long edge to 1,600 pixels, removes original names and metadata, and rejects invalid input. The browser checks are for usability. A server must independently validate every file.
+The estimate form requires an email address and accepts an optional phone, reply preference, ZIP code, project details, optional name and up to five images. The photo picker works locally with JavaScript. It re-encodes JPEG, PNG or WebP input as JPEG, limits the long edge to 1,600 pixels, removes original names and metadata, and rejects invalid input. The browser checks are for usability. A server must independently validate every file.
 
 A8 keeps submission disabled. A9 supplies the intake and queue. The second request path is conditional on an approved labor price and real availability. The component is covered by synthetic examples. A10 supplies the price, time selection and conflict checks. No credentials, real quotes, appointment slots or customer data are needed to test the empty state.
 

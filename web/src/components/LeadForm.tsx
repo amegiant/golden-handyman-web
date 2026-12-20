@@ -1,13 +1,22 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FocusEvent, type FormEvent, type ReactNode } from "react";
 import { permitted, submitted } from "@/lib/measurement";
 import type { Offer } from "@/lib/booking";
 import { attributionKeys, firstVisit } from "@/lib/attribution";
 
 type Mode = "waiting" | "off" | "ready" | "demo";
 type Props = { children: ReactNode; label?: string; partner?: boolean; onConflict?: (offer: Offer | null, error: string) => void };
+
+// Chromium can consider a field visible even when the sticky actions cover
+// its lower edge. Use the page's scroll padding only for an obscured field.
+function showFocusedControl({ target }: FocusEvent<HTMLFormElement>) {
+  const bar = document.querySelector(".mobile-actions")?.getBoundingClientRect();
+  if (bar?.height && target.getBoundingClientRect().bottom > bar.top) {
+    target.scrollIntoView({ block: "nearest", inline: "nearest" });
+  }
+}
 
 export function LeadForm({ children, label = "Request an estimate", partner, onConflict }: Props) {
   const router = useRouter();
@@ -93,13 +102,15 @@ export function LeadForm({ children, label = "Request an estimate", partner, onC
   }
 
   return (
-    <form data-clarity-mask="true" data-intent={partner ? "partner" : onConflict ? "booking" : "estimate"} ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
+    <form data-clarity-mask="true" data-intent={partner ? "partner" : onConflict ? "booking" : "estimate"}
+      ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit}
+      onFocus={showFocusedControl} aria-busy={busy}>
       <div className="bot-check" aria-hidden="true">
         <label>Leave this field empty<input name="website" autoComplete="off" tabIndex={-1} /></label>
       </div>
       {children}
       <div className="wide">
-        {mode === "demo" && <p className="sample-note">Local test only. Use {onConflict ? "303-555-0101 and a fictional address" : "test@example.invalid"}. Nothing will be sent to the company.</p>}
+        {mode === "demo" && <p className="sample-note">Local test only. Use test@example.invalid{onConflict ? " and a fictional address" : ""}. Optional phone 303-555-0101.</p>}
         {mode === "off" && <p className="sample-note">Online requests are unavailable. Please call or text us.</p>}
         <noscript><p>Please call or text us to {partner ? "discuss a partnership" : "request an estimate"}.</p></noscript>
         {error && <p className="form-error" role="alert">{error}</p>}

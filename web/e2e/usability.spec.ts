@@ -114,5 +114,32 @@ test("keeps each focused estimate control above the mobile contact bar", async (
     if (state.name === "photos") break;
     await page.keyboard.press("Tab");
   }
-  expect(visited).toEqual(["work", "contact", "reply", "zip", "name", "message", "photos"]);
+  expect(visited).toEqual(["work", "email", "phone", "reply", "zip", "name", "message", "photos"]);
+});
+
+test("keeps booking and partner fields clear of the contact bar during keyboard entry", async ({ page }, info) => {
+  if (info.project.name !== "390") await page.setViewportSize({ width: 360, height: 670 });
+  await page.route("**/api/booking?*", route => route.fulfill({ json: { offer: {
+    path: pages[1].url, laborCents: 123,
+    slots: [{ start: "2099-01-05T15:00:00.000Z", end: "2099-01-05T17:00:00.000Z", label: "Jan 5" }],
+  } } }));
+  for (const [path, kind, expected] of [
+    [pages[1].url, "booking", ["start", "email", "phone", "reply", "address", "zip", "name", "message"]],
+    ["/partners/", "partner", ["company", "email", "phone", "reply", "message", "properties"]],
+  ] as const) {
+    await page.goto(path);
+    const form = page.locator('form[data-intent="' + kind + '"]');
+    await form.locator('[name="' + expected[0] + '"]').focus();
+    await expect(form.locator('button[type="submit"]')).toBeEnabled();
+    for (const name of [...expected, "submit"]) {
+      const control = form.locator(name === "submit" ? 'button[type="submit"]' : '[name="' + name + '"]');
+      await expect(control).toBeFocused();
+      const visible = await control.evaluate(element => {
+        const bounds = element.getBoundingClientRect();
+        return bounds.top >= 0 && bounds.bottom <= document.querySelector(".mobile-actions")!.getBoundingClientRect().top;
+      });
+      expect(visible, kind + " " + name).toBe(true);
+      if (name !== "submit") await page.keyboard.press("Tab");
+    }
+  }
 });

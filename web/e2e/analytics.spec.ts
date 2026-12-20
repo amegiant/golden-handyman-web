@@ -41,7 +41,7 @@ async function mock(page: Page, origin: string, config: object) {
 async function estimate(page: Page) {
   const form = page.getByRole("form", { name: "Request an estimate" });
   await form.scrollIntoViewIfNeeded();
-  await form.getByLabel("Phone or email").fill("fixture@example.invalid");
+  await form.getByLabel("Email address").fill("fixture@example.invalid");
   await form.getByLabel("How should we reply?").selectOption("Email");
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByLabel("Project details").fill("Never track this text");
@@ -142,7 +142,9 @@ test("counts a booking request once and keeps address and phone outside the even
   await page.locator(".booking-link").click();
   const form = page.getByRole("form", { name: "Request this time" });
   await form.getByLabel("Preferred time in Denver").selectOption({ index: 1 });
+  await form.getByLabel("Email address").fill("booking@example.invalid");
   await form.getByLabel("Phone number").fill("303-555-0101");
+  await form.getByLabel("How should we reply?").selectOption("SMS");
   await form.getByLabel("Service address and city").fill("Synthetic street");
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByRole("button", { name: "Request this time" }).click();
@@ -150,6 +152,6 @@ test("counts a booking request once and keeps address and phone outside the even
   const names = await events(page);
   expect(names.filter(name => name === "booking_submit")).toHaveLength(1);
   expect(names).not.toContain("estimate_submit");
-  expect(await layer(page)).not.toMatch(/Synthetic street|303-555|00000/);
+  expect(await layer(page)).not.toMatch(/Synthetic street|303-555|00000|booking@example/);
   expect(scripts).toEqual([]);
 });

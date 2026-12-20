@@ -38,7 +38,7 @@ Keep the values in `.env.example` blank. Production requires both `SITE_ENV=prod
 | `GTM_ID` | Google Tag Manager container. Avoid forwarding events to destinations already configured directly. |
 | `GA4_ID` | GA4 measurement ID. Page views are explicit. Disable duplicate automatic navigation tracking. |
 | `GOOGLE_ADS_ID`, `GOOGLE_ADS_LEAD_LABEL`, `GOOGLE_ADS_CALL_LABEL`, `GOOGLE_ADS_BOOKING_LABEL` | Separate ads conversions for requests, call clicks and preferred visit requests. A click is not proof of a connected call. |
-| `GOOGLE_ADS_ENHANCED` | An explicit enabled setting exposes a second unchecked opt-in for normalized SHA-256 email or phone matching on the Ads conversion. Hashed contact information remains sensitive. Keep this off pending approval. |
+| `GOOGLE_ADS_ENHANCED` | An explicit enabled setting exposes a second unchecked opt-in for normalized SHA-256 matching using only the selected reply method on the Ads conversion. Hashed contact information remains sensitive. Keep this off pending approval. |
 | `META_PIXEL_ID` | Meta Pixel. Automatic field configuration is disabled. |
 | `META_GRAPH_VERSION`, `META_CAPI_TOKEN` | Server-only API version and authorization. No token goes to browser settings or request URLs. |
 | `CLARITY_ID` | Clarity project. Request forms carry a masking attribute. Require strict masking in the project and review a synthetic recording before activation. |

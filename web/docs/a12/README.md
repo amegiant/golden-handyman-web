@@ -21,7 +21,7 @@ Keep any approved logo under `web/public/media/partners/`. Review image rights a
 
 The latest valid `?ref=` value wins. It may contain 1 to 64 letters from the English alphabet, numbers, hyphens or underscores. Only the code and expiration time are kept in first-party local storage. Ordinary visits do not renew the 30-day period. Expired or invalid entries are ignored. When storage is blocked, attribution is limited to the available browser context. A code is a marketing label and grants no privileges.
 
-The application form sends company, phone or email, reply preference, activity and managed property count. Zero is valid. It uses the same anti-spam checks, delivery queue and idempotency rules as estimates. Its lead has `source=REFERRAL` and a structured `partnerApplication` with `company`, `activity` and integer `properties`. An estimate or time request following a referral stays `source=WEBSITE` and carries `partnerCode`. C3 and C6 complete the CRM side. The recipient must validate the submitted code against its own directory.
+The application form sends company, required email, optional phone, reply preference, activity and managed property count. Zero is valid. It uses the same anti-spam checks, delivery queue and idempotency rules as estimates. Its lead has `source=REFERRAL` and a structured `partnerApplication` with `company`, `activity` and integer `properties`. An estimate or time request following a referral stays `source=WEBSITE` and carries `partnerCode`. C3 and C6 complete the CRM side. The recipient must validate the submitted code against its own directory.
 
 ## Local checks
 

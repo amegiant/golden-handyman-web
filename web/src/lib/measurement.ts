@@ -1,3 +1,5 @@
+import { leadPhone, validLeadEmail } from "./lead-contact";
+
 export type AnalyticsConfig = {
   mode: "debug" | "enabled";
   gtm?: string;
@@ -63,11 +65,12 @@ export async function submitted(event: Interaction, form: FormData) {
   let match: Record<string, string> | undefined;
   if (matchEnabled && preference() === "enhanced") {
     try {
-      const contact = String(form.get("contact") ?? "").trim().toLowerCase();
-      const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+      // Match only the chosen reply method, even when both fields are present.
+      const email = form.get("reply") === "Email";
+      const contact = String(form.get(email ? "email" : "phone") ?? "").trim().toLowerCase();
       const value = email ? contact.replace(/^([^@]+)@(gmail|googlemail)\.com$/, (_, user: string, host: string) =>
-        user.replaceAll(".", "") + "@" + host + ".com") : "+1" + contact.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
-      if (email || /^\+1\d{10}$/.test(value)) {
+        user.replaceAll(".", "") + "@" + host + ".com") : leadPhone(contact);
+      if (value && (!email || validLeadEmail(value))) {
         const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(value));
         const hash = Array.from(new Uint8Array(bytes), b => b.toString(16).padStart(2, "0")).join("");
         match = { [email ? "sha256_email_address" : "sha256_phone_number"]: hash };
