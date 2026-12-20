@@ -17,8 +17,10 @@ export function proxy(request: NextRequest) {
     if (canonical.pathname !== pathname) return NextResponse.redirect(canonical, 301);
     return;
   }
-  if (target === null) return new Response(null, {
-    status: 410, headers: { "X-Robots-Tag": "noindex" },
+  // A missing WordPress ID can be a query on the homepage. Letting it
+  // through would return 200. Render the normal 404 without redirecting.
+  if (target === null) return NextResponse.rewrite(new URL("/404/", request.url), {
+    status: 404, headers: { "X-Robots-Tag": "noindex", "Cache-Control": "private, no-store" },
   });
   return NextResponse.redirect(new URL(target, request.url), 301);
 }

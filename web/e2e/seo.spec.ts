@@ -19,11 +19,26 @@ test("answers all legacy rules without leaving this site", async ({ request, bas
   }
   for (const [path, target] of rows) {
     const response = await request.get(path, { maxRedirects: 0 });
-    expect(response.status(), path).toBe(target ? 301 : 410);
+    expect(response.status(), path).toBe(target ? 301 : 404);
     const location = response.headers().location;
     if (target) expect(new URL(location!, baseURL).href, path).toBe(baseURL + target);
     else expect(location, path).toBeUndefined();
     await response.dispose();
+  }
+});
+
+test("shows the regular 404 for unavailable WordPress IDs and comment feeds", async ({ page, request }) => {
+  for (const path of ["/?p=999999999", "/?cat=999999999", "/index.php?page_id=999999999",
+    "/comments/feed/", "/wp-commentsrss2.php", "/?feed=comments-atom"]) {
+    const head = await request.head(path, { maxRedirects: 0 });
+    expect(head.status(), path).toBe(404);
+    expect(head.headers()["x-robots-tag"]).toBe("noindex");
+    const response = await page.goto(path);
+    expect(response?.status(), path).toBe(404);
+    expect(response?.request().redirectedFrom()).toBeNull();
+    await expect(page.getByRole("heading", { name: "Page not found" })).toBeVisible();
+    await expect(page.getByRole("search", { name: "Find a service" })).toBeVisible();
+    await expect(page.locator("main a.phone-link")).toHaveAttribute("href", business.tel);
   }
 });
 
