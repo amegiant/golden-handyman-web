@@ -3,7 +3,7 @@ import { isDeepStrictEqual } from "node:util";
 import type { Page } from "../inventory/crawl.ts";
 import type { PageContent } from "../inventory/parse.ts";
 import { site } from "../inventory/request.ts";
-import { compareSchema } from "./schema.ts";
+import { compareSchema, explainFaq } from "./schema.ts";
 
 export type Manifest = Record<string, { src: string; webp?: string }>;
 
@@ -97,11 +97,12 @@ export function comparePage(reference: Page, status: number, current: PageConten
   const schema = compareSchema(before.jsonLd, current.jsonLd);
   if (schema.missing.length || schema.changed.length || schema.duplicateIds || schema.contextChanged ||
       before.invalidJsonLd || current.invalidJsonLd) failures.push("JSON-LD");
+  const faq = explainFaq(before.jsonLd, current.jsonLd, current.mainText);
   const images = compareImages(before.images, current.images, media);
   if (images.missing.length) failures.push("local images");
   if (images.external.length) failures.push("external images");
   if (images.changed.length || images.withoutAlt) failures.push("alt");
-  return { ...base, words, links, linkedImages, schema, images };
+  return { ...base, words, links, linkedImages, schema, faq, images };
 }
 
 export type Comparison = ReturnType<typeof comparePage>;

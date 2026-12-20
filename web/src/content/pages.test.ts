@@ -5,6 +5,8 @@ import { describe, expect, it } from "vitest";
 import { business } from "@/config/business";
 import { getPage, pageMetadata, paths } from "./pages";
 import { pageGraph, serializeGraph } from "./schema";
+import { prepareDocument } from "./document";
+import { visibleQuestions } from "./questions";
 import { isService, pageKinds } from "./types";
 
 it("includes every template and preserves unknown URLs for the 404 handler", () => {
@@ -38,7 +40,8 @@ describe.each(paths)("%s", path => {
   });
 
   it("expands JSON-LD offline and validates the graph against page content", async () => {
-    const graph = JSON.parse(serializeGraph(pageGraph(page)));
+    const questions = visibleQuestions(prepareDocument(page));
+    const graph = JSON.parse(serializeGraph(pageGraph(page, questions)));
     const expanded = await expand(graph, {
       documentLoader: async url => {
         if (url !== "https://schema.org") throw new Error("External context rejected");
@@ -53,7 +56,14 @@ describe.each(paths)("%s", path => {
     for (const node of page.schema) {
       const { "@type": types, ...original } = node;
       const actual = graph["@graph"].find((entry: Record<string, string>) => entry["@id"] === node["@id"]);
-      expect(actual).toMatchObject(original);
+      if (types === "FAQPage") {
+        // The unaltered A1 questions are archived. Public markup must match
+        // the visible body, including typographic fixes and split questions.
+        expect(original.mainEntity).toEqual(page.faq.map(({ question, answer }) => ({
+          "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
+        })));
+        expect(actual).toMatchObject({ ...original, mainEntity: expect.any(Array) });
+      } else expect(actual).toMatchObject(original);
       expect([actual["@type"]].flat()).toEqual(expect.arrayContaining([types].flat()));
     }
     const provider = find("HomeAndConstructionBusiness");
@@ -77,7 +87,7 @@ describe.each(paths)("%s", path => {
       expect(find("BlogPosting").headline).toBe(page.heading);
       expect(find("BlogPosting").datePublished.slice(0, 10)).toBe(page.published);
     }
-    expect(find("FAQPage")?.mainEntity ?? []).toEqual(page.faq.map(({ question, answer }) => ({
+    expect(find("FAQPage")?.mainEntity ?? []).toEqual(questions.map(({ question, answer }) => ({
       "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
     })));
   });

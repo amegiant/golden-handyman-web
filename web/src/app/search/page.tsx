@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AuxiliaryNavigation } from "@/components/PageSeo";
 import { business } from "@/config/business";
 import { searchServices } from "@/lib/service-search";
 
@@ -13,6 +14,7 @@ export default async function SearchResults({ searchParams }: PageProps<"/search
   const results = searchServices(query);
   return (
     <section className="shell search-results">
+      <AuxiliaryNavigation path="/search/" title="Search services" />
       <h1>Search services</h1>
       <form className="search-row" action="/search/" method="get" role="search" aria-label="Search again">
         <input type="search" aria-label="Search again" name="q" defaultValue={query} maxLength={200} required />

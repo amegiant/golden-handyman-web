@@ -78,3 +78,48 @@ export function compareSchema(old: unknown[], next: unknown[]) {
   const duplicateIds = ids.length - new Set(ids).size;
   return { before: source.length, after: flatten(next).length, missing, changed, profiles, duplicateIds, contextChanged };
 }
+
+function entries(docs: unknown[]) {
+  return flatten(docs).filter(item => includesType(item["@type"], "FAQPage")).flatMap(node =>
+    flatten(node.mainEntity).flatMap(q =>
+      typeof q.name === "string" && object(q.acceptedAnswer) && typeof q.acceptedAnswer.text === "string"
+        ? [{ q: q.name, a: q.acceptedAnswer.text }] : []));
+}
+
+const typography = (text: string) => text.replace(/[’‘]/gu, "'").replace(/[“”]/gu, '"')
+  .replace(/[–—]/gu, "-").replace(/\s+/gu, " ").replace(/ ([.,;?!])/gu, "$1").trim();
+
+// Diagnostic only. Never exempt a changed property from compareSchema.
+// Each visible answer can match at most one historical entry.
+export function explainFaq(old: unknown[], next: unknown[], text: string) {
+  const remaining = entries(next);
+  const source = entries(old);
+  const result = { exact: 0, typography: 0, consolidated: 0, split: 0, added: 0, unmatched: [] as number[] };
+  source.forEach(({ q, a }, i) => {
+    const match = (question: string, answer: string) => remaining.findIndex(item =>
+      typography(item.q) === typography(question) && typography(item.a) === typography(answer));
+    let index = remaining.findIndex(item => item.q === q && item.a === a);
+    if (index >= 0) result.exact++;
+    else if ((index = match(q, a)) >= 0) result.typography++;
+    else {
+      const shorter = a.replace("A request starts the conversation; it does not confirm a price or an appointment, and Tim", "Tim")
+        .replace(" Submitting the request does not confirm a price or appointment.", "");
+      if (shorter !== a && text.includes("A request does not confirm a price or appointment.") &&
+          (index = match(q, shorter)) >= 0) result.consolidated++;
+      else {
+        // A legacy plugin placed two complete pairs inside the next question.
+        const triple = remaining.findIndex((_, j) => j + 2 < remaining.length &&
+          typography(remaining.slice(j, j + 3).map(item => item.q + item.a).join("")) === typography(q + a));
+        if (triple < 0) result.unmatched.push(i + 1);
+        else {
+          remaining.splice(triple, 3);
+          result.split++;
+        }
+        return;
+      }
+    }
+    remaining.splice(index, 1);
+  });
+  result.added = remaining.length;
+  return result;
+}

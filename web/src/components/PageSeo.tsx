@@ -1,4 +1,24 @@
+import Link from "next/link";
 import type { SitePage } from "@/content/types";
+import { auxiliaryGraph, serializeGraph } from "@/content/schema";
+
+export function AuxiliaryNavigation({ path, title, description }: {
+  path: string; title: string; description?: string;
+}) {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{
+        __html: serializeGraph(auxiliaryGraph(path, title, description)),
+      }} />
+      <nav className="shell page-crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><Link href="/" prefetch={false}>Home</Link></li>
+          <li><span aria-current="page">{title}</span></li>
+        </ol>
+      </nav>
+    </>
+  );
+}
 
 // React hoists these tags into <head>. Keep the exact properties, repetitions
 // and omissions from the source, including Yoast's Twitter label/data pairs.

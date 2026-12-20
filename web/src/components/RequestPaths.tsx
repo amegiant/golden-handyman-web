@@ -11,7 +11,9 @@ const Availability = createContext<BookingState>({});
 export function BookingProvider({ path, initial, serviceId, children }: {
   path: string; initial?: Offer; serviceId?: string; children: ReactNode;
 }) {
-  const [offer, setOffer] = useState(initial);
+  const [current, setOffer] = useState(initial);
+  const offer = current?.path === path && current.slots?.length &&
+    Number.isSafeInteger(current.laborCents) && current.laborCents > 0 ? current : undefined;
   const [notice, setNotice] = useState("");
   const changed = useRef(false);
   useEffect(() => {
@@ -33,11 +35,9 @@ export function BookingProvider({ path, initial, serviceId, children }: {
   }
 
   const schema = offer && serviceId && {
-    "@context": "https://schema.org", "@type": "Service", "@id": serviceId,
-    offers: {
-      "@type": "Offer", name: "Starting labor price",
-      priceSpecification: { "@type": "PriceSpecification", minPrice: offer.laborCents / 100, priceCurrency: "USD" },
-    },
+    "@context": "https://schema.org", "@type": "Offer", "@id": serviceId + "-starting-offer",
+    name: "Starting labor price", itemOffered: { "@id": serviceId },
+    priceSpecification: { "@type": "PriceSpecification", minPrice: offer.laborCents / 100, priceCurrency: "USD" },
   };
   return (
     <Availability.Provider value={{ offer, change, notice }}>

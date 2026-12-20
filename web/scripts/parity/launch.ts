@@ -1,5 +1,6 @@
 import { load } from "cheerio";
 import { business } from "../../src/config/business.ts";
+import { structuredIssues } from "./structured.ts";
 import { parseSitemap } from "../inventory/parse.ts";
 
 const site = business.origin;
@@ -45,8 +46,10 @@ export function inspectPage(path: string, html: string) {
   }
   if ($('meta[property="og:image"],meta[property="og:image:secure_url"]').toArray()
     .some(node => !$(node).attr("content")?.startsWith(site + "/"))) issues.push("Open Graph asset");
+  let structured = ["invalid JSON-LD"];
   try {
     const docs = $('script[type="application/ld+json"]').toArray().map(node => JSON.parse($(node).text()));
+    structured = structuredIssues(path, $, docs);
     if (!containsPage(docs, expected) || invalidOrigin(docs) || temporary.test(JSON.stringify(docs))) issues.push("structured origin");
   } catch {
     issues.push("structured document");
@@ -64,7 +67,7 @@ export function inspectPage(path: string, html: string) {
     const images = section.find("img").add(section.filter("img"));
     return images.toArray().some(node => /^\/(?!\/)/.test($(node).attr("src") ?? "") && !!$(node).attr("alt")?.trim());
   });
-  return { issues, found, immediateTags };
+  return { issues, structured, found, immediateTags };
 }
 
 export function protection(value: string | null, production: boolean) {

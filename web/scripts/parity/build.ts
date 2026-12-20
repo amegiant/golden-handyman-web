@@ -10,6 +10,7 @@ export function verifyBuild(root: string, paths: string[], production: boolean) 
   for (const path of paths) {
     const stem = path === "/" ? "index" : path.slice(1, -1);
     const document = inspectPage(path, read(stem + ".html"));
+    document.issues.push(...document.structured);
     const meta = JSON.parse(read(stem + ".meta"));
     const headers: string[] = [];
     for (const row of manifest.headers) {
