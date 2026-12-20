@@ -122,11 +122,21 @@ async function layout() {
     for (const width of [390, 1440]) {
       const page = await browser.newPage({ javaScriptEnabled: false, viewport: { width, height: 920 } });
       await page.route("**/*", route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+      const assertFits = async () => {
+        // Deferred development styles can still be in flight at DOMContentLoaded.
+        await page.waitForLoadState("load");
+        const size = await page.evaluate(async () => {
+          await document.fonts.ready;
+          return { viewport: innerWidth, content: document.documentElement.scrollWidth };
+        });
+        assert.equal(size.viewport, width);
+        assert.ok(size.content <= width, new URL(page.url()).pathname + ": " + size.content + "px at " + width + "px");
+      };
       await page.goto(origin + examples[0]!.path, { waitUntil: "domcontentloaded" });
       const story = page.locator(".local-story");
       await story.waitFor({ state: "visible" });
       assert.ok(await story.locator("blockquote").first().isVisible());
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await assertFits();
       const bounds = await story.boundingBox();
       assert.ok(bounds);
       await page.setViewportSize({ width, height: Math.ceil(bounds.height + 330) });
@@ -137,18 +147,18 @@ async function layout() {
       await image.scrollIntoViewIfNeeded();
       await image.evaluate(async node => { await (node as HTMLImageElement).decode(); });
       assert.equal(await image.evaluate(node => getComputedStyle(node).objectFit), "cover");
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await assertFits();
       await page.screenshot({ path: "reports/public-blocks/photo-" + width + ".png" });
       const owner = await page.goto(origin + "/admin/", { waitUntil: "domcontentloaded" });
       assert.ok(owner?.headers()["x-robots-tag"]?.includes("noindex"));
       assert.ok(owner?.headers()["cache-control"]?.includes("no-store"));
       await page.getByRole("heading", { name: "Project photo" }).waitFor({ state: "visible" });
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await assertFits();
       assert.equal(await page.locator('input[name="approved"]').isChecked(), false);
       await page.screenshot({ path: "reports/public-blocks/desk-" + width + ".png", fullPage: true });
       await page.goto(origin + "/admin/editor/?path=" + encodeURIComponent(pricePage), { waitUntil: "domcontentloaded" });
       await page.getByRole("heading", { name: "Page drafts" }).waitFor({ state: "visible" });
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await assertFits();
       assert.equal(await page.locator(".mobile-actions").isVisible(), false);
       assert.ok(await page.locator('input[name="title"]').inputValue());
       assert.ok(await page.locator('textarea[name="description"]').inputValue());
@@ -221,6 +231,15 @@ async function slotCheck() {
   const form = new FormData();
   const service = "/services/assembly-home-safety/ikea-furniture-assembly/";
   const city = "Englewood";
+  const cityPath = "/handyman-englewood/";
+  const hero = ".gh-englewood-hero figure img";
+  // The restored A1 image is a real project, not a replaceable illustration.
+  const original = (await read(cityPath)).$;
+  assert.equal(original("[data-slot=photo]").length, 0);
+  assert.equal(original(hero).length, 1);
+  assert.equal(original(hero).attr("src"), "/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg");
+  assert.equal(original(hero).attr("alt"), "Wall-mounted television above a white fireplace mantel on a light-colored wall");
+  const originalFigure = original(".gh-englewood-hero figure").toString();
   for (const [key, value] of Object.entries({ action: "add", kind: "project", service, city,
     verified: "yes", privacyReviewed: "yes" })) form.set(key, value);
   form.set("photo", new File([new Uint8Array(sample)], "fixture-only.webp", { type: "image/webp" }));
@@ -231,8 +250,10 @@ async function slotCheck() {
   assert.equal(await post(form), 303);
   const brand = await read(service);
   assert.equal(brand.$("[data-slot=photo] figcaption").text(), "Furniture assembly · our project");
-  const cityPage = await read("/handyman-englewood/");
+  const cityPage = await read(cityPath);
   assert.equal(cityPage.$("figure picture.illustration").length, 0);
+  assert.equal(cityPage.$(".gh-englewood-hero figure").toString(), originalFigure);
+  assert.equal(cityPage.$("[data-slot=photo]").length, 1);
   assert.ok(cityPage.$("[data-slot=photo] img").attr("alt")!.includes(city));
   assert.equal((await read("/gallery/")).$("[data-slot=photo]").length, 1);
   const direct = origin + brand.$("[data-slot=photo] img").attr("src");
@@ -249,7 +270,10 @@ async function slotCheck() {
   assert.equal(await post(withdraw), 303);
   assert.equal((await fetch(direct)).status, 404);
   assert.equal((await read(service)).$("[data-slot=photo]").length, 0);
-  assert.equal((await read("/handyman-englewood/")).$("figure picture.illustration").length, 1);
+  const withdrawn = (await read(cityPath)).$;
+  assert.equal(withdrawn("[data-slot=photo]").length, 0);
+  assert.equal(withdrawn(".gh-englewood-hero figure").toString(), originalFigure);
+  assert.equal((await read("/gallery/")).$("[data-slot=photo]").length, 0);
   console.log("Admin fixture checks passed for review, city, furniture label, withdrawal and privacy.");
 }
 

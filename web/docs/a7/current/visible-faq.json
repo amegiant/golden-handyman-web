@@ -1,0 +1,2040 @@
+{
+  "summary": {
+    "pages": 181,
+    "withFaq": 151,
+    "before": 1345,
+    "after": 1345,
+    "exact": 1237,
+    "movedNotice": 107,
+    "pricing": 1,
+    "changed": 0,
+    "schemaMismatches": 0
+  },
+  "pages": [
+    {
+      "path": "/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/09/loose-towel-bar-check-mount/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/09/window-screen-repair-replace-mesh/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/10/toilet-refills-by-itself/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/28/paint-touch-up-or-repaint-whole-wall/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/10/28/rental-turnover-repair-scope-checklist/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/11/21/drafty-front-door-denver/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/12/09/deck-restoration-denver-clean-sand-restain/",
+      "before": 4,
+      "after": 4,
+      "exact": 4,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/2026/12/09/laminate-vs-lvp-flooring-denver/",
+      "before": 4,
+      "after": 4,
+      "exact": 4,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/about/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/blog/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/book-online/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/category/bathroom-repairs/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/category/blog/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/category/drywall-repair/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/category/window-screens/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/contact/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/gallery/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-arvada/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-aurora/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-boulder/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-bow-mar/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-brighton/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-broomfield/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-castle-pines/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-castle-rock/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-cherry-hills-village/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-columbine-valley/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-commerce-city/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-denver/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        6
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-edgewater/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-elizabeth/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-englewood/",
+      "before": 8,
+      "after": 8,
+      "exact": 7,
+      "movedNotice": [
+        4
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-federal-heights/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-foxfield/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-glendale/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-golden/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-highlands-ranch/",
+      "before": 4,
+      "after": 4,
+      "exact": 4,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-lakeside/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-lakewood/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-littleton/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-lone-tree/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-morrison/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-mountain-view/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-northglenn/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-parker/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-sheridan/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-superior/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-thornton/",
+      "before": 2,
+      "after": 2,
+      "exact": 2,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-westminster/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/handyman-wheat-ridge/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/privacy/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/academy-sports-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/amazon-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/article-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/ashley-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/baby-furniture-assembly/",
+      "before": 8,
+      "after": 8,
+      "exact": 7,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/basketball-hoop-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/bed-frame-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/bobs-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/bush-furniture-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/cabinet-child-locks/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/closet-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/closetmaid-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/costco-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/desk-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/dicks-sporting-goods-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/dresser-assembly/",
+      "before": 9,
+      "after": 9,
+      "exact": 8,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        6
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/game-table-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/gazebo-pergola-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/grill-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/gym-equipment-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/ikea-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/ikea-pax-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/lowes-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/macys-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/office-depot-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/overhead-garage-storage-rack-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        7
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/playset-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/pottery-barn-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/prefabricated-shed-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/sams-club-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/sauder-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/smoke-detector-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/sofa-assembly/",
+      "before": 9,
+      "after": 9,
+      "exact": 8,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/sunjoy-gazebo-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/target-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/trampoline-assembly/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/walmart-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/wardrobe-assembly/",
+      "before": 8,
+      "after": 8,
+      "exact": 7,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/wayfair-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/weber-grill-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/assembly-home-safety/west-elm-furniture-assembly/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/deadbolt-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/door-closer-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/door-handle-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/door-hinge-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/door-stop-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/door-weatherstripping-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/sticking-door-adjustment/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/doors-window-screens/window-screen-mesh-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/drywall-repair/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/baseboard-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/bath-shower-caulking/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/blind-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/curtain-rod-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/house-number-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/interior-painting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/laminate-lvp-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/mailbox-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/mirror-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/picture-hanging/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/handyman-repairs/shelf-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        6
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/range-hood-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/christmas-light-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 8,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [
+        9
+      ],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        6
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/fence-repair/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/gate-repair/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/outdoor-repairs-installations/small-debris-removal/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/bidet-attachment-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/faucet-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/showerhead-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/sink-drains-minor-clogs/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/toilet-repair-replacement/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/toilet-unclogging/",
+      "before": 8,
+      "after": 8,
+      "exact": 7,
+      "movedNotice": [
+        8
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/plumbing-fixtures/vanity-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/office-painting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/office-shelving-signs-boards/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/office-shop-repairs/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/recurring-property-maintenance/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/property-maintenance/rental-turnover-repairs/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/fence-painting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/interior-door-installation/",
+      "before": 10,
+      "after": 10,
+      "exact": 9,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/office-renovation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/selective-demolition/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/renovation-property-improvements/wall-texture-finishing/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/",
+      "before": 8,
+      "after": 8,
+      "exact": 8,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/deck-repair-painting-staining/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/drywall-repair/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/gazebo-pergola-assembly/",
+      "before": 8,
+      "after": 8,
+      "exact": 8,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/laminate-lvp-installation/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/mantel-floating-shelf-installation/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/recurring-property-maintenance/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/rental-turnover-repairs/",
+      "before": 6,
+      "after": 6,
+      "exact": 6,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/selective-demolition/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/centennial/vanity-installation/",
+      "before": 9,
+      "after": 9,
+      "exact": 9,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/greenwood-village/",
+      "before": 8,
+      "after": 8,
+      "exact": 8,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/service-areas/greenwood-village/mantel-floating-shelf-installation/",
+      "before": 7,
+      "after": 7,
+      "exact": 7,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/tv-entertainment-setup/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/terms/",
+      "before": 0,
+      "after": 0,
+      "exact": 0,
+      "movedNotice": [],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/",
+      "before": 12,
+      "after": 12,
+      "exact": 11,
+      "movedNotice": [
+        6
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 9,
+      "movedNotice": [
+        5,
+        11
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
+      "before": 11,
+      "after": 11,
+      "exact": 10,
+      "movedNotice": [
+        5
+      ],
+      "pricing": [],
+      "changed": [],
+      "matchesSchema": true
+    }
+  ]
+}
