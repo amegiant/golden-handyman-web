@@ -86,9 +86,9 @@ brand-048,https://www.adfors.com/sites/hps-mac3-adfors-us/themes/custom/adfors/l
 brand-048,https://www.adfors.com/sites/hps-mac3-adfors-us/themes/custom/adfors/logo.svg,public/media/brand-048.png,,/services/drywall-repair/
 brand-048,https://www.adfors.com/sites/hps-mac3-adfors-us/themes/custom/adfors/logo.svg,public/media/brand-048.png,,/services/service-areas/centennial/drywall-repair/
 brand-049,https://www.alexandriamoulding.com/cdn/shop/files/alexandria_rgb_logo_green_grey_english_1_1.png,public/media/brand-049.png,Alexandria Moulding,/services/handyman-repairs/baseboard-installation/
-brand-050,https://www.amerock.com/content/files/content/logo.png,,Amerock,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/
-brand-050,https://www.amerock.com/content/files/content/logo.png,,Amerock,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/
-brand-050,https://www.amerock.com/content/files/content/logo.png,,Amerock,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/
+brand-050,https://www.amerock.com/content/files/content/logo.png,public/media/brand-050.png,Amerock,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/
+brand-050,https://www.amerock.com/content/files/content/logo.png,public/media/brand-050.png,Amerock,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/
+brand-050,https://www.amerock.com/content/files/content/logo.png,public/media/brand-050.png,Amerock,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/
 brand-051,https://www.apecwater.com/cdn/shop/files/Logo.svg,public/media/brand-051.png,APEC Water,/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/
 brand-052,https://www.baldwinhardware.com/ResourcePackages/BaldwinHardware/assets/dist/images/logos/baldwinlogowhite.svg,public/media/brand-052.png,,/services/doors-window-screens/deadbolt-installation/
 brand-052,https://www.baldwinhardware.com/ResourcePackages/BaldwinHardware/assets/dist/images/logos/baldwinlogowhite.svg,public/media/brand-052.png,,/services/doors-window-screens/door-handle-replacement/
@@ -135,7 +135,7 @@ brand-079,https://www.kitchenaid.com/content/dam/kitchenaid/en_us/nav/kitchenaid
 brand-080,https://www.kwikset.com/dist/images/Kwikset-logo.svg,public/media/brand-080.png,,/services/doors-window-screens/deadbolt-installation/
 brand-080,https://www.kwikset.com/dist/images/Kwikset-logo.svg,public/media/brand-080.png,,/services/doors-window-screens/door-handle-replacement/
 brand-081,https://www.libertyhardware.com/cdn/shop/files/LibertyStacked.svg,public/media/brand-081.png,Liberty,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/
-brand-082,https://www.lifetime.com/valas-images/kaibab/lifetime-logo.svg,,,/services/assembly-home-safety/prefabricated-shed-assembly/
+brand-082,https://www.lifetime.com/valas-images/kaibab/lifetime-logo.svg,public/media/brand-082.png,,/services/assembly-home-safety/prefabricated-shed-assembly/
 brand-083,https://www.mantelsdirect.com/cdn/shop/files/Layer_3_240x.svg,public/media/brand-083.png,,/services/service-areas/centennial/mantel-floating-shelf-installation/
 brand-083,https://www.mantelsdirect.com/cdn/shop/files/Layer_3_240x.svg,public/media/brand-083.png,,/services/service-areas/greenwood-village/mantel-floating-shelf-installation/
 brand-083,https://www.mantelsdirect.com/cdn/shop/files/Layer_3_240x.svg,public/media/brand-083.png,,/services/tv-entertainment-setup/mantel-floating-shelf-installation/

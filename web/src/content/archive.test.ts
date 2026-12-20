@@ -79,7 +79,7 @@ it("maps only reviewed external brands to local images without source parameters
   const brands = Object.keys(assets).filter(key => key.startsWith("https://"));
   const copies = new Set(brands.map(key => assets[key]!.src));
   expect(copies.size).toBe(brands.length);
-  expect(copies.size).toBeGreaterThanOrEqual(112);
+  expect(copies.size).toBeGreaterThanOrEqual(114);
   for (const key of brands) {
     const url = new URL(key);
     expect(key).toBe(url.origin + url.pathname);
@@ -87,8 +87,26 @@ it("maps only reviewed external brands to local images without source parameters
     expect(assets[key]!.webp).toBe(assets[key]!.src.replace(/\.png$/, ".webp"));
   }
   const placed = paths.flatMap(path => getPage(path)!.images.map(i => i.src)).filter(src => src.startsWith("/media/brand-"));
-  expect(placed.length).toBeGreaterThanOrEqual(186);
+  expect(placed.length).toBeGreaterThanOrEqual(190);
   expect(new Set(placed)).toEqual(copies);
+});
+
+it.each([
+  ["kitchen-bathroom-fittings/bathroom-accessory-mounting", "050", "Amerock"],
+  ["kitchen-bathroom-fittings/cabinet-handle-replacement", "050", "Amerock"],
+  ["kitchen-bathroom-fittings/cabinet-hinge-adjustment", "050", ""],
+  ["assembly-home-safety/prefabricated-shed-assembly", "082", ""],
+] as const)("serves the reviewed mark locally with its original alt on %s", (slug, id, alt) => {
+  const page = getPage("/services/" + slug + "/")!;
+  const $ = load(renderMarkdown(page.body));
+  const base = "/media/brand-" + id;
+  const image = $('picture img[src="' + base + '.png"]');
+  expect(image).toHaveLength(1);
+  expect(image.attr("alt")).toBe(alt);
+  const picture = image.parent();
+  expect(picture.find("source").attr("srcset")).toBe(base + ".webp");
+  expect(picture.find("source").attr("type")).toBe("image/webp");
+  expect(picture.toString()).not.toMatch(/https?:|\b(?:title|data-source|data-credit)=/i);
 });
 
 it("resolves old and modern paths with no embedded EXIF, XMP or IPTC", { timeout: 60_000 }, async () => {

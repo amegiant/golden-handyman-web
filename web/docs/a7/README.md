@@ -9,17 +9,22 @@ heading order and all unrelated FAQ entries remain mandatory.
 ## Follow-up on images
 
 The [photo list](photos-needed.csv) now points to the restored originals.
-The [brand list](../a5/assets-needed.csv) uses a blank local file field for
-the two outstanding files, Amerock and Lifetime. Four placements still
-need the original files. The [media notes](../a5/README.md) cover the
+The [brand list](../a5/assets-needed.csv) maps all 190 placements to local
+PNG and WebP assets. Three Amerock placements and one Lifetime placement
+use alternate copies with the original alt attributes. The historical
+images returned HTTP 403, so matching pixels cannot be confirmed for those
+two marks. See the [four placements at both widths](product-marks/).
+The [media notes](../a5/README.md) cover the
 separate privacy exception for a mailbox with a visible number.
 The original reports below are historical snapshots. Do not request the
 restored files again or assume image parity from an unchanged file name.
 
-The local staging rerun after restoring photos and brand marks returned
-200 for all 181 original pages. The original comparison still blocks 121
-pages on the historical FAQ graph. Four of those also lack an external
-logo. All image alt checks passed. The remaining mailbox substitution is a
+The staging rerun returned 200 for all 181 original pages. All image
+and alt checks passed. The historical FAQ graph still blocks 121 pages.
+With page scripts disabled, Chromium loaded every local product image
+at 390 and 1440 px. All 302 expandable FAQ controls across these two
+views opened by clicking their native summaries.
+The remaining mailbox substitution is a
 separate visual difference on the gallery page. Compare the [About portrait](images/about-1440.png),
 [mobile portrait](images/about-portrait-390.png), [gallery](images/gallery-1440.png)
 and [mobile gallery](images/gallery-390.png). These screenshots show the

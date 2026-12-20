@@ -1751,6 +1751,12 @@
     "width": 287,
     "height": 107
   },
+  "https://www.amerock.com/content/files/content/logo.png": {
+    "src": "/media/brand-050.png",
+    "webp": "/media/brand-050.webp",
+    "width": 960,
+    "height": 168
+  },
   "https://www.apecwater.com/cdn/shop/files/Logo.svg": {
     "src": "/media/brand-051.png",
     "webp": "/media/brand-051.webp",
@@ -1936,6 +1942,12 @@
     "webp": "/media/brand-081.webp",
     "width": 521,
     "height": 336
+  },
+  "https://www.lifetime.com/valas-images/kaibab/lifetime-logo.svg": {
+    "src": "/media/brand-082.png",
+    "webp": "/media/brand-082.webp",
+    "width": 194,
+    "height": 79
   },
   "https://www.mantelsdirect.com/cdn/shop/files/Layer_3_240x.svg": {
     "src": "/media/brand-083.png",
