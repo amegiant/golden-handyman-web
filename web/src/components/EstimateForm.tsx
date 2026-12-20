@@ -3,7 +3,15 @@ import { LeadForm } from "./LeadForm";
 import { ProjectPhotos } from "./ProjectPhotos";
 
 type Props = { options?: string[]; embedded?: boolean; directory?: boolean };
-export function EstimateForm({ options, embedded, directory }: Props) {
+export function EstimateForm(props: Props) {
+  return (
+    <div className="enhance" data-estimate-root={JSON.stringify(props)}>
+      <EstimateFields {...props} />
+    </div>
+  );
+}
+
+export function EstimateFields({ options, embedded, directory }: Props) {
   return (
     <section id={embedded ? "project-form" : "request-estimate"} className="shell estimate">
       <div>

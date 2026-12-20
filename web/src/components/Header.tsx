@@ -42,7 +42,7 @@ export function Header() {
           <Link href="/partners/" prefetch={false}>Partners</Link>
           <Link href="/contact/" prefetch={false}>Contact Us</Link>
         </nav>
-        <ServiceSearch />
+        <div className="enhance" data-search-root><ServiceSearch /></div>
         <ContactActions />
       </div>
     </HeaderControls>

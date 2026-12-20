@@ -32,7 +32,7 @@ export function PageContent({ page, reviews, prices }: Props) {
     const el = $(node);
     if (el.hasClass("slot-estimate")) return (
       <Fragment key={key}>
-        {isService(page.kind) && <BookingPanel />}
+        {isService(page.kind) && <div className="enhance" data-window-root><BookingPanel /></div>}
         {page.kind === "booking" && !!prices?.length && (
           <nav className="booking-directory" aria-label="Pick a time">
             <strong>Pick a time</strong>
@@ -46,7 +46,7 @@ export function PageContent({ page, reviews, prices }: Props) {
     );
     if (el.hasClass("slot-reviews")) return <SourceReviews key={key} reviews={reviews} />;
     if (el.hasClass("slot-trust")) return <Trust key={key} reviews={reviews} />;
-    if (el.hasClass("slot-booking-link")) return <BookingLink key={key} />;
+    if (el.hasClass("slot-booking-link")) return <div className="enhance" data-price-root key={key}><BookingLink /></div>;
     const { class: className, ...attrs } = node.attribs;
     const props = { ...attrs, className, key };
     if (parents.has(node)) return createElement(node.name, props, node.children.map(render));
@@ -73,6 +73,9 @@ export async function SiteTemplate({ page }: Props) {
       <Breadcrumbs page={page} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page)) }} />
       {page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
+      {service && <div className="enhance" data-booking-root={JSON.stringify({
+        path: page.path, initial: prices[0], serviceId: typeof serviceId === "string" ? serviceId : undefined,
+      })} />}
       {service ? <BookingProvider key={page.path} path={page.path} initial={prices[0]}
         serviceId={typeof serviceId === "string" ? serviceId : undefined}>{content}</BookingProvider> : content}
     </div>

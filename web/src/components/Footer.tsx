@@ -39,7 +39,7 @@ export function Footer() {
             <span aria-hidden="true">·</span>
             <Link href="/terms/" prefetch={false}>Terms of Service</Link>
           </span>
-          <PrivacyChoices />
+          <div className="enhance" data-privacy-root><PrivacyChoices /></div>
         </div>
       </div>
     </footer>

@@ -41,7 +41,7 @@ export function BookingProvider({ path, initial, serviceId, children }: {
   };
   return (
     <Availability.Provider value={{ offer, change, notice }}>
-      {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{
+      {schema && <script data-booking-schema type="application/ld+json" dangerouslySetInnerHTML={{
         __html: JSON.stringify(schema).replaceAll("<", "\\u003c"),
       }} />}
       {children}

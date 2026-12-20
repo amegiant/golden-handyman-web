@@ -160,7 +160,7 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate small { margin-top: 6px; }
 .migrated .estimate [role="status"].form-error { color: #932914; font-weight: 700; }
 .migrated .estimate .button:disabled { color: #48504a; background: #dce1dc; }
-.migrated .estimate + .project-fields { margin-top: 16px; }
+.migrated :is(.estimate, [data-estimate-root]) + .project-fields { margin-top: 16px; }
 .migrated .estimate .button { padding-inline: 14px; }
 .migrated :is(button, summary, .gh-btn, .gh-text-link) { min-height: 44px; }
 .migrated .gh-site .gh-text-link { display: inline-flex; align-items: center; }

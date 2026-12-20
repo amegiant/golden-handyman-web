@@ -176,7 +176,21 @@
     padding-block: 14px 6px;
     font-size: 16px;
   }
-  .menu-toggle[open] + nav { display: flex; }
+  .menu-toggle[open] + nav {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    padding: 8px 18px;
+    background: white;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 14px 35px #1722191f;
+    overscroll-behavior: contain;
+    grid-column: auto;
+    grid-row: auto;
+  }
   .navigation nav > a, .services-toggle > summary {
     padding-block: 14px;
     border-top: 1px solid var(--line);
