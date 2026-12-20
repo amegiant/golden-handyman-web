@@ -31,12 +31,6 @@
 .menu-toggle { display: none; }
 .navigation nav { display: flex; align-items: center; gap: 27px; font-size: 14px; font-weight: 700; }
 .navigation nav > a, .services-toggle > summary { padding: 20px 0; white-space: nowrap; }
-.header-phone {
-  font-weight: 800;
-  white-space: nowrap;
-  padding-block: 6px;
-  border-bottom: 2px solid var(--gold);
-}
 .services-toggle { position: relative; }
 .services-toggle > summary span { margin-left: 6px; }
 .service-menu {
@@ -141,7 +135,6 @@
 
 @media (max-width: 1150px) {
   .navigation nav { gap: 18px; }
-  .header-phone { display: none; }
 }
 @media (max-width: 1024px) {
   .shell { width: calc(100% - 48px); }

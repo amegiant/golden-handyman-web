@@ -18,7 +18,7 @@
 .estimate legend { padding: 0; }
 .estimate fieldset label { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; padding: 6px 12px; margin: 6px 6px 0 0; background: white; border: 1px solid var(--line); border-radius: 6px; }
 .estimate fieldset input { accent-color: var(--ink); }
-.estimate :is(input:not([type="checkbox"]), textarea, select) {
+.estimate :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
   display: block;
   font-weight: 400;
   width: 100%;

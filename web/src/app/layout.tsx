@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { business } from "@/config/business";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { ContactActions } from "@/components/ContactActions";
 import "@fontsource/poppins/latin-400.css";
 import "@fontsource/poppins/latin-700.css";
 import "@fontsource/poppins/latin-800.css";
@@ -12,6 +13,7 @@ import "./navigation.css";
 import "./templates.css";
 import "./content-base.css";
 import "./content.css";
+import "./usability.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.origin),
@@ -26,6 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Header />
         <main id="main" tabIndex={-1}>{children}</main>
         <Footer />
+        <ContactActions mobile />
       </body>
     </html>
   );

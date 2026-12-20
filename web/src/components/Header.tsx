@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { business } from "@/config/business";
+import { ContactActions } from "./ContactActions";
 import serviceGroups from "@/config/service-menu.json";
 import { Brand } from "./Brand";
 import { HeaderControls } from "./HeaderControls";
@@ -42,7 +42,7 @@ export function Header() {
           <Link href="/contact/" prefetch={false}>Contact Us</Link>
         </nav>
         <ServiceSearch />
-        <a className="header-phone" href={business.tel}>{business.phone}</a>
+        <ContactActions />
       </div>
     </HeaderControls>
   );
