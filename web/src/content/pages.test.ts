@@ -14,10 +14,10 @@ it("includes every template and preserves unknown URLs for the 404 handler", () 
 });
 
 it("prevents closing a JSON-LD element through content", () => {
-  const page = { ...getPage("/")!, title: "</script><script>" };
+  const page = { ...getPage("/")!, schema: [{ "@type": "WebPage", name: "</script><script>" }] };
   const json = serializeGraph(pageGraph(page));
   expect(json).not.toContain("<");
-  expect(JSON.parse(json)["@graph"][1].name).toBe(page.title);
+  expect(JSON.parse(json)["@graph"][0].name).toBe(page.schema[0]!.name);
 });
 
 describe.each(paths)("%s", path => {
@@ -26,6 +26,7 @@ describe.each(paths)("%s", path => {
     expect(page.path).toMatch(/^\/(?:[^/]+\/)*$/);
     expect(pageMetadata(path).title).toBe(page.title);
     expect(pageMetadata(path).alternates?.canonical).toBe(page.canonical);
+    expect(pageMetadata(path).robots).toBe(page.robots);
     for (const link of page.crumbs) {
       expect(getPage(link.href), link.href).toBeDefined();
     }
@@ -47,24 +48,34 @@ describe.each(paths)("%s", path => {
     expect(expanded).toHaveLength(graph["@graph"].length);
     const ids = graph["@graph"].map((node: Record<string, string>) => node["@id"]);
     expect(new Set(ids).size).toBe(ids.length);
-    const find = (type: string) => graph["@graph"].find((n: Record<string, string>) => n["@type"] === type);
+    const find = (type: string) => graph["@graph"].find((node: Record<string, string | string[]>) =>
+      [node["@type"]].flat().includes(type));
+    for (const node of page.schema) {
+      const { "@type": types, ...original } = node;
+      const actual = graph["@graph"].find((entry: Record<string, string>) => entry["@id"] === node["@id"]);
+      expect(actual).toMatchObject(original);
+      expect([actual["@type"]].flat()).toEqual(expect.arrayContaining([types].flat()));
+    }
     const provider = find("HomeAndConstructionBusiness");
     expect(provider).toMatchObject({
-      name: business.name, areaServed: page.city ?? business.address.city,
-      telephone: business.tel.slice(4),
+      name: business.legalName, openingHours: business.hours.schema,
       address: { postalCode: business.address.zip },
     });
-    expect(find("BreadcrumbList")?.itemListElement ?? []).toEqual(
-      page.crumbs.map(({ href, label }, i) => ({
-        "@type": "ListItem", position: i + 1, name: label, item: business.origin + href,
-      })),
-    );
-    if (isService(page.kind)) {
+    expect(provider.telephone.replaceAll("-", "")).toBe(business.tel.slice(4));
+    expect(provider.areaServed).toBeTruthy();
+    const trail = find("BreadcrumbList").itemListElement;
+    expect(trail.length).toBeGreaterThan(0);
+    for (const [i, crumb] of trail.entries()) {
+      expect(crumb.position).toBe(i + 1);
+      if (crumb.item) expect(paths).toContain(new URL(crumb.item).pathname);
+    }
+    if (isService(page.kind) || find("Service")) {
       expect(find("Service").provider["@id"]).toBe(provider["@id"]);
       expect(find("Service").offers).toBeUndefined();
     }
     if (page.kind === "article") {
-      expect(find("BlogPosting")).toMatchObject({ headline: page.heading, datePublished: page.published });
+      expect(find("BlogPosting").headline).toBe(page.heading);
+      expect(find("BlogPosting").datePublished.slice(0, 10)).toBe(page.published);
     }
     expect(find("FAQPage")?.mainEntity ?? []).toEqual(page.faq.map(({ question, answer }) => ({
       "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },

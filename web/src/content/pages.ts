@@ -43,6 +43,7 @@ export function pageMetadata(path: string): Metadata {
   return {
     title: page.title,
     description: page.description,
+    robots: page.robots,
     alternates: { canonical: page.canonical },
   };
 }

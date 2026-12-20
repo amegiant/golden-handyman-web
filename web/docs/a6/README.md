@@ -1,0 +1,32 @@
+# Search metadata and legacy URLs
+
+The public path list stays in `content/paths.json`. The site's published URLs in metadata and sitemaps always use the public origin. The static index at `/sitemap_index.xml` lists three maps.
+
+| Map | Included paths from the December inventory | URLs |
+| --- | --- | ---: |
+| page-sitemap.xml | All other public pages | 167 |
+| post-sitemap.xml | Blog index and nine dated articles | 10 |
+| category-sitemap.xml | Four category archives | 4 |
+
+The future partners page belongs in the page map only after it returns 200. Search, 404s and removed endpoints stay out of the maps.
+
+## Redirect policy
+
+`redirects.json` holds same-site destinations. A null value means a removed document (410). The 176 post and page IDs and four category IDs came from public HTML body classes. Both `?p=` and `?page_id=` resolve the same ID. The public blog archive has no visible page ID. Don't infer one from menu or taxonomy IDs. Unknown positive numeric references return 410. If an approved list of additional historical URLs becomes available, add verified old ID and public path pairs to the table. Other missing pages return the normal 404.
+
+The proxy handles GET and HEAD only. The redirect destination never comes from an arbitrary URL parameter. Search terms go to the first-party search route. Old upload locations resolve directly to local files, including the two logo paths referenced in structured data. The company logo's image data is unchanged. Removing embedded metadata left every decoded pixel identical.
+
+## Graph and crawl checks
+
+Use the sanitized graph from each document. Preserve original identifiers, properties and type membership. Extend the publisher or local provider with the business details and give the dated articles the additional BlogPosting type. There is no aggregate rating in the source graphs. Do not invent one. The author reference uses the public business identity, with the former external account details omitted.
+
+Run from `web/` with the normal environment. Use local loopback only.
+
+```sh
+pnpm test
+pnpm build
+pnpm e2e
+pnpm screenshots
+```
+
+The suite checks every redirect and all schema graphs. In the default build the global HTTP header blocks indexing. Keep the source robots metadata in the HTML. Only an explicit production build should remove the global header. To verify the release behavior without publishing, use `SITE_ENV=production pnpm build` then `pnpm start`. Check the headers on loopback and stop that process before rebuilding with the defaults. Do not make a staging address public without separate access protection.
