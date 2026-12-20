@@ -6,6 +6,7 @@ export const business = {
   name: "Tim Golden Hands",
   legalName: "Tim Golden Hands LLC",
   origin: "https://golden-handyman.com",
+  trust: ["10 years of experience", "30-day workmanship guarantee", "Insured"],
   phone,
   tel: `tel:${number}`,
   sms: `sms:${number}`,
@@ -17,6 +18,7 @@ export const business = {
     zip: "80237",
   },
   hours: {
+    schema: "Mo-Sa 08:30-21:00",
     open: "Open Monday–Saturday 8:30 AM–9:00 PM",
     closed: "Closed Sunday · Mountain Time",
     timeZone: "America/Denver",
