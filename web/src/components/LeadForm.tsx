@@ -1,0 +1,103 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { attributionKeys, firstVisit } from "@/lib/attribution";
+
+type Mode = "waiting" | "off" | "ready" | "demo";
+type Props = { children: ReactNode; label?: string };
+
+export function LeadForm({ children, label = "Request an estimate" }: Props) {
+  const router = useRouter();
+  const form = useRef<HTMLFormElement>(null);
+  const ref = useRef("");
+  const started = useRef(0);
+  const locked = useRef(false);
+  const [mode, setMode] = useState<Mode>("waiting");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    const node = form.current;
+    if (!node) return;
+    const controller = new AbortController();
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      fetch("/api/lead", { cache: "no-store", signal: controller.signal, redirect: "error" })
+        .then(response => response.json())
+        .then(config => {
+          started.current = config.startedAt;
+          setMode(config.mode === "demo" || config.mode === "ready" ? config.mode : "off");
+        }).catch(() => { if (!controller.signal.aborted) setMode("off"); });
+    }, { rootMargin: "320px" });
+    observer.observe(node);
+    return () => { observer.disconnect(); controller.abort(); };
+  }, []);
+
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (locked.current || (mode !== "demo" && mode !== "ready")) return;
+    const form = event.currentTarget;
+    if (form.querySelector('[aria-busy="true"], [aria-invalid="true"]')) {
+      setError("Finish preparing your photos or choose another file.");
+      return;
+    }
+    const data = new FormData(form);
+    const key = "gh-pending:" + location.pathname;
+    if (!ref.current) {
+      ref.current = crypto.randomUUID();
+      try {
+        ref.current = sessionStorage.getItem(key) || ref.current;
+        sessionStorage.setItem(key, ref.current);
+      } catch { /* In-memory retries still share one reference. */ }
+    }
+    data.set("externalRef", ref.current);
+    data.set("startedAt", String(started.current));
+    data.set("submitPage", location.pathname);
+    const visit = firstVisit();
+    for (const name of [...Object.values(attributionKeys), "landingPage", "referrer"] as const) {
+      const value = visit[name];
+      if (value) data.set(name, value);
+    }
+    locked.current = true;
+    setBusy(true);
+    setError("");
+    try {
+      const response = await fetch("/api/lead", {
+        method: "POST", body: data, redirect: "error", cache: "no-store", signal: AbortSignal.timeout(22_000),
+      });
+      const result = await response.json();
+      if (response.ok && result.accepted) {
+        try { sessionStorage.removeItem(key); } catch { /* Storage is optional. */ }
+        const state = result.demo ? "?demo=1" : result.queued ? "?pending=1" : "";
+        router.replace("/thank-you/" + state);
+        return;
+      }
+      setError(typeof result.error === "string" ? result.error : "Check your details and try again.");
+    } catch {
+      setError("We could not confirm receipt. You can retry this request without creating a second one.");
+    }
+    locked.current = false;
+    setBusy(false);
+  }
+
+  return (
+    <form ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
+      <div className="bot-check" aria-hidden="true">
+        <label>Leave this field empty<input name="website" autoComplete="off" tabIndex={-1} /></label>
+      </div>
+      {children}
+      <div className="wide">
+        {mode === "demo" && <p className="sample-note">Local test only. Use test@example.invalid. Nothing will be sent to the company.</p>}
+        {mode === "off" && <p className="sample-note">Online requests are unavailable. Please call or text us.</p>}
+        <noscript><p>Please call or text us to request an estimate.</p></noscript>
+        {error && <p className="form-error" role="alert">{error}</p>}
+        <button className="button" type="submit" disabled={busy || mode === "waiting" || mode === "off"}>
+          {busy ? "Saving request…" : label}
+        </button>
+        <p className="confirmation-note">A request does not confirm a price or appointment.</p>
+      </div>
+    </form>
+  );
+}

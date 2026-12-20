@@ -188,3 +188,8 @@ html { scroll-padding-top: 110px; }
   overflow: hidden;
 }
 .migrated .estimate :is(input, textarea, select, button) { scroll-margin-block: 14px; }
+
+.bot-check { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.migrated .estimate [role="alert"] { color: #892b13; margin: 8px 0; font-weight: 700; }
+.migrated .estimate form .sample-note { margin: 0 0 14px; }
+.back-home { margin-top: 24px; }

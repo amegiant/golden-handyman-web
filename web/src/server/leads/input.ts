@@ -1,0 +1,109 @@
+import sharp from "sharp";
+import { attributionKeys, pagePath, safeCampaign, safeReferrer, type Attribution } from "../../lib/attribution.ts";
+
+export type Lead = Attribution & {
+  externalRef: string;
+  receivedAt: string;
+  source: "WEBSITE" | "REFERRAL";
+  name?: string;
+  phone?: string;
+  email?: string;
+  zip: string;
+  message: string;
+  address?: string;
+};
+export type Submission = { lead: Lead; photos: Uint8Array[] };
+
+export class InputError extends Error {
+  readonly status: number;
+  constructor(message: string, status = 400) {
+    super(message);
+    this.status = status;
+  }
+}
+
+function field(form: FormData, key: string, limit: number, required = false) {
+  const raw = form.getAll(key);
+  const value = raw[0] ?? "";
+  if (raw.length > 1 || typeof value !== "string" || value.length > limit || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/u.test(value)) {
+    throw new InputError("Check the details and try again.");
+  }
+  if (required && !value.trim()) throw new InputError("Please complete all required fields.");
+  return value.trim();
+}
+
+function attribution(form: FormData) {
+  const result: Attribution = {};
+  for (const key of Object.values(attributionKeys)) {
+    const clean = safeCampaign(key, field(form, key, 250));
+    if (clean) result[key] = clean;
+  }
+  result.landingPage = pagePath(field(form, "landingPage", 300));
+  result.submitPage = pagePath(field(form, "submitPage", 300, true));
+  if (!result.submitPage) throw new InputError("Please reload the page.");
+  result.referrer = safeReferrer(field(form, "referrer", 300));
+  return result;
+}
+
+export function checkMetadata(form: FormData, now: number) {
+  const externalRef = field(form, "externalRef", 36, true);
+  if (!/^[\da-f]{8}-[\da-f]{4}-4[\da-f]{3}-[89ab][\da-f]{3}-[\da-f]{12}$/i.test(externalRef) ||
+      field(form, "website", 500)) throw new InputError("Please reload the page and try again.");
+  const elapsed = now - Number(field(form, "startedAt", 16, true));
+  if (!Number.isSafeInteger(elapsed) || elapsed < 1500 || elapsed > 86_400_000) {
+    throw new InputError("Please take a moment to review your details and try again.");
+  }
+  return externalRef;
+}
+
+async function readPhotos(form: FormData) {
+  const photos: Uint8Array[] = [];
+  const uploads = form.getAll("photos").filter(file => !(file instanceof File && !file.size && !file.name));
+  if (uploads.length > 5) throw new InputError("Choose up to five photos.");
+  for (const file of uploads) {
+    if (typeof file === "string" || !file.size || file.size > 2 * 1024 * 1024) {
+      throw new InputError("Use photos up to 2 MB after compression.", 413);
+    }
+    try {
+      const image = sharp(await file.arrayBuffer(), { limitInputPixels: 16_000_000, failOn: "warning" });
+      const metadata = await image.metadata();
+      if (!["jpeg", "png", "webp"].includes(metadata.format) ||
+          "image/" + metadata.format !== file.type || (metadata.pages ?? 1) > 1) throw new Error();
+      const bytes = await image.autoOrient().resize(1600, 1600, { fit: "inside", withoutEnlargement: true })
+        .jpeg({ quality: 84 }).toBuffer();
+      if (bytes.length > 2 * 1024 * 1024) throw new Error();
+      photos.push(bytes);
+    } catch {
+      throw new InputError("Choose a valid JPEG, PNG or WebP photo.");
+    }
+  }
+  return photos;
+}
+
+export async function parseSubmission(form: FormData, now: number): Promise<Submission> {
+  const externalRef = checkMetadata(form, now);
+  const contact = field(form, "contact", 254, true);
+  const reply = field(form, "reply", 10, true);
+  const zip = field(form, "zip", 5, true);
+  const name = field(form, "name", 100).replace(/\s+/g, " ") || undefined;
+  const message = field(form, "message", 4000, true);
+  const service = field(form, "service", 180) || field(form, "work", 180);
+  if (!/^\d{5}$/.test(zip)) throw new InputError("Enter a five-digit ZIP code.");
+
+  const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact) ? contact : undefined;
+  const digits = contact.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
+  const phone = /^\+?[\d .()-]+$/.test(contact) && /^[2-9]\d{2}[2-9]\d{6}$/.test(digits) ? "+1" + digits : undefined;
+  if (!(reply === "Email" ? email : ["Call", "SMS"].includes(reply) && phone)) {
+    throw new InputError("Use an email address for Email or a US phone number for Call or SMS.");
+  }
+  const source = attribution(form);
+  const details = [
+    message, service && "Work requested: " + service.replace(/\s+/g, " "),
+    "Reply by " + reply, "Submitted from " + source.submitPage,
+  ].filter(Boolean).join("\n");
+  const lead: Lead = {
+    source: "WEBSITE", externalRef, receivedAt: new Date(now).toISOString(),
+    phone, email, zip, name, message: details, ...source,
+  };
+  return { lead, photos: await readPhotos(form) };
+}

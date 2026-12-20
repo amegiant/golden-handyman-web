@@ -1,0 +1,130 @@
+import { randomUUID } from "node:crypto";
+import { afterEach, expect, it, vi } from "vitest";
+import sharp from "sharp";
+import { receive, type IntakeRuntime } from "./http";
+import { Outbox } from "./queue";
+import { parseSubmission, type Lead } from "./input";
+import { landing } from "../../lib/attribution";
+import { processDue } from "./delivery";
+
+const origin = "http://127.0.0.1:3000";
+const initial = Date.UTC(2026, 0, 10);
+const fixture = () => ({
+  externalRef: randomUUID(), reply: "Email", contact: "test@example.invalid", startedAt: String(initial - 5000),
+  zip: "00000", landingPage: "/fixture/", submitPage: "/contact/", message: "Fixture details",
+});
+const databases: Outbox[] = [];
+function setup() {
+  const queue = new Outbox(":memory:");
+  databases.push(queue);
+  let time = initial;
+  return {
+    queue, demo: false, trustedProxy: false, now: () => time, advance(ms: number) { time += ms; },
+    delivery: {
+      intake: vi.fn(async (lead: Lead) => lead.externalRef),
+      upload: vi.fn(async () => {}), alert: vi.fn(async () => {}),
+    },
+  };
+}
+afterEach(() => { for (const queue of databases.splice(0)) queue.close(); });
+
+function send(runtime: IntakeRuntime, fields: object, headers: Record<string, string> = {}) {
+  const multipart = fields instanceof FormData;
+  const request = new Request(origin + "/api/lead", {
+    method: "POST", headers: { origin, ...(multipart ? {} : { "content-type": "application/json" }), ...headers },
+    body: multipart ? fields : JSON.stringify(fields),
+  });
+  return receive(request, runtime);
+}
+
+it("captures only allowed fields and stores a single stable receipt", async () => {
+  const runtime = setup();
+  const visit = landing(new URL(origin + "/fixture/?utm_source=demo&utm_medium=search&utm_campaign=test&utm_term=job" +
+    "&utm_content=link&gclid=abc&fbclid=xyz&ref=sample&private=discard"), "https://example.invalid/secret-path?remove=1");
+  const fields = { ...fixture(), ...visit, source: "UNTRUSTED", rawPayload: "discard" };
+  const first = await send(runtime, fields);
+  expect(first.status).toBe(201);
+  expect(await first.json()).toEqual({ accepted: true, queued: false, demo: false });
+  expect(first.headers.get("cache-control")).toBe("no-store");
+  expect((await send(runtime, fields)).status).toBe(200);
+  expect((await send(runtime, { ...fields, message: "Different" })).status).toBe(409);
+  expect(runtime.delivery.intake).toHaveBeenCalledTimes(1);
+  const payload = runtime.delivery.intake.mock.calls[0]![0];
+  expect(payload).toMatchObject({
+    source: "WEBSITE", email: "test@example.invalid", externalRef: fields.externalRef,
+    landingPage: "/fixture/", submitPage: "/contact/", referrer: "https://example.invalid",
+    utmSource: "demo", utmMedium: "search", utmCampaign: "test", utmTerm: "job", utmContent: "link",
+    gclid: "abc", fbclid: "xyz", partnerCode: "sample",
+  });
+  expect(JSON.stringify(payload)).not.toMatch(/discard|secret-path|UNTRUSTED/);
+});
+
+it("acknowledges an outage only after durable enqueue and replays the same externalRef", async () => {
+  const runtime = setup();
+  const fields = { ...fixture(), contact: "(303) 555-0101", reply: "SMS" };
+  runtime.delivery.intake.mockRejectedValueOnce(new Error("mock unavailable"));
+  const queued = await send(runtime, fields);
+  expect(queued.status).toBe(202);
+  expect(await queued.json()).toEqual({ accepted: true, queued: true, demo: false });
+  expect((await send(runtime, fields)).status).toBe(202);
+  expect(runtime.delivery.intake).toHaveBeenCalledTimes(1);
+  runtime.advance(15_001);
+  await processDue(runtime.queue, runtime.delivery, runtime.now);
+  const calls = runtime.delivery.intake.mock.calls;
+  expect(calls[0]![0]).toEqual(calls[1]![0]);
+  expect(calls[1]![0].phone).toBe("+13035550101");
+  expect(runtime.queue.status(fields.externalRef)?.delivered).toBe(true);
+});
+
+it("does not acknowledge a failed local write or expose its exception", async () => {
+  const runtime = setup();
+  vi.spyOn(runtime.queue, "enqueue").mockImplementation(() => { throw new Error("private fixture"); });
+  const response = await send(runtime, fixture());
+  expect(response.status).toBe(503);
+  expect(await response.text()).not.toContain("private fixture");
+  expect(runtime.delivery.intake).not.toHaveBeenCalled();
+});
+
+it.each([
+  { website: "bot" }, { contact: "not-an-email" }, { reply: "Call" }, { zip: "x" }, { name: "a".repeat(101) },
+  { startedAt: String(initial) }, { startedAt: "bad" }, { startedAt: "1" }, { externalRef: "bad" },
+  { submitPage: "//example.invalid/" }, { message: "" }, { message: "x".repeat(4001) },
+])("rejects bad submissions without creating a job %#", async fields => {
+  const runtime = setup();
+  expect((await send(runtime, { ...fixture(), ...fields })).status).toBe(400);
+  expect(runtime.delivery.intake).not.toHaveBeenCalled();
+});
+
+it("bounds origin, body, content type and request rate while ignoring spoofed forwarding headers", async () => {
+  const runtime = setup();
+  expect((await send(runtime, fixture(), { origin: "https://other.invalid" })).status).toBe(403);
+  expect((await send(runtime, fixture(), { "content-length": "12000000" })).status).toBe(413);
+  expect((await send(runtime, fixture(), { "content-type": "text/plain" })).status).toBe(415);
+  for (let i = 0; i < 4; i++) expect((await send(runtime, fixture())).status).toBe(201);
+  expect((await send(runtime, fixture(), { "x-real-ip": "192.0.2.1" })).status).toBe(429);
+  runtime.advance(60_000);
+  expect((await send(runtime, fixture())).status).toBe(201);
+});
+
+it("accepts image bytes only, re-encodes them and rejects repeated or oversized fields", async () => {
+  const form = new FormData();
+  for (const [key, value] of Object.entries(fixture())) form.set(key, value);
+  const image = await sharp({ create: { width: 2000, height: 800, channels: 3, background: "#fc3" } })
+    .withMetadata().png().toBuffer();
+  form.set("photos", new Blob([new Uint8Array(image)], { type: "image/png" }), "input.png");
+  const submission = await parseSubmission(form, initial);
+  const metadata = await sharp(submission.photos[0]).metadata();
+  expect(metadata).toMatchObject({ width: 1600, height: 640, format: "jpeg" });
+  expect(metadata.exif || metadata.xmp || metadata.iptc).toBeUndefined();
+  const runtime = setup();
+  expect((await send(runtime, form)).status).toBe(201);
+  expect(runtime.delivery.upload).toHaveBeenCalledTimes(1);
+  form.set("photos", new Blob(["not a photo"], { type: "image/png" }));
+  await expect(parseSubmission(form, initial)).rejects.toThrow(/valid JPEG/);
+  form.set("photos", new Blob([new Uint8Array(2 * 1024 * 1024 + 1)], { type: "image/jpeg" }));
+  await expect(parseSubmission(form, initial)).rejects.toMatchObject({ status: 413 });
+  for (let i = 0; i < 5; i++) form.append("photos", new Blob(["invalid"]));
+  await expect(parseSubmission(form, initial)).rejects.toThrow(/up to five/);
+  form.append("zip", "00000");
+  await expect(parseSubmission(form, initial)).rejects.toThrow(/details/);
+});
