@@ -1,0 +1,47 @@
+template,city,page_path
+areas,,/services/service-areas/
+city,Arvada,/handyman-arvada/
+city,Aurora,/handyman-aurora/
+city,Boulder,/handyman-boulder/
+city,Bow Mar,/handyman-bow-mar/
+city,Brighton,/handyman-brighton/
+city,Broomfield,/handyman-broomfield/
+city,Castle Pines,/handyman-castle-pines/
+city,Castle Rock,/handyman-castle-rock/
+city,Centennial,/services/service-areas/centennial/
+city,Cherry Hills Village,/handyman-cherry-hills-village/
+city,Columbine Valley,/handyman-columbine-valley/
+city,Commerce City,/handyman-commerce-city/
+city,Denver,/handyman-denver/
+city,Edgewater,/handyman-edgewater/
+city,Elizabeth,/handyman-elizabeth/
+city,Englewood,/handyman-englewood/
+city,Federal Heights,/handyman-federal-heights/
+city,Foxfield,/handyman-foxfield/
+city,Glendale,/handyman-glendale/
+city,Golden,/handyman-golden/
+city,Greenwood Village,/services/service-areas/greenwood-village/
+city,Highlands Ranch,/handyman-highlands-ranch/
+city,Lakeside,/handyman-lakeside/
+city,Lakewood,/handyman-lakewood/
+city,Littleton,/handyman-littleton/
+city,Lone Tree,/handyman-lone-tree/
+city,Morrison,/handyman-morrison/
+city,Mountain View,/handyman-mountain-view/
+city,Northglenn,/handyman-northglenn/
+city,Parker,/handyman-parker/
+city,Sheridan,/handyman-sheridan/
+city,Superior,/handyman-superior/
+city,Thornton,/handyman-thornton/
+city,Westminster,/handyman-westminster/
+city,Wheat Ridge,/handyman-wheat-ridge/
+city-service,Centennial,/services/service-areas/centennial/deck-repair-painting-staining/
+city-service,Centennial,/services/service-areas/centennial/drywall-repair/
+city-service,Centennial,/services/service-areas/centennial/gazebo-pergola-assembly/
+city-service,Centennial,/services/service-areas/centennial/laminate-lvp-installation/
+city-service,Centennial,/services/service-areas/centennial/mantel-floating-shelf-installation/
+city-service,Centennial,/services/service-areas/centennial/recurring-property-maintenance/
+city-service,Centennial,/services/service-areas/centennial/rental-turnover-repairs/
+city-service,Centennial,/services/service-areas/centennial/selective-demolition/
+city-service,Centennial,/services/service-areas/centennial/vanity-installation/
+city-service,Greenwood Village,/services/service-areas/greenwood-village/mantel-floating-shelf-installation/

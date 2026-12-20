@@ -3,16 +3,18 @@ import { isService } from "@/content/types";
 import type { Offer } from "@/lib/booking";
 import { availableSlots, approvedPrices } from "./availability";
 import { mode } from "./leads/runtime";
+import { siteConnection } from "./site-api";
 
 export async function offers(path: string, fresh = false, transport = fetch, now = Date.now): Promise<Offer[]> {
-  if (mode() !== "ready" || process.env.CRM_PUBLIC_READS !== "enabled" ||
-      process.env.CRM_BASE_URL !== "https://crm.golden-handyman.com") return [];
+  const connection = siteConnection();
+  if (!connection || (!connection.fixture && mode() !== "ready")) return [];
+  const { base, headers: requestHeaders, fixture } = connection;
   async function read(part: string) {
-    const headers = new Headers({ Authorization: "Bearer " + process.env.CRM_SITE_TOKEN });
+    const headers = new Headers(requestHeaders);
     if (fresh) headers.set("Cache-Control", "no-cache");
-    const response = await transport(process.env.CRM_BASE_URL + "/api/v1/site/" + part, {
+    const response = await transport(base + "/api/v1/site/" + part, {
       headers, redirect: "error", signal: AbortSignal.timeout(3000),
-      ...(fresh ? { cache: "no-store" } : { next: { revalidate: 300, tags: ["site-booking"] } }),
+      ...(fresh || fixture ? { cache: "no-store" } : { next: { revalidate: 300, tags: ["site-booking"] } }),
     });
     if (!response.ok) throw new Error("Booking unavailable");
     return response.json();

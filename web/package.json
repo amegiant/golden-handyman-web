@@ -25,6 +25,7 @@
     "import:content": "node scripts/import-content.ts",
     "leads:process": "node scripts/lead-worker.ts",
     "seo:parity": "node --use-env-proxy scripts/seo-parity.ts",
+    "verify:public-blocks": "node scripts/public-blocks.ts",
     "inventory": "node --use-env-proxy scripts/inventory.ts"
   },
   "dependencies": {
