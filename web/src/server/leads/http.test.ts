@@ -197,3 +197,20 @@ it("distinguishes an unavailable window from unrelated upstream failures", async
   expect((await send(runtime, booking())).status).toBe(409);
   expect((await send(runtime, fixture())).status).toBe(202);
 });
+
+it("measures one accepted request only with consent, never sharing contact data with the callback", async () => {
+  const runtime = { ...setup(), conversion: vi.fn() };
+  const fields = { ...fixture(), measurement: "allowed" };
+  expect((await send(runtime, fixture())).status).toBe(201);
+  expect((await send(runtime, { ...fixture(), measurement: "allowed" }, { "sec-gpc": "1" })).status).toBe(201);
+  expect((await send(runtime, { ...fields, zip: "" })).status).toBe(400);
+  expect(runtime.conversion).not.toHaveBeenCalled();
+  const response = await (await send(runtime, fields)).json();
+  expect(response.eventId).toMatch(/^[a-f0-9]{32}$/);
+  expect(await (await send(runtime, fields)).json()).toEqual(response);
+  expect(runtime.conversion).toHaveBeenCalledExactlyOnceWith({
+    path: "/contact/", eventId: response.eventId, timestamp: initial,
+  });
+  runtime.conversion.mockImplementationOnce(() => { throw new Error("optional service unavailable"); });
+  expect((await send(runtime, { ...fixture(), measurement: "allowed" })).status).toBe(201);
+});

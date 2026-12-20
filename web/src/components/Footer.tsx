@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { business } from "@/config/business";
+import { PrivacyChoices } from "./PrivacyChoices";
 import { Brand } from "./Brand";
 
 export function Footer() {
@@ -38,6 +39,7 @@ export function Footer() {
             <span aria-hidden="true">·</span>
             <Link href="/terms/" prefetch={false}>Terms of Service</Link>
           </span>
+          <PrivacyChoices />
         </div>
       </div>
     </footer>
