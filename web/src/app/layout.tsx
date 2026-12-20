@@ -4,6 +4,7 @@ import { business } from "@/config/business";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ContactActions } from "@/components/ContactActions";
+import { Visit } from "@/components/Visit";
 import "@fontsource/poppins/latin-400.css";
 import "@fontsource/poppins/latin-700.css";
 import "@fontsource/poppins/latin-800.css";
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body>
+        <Visit />
         <a className="skip-link" href="#main">Skip to content</a>
         <Header />
         <main id="main" tabIndex={-1}>{children}</main>

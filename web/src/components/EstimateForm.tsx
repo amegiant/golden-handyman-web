@@ -1,7 +1,7 @@
 import { serviceNames } from "@/lib/request-options";
+import { LeadForm } from "./LeadForm";
 import { ProjectPhotos } from "./ProjectPhotos";
 
-// A dialog form cannot transmit data before the intake adapter is enabled.
 type Props = { options?: string[]; embedded?: boolean; directory?: boolean };
 export function EstimateForm({ options, embedded, directory }: Props) {
   return (
@@ -10,9 +10,8 @@ export function EstimateForm({ options, embedded, directory }: Props) {
         <div className="eyebrow">Your project</div>
         <div className="estimate-title">Request an estimate</div>
         <p>Describe the work and include a photo if it helps show the space or the problem.</p>
-        <p className="sample-note">Test form. Use sample details only. Nothing will be sent.</p>
       </div>
-      <form method="dialog" autoComplete="off" aria-label="Request an estimate">
+      <LeadForm>
         {directory && <label className="wide">Which service do you need?
           <select name="service" defaultValue="">
             <option value="">Choose a service</option>
@@ -39,11 +38,7 @@ export function EstimateForm({ options, embedded, directory }: Props) {
         <label>Name (optional)<input name="name" type="text" maxLength={100} /></label>
         <label className="wide">Project details<textarea name="message" maxLength={4000} rows={3} required /></label>
         <ProjectPhotos />
-        <div className="wide">
-          <button className="button" type="button" disabled>Request an estimate</button>
-          <p className="confirmation-note">A request does not confirm a price or appointment.</p>
-        </div>
-      </form>
+      </LeadForm>
     </section>
   );
 }

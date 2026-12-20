@@ -1,0 +1,62 @@
+import { expect, test } from "@playwright/test";
+import { pages } from "./pages";
+
+test("API accepts the exact POST path and normal page redirects have a destination", async ({ request, baseURL }) => {
+  const page = await request.get("/services?utm_source=fixture", { maxRedirects: 0 });
+  expect(page.status()).toBe(308);
+  expect(new URL(page.headers().location!, baseURL).href).toBe(baseURL + "/services/?utm_source=fixture");
+  expect((await request.get("/services/", { maxRedirects: 0 })).status()).toBe(200);
+  const config = await request.get("/api/lead", { maxRedirects: 0 });
+  expect(config.status()).toBe(200);
+  expect((await config.json()).mode).toBe("demo");
+  const post = await request.post("/api/lead", { data: {}, headers: { origin: baseURL! }, maxRedirects: 0 });
+  expect(post.status()).toBe(400);
+  expect(post.headers()["cache-control"]).toBe("no-store");
+});
+
+test("submits a local sample from a second page and keeps attribution and CRM configuration separated", async ({ page, baseURL }) => {
+  test.setTimeout(60_000);
+  const external: string[] = [];
+  const submits: string[] = [];
+  const requests: string[] = [];
+  await page.route("**/*", route => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (url.origin !== baseURL) {
+      external.push(url.hostname);
+      return route.abort();
+    }
+    if (request.method() === "POST") {
+      requests.push(url.pathname);
+      submits.push(request.postData() ?? "");
+    }
+    return route.continue();
+  });
+  await page.goto("/?utm_source=fixture&ref=example&unrelated=drop_this", { waitUntil: "networkidle" });
+  await page.goto(pages[1].url, { waitUntil: "networkidle" });
+  const form = page.getByRole("form", { name: "Request an estimate" });
+  await form.scrollIntoViewIfNeeded();
+  await expect(form.getByRole("button", { name: "Request an estimate" })).toBeEnabled();
+  await form.getByLabel("Phone or email").fill("test@example.invalid");
+  await form.getByLabel("How should we reply?").selectOption({ label: "Email" });
+  await form.getByLabel("ZIP code").fill("00000");
+  await form.getByLabel("Project details").fill("Synthetic test only.");
+  await expect(form).toContainText("Local test only");
+  expect(await page.content()).not.toMatch(/CRM_SITE_TOKEN|CRM_BASE_URL|LEAD_ALERT_URL|Bearer /);
+  // This real browser interaction respects the minimum completion interval.
+  await page.waitForTimeout(1600);
+  await form.getByRole("button", { name: "Request an estimate" }).click();
+  await expect(page).toHaveURL(/\/thank-you\/\?demo=1$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Test request complete");
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+  expect(external).toEqual([]);
+  expect(requests).toEqual(["/api/lead"]);
+  const data = submits[0]!;
+  expect(data).toContain('name="landingPage"\r\n\r\n/\r\n');
+  expect(data).toContain('name="submitPage"\r\n\r\n' + pages[1].url);
+  expect(data).toContain('name="utmSource"\r\n\r\nfixture');
+  expect(data).toContain('name="partnerCode"\r\n\r\nexample');
+  expect(data).not.toMatch(/drop_this|CRM_SITE_TOKEN|Bearer /);
+  const stored = await page.evaluate(() => JSON.stringify(sessionStorage));
+  expect(stored).not.toMatch(/test@example|Synthetic test|drop_this|gh-pending/);
+});

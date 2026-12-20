@@ -100,7 +100,7 @@ test("keeps each focused estimate control above the mobile contact bar", async (
   if (info.project.name !== "390") await page.setViewportSize({ width: 360, height: 670 });
   await page.goto(pages[1].url);
   await page.locator(".gh-request").first().click();
-  await page.locator(".estimate input").first().focus();
+  await page.locator(".estimate input[type=radio]").first().focus();
   const visited = [];
   for (let i = 0; i < 12; i++) {
     const state = await page.evaluate(() => {

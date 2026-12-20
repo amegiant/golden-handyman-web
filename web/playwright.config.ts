@@ -23,6 +23,7 @@ export default defineConfig({
   ],
   webServer: {
     command: "pnpm start --port 3100",
+    env: { LEAD_MODE: "demo", CRM_PUBLIC_READS: "off" },
     url: baseURL,
     reuseExistingServer: false,
     timeout: 60_000,

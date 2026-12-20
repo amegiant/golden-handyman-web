@@ -3,6 +3,13 @@ import { legacyTarget } from "@/lib/legacy";
 
 export function proxy(request: NextRequest) {
   if (request.method !== "GET" && request.method !== "HEAD") return;
+  const { pathname } = request.nextUrl;
+  if (pathname === "/api" || pathname.startsWith("/api/")) return;
+  if (!pathname.endsWith("/") && !pathname.includes(".")) {
+    const canonical = new URL(request.url);
+    canonical.pathname = pathname + "/";
+    return NextResponse.redirect(canonical, 308);
+  }
   const target = legacyTarget(request.nextUrl);
   if (target === undefined) return;
   if (target === null) return new Response(null, {
@@ -12,7 +19,5 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/", "/index.php", "/feed/:path*", "/comments/:path*", "/page/:path*", "/blog/page/:path*",
-    "/category/:category/feed", "/:year/:month/:day/:slug/feed", "/sitemap.xml", "/wp-sitemap.xml",
-    "/wp-commentsrss2.php", "/wp-rss2.php"],
+  matcher: ["/((?!api/|_next/|media/|wp-content/).*)"],
 };
