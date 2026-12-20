@@ -1,8 +1,10 @@
+import Link from "next/link";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { paths } from "@/content/pages";
 import { reshootList } from "@/server/photos/reshoots";
 import { cities } from "@/content/service-areas";
+import { editingAvailable } from "@/server/admin/editor";
 import { owner } from "@/server/admin/access";
 import { deliveryOverview, privateDirectory } from "@/server/admin/storage";
 import { photoChecklist } from "@/server/photos/catalog";
@@ -33,6 +35,7 @@ export default async function AdminPage() {
     <div className="shell owner" lang="en">
       <p className="eyebrow">Private · Tim Golden Hands</p>
       <h1>Website desk</h1>
+      {editingAvailable() && <Link href="/admin/editor/" prefetch={false}>Page drafts</Link>}
       <section>
         <h2>Lead delivery</h2>
         {status ? <>

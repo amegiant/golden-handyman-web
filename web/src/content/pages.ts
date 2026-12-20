@@ -2,7 +2,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Metadata } from "next";
 import { expandContacts } from "./public-html.ts";
-import { pageKinds, type SitePage } from "./types";
+import { pageKinds, type SitePage } from "./types.ts";
+import { publications } from "./publications.ts";
+import { editedPage } from "./edited-page.ts";
 
 const knownPaths: string[] = JSON.parse(readFileSync(join(process.cwd(), "content/paths.json"), "utf8"));
 const styleBank = JSON.parse(readFileSync(join(process.cwd(), "content/styles.json"), "utf8"));
@@ -34,7 +36,7 @@ export function parseDocument(value: string, path: string): SitePage {
 export function getPage(path: string) {
   if (!files.has(path) || !/^\/(?:[a-z0-9-]+\/)*$/.test(path)) return;
   const file = join(process.cwd(), "content/pages", path, "index.md");
-  return parseDocument(readFileSync(file, "utf8"), path);
+  return editedPage(parseDocument(readFileSync(file, "utf8"), path), publications);
 }
 
 export function pageMetadata(path: string): Metadata {

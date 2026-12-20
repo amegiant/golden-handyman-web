@@ -1,4 +1,6 @@
 import paths from "../../content/paths.json";
+import { modifiedTimes } from "@/content/publications";
+import { utcStamp } from "@/content/revisions";
 import { business } from "@/config/business";
 
 export const maps = ["page-sitemap.xml", "post-sitemap.xml", "category-sitemap.xml"] as const;
@@ -10,7 +12,7 @@ export function mapFor(path: string): MapName {
   return "page-sitemap.xml";
 }
 
-export function sitemap(name: MapName | "sitemap_index.xml") {
+export function sitemap(name: MapName | "sitemap_index.xml", dates: ReadonlyMap<string, string> = modifiedTimes) {
   const isIndex = name === "sitemap_index.xml";
   const root = isIndex ? "sitemapindex" : "urlset";
   const tag = isIndex ? "sitemap" : "url";
@@ -19,7 +21,11 @@ export function sitemap(name: MapName | "sitemap_index.xml") {
     if (!/^\/[a-z0-9./-]*$/.test(path) || path.includes("..") || path.includes("//")) {
       throw new Error("Invalid sitemap path");
     }
-    return "  <" + tag + "><loc>" + business.origin + path + "</loc></" + tag + ">";
+    const date = isIndex ? [...dates].filter(([key]) => "/" + mapFor(key) === path)
+      .map(([, value]) => value).sort().at(-1) : dates.get(path);
+    if (date !== undefined && !utcStamp(date)) throw new Error("Invalid sitemap lastmod");
+    const lastmod = date ? "<lastmod>" + date + "</lastmod>" : "";
+    return "  <" + tag + "><loc>" + business.origin + path + "</loc>" + lastmod + "</" + tag + ">";
   });
   return new Response([
     '<?xml version="1.0" encoding="UTF-8"?>',

@@ -29,6 +29,7 @@ export interface SitePage {
   body: string;
   options?: string[];
   published?: string;
+  editorial?: { h1: string | null; faq: Question[]; modified: string };
 }
 
 export interface PublicReview {

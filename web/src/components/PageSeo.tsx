@@ -1,14 +1,14 @@
 import Link from "next/link";
-import type { SitePage } from "@/content/types";
+import type { Question, SitePage } from "@/content/types";
 import { auxiliaryGraph, serializeGraph } from "@/content/schema";
 
-export function AuxiliaryNavigation({ path, title, description }: {
-  path: string; title: string; description?: string;
+export function AuxiliaryNavigation({ path, title, description, faq, modified }: {
+  path: string; title: string; description?: string; faq?: Question[]; modified?: string;
 }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{
-        __html: serializeGraph(auxiliaryGraph(path, title, description)),
+        __html: serializeGraph(auxiliaryGraph(path, title, description, faq, modified)),
       }} />
       <nav className="shell page-crumbs" aria-label="Breadcrumb">
         <ol>

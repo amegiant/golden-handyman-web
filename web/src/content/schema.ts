@@ -59,7 +59,8 @@ export function pageGraph(page: SitePage, questions = visibleQuestions(prepareDo
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-export function auxiliaryGraph(path: string, name: string, description?: string): SiteGraph {
+export function auxiliaryGraph(path: string, name: string, description?: string,
+  faq: Question[] = [], modified?: string): SiteGraph {
   const url = business.origin + path;
   const local = provider(business.address.city);
   return {
@@ -67,7 +68,7 @@ export function auxiliaryGraph(path: string, name: string, description?: string)
     "@graph": [
       local,
       {
-        "@type": "WebPage", "@id": url, url, name, description,
+        "@type": "WebPage", "@id": url, url, name, description, ...(modified ? { dateModified: modified } : {}),
         publisher: { "@id": local["@id"] }, breadcrumb: { "@id": url + "#breadcrumb" },
       },
       {
@@ -77,6 +78,12 @@ export function auxiliaryGraph(path: string, name: string, description?: string)
           { "@type": "ListItem", position: 2, name, item: url },
         ],
       },
+      ...(faq.length ? [{
+        "@type": "FAQPage", "@id": url + "#faq",
+        mainEntity: faq.map(({ question, answer }) => ({
+          "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
+        })),
+      }] : []),
     ],
   };
 }

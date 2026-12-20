@@ -30,5 +30,22 @@
 .owner li { padding-block: 5px; }
 .owner small { display: block; color: #535f57; }
 .owner button { min-height: 44px; }
+.owner button:not(.button) {
+  background: var(--ink);
+  color: white;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 700;
+}
+.owner :is(input, select, textarea) { scroll-margin-block: 24px; }
+.owner #draft h2 { font-size: clamp(19px, 2vw, 26px); line-height: 1.25; }
+.owner #draft h3 { margin-block-start: 32px; }
+.owner #draft details { border-top: 1px solid var(--line); }
+.owner #draft :is(button, label) { margin-block: 16px; }
+body:has(main > .owner) .mobile-actions { display: none; }
+@media (max-width: 600px) {
+  .owner textarea[name="description"] { min-height: 10.5em; }
+}
 .owner button:disabled { opacity: .65; cursor: default; }
 @media (max-width: 820px) { .owner .desk-columns { display: block; } }
