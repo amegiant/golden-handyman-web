@@ -1,5 +1,6 @@
 "use client";
 
+import { record } from "@/lib/measurement";
 import { useRef, useState, type ChangeEvent } from "react";
 
 const MAX_FILE = 12 * 1024 * 1024;
@@ -56,6 +57,7 @@ export function ProjectPhotos() {
       target.files = transfer.files;
       if (target.files.length !== files.length) throw new Error();
       setCount(files.length);
+      record({ name: "photo_upload", photoCount: files.length });
       setMessage(files.length === 1 ? "1 photo ready." : files.length + " photos ready.");
     } catch {
       reset("Choose readable JPEG, PNG or WebP photos, up to 12 MB each.");

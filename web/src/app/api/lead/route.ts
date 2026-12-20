@@ -1,3 +1,5 @@
+import { after } from "next/server";
+import { sendMeta } from "@/server/analytics";
 import { offers } from "@/server/booking";
 import { receive, reply } from "@/server/leads/http";
 import { mode, runtimeFor } from "@/server/leads/runtime";
@@ -13,6 +15,10 @@ export async function POST(request: Request) {
     const runtime = runtimeFor(request.url);
     if (runtime) return await receive(request, {
       ...runtime, offer: async path => (await offers(path, true))[0],
+      conversion: event => {
+        const cookies = request.headers.get("cookie") ?? "";
+        after(async () => { await sendMeta(event, cookies); });
+      },
     });
   } catch {
     // A configuration failure cannot be acknowledged as a saved request.

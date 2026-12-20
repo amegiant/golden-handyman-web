@@ -1,3 +1,4 @@
+import { eventId, type Conversion } from "../analytics.ts";
 import type { Offer } from "../../lib/booking.ts";
 import { isIP } from "node:net";
 import { InputError, parseSubmission } from "./input.ts";
@@ -7,6 +8,7 @@ import type { Outbox } from "./queue.ts";
 export type IntakeRuntime = {
   queue: Outbox; delivery: Delivery; demo: boolean; trustedProxy: boolean;
   now?: () => number;
+  conversion?: (event: Conversion) => void;
   offer?: (path: string) => Promise<Offer | undefined>;
 };
 
@@ -97,7 +99,14 @@ export async function receive(request: Request, runtime: IntakeRuntime) {
     await deliver(queue, delivery, ref, now, fresh);
     if (booking && queue.rejected(ref)) return conflict(await runtime.offer?.(booking.path));
     const sent = queue.status(ref)?.delivered;
-    return reply({ accepted: true, queued: !sent, demo }, sent ? (fresh ? 201 : 200) : 202);
+    const measured = form.get("measurement") === "allowed" && request.headers.get("sec-gpc") !== "1";
+    const id = measured ? eventId(ref) : undefined;
+    if (fresh && id && !demo) {
+      try {
+        runtime.conversion?.({ eventId: id, path: input.lead.submitPage!, timestamp: now() });
+      } catch { /* Analytics must not affect lead delivery. */ }
+    }
+    return reply({ accepted: true, queued: !sent, demo, eventId: id }, sent ? (fresh ? 201 : 200) : 202);
   } catch (error) {
     if (error instanceof InputError) return reply({ error: error.message }, error.status);
     return reply({ error: "We could not confirm receipt. Retry this request or call us." }, 503);

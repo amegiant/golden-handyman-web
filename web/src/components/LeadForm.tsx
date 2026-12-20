@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { permitted, submitted } from "@/lib/measurement";
 import type { Offer } from "@/lib/booking";
 import { attributionKeys, firstVisit } from "@/lib/attribution";
 
@@ -56,6 +57,7 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
     data.set("externalRef", ref.current);
     data.set("startedAt", String(started.current));
     data.set("submitPage", location.pathname);
+    if (permitted()) data.set("measurement", "allowed");
     const visit = firstVisit();
     for (const name of [...Object.values(attributionKeys), "landingPage", "referrer"] as const) {
       const value = visit[name];
@@ -71,6 +73,9 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
       const result = await response.json();
       if (response.ok && result.accepted) {
         try { sessionStorage.removeItem(key); } catch { /* Storage is optional. */ }
+        const name = data.get("intent") === "booking" ? "booking_submit" :
+          data.get("intent") === "partner" ? "partner_apply" : "estimate_submit";
+        try { await submitted({ name, eventId: result.eventId }, data); } catch { /* The request is already saved. */ }
         const state = result.demo ? "?demo=1" : result.queued ? "?pending=1" : "";
         router.replace("/thank-you/" + state);
         return;
@@ -88,7 +93,7 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
   }
 
   return (
-    <form ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
+    <form data-clarity-mask="true" data-intent={onConflict ? "booking" : "estimate"} ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
       <div className="bot-check" aria-hidden="true">
         <label>Leave this field empty<input name="website" autoComplete="off" tabIndex={-1} /></label>
       </div>
