@@ -5,6 +5,7 @@ import type { PageContent } from "../inventory/parse.ts";
 import { site } from "../inventory/request.ts";
 import { compareSchema, explainFaq } from "./schema.ts";
 import { priceComparison } from "../pricing-change.ts";
+import { business, warrantyHeading } from "../../src/config/business.ts";
 
 export type Manifest = Record<string, { src: string; webp?: string }>;
 
@@ -86,7 +87,18 @@ export function comparePage(reference: Page, status: number, current: PageConten
   if (price.issue) failures.push("time-based pricing");
   const sections = (headings: PageContent["headings"]) => headings.filter(h => h.level !== 1);
   if (!isDeepStrictEqual(h1(before), h1(current))) failures.push("H1");
-  if (!ordered(sections(price.headings), sections(current.headings))) failures.push("H2/H3");
+  // Only the original TV duration heading has an approved replacement.
+  // Keep the level, position and every other heading under the ordinary check.
+  const tv = path === "/tv-mounting-in-the-denver-area/";
+  const expected = price.headings.map(heading => tv && heading.level === 2 && heading.text === "30-day workmanship guarantee"
+    ? { ...heading, text: warrantyHeading } : heading);
+  if (!ordered(sections(expected), sections(current.headings))) failures.push("H2/H3");
+  const oldTerm = /30-day (?:workmanship guarantee|quality guarantee|guarantee on all services)/i;
+  const changed = oldTerm.test(before.mainText);
+  const warrantyIssue = oldTerm.test(current.mainText) || (changed && (
+    !current.mainText.includes(business.warranty.duration) ||
+    ((tv || path === "/about/") && !current.mainText.includes(business.warranty.maximum))));
+  if (warrantyIssue) failures.push("workmanship guarantee");
   const words = { before: count(before.mainText), after: count(current.mainText) };
   if (words.after < words.before) failures.push("words");
   const absent = (items: string[], targets: string[]) => {
@@ -107,7 +119,8 @@ export function comparePage(reference: Page, status: number, current: PageConten
   if (images.missing.length) failures.push("local images");
   if (images.external.length) failures.push("external images");
   if (images.changed.length || images.withoutAlt) failures.push("alt");
-  return { ...base, words, links, linkedImages, schema, faq: { ...faq, revised }, images, priceChanges: price.allowed };
+  return { ...base, words, links, linkedImages, schema, faq: { ...faq, revised }, images,
+    priceChanges: price.allowed, warrantyChange: changed && !warrantyIssue };
 }
 
 export type Comparison = ReturnType<typeof comparePage>;

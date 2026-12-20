@@ -447,7 +447,7 @@
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/assembly-home-safety/">More assembly home safety services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 <h2 id="gh-topic-2784-4">Pricing and workmanship</h2>
 <p>Our general handyman minimum order is $140. We discuss your products, assembly scope and price before work begins.</p>
-<p>We provide a 30-day workmanship guarantee: we correct defects in our work at no additional charge. The guarantee does not cover failures of products or materials. Tim Golden Hands carries business liability insurance.</p>
+<p>We guarantee our workmanship for {{business.warrantyterm}}. We correct defects in our work at no additional charge. The guarantee does not cover failures of products or materials. Tim Golden Hands carries business liability insurance.</p>
 <p>Tim Golden Hands is an independent assembly service, not affiliated with or endorsed by IKEA.</p>
 <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
 </article>

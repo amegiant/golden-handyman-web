@@ -224,6 +224,20 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
       }
     }
   }
+  // Change only the owner's workmanship terms. Leave manufacturer warranties,
+  // the privacy response period and other unrelated deadlines intact.
+  $("p, strong, h2").contents().each((_, child) => {
+    if (child.type !== "text") return;
+    child.data = child.data.replace("We provide a 30-day workmanship guarantee: we correct defects",
+      "We guarantee our workmanship for {{business.warrantyterm}}. We correct defects");
+    if (path === "/about/") {
+      child.data = child.data.replace("a 30-day quality guarantee", "a quality guarantee of {{business.warrantymax}}")
+        .replace("a 30-day guarantee on all services", "a workmanship guarantee of {{business.warrantyterm}}");
+    }
+    if (path === "/tv-mounting-in-the-denver-area/") {
+      child.data = child.data.replace("30-day workmanship guarantee", "Workmanship guarantee of {{business.warrantymax}}");
+    }
+  });
   const markup = cleanMarkup($.html())
     .replace(/\s+/g, " ").trim()
     .replace(/(<\/(?:section|p|article|h[1-4]|details|aside|ul|ol|figure)>)(?=<)/g, "$1\n")

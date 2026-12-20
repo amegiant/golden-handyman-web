@@ -43,6 +43,8 @@ function escape(input: string) {
 export function renderReport({ summary: s, pages, source, checks }: ParityReport) {
   const approvals = pages.flatMap(page => "priceChanges" in page && page.priceChanges.length
     ? ["<li><strong>" + escape(page.path) + "</strong> · " + page.priceChanges.map(escape).join(", ") + "</li>"] : []);
+  const coverage = pages.flatMap(page => "warrantyChange" in page && page.warrantyChange
+    ? ["<li>" + escape(page.path) + "</li>"] : []);
   const launch = checks.map(check =>
     '<li><strong class="' + (check.status === "PASS" ? "ok" : "bad") + '">' + check.status +
     " · " + escape(check.title) + "</strong><br>" + escape(check.detail) +
@@ -85,6 +87,7 @@ ${s.faq.consolidated} notices consolidated beside forms, ${s.faq.split} combined
 and ${s.faq.unmatched} unmatched pairs. The current markup includes ${s.faq.added} additional pairs.
 Only the approved pricing revision is applied before comparing JSON-LD, including answer text and order.</p>
 ${approvals.length ? '<h2>Approved pricing changes</h2><p>Billing by time was removed. Other findings on the same pages still block launch.</p><ul data-price-changes>' + approvals.join("") + "</ul>" : ""}
+${coverage.length ? '<h2>Approved workmanship update</h2><p>Coverage ranges from 30 to 180 days. Short descriptions say up to 180 days. The original customer review describes a past job and stays verbatim.</p><ul data-warranty-changes>' + coverage.join("") + "</ul>" : ""}
 ${launch && "<h2>Launch checks</h2><ul>" + launch + "</ul>"}
 <div class="scroll" role="region" aria-label="Page comparison" tabindex="0">
 <table><thead><tr><th>Path</th><th>HTTP</th><th>Words</th><th>Missing images</th><th>Alt issues</th><th>Fields to review</th></tr></thead>
