@@ -39,6 +39,7 @@ export function Header() {
           <Link href="/services/service-areas/" prefetch={false}>Service Areas</Link>
           <Link href="/gallery/" prefetch={false}>Our Projects</Link>
           <Link href="/blog/" prefetch={false}>Blog</Link>
+          <Link href="/partners/" prefetch={false}>Partners</Link>
           <Link href="/contact/" prefetch={false}>Contact Us</Link>
         </nav>
         <ServiceSearch />

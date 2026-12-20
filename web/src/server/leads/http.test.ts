@@ -214,3 +214,24 @@ it("measures one accepted request only with consent, never sharing contact data 
   runtime.conversion.mockImplementationOnce(() => { throw new Error("optional service unavailable"); });
   expect((await send(runtime, { ...fixture(), measurement: "allowed" })).status).toBe(201);
 });
+
+it("delivers the partnership type and referral code, independently from ordinary website attribution", async () => {
+  const runtime = setup();
+  const fields = { ...fixture(), intent: "partner", submitPage: "/partners/", zip: undefined,
+    company: "Fixture company", properties: "0", partnerCode: "sample", source: "WEBSITE" };
+  for (const invalid of [{ company: "  " }, { properties: "-1" }, { properties: "2.3" }, { submitPage: "/contact/" }]) {
+    expect((await send(runtime, { ...fields, ...invalid })).status).toBe(400);
+  }
+  expect(runtime.delivery.intake).not.toHaveBeenCalled();
+  expect((await send(runtime, fields)).status).toBe(201);
+  expect((await send(runtime, { ...fixture(), partnerCode: "sample", source: "REFERRAL" })).status).toBe(201);
+  const [application, lead] = runtime.delivery.intake.mock.calls.map(call => call[0]);
+  expect(application).toMatchObject({
+    source: "REFERRAL", partnerCode: "sample",
+    partnerApplication: { company: fields.company, activity: fields.message, properties: 0 },
+  });
+  expect(application?.zip).toBeUndefined();
+  expect(lead?.source).toBe("WEBSITE");
+  expect(lead?.partnerCode).toBe("sample");
+  expect(lead?.partnerApplication).toBeUndefined();
+});

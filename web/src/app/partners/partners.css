@@ -1,0 +1,20 @@
+.partners-intro { padding-block: clamp(40px, 5vw, 76px); }
+.partners-intro h1 { margin-block: 18px 22px; }
+.partners-intro em { font-style: normal; box-shadow: inset 0 -.23em var(--gold); }
+.partners .estimate { margin-bottom: clamp(40px, 7vw, 100px); }
+.partners .estimate h2 { margin-block: 14px 20px; }
+.partners .estimate p { color: #46544c; max-width: 410px; font-size: 16px; }
+.partners .estimate :is(input, textarea, select) { font-weight: 400; }
+.partner-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 24px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.partner-list li { padding: 26px; border-radius: 12px; border: 1px solid var(--line); }
+.partner-list img { margin-bottom: 20px; object-fit: contain; object-position: left; }
+.partner-list h2 { font-size: 26px; }
+.partner-list p { margin-block: 14px; }
+.partner-list a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 700; }
