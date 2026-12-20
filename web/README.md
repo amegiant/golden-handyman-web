@@ -1,16 +1,41 @@
-# Golden Handyman web tools
+# Golden Handyman web
 
-Use Node.js 24.5 or later and pnpm 11.25.0 from the `web/` directory.
+Run from `web/` using Node.js 24.5+ and pnpm 11.25.0. Use
+`pnpm install --frozen-lockfile` and `pnpm dev` for local development.
+Both Next.js commands bind to loopback. Keep `SITE_ENV` empty while testing
+so responses carry `X-Robots-Tag: noindex`. The scaffold does not provide
+password protection. Do not expose this server publicly.
+
+## Local verification
 
 ```sh
-pnpm install --frozen-lockfile
-pnpm build
+pnpm lint
+pnpm typecheck
 pnpm test
+pnpm build
+pnpm e2e
+pnpm screenshots
+pnpm lighthouse
 ```
 
-The build compiles the TypeScript inventory tools. Vitest uses synthetic HTML and
-sitemaps without network access. Its 181-page scenario also checks an unlisted
-page, a redirect, a broken link, a missing H1 and a duplicate title.
+Playwright starts the production build on port 3100. Run the two browser
+commands sequentially. Use the installed Chromium at `/usr/bin/chromium`,
+set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to the local browser executable,
+or install the matching browser with `pnpm exec playwright install chromium`.
+The screenshot command updates `docs/screenshots/` at widths 390 and 1440.
+Vitest uses synthetic inventory data. Neither test suite needs WordPress,
+a CRM connection or any credentials.
+
+Lighthouse CI starts the production build on port 3101 and saves its reports
+under `reports/lighthouse/`. Set `CHROME_PATH` if discovery fails. Leave
+`LIGHTHOUSE_LOCAL_CONTAINER` unset by default. Setting it to `1` runs Chrome
+without its inner sandbox for the loopback-only checks in an isolated
+container that cannot run sandboxed Chrome. Never use that option against
+external sites.
+
+Public contact details are in `src/config/business.ts`. The site uses
+system Arial and locally served Poppins from Fontsource, with its license
+in `public/licenses/poppins.txt`.
 
 ## A1 public inventory
 
