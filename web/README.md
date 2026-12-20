@@ -4,8 +4,8 @@ Run from `web/` using Node.js 24.5+ and pnpm 11.25.0. Use
 `pnpm install --frozen-lockfile` and `pnpm dev` for local development.
 After `pnpm build`, run `pnpm start` to include the public page optimizations.
 The development and production commands bind to loopback by default. Keep `SITE_ENV` empty while testing
-so responses carry `X-Robots-Tag: noindex`. The scaffold does not provide
-password protection. Do not expose this server publicly.
+so responses carry `X-Robots-Tag: noindex`. Local Node does not enforce a password. Keep it private. The [staging guide](docs/staging.md)
+covers local Docker checks and a separate password-protected reverse proxy.
 
 ## Local verification
 
