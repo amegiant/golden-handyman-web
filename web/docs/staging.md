@@ -6,6 +6,8 @@ Tim and Claude own any future host, access, TLS and DNS decisions. This package 
 
 Use the separate viewer for a temporary review in an authenticated HTTPS preview. It runs from an isolated checkout and is excluded from the deployment image. No changes to production DNS or WordPress are needed.
 
+The proxy may replace the browser's Host header with its local destination. The configured HTTPS hostname still determines the required origin for every form submission. A browser requesting HTML sees the sign-in screen with status 200 so the proxy can display it. Anonymous API requests still receive 401. Neither response includes protected content.
+
 1. Use a clean `web/` without environment files or production credentials. Build with `SITE_ENV=staging pnpm build`. The viewer refuses a build without the global noindex header.
 2. Provide a temporary random password in an owner-only (0600) file outside the repository. Use 16–128 printable ASCII characters without spaces. Keep the password out of shell arguments, logs, chat and version control.
 3. Set `PREVIEW_PASSWORD_FILE` to that absolute path and `CODEX_PREVIEW_HOST` to the exact HTTPS preview hostname, excluding the scheme and path. Expose only the viewer port through the authenticated HTTPS service. Leave port 3300 on loopback. Run `SITE_ENV=staging PORT=3000 pnpm preview:private`. Omitting the hostname limits review to the local machine at `http://127.0.0.1:3000/`.
