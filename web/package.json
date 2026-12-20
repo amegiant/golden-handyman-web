@@ -17,6 +17,7 @@
     "screenshots": "playwright test --config playwright.screenshots.ts",
     "lighthouse": "lhci autorun --config=./lighthouserc.cjs",
     "import:content": "node scripts/import-content.ts",
+    "seo:parity": "node --use-env-proxy scripts/seo-parity.ts",
     "inventory": "node --use-env-proxy scripts/inventory.ts"
   },
   "dependencies": {
