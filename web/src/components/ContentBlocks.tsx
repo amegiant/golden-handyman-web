@@ -2,30 +2,33 @@ import { business } from "@/config/business";
 import type { ReviewSummary, SitePage } from "@/content/types";
 import publicReviews from "../../content/google-reviews.json";
 
-export function SourceReviews() {
+export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   return (
-    <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
-      {publicReviews.map((text, i) => (
-        <figure key={i}>
-          <blockquote>{text}</blockquote>
-          <figcaption>
-            Posted on Google
-            <details>
-              <summary>Review source</summary>
-              <p>Trustindex verifies that the original source of the review is Google.</p>
-            </details>
-          </figcaption>
-        </figure>
-      ))}
-    </div>
+    <>
+      {reviews && <p className="review-count">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
+      <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
+        {publicReviews.map((text, i) => (
+          <figure key={i}>
+            <blockquote>{text}</blockquote>
+            <figcaption>
+              Posted on Google
+              <details className={text.length > 190 ? "review-expand" : undefined}>
+                <summary>{text.length > 190 ? "Read full review and source" : "Review source"}</summary>
+                <p>Trustindex verifies that the original source of the review is Google.</p>
+              </details>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </>
   );
 }
 
 export function Trust({ reviews }: { reviews?: ReviewSummary }) {
   return (
     <p className="trust">
-      {reviews && reviews.count > 0 && <>{reviews.rating.toFixed(1)} on Google ({reviews.count}) · </>}
-      {business.trust.join(" · ")}
+      {reviews && reviews.count > 0 && <span>{reviews.rating.toFixed(1)} on Google ({reviews.count} reviews)</span>}
+      {business.trust.map(item => <span key={item}>{item}</span>)}
     </p>
   );
 }
