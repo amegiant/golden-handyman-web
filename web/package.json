@@ -10,6 +10,7 @@
     "dev": "next dev --hostname 127.0.0.1",
     "build": "node scripts/performance/browser.ts && next build && node scripts/parity/build.ts",
     "start": "node scripts/start.ts",
+    "preview:private": "node scripts/preview.ts",
     "lint": "eslint . --max-warnings=0",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
