@@ -13,19 +13,23 @@ export function mode(url?: string) {
 
 let instance: IntakeRuntime | undefined;
 
+export function demoIntake(): IntakeRuntime {
+  return {
+    demo: true, trustedProxy: false, queue: new Outbox(":memory:"),
+    delivery: {
+      intake: async () => "demo",
+      upload: async () => {},
+      alert: async () => {},
+    },
+  };
+}
+
 export function runtimeFor(url?: string): IntakeRuntime | undefined {
   const active = mode(url);
   if (active === "off") return;
   if (instance) return instance;
   if (active === "demo") {
-    instance = {
-      demo: true, trustedProxy: false, queue: new Outbox(":memory:"),
-      delivery: {
-        intake: async () => "demo",
-        upload: async () => {},
-        alert: async () => {},
-      },
-    };
+    instance = demoIntake();
   } else {
     const delivery = crmDelivery({
       base: process.env.CRM_BASE_URL!, alertUrl: process.env.LEAD_ALERT_URL!,
