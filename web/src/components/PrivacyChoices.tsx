@@ -12,6 +12,7 @@ export function PrivacyChoices() {
   const active = useRef(false);
 
   useEffect(() => {
+    if (location.pathname.startsWith("/admin/")) return;
     const controller = new AbortController();
     if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) {
       choose("declined");

@@ -33,3 +33,22 @@ The script compares title, description, canonical, robots, Open Graph, Twitter a
 The graph comparison preserves type membership, stable identifiers and nested fields including service providers, breadcrumb positions, areas, dates and FAQ answers. A public author byline can point to its sanitized author identifier. Missing records, changed answers, duplicate IDs and damaged JSON-LD are failures.
 
 Images match by source and alt together. Localized inline images use the media manifest. A missing brand is a failure even if its text label is visible. For an approved external replacement supply its exact origin and path as a manifest key, with its local src and WebP derivative, and update the affected content. The check does not download third-party images.
+
+## Additional release checks (3b)
+
+The [local production-mode report](../seo-3b/seo-parity.html) and [JSON summary](../seo-3b/seo-parity.json) include these checks. No public switch was made. On this run CRM reads were off, so the four raw HTML checks for approved CRM data are pending. The existing quotes from the public site remain visible. The [counter run](../seo-3b/performance.md) used only local test scripts.
+
+Every `pnpm build` inspects the emitted HTML, route headers, XML files, robots and the public guide. Test the two modes separately. Stop a running local copy before rebuilding. The production check on loopback requires the same setting at build time and server startup. Keep all integrations off for this check.
+
+```sh
+SITE_ENV=production pnpm build
+SITE_ENV=production pnpm start
+```
+
+In a second terminal run `pnpm seo:parity --production`. This default target is still loopback. Without `--production`, the comparison expects staging protection on every regular page and the public text and XML files. The production check refuses test host names, HTTP or meta noindex and noncanonical addresses. Compare a production build to the pre-launch snapshot. After an authorized switch only, an operator can explicitly target the public origin with `--production --target https://golden-handyman.com`. The reader spaces off-machine requests by at least 1.05 seconds, does not use credentials or cookies, and checks each redirect without following an arbitrary destination. Do not use a live crawl as the reference after the switch. For protected staging, run inside its private network through an approved loopback tunnel. Do not remove access controls to run a check.
+
+The page results stay comparable with A1. Separate release rows also cover the partners page, the sitemap alias, all slash alternatives, the six named search agents, the public guide and deferred tags. A failed or pending release row blocks the result even if all 181 document rows pass. The scanner checks raw server HTML before any browser scripts execute.
+
+Supply `--expected reports/approved-blocks.json` to verify CRM placement. This private file maps `reviews`, `jobs`, `price` and `photo` to nonempty arrays of known page paths selected from approved public records. Use only paths. Do not include names, text from reviews, credentials, customer locations, IDs or images. A missing expected block fails and an omitted category remains pending. The audit checks for a quote, linked job with a month, a visible starting price or a local image with alternative text. Hidden elements, templates and serialized application state are excluded.
+
+After building, run `pnpm ci:counters` on an idle local machine and provide `--counters reports/performance-counters.json` to the comparison. Use the report from the build under review. The test requires four deferred scripts on every control. It uses isolated local fixtures, so real vendor network and processing time require a separate authorized check.

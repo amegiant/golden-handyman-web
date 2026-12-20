@@ -1,4 +1,5 @@
 import type { Comparison } from "./compare.ts";
+import type { Check } from "./probe.ts";
 
 export function summarize(pages: Comparison[]) {
   const counts: Record<string, number> = {};
@@ -23,8 +24,10 @@ export function summarize(pages: Comparison[]) {
   };
 }
 
-export function makeReport(pages: Comparison[], source: "live" | "inventory") {
-  return { source, summary: summarize(pages), pages };
+export function makeReport(pages: Comparison[], source: "live" | "inventory", checks: Check[] = []) {
+  const summary = summarize(pages);
+  if (checks.some(check => check.status !== "PASS")) summary.status = "BLOCKED";
+  return { source, summary, pages, checks };
 }
 export type ParityReport = ReturnType<typeof makeReport>;
 
@@ -32,7 +35,11 @@ function escape(input: string) {
   return input.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 }
 
-export function renderReport({ summary: s, pages, source }: ParityReport) {
+export function renderReport({ summary: s, pages, source, checks }: ParityReport) {
+  const launch = checks.map(check =>
+    '<li><strong class="' + (check.status === "PASS" ? "ok" : "bad") + '">' + check.status +
+    " · " + escape(check.title) + "</strong><br>" + escape(check.detail) +
+    (check.paths.length ? "<br>" + check.paths.map(escape).join(", ") : "") + "</li>").join("");
   const rows = pages.toSorted((a, b) => b.failures.length - a.failures.length).map(page => {
     const details = "images" in page;
     const words = details ? page.words.before + " → " + page.words.after : "—";
@@ -65,6 +72,7 @@ ${s.media.changed} alternative texts changed and ${s.media.withoutAlt} images la
 <p>Separate privacy and markup differences include ${s.media.widget} removed review widget images,
 ${s.profiles} author profiles and ${s.media.posters} duplicate video posters with a checked fallback.
 These counts do not certify visual equivalence or authorize publication.</p>
+${launch && "<h2>Launch checks</h2><ul>" + launch + "</ul>"}
 <div class="scroll" role="region" aria-label="Page comparison" tabindex="0">
 <table><thead><tr><th>Path</th><th>HTTP</th><th>Words</th><th>Missing images</th><th>Alt issues</th><th>Fields to review</th></tr></thead>
 <tbody>${rows.join("\n")}</tbody></table></div></main></body></html>\n`;

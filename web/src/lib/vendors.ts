@@ -21,12 +21,39 @@ export function sourceOf(visit: Attribution) {
     visit.referrer ? "referral" : "direct";
 }
 
-function script(url: string) {
-  const tag = document.createElement("script");
-  tag.async = true;
-  tag.referrerPolicy = "no-referrer";
-  tag.src = url;
-  document.head.append(tag);
+type Strategy = "afterInteractive" | "lazyOnload";
+const pending = new Set<() => void>();
+
+// The public document uses a small module instead of the Next router runtime.
+// Keep the same loading phases on both the full and enhanced documents.
+function script(url: string, strategy: Strategy = "afterInteractive") {
+  const controller = new AbortController();
+  const { signal } = controller;
+  const cancel = () => controller.abort();
+  pending.add(cancel);
+  const append = () => {
+    pending.delete(cancel);
+    if (signal.aborted || !permitted() || location.pathname.startsWith("/admin/")) return;
+    const tag = document.createElement("script");
+    tag.async = true;
+    tag.fetchPriority = "low";
+    tag.dataset.strategy = strategy;
+    tag.referrerPolicy = "no-referrer";
+    tag.src = url;
+    document.head.append(tag);
+  };
+  const idle = () => {
+    if (typeof window.requestIdleCallback === "function") window.requestIdleCallback(append, { timeout: 2500 });
+    else window.setTimeout(append, 50);
+  };
+  if (strategy === "lazyOnload") {
+    if (document.readyState === "complete") idle();
+    else window.addEventListener("load", idle, { signal, once: true });
+  } else if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", append, { signal, once: true });
+  } else {
+    window.setTimeout(append, 0);
+  }
 }
 
 function google(...values: unknown[]) {
@@ -68,13 +95,13 @@ function initTags(c: AnalyticsConfig) {
     fb("consent", "grant");
     fb("set", "autoConfig", false, c.pixel);
     fb("init", c.pixel);
-    script("https://connect.facebook.net/en_US/fbevents.js");
+    script("https://connect.facebook.net/en_US/fbevents.js", "lazyOnload");
   }
   if (c.clarity) {
     const clarity: Tag = (...values) => { (clarity.q ??= []).push(values); };
     window.clarity = clarity;
     clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
-    script("https://www.clarity.ms/tag/" + c.clarity);
+    script("https://www.clarity.ms/tag/" + c.clarity, "lazyOnload");
   }
 }
 
@@ -145,7 +172,7 @@ export function view() {
 }
 
 export function enable(config: AnalyticsConfig) {
-  if (!permitted() || stop) return;
+  if (!permitted() || stop || location.pathname.startsWith("/admin/")) return;
   initTags(config);
   listen((event, match) => {
     try { publish(config, event, match); } catch { /* Tracking must not affect site actions. */ }
@@ -176,6 +203,8 @@ export function enable(config: AnalyticsConfig) {
 }
 
 export function revoke() {
+  for (const cancel of pending) cancel();
+  pending.clear();
   stop?.();
   stop = undefined;
   google("consent", "update", {

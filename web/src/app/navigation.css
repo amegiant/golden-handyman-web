@@ -165,19 +165,23 @@
     border: 1px solid var(--line);
     border-radius: 4px;
   }
+  /* Lay out the small top-level menu once. Keep closed links out of
+     tab order and accessibility navigation. Nested disclosures stay native. */
+  .site-header {
+    contain: layout style;
+    /* Isolate the menu repaint from the content underneath on small screens. */
+    transform: translateZ(0);
+  }
+  .navigation :is(a, summary, button), .mobile-actions a { touch-action: manipulation; }
   .navigation nav {
-    grid-column: 1 / -1;
-    grid-row: 2;
     min-width: 0;
-    display: none;
+    display: flex;
+    visibility: hidden;
+    contain: layout style;
     flex-direction: column;
     align-items: stretch;
     gap: 0;
-    padding-block: 14px 6px;
     font-size: 16px;
-  }
-  .menu-toggle[open] + nav {
-    display: flex;
     position: absolute;
     top: 100%;
     right: 0;
@@ -186,10 +190,20 @@
     background: white;
     border: 1px solid var(--line);
     border-top: 4px solid var(--gold);
-    box-shadow: 0 14px 35px #1722191f;
+    box-shadow: 0 7px 14px #1722191f;
     overscroll-behavior: contain;
-    grid-column: auto;
-    grid-row: auto;
+  }
+  .menu-toggle[open] + nav { visibility: visible; }
+
+  /* Keep only the ten section headers laid out. Native child details still
+     hide the individual links until their own group opens. */
+  @supports selector(details::details-content) {
+    .services-toggle::details-content { content-visibility: visible; }
+    .services-toggle:not([open])::details-content {
+      visibility: hidden;
+      block-size: 0;
+      overflow: clip;
+    }
   }
   .navigation nav > a, .services-toggle > summary {
     padding-block: 14px;
@@ -200,6 +214,7 @@
     position: static;
     width: 100%;
     max-height: 60vh;
+    contain: layout style;
     background: var(--paper);
     border: 0;
     border-left: 3px solid var(--gold);

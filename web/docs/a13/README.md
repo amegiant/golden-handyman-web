@@ -2,7 +2,7 @@
 
 ## Local CI entry point
 
-Run `pnpm install --frozen-lockfile`, then `pnpm ci:quality` in `web/`. It runs lint, type checks, unit tests, the production build, browser journeys, Lighthouse CI and the interaction and script checks. This job is designed for one isolated runner with Chromium and no customer integrations. It does not require a cloud runner, hosted report service or account. No remote workflows were enabled.
+Run `pnpm install --frozen-lockfile`, then `pnpm ci:quality` in `web/`. It runs lint, type checks, unit tests, the production build, browser journeys, Lighthouse CI and the interaction and script checks, both with measurement off and with the local consented fixtures. This job is designed for one isolated runner with Chromium and no customer integrations. It does not require a cloud runner, hosted report service or account. No remote workflows were enabled.
 
 For a production build that already passed the functional checks, run `pnpm ci:performance`. Run benchmarks sequentially on an idle machine. Keep the three visits to each page independent. Define `CHROME_PATH` and `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` if Chromium is not discovered. The optional `LIGHTHOUSE_LOCAL_CONTAINER` switch is described in the web README and is restricted to isolated, loopback-only tests.
 
@@ -37,3 +37,11 @@ The optional replay requires two local, private absolute directory paths outside
 The replay is disk-only on loopback port 3102. It strips external embeds, scripts, hidden inputs and event attributes. CSP restricts all resources to the local copy and inline styles or image data. Third-party images, browser tracking and WordPress scripts cannot run. Missing responsive variants use the locally available source. The snapshot is an approximation. It cannot reproduce live hosting latency, cache hit rate, plugin work, ads or third-party rendering. Compare render timing, not customer outcomes. No authority to publish the snapshot, screenshots of legacy personal information or raw audit artifacts is implied.
 
 Keep `reports/`, `.lighthouseci/`, raw pages and the original assets cache private. Lighthouse may record full response text and screenshots. Never upload these reports to a hosted dashboard.
+
+## Consented run
+
+Run `pnpm ci:counters` with the same browser settings, after building and while the ordinary performance server is stopped. Ports 3104 and 3105 must be free. This is another 30 Lighthouse visits and 30 interaction visits. The budgets and control pages are the same. Its output is `reports/performance-counters.json`. To compare it against the private A1 replay when available, run `node scripts/performance/report.ts --counters --compare`.
+
+A loopback-only adapter supplies synthetic configuration and a prior consent choice to the page. It rewrites the three vendor origins only in the served test modules. CSP limits scripts and connections to the local server. Four local scripts check the Google Tag Manager event, both GA4 and Ads configurations, Meta initialization and the Clarity consent queue. Any missing script or off-origin request fails the measurement. The adapter and synthetic settings are excluded from deployment.
+
+The numbers include the site's consent logic, event queues, deferred loaders and local scripts. They cannot estimate the transfer, execution cost or network behavior of real third-party libraries, changing tag containers or field traffic. Check the actual approved integration separately before relying on those budgets in production. Keep the unmodified, vendor-off run for comparison.

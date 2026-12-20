@@ -23,14 +23,14 @@ export function attachHeader(root: HTMLElement) {
   const { signal } = listeners;
   function closeAll() {
     clearTimeout(timer);
-    for (const disclosure of root.querySelectorAll("details")) disclosure.open = false;
+    for (const disclosure of root.querySelectorAll<HTMLDetailsElement>("details[open]")) disclosure.open = false;
   }
 
   search.addEventListener("toggle", () => {
     if (search.open) {
       clearTimeout(timer);
       services.open = menu.open = false;
-      search.querySelector("input")?.focus();
+      search.querySelector("input")?.focus({ preventScroll: true });
     }
   }, { signal });
   menu.addEventListener("toggle", () => {
@@ -58,8 +58,9 @@ export function attachHeader(root: HTMLElement) {
     if (!current) return;
     event.preventDefault();
     clearTimeout(timer);
+    // Focus the summary before invalidating the open panel's layout.
+    current.querySelector("summary")?.focus({ preventScroll: true });
     current.open = false;
-    current.querySelector("summary")?.focus();
   }, { signal });
   root.addEventListener("focusout", event => {
     if (event.relatedTarget instanceof Node && !root.contains(event.relatedTarget)) closeAll();

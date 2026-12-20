@@ -3,7 +3,7 @@ import { pages } from "./pages";
 
 test("API accepts the exact POST path and normal page redirects have a destination", async ({ request, baseURL }) => {
   const page = await request.get("/services?utm_source=fixture", { maxRedirects: 0 });
-  expect(page.status()).toBe(308);
+  expect(page.status()).toBe(301);
   expect(new URL(page.headers().location!, baseURL).href).toBe(baseURL + "/services/?utm_source=fixture");
   expect((await request.get("/services/", { maxRedirects: 0 })).status()).toBe(200);
   const config = await request.get("/api/lead", { maxRedirects: 0 });

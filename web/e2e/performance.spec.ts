@@ -35,9 +35,16 @@ test("mobile menu overlays the page without moving the first content block", asy
   await page.goto("/", { waitUntil: "networkidle" });
   const first = page.locator("main h1").first();
   const position = await first.boundingBox();
-  await page.locator(".menu-toggle > summary").click();
+  const toggle = page.locator(".menu-toggle > summary");
+  await expect(page.locator("#main-navigation")).toBeHidden();
+  await toggle.press("Tab");
+  await expect(page.locator(".service-search > summary")).toBeFocused();
+  await toggle.click();
   await expect(page.locator("#main-navigation")).toBeVisible();
   expect((await first.boundingBox())!.y).toBe(position!.y);
+  await toggle.press("Tab");
+  await expect(page.locator("#main-navigation a").first()).toBeFocused();
   await page.keyboard.press("Escape");
+  await expect(toggle).toBeFocused();
   await expect(page.locator("#main-navigation")).toBeHidden();
 });

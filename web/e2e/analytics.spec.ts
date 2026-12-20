@@ -109,6 +109,12 @@ test("activates only consented tags, keeps matching optional and supports withdr
   await banner.getByRole("button", { name: "Allow" }).click();
   await expect.poll(() => scripts.length).toBe(4);
   expect(scripts.sort()).toEqual(["connect.facebook.net", "www.clarity.ms", "www.googletagmanager.com", "www.googletagmanager.com"]);
+  const phases = await page.locator("script[data-strategy]").evaluateAll(nodes =>
+    nodes.map(node => [new URL(node.getAttribute("src")!).hostname, node.getAttribute("data-strategy")]).sort());
+  expect(phases).toEqual([
+    ["connect.facebook.net", "lazyOnload"], ["www.clarity.ms", "lazyOnload"],
+    ["www.googletagmanager.com", "afterInteractive"], ["www.googletagmanager.com", "afterInteractive"],
+  ]);
   const form = await estimate(page);
   await form.getByRole("button", { name: "Request an estimate" }).click();
   await expect(page).toHaveURL(/thank-you/);
