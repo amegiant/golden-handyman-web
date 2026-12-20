@@ -1,6 +1,8 @@
 import type { HomeAndConstructionBusiness } from "schema-dts";
 import { business } from "@/config/business";
-import type { SitePage } from "./types";
+import type { Question, SitePage } from "./types";
+import { prepareDocument } from "./document";
+import { visibleQuestions } from "./questions";
 
 type Node = Record<string, unknown>;
 type SiteGraph = { "@context": "https://schema.org"; "@graph": Node[] };
@@ -26,16 +28,16 @@ function provider(area: string) {
   } satisfies HomeAndConstructionBusiness;
 }
 
-// Retain the identifiers, links, dates, wording and fields in the reviewed
-// graph. Only enrich the existing provider and classify articles as blog posts.
-export function pageGraph(page: SitePage): SiteGraph {
+// Keep imported IDs and historical metadata. Build the public FAQ from the
+// rendered body so a stale plugin-only claim cannot turn into a public answer.
+export function pageGraph(page: SitePage, questions = visibleQuestions(prepareDocument(page))): SiteGraph {
   const local = provider(page.city ?? business.address.city);
   const service = page.schema.find(node => node["@type"] === "Service");
   const providerId = (service?.provider as Node | undefined)?.["@id"];
   const hasLocal = page.schema.some(node => node["@id"] === local["@id"]);
   const usesLocal = hasLocal || providerId === local["@id"];
   const details = { ...local, areaServed: service?.areaServed ?? local.areaServed };
-  const graph: Node[] = page.schema.map(node => {
+  const graph: Node[] = page.schema.filter(node => node["@type"] !== "FAQPage").map(node => {
     if (node["@id"] === local["@id"]) return { ...details, ...node };
     if (!usesLocal && node["@type"] === "Organization") {
       return { ...details, ...node, "@type": ["Organization", local["@type"]] };
@@ -44,7 +46,39 @@ export function pageGraph(page: SitePage): SiteGraph {
     return node;
   });
   if (usesLocal && !hasLocal) graph.push(details);
+  if (questions.length) {
+    const original = page.schema.find(node => node["@type"] === "FAQPage");
+    graph.push({
+      "@type": "FAQPage", "@id": page.canonical + "#faq", ...original,
+      mainEntity: questions.map(({ question, answer }: Question) => ({
+        "@type": "Question", name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    });
+  }
   return { "@context": "https://schema.org", "@graph": graph };
+}
+
+export function auxiliaryGraph(path: string, name: string, description?: string): SiteGraph {
+  const url = business.origin + path;
+  const local = provider(business.address.city);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      local,
+      {
+        "@type": "WebPage", "@id": url, url, name, description,
+        publisher: { "@id": local["@id"] }, breadcrumb: { "@id": url + "#breadcrumb" },
+      },
+      {
+        "@type": "BreadcrumbList", "@id": url + "#breadcrumb",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: business.origin + "/" },
+          { "@type": "ListItem", position: 2, name, item: url },
+        ],
+      },
+    ],
+  };
 }
 
 export function serializeGraph(graph: SiteGraph) {

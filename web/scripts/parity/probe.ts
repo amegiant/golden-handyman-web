@@ -119,6 +119,16 @@ export function createProbe(origin: string, production: boolean, read: ReturnTyp
     const bots = robots ? [] : ["/robots.txt"];
     if (!guideValid(docs.get("/llms.txt") ?? "", paths)) bots.push("/llms.txt");
     row("3b.5 Search agents and llms.txt", "Checked six named agents, wildcard rules and the public guide on " + business.origin + ".", bots);
+    for (const [name, fields] of [
+      ["Local business and services", ["business", "service", "template", "invalid JSON-LD"]],
+      ["Visible starting price and Offer", ["Offer"]],
+      ["Internal breadcrumbs", ["breadcrumbs"]],
+      ["Visible FAQ questions and answers", ["FAQ"]],
+      ["Blog post headline and publication", ["article"]],
+    ] as const) {
+      const broken = paths.filter(path => pages.get(path)?.structured.some(value => fields.some(key => key === value)));
+      row("3v.1 " + name, "Validated structured data against the server-rendered documents.", broken);
+    }
     return output;
   };
   return { read, record, finish };

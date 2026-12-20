@@ -111,3 +111,12 @@ it("continues past an unavailable document and rejects unsafe or incomplete inve
   for (const value of [site, "https://new.golden-handyman.com.evil.invalid", origin + "/other", origin + "?test",
     "https://example.invalid@new.golden-handyman.com"]) expect(() => testOrigin(value)).toThrow();
 });
+
+it("explains changed typography without silently allowing a source JSON-LD mismatch", () => {
+  const comparison = compare(html.replace("Monday", "Monday "));
+  expect("faq" in comparison && comparison.faq.typography).toBe(1);
+  expect(comparison.failures).toContain("JSON-LD");
+  expect(makeReport([comparison], "inventory").summary.status).toBe("BLOCKED");
+  const changed = compare(html.replace("Monday", "Tuesday"));
+  expect("faq" in changed && changed.faq.unmatched).toEqual([1]);
+});

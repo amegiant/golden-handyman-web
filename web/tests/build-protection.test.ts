@@ -5,6 +5,7 @@ import { expect, it } from "vitest";
 import { verifyBuild } from "../scripts/parity/build";
 import { agents, files } from "../scripts/parity/launch";
 import { business } from "@/config/business";
+import { auxiliaryGraph, serializeGraph } from "@/content/schema";
 
 it("fails the production build for a leaked test origin or header, including bot-specific noindex", () => {
   const root = mkdtempSync(join(tmpdir(), "test-site-build-"));
@@ -13,7 +14,10 @@ it("fails the production build for a leaked test origin or header, including bot
   const source = business.origin + "/";
   const write = (name: string, text: string) => writeFileSync(join(app, name), text);
   const document = '<link rel="canonical" href="' + source + '"><meta property="og:url" content="' + source +
-    '"><main id="main"><script type="application/ld+json">{"url":"' + source + '"}</script></main>';
+    '"><main id="main"><div data-template="directory"></div><script type="application/ld+json">' +
+    serializeGraph(auxiliaryGraph("/", "Fixture")) + '</script></main><footer class="site-footer"><a href="' +
+    business.tel + '">' + business.phone + '</a>' + business.name + business.address.street + business.address.zip +
+    business.hours.open + '</footer>';
   writeFileSync(join(root, "routes-manifest.json"), '{"headers":[],"redirects":[]}');
   write("index.meta", '{"headers":{}}');
   write("robots.txt.body", agents.map(agent => "User-agent: " + agent).join("\n") +
