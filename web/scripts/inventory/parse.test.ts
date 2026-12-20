@@ -136,4 +136,25 @@ describe("parsePage", () => {
     expect(page.invalidJsonLd).toBe(1);
     expect(page.mainText).toBe("Page text");
   });
+
+  it("retains Yoast search placeholders and public avatar options in JSON-LD", () => {
+    const graph = {
+      target: { urlTemplate: origin + "/?s={search_term_string}" },
+      image: { contentUrl: "https://secure.gravatar.com/avatar/demo?s=96&d=mm&r=g" },
+    };
+    const page = parsePage(`<script type="application/ld+json">${JSON.stringify(graph)}</script>`, origin);
+    expect(page.jsonLd).toEqual([graph]);
+    expect(page.internalLinks).toEqual([]);
+  });
+
+  it("strips actual search terms and unknown avatar parameters", () => {
+    const page = parsePage(`<script type="application/ld+json">{
+      "urlTemplate": "/?s=example",
+      "image": "https://secure.gravatar.com/avatar/demo?s=96&d=mm&r=g&other=ignore"
+    }</script>`, origin);
+    expect(page.jsonLd).toEqual([{
+      urlTemplate: origin + "/",
+      image: "https://secure.gravatar.com/avatar/demo",
+    }]);
+  });
 });

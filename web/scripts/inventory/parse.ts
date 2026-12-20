@@ -90,14 +90,19 @@ function imageUrl(value: string | undefined, base: string): string | null {
 function metadataValue(key: string, value: string, base: string): string {
   // Preserve schema identifiers such as #organization. Strip credentials and
   // arbitrary query strings from URLs even when they occur inside JSON-LD.
-  const urlField = /(?:^|:)(?:url|@id|image|logo|audio|video|player|stream|secure_url)$/i;
+  const urlField = /(?:^|:)(?:url|urlTemplate|contentUrl|@id|image|logo|audio|video|player|stream|secure_url)$/i;
   if (!/^(?:https?:)?\/\//i.test(value.trim()) && !urlField.test(key)) return value;
   if (!/[?@]/.test(value)) return value;
   const url = URL.parse(value, base);
   if (!url || !["http:", "https:"].includes(url.protocol)) return "";
   url.username = "";
   url.password = "";
-  url.search = "";
+  // Yoast's literal placeholder is part of SearchAction, not a user's query.
+  const searchTemplate = key === "urlTemplate" && url.search === "?s={search_term_string}";
+  const avatarOptions = url.origin === "https://secure.gravatar.com"
+    && url.pathname.startsWith("/avatar/")
+    && /^\?s=\d{1,4}&d=mm&r=g$/.test(url.search);
+  if (!searchTemplate && !avatarOptions) url.search = "";
   if (!/^#[\w-]+$/.test(url.hash)) url.hash = "";
   return url.href;
 }
