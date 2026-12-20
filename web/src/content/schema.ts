@@ -1,16 +1,17 @@
-import type { Graph, HomeAndConstructionBusiness, Thing } from "schema-dts";
+import type { HomeAndConstructionBusiness } from "schema-dts";
 import { business } from "@/config/business";
-import { isService, type PageKind, type SitePage } from "./types";
+import type { SitePage } from "./types";
 
-const url = (path: string) => new URL(path, business.origin).href;
+type Node = Record<string, unknown>;
+type SiteGraph = { "@context": "https://schema.org"; "@graph": Node[] };
 
 function provider(area: string) {
-  const { name, legalName, address, tel, origin, hours } = business;
+  const { legalName, address, tel, origin, hours } = business;
   return {
     "@type": "HomeAndConstructionBusiness",
-    "@id": url("/#business"),
-    name, legalName,
-    url: origin,
+    "@id": origin + "/#tgh-localbusiness",
+    name: legalName, legalName,
+    url: origin + "/",
     telephone: tel.slice(4),
     address: {
       "@type": "PostalAddress",
@@ -25,63 +26,27 @@ function provider(area: string) {
   } satisfies HomeAndConstructionBusiness;
 }
 
-export function pageGraph(page: SitePage): Graph {
-  const area = page.city ?? business.address.city;
-  const serviceProvider = provider(area);
-  const pageUrl = url(page.path);
-  const types: Partial<Record<PageKind, "AboutPage" | "ContactPage" | "ImageGallery" | "CollectionPage">> = {
-    about: "AboutPage", contact: "ContactPage", gallery: "ImageGallery",
-    category: "CollectionPage", blog: "CollectionPage", directory: "CollectionPage",
-  };
-  const documentType = types[page.kind] ?? "WebPage";
-  const graph: Thing[] = [
-    serviceProvider,
-    {
-      "@type": documentType,
-      "@id": pageUrl + "#webpage",
-      url: pageUrl,
-      name: page.title,
-      description: page.description,
-      inLanguage: "en-US",
-    },
-  ];
-  if (page.crumbs.length > 1) graph.push({
-    "@type": "BreadcrumbList",
-    "@id": pageUrl + "#breadcrumbs",
-    itemListElement: page.crumbs.map(({ label, href }, i) => ({
-      "@type": "ListItem", name: label, position: i + 1, item: url(href),
-    })),
+// Retain the identifiers, links, dates, wording and fields in the reviewed
+// graph. Only enrich the existing provider and classify articles as blog posts.
+export function pageGraph(page: SitePage): SiteGraph {
+  const local = provider(page.city ?? business.address.city);
+  const service = page.schema.find(node => node["@type"] === "Service");
+  const providerId = (service?.provider as Node | undefined)?.["@id"];
+  const hasLocal = page.schema.some(node => node["@id"] === local["@id"]);
+  const usesLocal = hasLocal || providerId === local["@id"];
+  const details = { ...local, areaServed: service?.areaServed ?? local.areaServed };
+  const graph: Node[] = page.schema.map(node => {
+    if (node["@id"] === local["@id"]) return { ...details, ...node };
+    if (!usesLocal && node["@type"] === "Organization") {
+      return { ...details, ...node, "@type": ["Organization", local["@type"]] };
+    }
+    if (node["@type"] === "Article") return { ...node, "@type": ["Article", "BlogPosting"] };
+    return node;
   });
-  if (isService(page.kind)) graph.push({
-    "@type": "Service",
-    "@id": pageUrl + "#service",
-    name: page.heading,
-    description: page.description,
-    areaServed: area,
-    provider: { "@id": serviceProvider["@id"] },
-    url: pageUrl,
-  });
-  if (page.faq.length) graph.push({
-    "@type": "FAQPage",
-    "@id": pageUrl + "#faq",
-    mainEntity: page.faq.map(({ question, answer }) => ({
-      "@type": "Question",
-      name: question,
-      acceptedAnswer: { "@type": "Answer", text: answer },
-    })),
-  });
-  if (page.kind === "article") graph.push({
-    "@type": "BlogPosting", "@id": pageUrl + "#article",
-    headline: page.heading,
-    description: page.description,
-    datePublished: page.published,
-    url: pageUrl,
-    author: { "@id": serviceProvider["@id"] },
-    mainEntityOfPage: { "@id": pageUrl + "#webpage" },
-  });
+  if (usesLocal && !hasLocal) graph.push(details);
   return { "@context": "https://schema.org", "@graph": graph };
 }
 
-export function serializeGraph(graph: Graph) {
+export function serializeGraph(graph: SiteGraph) {
   return JSON.stringify(graph).replaceAll("<", "\\u003c");
 }

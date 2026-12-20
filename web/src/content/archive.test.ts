@@ -44,7 +44,7 @@ it("keeps all article text server-readable and all media local and labeled", { t
 it("resolves old and modern paths with no embedded EXIF, XMP or IPTC", { timeout: 60_000 }, async () => {
   const assets: AssetIndex = JSON.parse(readFileSync("content/media.json", "utf8"));
   const old = Object.keys(assets).filter(key => !key.startsWith("inline:"));
-  expect(old.length).toBeGreaterThanOrEqual(201);
+  expect(old.length).toBeGreaterThanOrEqual(203);
   for (const key of old) expect(assets[key]?.src).toBe(key);
   const files = new Set(Object.values(assets).flatMap(entry => [entry.src, entry.webp]));
   for (const path of files) {
@@ -56,9 +56,12 @@ it("resolves old and modern paths with no embedded EXIF, XMP or IPTC", { timeout
     expect(meta.height, path).toBeGreaterThan(0);
   }
   for (const page of paths.map(path => getPage(path)!)) {
-    for (const url of page.openGraph["og:image"] ?? []) {
+    const metadata = JSON.stringify([page.openGraph, page.twitter, page.schema]);
+    for (const [url] of metadata.matchAll(/https:\/\/[^"\s]+\/wp-content\/uploads\/[^"\s]+/g)) {
       const target = new URL(url);
-      if (target.origin === new URL(page.canonical).origin) expect(existsSync(join("public", target.pathname)), page.path).toBe(true);
+      if (target.origin !== new URL(page.canonical).origin) continue;
+      expect(assets[target.pathname]?.src, page.path).toBe(target.pathname);
+      expect(existsSync(join("public", target.pathname)), page.path).toBe(true);
     }
   }
 });

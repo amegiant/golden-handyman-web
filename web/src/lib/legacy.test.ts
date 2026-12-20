@@ -1,0 +1,40 @@
+import { expect, it } from "vitest";
+import { NextRequest } from "next/server";
+import rules from "../../redirects.json";
+import { paths } from "@/content/pages";
+import { proxy } from "@/proxy";
+
+const match = (path: string, method = "GET") => proxy(new NextRequest("http://localhost" + path, { method }));
+const rows: [string, string | null][] = [
+  ...Object.entries(rules.paths),
+  ...Object.entries(rules.posts).flatMap(([id, target]): [string, string][] => [
+    ["/?p=" + id, target], ["/?page_id=" + id, target],
+  ]),
+  ...Object.entries(rules.categories).map(([id, target]): [string, string] => ["/?cat=" + id, target]),
+  ...Object.entries(rules.feeds).map(([feed, target]): [string, string | null] => ["/?feed=" + feed, target]),
+];
+
+it.each(rows)("resolves %s without redirect chains", (path, target) => {
+  for (const method of ["GET", "HEAD"]) {
+    const response = match(path, method);
+    expect(response?.status).toBe(target ? 301 : 410);
+    expect(response?.headers.get("location")).toBe(target ? "http://localhost" + target : null);
+    if (target) {
+      expect([...paths, "/sitemap_index.xml"]).toContain(target);
+      expect(match(target)).toBeUndefined();
+    }
+  }
+});
+
+it("leaves public pages and non-navigation requests alone", () => {
+  for (const path of paths) expect(match(path)).toBeUndefined();
+  for (const path of ["/?ref=test", "/?p=constructor", "/?feed=__proto__", "/?p=//example.invalid",
+    "/does-not-exist/", "/wp-content/uploads/image.jpg", "/about/?p=12"]) {
+    expect(match(path)).toBeUndefined();
+  }
+  expect(match("/?p=12", "POST")).toBeUndefined();
+  expect(match("/?p=999999999")?.status).toBe(410);
+  expect(match("/?s=wall+repair%26q%3Dother")?.headers.get("location")).toBe("http://localhost/search/?q=wall+repair%26q%3Dother");
+  expect(match("/index.php?page_id=12&url=https://example.invalid")?.headers.get("location")).toBe("http://localhost/");
+  expect(match("/?paged=2")?.headers.get("location")).toBe("http://localhost/blog/");
+});

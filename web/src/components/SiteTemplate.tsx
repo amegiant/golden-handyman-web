@@ -5,6 +5,7 @@ import { pageGraph, serializeGraph } from "@/content/schema";
 import { renderMarkdown } from "@/content/public-html";
 import { isService, type SitePage } from "@/content/types";
 import { ProjectPage } from "./ProjectPage";
+import { Breadcrumbs, SocialTags } from "./PageSeo";
 import { EstimateForm } from "./EstimateForm";
 import { SourceReviews, Trust } from "./ContentBlocks";
 
@@ -44,6 +45,8 @@ export function SiteTemplate({ page }: Props) {
   const source = <PageContent page={page} />;
   return (
     <div className="migrated" data-template={page.kind}>
+      <SocialTags page={page} />
+      <Breadcrumbs page={page} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page)) }} />
       {page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {project ? <ProjectPage page={page}>{source}</ProjectPage> : source}
