@@ -1,3 +1,4 @@
+import { offers } from "@/server/booking";
 import { receive, reply } from "@/server/leads/http";
 import { mode, runtimeFor } from "@/server/leads/runtime";
 
@@ -10,7 +11,9 @@ export function GET(request: Request) {
 export async function POST(request: Request) {
   try {
     const runtime = runtimeFor(request.url);
-    if (runtime) return await receive(request, runtime);
+    if (runtime) return await receive(request, {
+      ...runtime, offer: async path => (await offers(path, true))[0],
+    });
   } catch {
     // A configuration failure cannot be acknowledged as a saved request.
   }

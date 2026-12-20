@@ -33,6 +33,8 @@ test("submits a local sample from a second page and keeps attribution and CRM co
     return route.continue();
   });
   await page.goto("/?utm_source=fixture&ref=example&unrelated=drop_this", { waitUntil: "networkidle" });
+  expect(await page.evaluate(() => JSON.parse(sessionStorage.getItem("gh-visit-v1") ?? "null")))
+    .toMatchObject({ landingPage: "/", utmSource: "fixture", partnerCode: "example" });
   await page.goto(pages[1].url, { waitUntil: "networkidle" });
   const form = page.getByRole("form", { name: "Request an estimate" });
   await form.scrollIntoViewIfNeeded();

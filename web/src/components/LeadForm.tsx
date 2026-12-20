@@ -2,12 +2,13 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
+import type { Offer } from "@/lib/booking";
 import { attributionKeys, firstVisit } from "@/lib/attribution";
 
 type Mode = "waiting" | "off" | "ready" | "demo";
-type Props = { children: ReactNode; label?: string };
+type Props = { children: ReactNode; label?: string; onConflict?: (offer: Offer | null, error: string) => void };
 
-export function LeadForm({ children, label = "Request an estimate" }: Props) {
+export function LeadForm({ children, label = "Request an estimate", onConflict }: Props) {
   const router = useRouter();
   const form = useRef<HTMLFormElement>(null);
   const ref = useRef("");
@@ -44,7 +45,7 @@ export function LeadForm({ children, label = "Request an estimate" }: Props) {
       return;
     }
     const data = new FormData(form);
-    const key = "gh-pending:" + location.pathname;
+    const key = "gh-pending:" + location.pathname + ":" + (data.get("intent") || "estimate");
     if (!ref.current) {
       ref.current = crypto.randomUUID();
       try {
@@ -74,7 +75,11 @@ export function LeadForm({ children, label = "Request an estimate" }: Props) {
         router.replace("/thank-you/" + state);
         return;
       }
-      setError(typeof result.error === "string" ? result.error : "Check your details and try again.");
+      if (onConflict && response.status === 409 && result.code === "booking_changed") {
+        try { sessionStorage.removeItem(key); } catch { /* No browser storage required. */ }
+        ref.current = "";
+        onConflict(result.offer, result.error);
+      } else setError(typeof result.error === "string" ? result.error : "Check your details and try again.");
     } catch {
       setError("We could not confirm receipt. You can retry this request without creating a second one.");
     }
@@ -89,7 +94,7 @@ export function LeadForm({ children, label = "Request an estimate" }: Props) {
       </div>
       {children}
       <div className="wide">
-        {mode === "demo" && <p className="sample-note">Local test only. Use test@example.invalid. Nothing will be sent to the company.</p>}
+        {mode === "demo" && <p className="sample-note">Local test only. Use {onConflict ? "303-555-0101 and a fictional address" : "test@example.invalid"}. Nothing will be sent to the company.</p>}
         {mode === "off" && <p className="sample-note">Online requests are unavailable. Please call or text us.</p>}
         <noscript><p>Please call or text us to request an estimate.</p></noscript>
         {error && <p className="form-error" role="alert">{error}</p>}

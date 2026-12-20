@@ -73,6 +73,15 @@ html { scroll-padding-top: 110px; }
 .trust span::before { content: "✓"; font: 900 14px/1 Arial,sans-serif; color: #705606; }
 .migrated .gh-site .review-count { font-weight: 700; color: var(--ink); }
 .booking-link { flex-direction: column; }
+.migrated .booking { scroll-margin-block: 106px; border-top: 5px solid var(--gold); }
+.migrated .booking strong { display: block; margin-top: 16px; font-size: 18px; }
+.migrated .booking-directory { display: grid; gap: 10px; margin-block: 20px; }
+.migrated .booking-directory a { display: flex; align-items: center; min-height: 44px; text-decoration: underline; }
+.migrated .booking select { text-overflow: ellipsis; }
+.migrated .booking #chosen-time { display: none; }
+@media (max-width: 720px) {
+  .migrated .booking #chosen-time:not(:empty) { display: block; margin-top: -8px; color: var(--ink); }
+}
 .booking-link span { font-weight: 500; font-size: 13px; }
 
 /* Preserve the original H2 and H3 sequence in the static document. */

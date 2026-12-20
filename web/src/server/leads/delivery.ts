@@ -1,18 +1,38 @@
 import type { Lead } from "./input.ts";
 import type { Outbox } from "./queue.ts";
 
+export class WindowConflict extends Error {}
+
 export type Delivery = {
   intake(lead: Lead): Promise<string>;
   upload(jobId: string, ref: string, photos: Uint8Array[]): Promise<void>;
   alert(ref: string): Promise<void>;
 };
 
-export async function deliver(queue: Outbox, target: Delivery, ref: string, now = Date.now) {
+export async function deliver(queue: Outbox, target: Delivery, ref: string, now = Date.now, interactive = false) {
   const item = queue.claim(ref, now());
   if (!item) return;
   let delivered = false;
   try {
-    const id = item.jobId || await target.intake(item.lead);
+    let id = item.jobId;
+    if (!id) {
+      try {
+        id = await target.intake(item.lead);
+      } catch (error) {
+        if (!(error instanceof WindowConflict) || !item.lead.booking) throw error;
+        if (interactive && item.attempts === 1) {
+          queue.rejectWindow(ref, item.lease);
+          return;
+        }
+        // A saved offline request may outlive its preferred window. Keep the
+        // request, but ask for a callback and never assign a different slot.
+        const { booking, ...lead } = item.lead;
+        id = await target.intake({
+          ...lead,
+          message: lead.message + "\nRequested window unavailable (" + booking.start + "). Please arrange another time.",
+        });
+      }
+    }
     if (!id || !queue.acknowledge(ref, item.lease, id)) return;
     if (item.photos.length) await target.upload(id, ref, item.photos);
     delivered = true;
@@ -58,6 +78,10 @@ export function crmDelivery(config: Config, transport = fetch): Delivery {
   return {
     async intake(lead) {
       const response = await post(url.origin + "/api/v1/leads/intake", JSON.stringify(lead), lead.externalRef, true);
+      if (lead.booking && [409, 422].includes(response.status)) {
+        const details = await response.json();
+        if ((details?.error?.code ?? details?.code) === "invalid_window") throw new WindowConflict();
+      }
       if (!response.ok) throw new Error("Intake unavailable");
       const data = await response.json();
       if (typeof data?.jobId !== "string" || !/^[\w-]{1,120}$/.test(data.jobId)) throw new Error("Missing receipt");

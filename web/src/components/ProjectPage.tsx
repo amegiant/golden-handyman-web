@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import type { SitePage } from "@/content/types";
+import { isService } from "@/content/types";
+import { BookingPanel } from "./RequestPaths";
 import { EstimateForm } from "./EstimateForm";
 import { optionsFor } from "@/lib/request-options";
 
@@ -7,7 +9,10 @@ export function ProjectPage({ page, children }: { page: SitePage; children: Reac
   return (
     <>
       {children}
-      {!page.body.includes('class="slot-estimate"') && <EstimateForm options={optionsFor(page)} />}
+      {!page.body.includes('class="slot-estimate"') && <>
+        {isService(page.kind) && <BookingPanel />}
+        <EstimateForm options={optionsFor(page)} />
+      </>}
     </>
   );
 }

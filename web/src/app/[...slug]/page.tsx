@@ -3,6 +3,7 @@ import { SiteTemplate } from "@/components/SiteTemplate";
 import { notFound } from "next/navigation";
 
 export const dynamicParams = false;
+export const revalidate = 300;
 
 export function generateStaticParams() {
   return paths.filter(path => path !== "/").map(path => ({

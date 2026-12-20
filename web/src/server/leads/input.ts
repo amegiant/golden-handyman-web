@@ -1,3 +1,4 @@
+import type { Booking } from "../../lib/booking.ts";
 import sharp from "sharp";
 import { attributionKeys, pagePath, safeCampaign, safeReferrer, type Attribution } from "../../lib/attribution.ts";
 
@@ -11,6 +12,7 @@ export type Lead = Attribution & {
   zip: string;
   message: string;
   address?: string;
+  booking?: Booking;
 };
 export type Submission = { lead: Lead; photos: Uint8Array[] };
 
@@ -86,7 +88,10 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
   const reply = field(form, "reply", 10, true);
   const zip = field(form, "zip", 5, true);
   const name = field(form, "name", 100).replace(/\s+/g, " ") || undefined;
-  const message = field(form, "message", 4000, true);
+  const intent = field(form, "intent", 20);
+  const booking = intent === "booking";
+  if (intent && !booking) throw new InputError("Check the request type.");
+  const message = field(form, "message", 4000, !booking) || "Preferred visit requested.";
   const service = field(form, "service", 180) || field(form, "work", 180);
   if (!/^\d{5}$/.test(zip)) throw new InputError("Enter a five-digit ZIP code.");
 
@@ -105,5 +110,19 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
     source: "WEBSITE", externalRef, receivedAt: new Date(now).toISOString(),
     phone, email, zip, name, message: details, ...source,
   };
+  if (booking) {
+    const address = field(form, "address", 250, true).replace(/\s+/g, " ");
+    if (!phone || address.length < 5 || !/\p{L}/u.test(address)) {
+      throw new InputError("Enter a phone number and the full service address.");
+    }
+    const start = field(form, "start", 24, true);
+    const end = field(form, "end", 24, true);
+    const laborCents = Number(field(form, "laborCents", 16, true));
+    if (!(Date.parse(start) < Date.parse(end)) || !Number.isSafeInteger(laborCents) || laborCents <= 0) {
+      throw new InputError("Choose an available time.");
+    }
+    lead.address = address;
+    lead.booking = { path: source.submitPage!, laborCents, start, end };
+  }
   return { lead, photos: await readPhotos(form) };
 }

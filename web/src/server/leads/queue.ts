@@ -44,6 +44,7 @@ export class Outbox {
         ref TEXT NOT NULL REFERENCES leads(ref), position INTEGER NOT NULL, image BLOB NOT NULL,
         PRIMARY KEY(ref, position)
       );
+      CREATE TABLE IF NOT EXISTS booking_conflicts (ref TEXT PRIMARY KEY REFERENCES leads(ref));
       CREATE TABLE IF NOT EXISTS limits (bucket TEXT PRIMARY KEY, start INTEGER NOT NULL, count INTEGER NOT NULL);
     `);
   }
@@ -88,9 +89,22 @@ export class Outbox {
     return row && { delivered: row.delivered !== null, alerted: row.alerted !== null, attempts: Number(row.attempts) };
   }
 
+  // Preserve a rejected submission for idempotent replies. It must never be
+  // retried as an active lead after a customer is asked to choose again.
+  rejectWindow(ref: string, lease: string) {
+    this.db.prepare(`
+      INSERT OR IGNORE INTO booking_conflicts(ref)
+      SELECT ref FROM leads WHERE ref=? AND lease=? AND job_id IS NULL
+    `).run(ref, lease);
+  }
+
+  rejected(ref: string) {
+    return !!this.db.prepare("SELECT ref FROM booking_conflicts WHERE ref=?").get(ref);
+  }
+
   due(now: number, alerts = false) {
     const where = alerts ? "alerted IS NULL AND alert_due <= ?" : "due <= ? AND leased_until <= ?";
-    const rows = this.db.prepare(`SELECT ref FROM leads WHERE delivered IS NULL AND ${where} ORDER BY created LIMIT 20`)
+    const rows = this.db.prepare(`SELECT ref FROM leads WHERE delivered IS NULL AND ref NOT IN (SELECT ref FROM booking_conflicts) AND ${where} ORDER BY created LIMIT 20`)
       .all(...(alerts ? [now] : [now, now]));
     return rows.map(row => String(row.ref));
   }
@@ -101,7 +115,7 @@ export class Outbox {
     const lease = randomUUID();
     const item = this.db.prepare(`
       UPDATE leads SET lease=?, leased_until=?, attempts=attempts+1
-      WHERE ref=? AND delivered IS NULL AND due<=? AND leased_until<=?
+      WHERE ref=? AND ref NOT IN (SELECT ref FROM booking_conflicts) AND delivered IS NULL AND due<=? AND leased_until<=?
       RETURNING payload, job_id, attempts
     `).get(lease, now + minute, ref, now, now);
     if (!item) return;
@@ -128,7 +142,7 @@ export class Outbox {
 
   claimAlert(ref: string, now: number) {
     return !!this.db.prepare(`
-      UPDATE leads SET alert_due=? WHERE ref=? AND delivered IS NULL AND alerted IS NULL AND alert_due<=?
+      UPDATE leads SET alert_due=? WHERE ref=? AND ref NOT IN (SELECT ref FROM booking_conflicts) AND delivered IS NULL AND alerted IS NULL AND alert_due<=?
     `).run(now + minute, ref, now).changes;
   }
 
