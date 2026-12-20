@@ -5,7 +5,7 @@ import { receive, type IntakeRuntime } from "./http";
 import { Outbox } from "./queue";
 import { parseSubmission, type Lead } from "./input";
 import { landing } from "../../lib/attribution";
-import { processDue } from "./delivery";
+import { processDue, WindowConflict, crmDelivery } from "./delivery";
 
 const origin = "http://127.0.0.1:3000";
 const initial = Date.UTC(2026, 0, 10);
@@ -127,4 +127,73 @@ it("accepts image bytes only, re-encodes them and rejects repeated or oversized 
   await expect(parseSubmission(form, initial)).rejects.toThrow(/up to five/);
   form.append("zip", "00000");
   await expect(parseSubmission(form, initial)).rejects.toThrow(/details/);
+});
+
+const slots = [1, 3].map(hour => ({
+  start: new Date(initial + hour * 3600_000).toISOString(), end: new Date(initial + (hour + 2) * 3600_000).toISOString(),
+  label: "Fixture " + hour,
+}));
+const offer = { path: "/services/fixture/", laborCents: 123, slots };
+const booking = () => ({
+  ...fixture(), intent: "booking", contact: "303-555-0101", reply: "SMS", address: "Fixture street",
+  ...slots[0]!, laborCents: 123, submitPage: offer.path,
+});
+
+it("validates phone, address, price and time before saving and passes the verified window", async () => {
+  const runtime = { ...setup(), offer: vi.fn(async () => offer) };
+  const fields = booking();
+  expect((await send(runtime, { ...fields, contact: "test@example.invalid", reply: "Email" })).status).toBe(400);
+  expect((await send(runtime, { ...fields, address: "" })).status).toBe(400);
+  expect((await send(runtime, { ...fields, laborCents: 999 })).status).toBe(409);
+  const taken = await send(runtime, { ...fields, start: new Date(initial).toISOString() });
+  expect(taken.status).toBe(409);
+  expect(await taken.json()).toMatchObject({ code: "booking_changed", offer });
+  expect(runtime.queue.status(fields.externalRef)).toBeUndefined();
+  expect((await send(runtime, fields)).status).toBe(201);
+  expect((await send(runtime, fields)).status).toBe(200);
+  expect(runtime.delivery.intake).toHaveBeenCalledTimes(1);
+  expect(runtime.delivery.intake.mock.calls[0]![0]).toMatchObject({
+    booking: { path: offer.path, laborCents: 123, start: fields.start, end: fields.end },
+    address: fields.address, phone: "+13035550101",
+  });
+});
+
+it("returns alternatives on a last-second CRM conflict, even on replay, with no orphaned retry", async () => {
+  const runtime = { ...setup(), offer: async () => offer };
+  const fields = booking();
+  runtime.delivery.intake.mockRejectedValueOnce(new WindowConflict());
+  for (let i = 0; i < 2; i++) {
+    const response = await send(runtime, fields);
+    expect(response.status).toBe(409);
+    expect(await response.json()).toMatchObject({ code: "booking_changed", offer: { slots: slots.slice(1) } });
+  }
+  runtime.advance(1_000_000);
+  await processDue(runtime.queue, runtime.delivery, runtime.now);
+  expect(runtime.delivery.intake).toHaveBeenCalledTimes(1);
+  expect(runtime.delivery.alert).not.toHaveBeenCalled();
+  expect((await send(runtime, { ...booking(), ...slots[1]! })).status).toBe(201);
+});
+
+it("keeps an already accepted request when its preference expires during an outage", async () => {
+  const runtime = { ...setup(), offer: async () => offer };
+  const fields = booking();
+  runtime.delivery.intake.mockRejectedValueOnce(new Error("Offline")).mockRejectedValueOnce(new WindowConflict());
+  expect((await send(runtime, fields)).status).toBe(202);
+  runtime.advance(16_000);
+  await processDue(runtime.queue, runtime.delivery, runtime.now);
+  const last = runtime.delivery.intake.mock.calls.at(-1)![0];
+  expect(last.externalRef).toBe(fields.externalRef);
+  expect(last.booking).toBeUndefined();
+  expect(last.message).toContain("arrange another time");
+  expect(runtime.queue.status(fields.externalRef)?.delivered).toBe(true);
+});
+
+it("distinguishes an unavailable window from unrelated upstream failures", async () => {
+  const target = crmDelivery({
+    base: "https://crm.golden-handyman.com", alertUrl: "https://fixture.invalid/alerts", authorize: () => {},
+  }, async () => Response.json({ error: { code: "invalid_window" } }, { status: 422 }));
+  const runtime = { ...setup(), offer: async () => offer };
+  runtime.delivery.intake.mockImplementation(target.intake);
+  expect((await send(runtime, booking())).status).toBe(409);
+  expect((await send(runtime, fixture())).status).toBe(202);
 });

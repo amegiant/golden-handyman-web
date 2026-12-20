@@ -1,3 +1,4 @@
+import type { Offer } from "../../lib/booking.ts";
 import { isIP } from "node:net";
 import { InputError, parseSubmission } from "./input.ts";
 import { deliver, type Delivery } from "./delivery.ts";
@@ -6,6 +7,7 @@ import type { Outbox } from "./queue.ts";
 export type IntakeRuntime = {
   queue: Outbox; delivery: Delivery; demo: boolean; trustedProxy: boolean;
   now?: () => number;
+  offer?: (path: string) => Promise<Offer | undefined>;
 };
 
 const limit = 11 * 1024 * 1024;
@@ -74,9 +76,26 @@ export async function receive(request: Request, runtime: IntakeRuntime) {
     if (demo && !input.lead.email?.endsWith("@example.invalid") && !/^\+1\d{3}55501\d{2}$/.test(input.lead.phone ?? "")) {
       throw new InputError("Use a sample contact such as test@example.invalid.");
     }
+    const { booking, externalRef: ref } = input.lead;
+    function conflict(offer?: Offer) {
+      const changed = offer && offer.laborCents !== booking?.laborCents;
+      const slots = offer?.slots.filter(slot => changed || slot.start !== booking?.start);
+      return reply({
+        code: "booking_changed", offer: slots?.length ? { ...offer, slots } : null,
+        error: !slots?.length ? "Online time requests are unavailable. Please request an estimate." :
+          changed ? "The starting price changed. Review the price and choose a time again." :
+            "That time is no longer available. Please choose another window.",
+      }, 409);
+    }
+    if (booking && !queue.status(ref)) {
+      const current = await runtime.offer?.(booking.path);
+      if (!current || current.path !== booking.path || current.laborCents !== booking.laborCents ||
+          !current.slots.some(slot => slot.start === booking.start && slot.end === booking.end &&
+            Date.parse(slot.start) > now())) return conflict(current);
+    }
     const fresh = queue.enqueue(input, now());
-    const ref = input.lead.externalRef;
-    await deliver(queue, delivery, ref, now);
+    await deliver(queue, delivery, ref, now, fresh);
+    if (booking && queue.rejected(ref)) return conflict(await runtime.offer?.(booking.path));
     const sent = queue.status(ref)?.delivered;
     return reply({ accepted: true, queued: !sent, demo }, sent ? (fresh ? 201 : 200) : 202);
   } catch (error) {

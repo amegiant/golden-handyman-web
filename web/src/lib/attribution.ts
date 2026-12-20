@@ -11,7 +11,8 @@ export function pagePath(input: string) {
 }
 
 export function safeReferrer(input: string) {
-  const url = URL.parse(input);
+  let url: URL;
+  try { url = new URL(input); } catch { return; }
   // Keep a referring origin only. Drop paths, credentials, fragments and
   // query strings, which may include account or form data.
   if (!url || url.username || url.password || !["https:", "http:"].includes(url.protocol)) return;
