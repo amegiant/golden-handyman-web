@@ -93,33 +93,120 @@ html { scroll-padding-top: 110px; }
 .migrated[data-template="home"] .gh-view > :is(.gh-hero, .gh-home-services, .gh-service-shortcuts) { order: -2; }
 .migrated[data-template="home"] .gh-view > .gh-google-reviews { order: -1; }
 .migrated[data-template="home"] .gh-view > * { min-width: 0; }
+/* Commercial locations. One continuous row with variable optical widths. */
+.migrated .gh-site .tg-commercial__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  --per-row: 8;
+}
+.migrated .gh-site .tg-commercial__inner > * { grid-column: 1 / -1; min-width: 0; }
+.migrated .gh-site .tg-commercial__eyebrow { grid-column: 1; grid-row: 1; margin: 0 8px 0 0; }
+.migrated .gh-site .tg-commercial__title { margin-top: 12px; }
+.migrated .gh-site .tg-commercial__controls {
+  grid-row: 1;
+  grid-column: 2;
+  display: flex;
+  min-height: 44px;
+  gap: 6px;
+}
+.migrated .tg-commercial__controls button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--ink);
+  border: 1px solid #bac2bc;
+  background: white;
+  cursor: pointer;
+}
+.migrated .tg-commercial__controls button:hover { background: #f5f6f2; border-color: var(--ink); }
+.migrated .tg-commercial__controls button:focus-visible { outline: 3px solid #775d00; outline-offset: 2px; }
+.migrated .tg-commercial__controls button::before {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-block-start: 2px solid;
+  border-inline-end: 2px solid;
+  transform: translateX(-2px) rotate(45deg);
+}
+.migrated .tg-commercial__controls [data-action="previous"]::before { transform: translateX(2px) rotate(-135deg); }
+.migrated .tg-commercial__controls [data-action="pause"]::before {
+  width: 11px;
+  height: 14px;
+  border: 0;
+  border-inline: 3px solid;
+  transform: none;
+}
+.migrated .tg-commercial__controls [data-action="play"]::before {
+  width: 0;
+  height: 0;
+  border: 8px solid transparent;
+  border-right: 0;
+  border-left: 12px solid;
+  transform: translateX(2px);
+}
 .migrated .gh-site .tg-commercial__list {
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
   justify-content: flex-start;
-  gap: 22px;
+  gap: 0;
   overflow-x: auto;
-  padding: 12px 0;
-  border-block: 1px solid var(--line);
+  scrollbar-width: thin;
   scroll-snap-type: x proximity;
+  padding: 6px 0;
+  margin: 25px auto 0;
+  width: 100%;
+  overflow-anchor: none;
+}
+.migrated .gh-site .tg-commercial__list[data-enhanced] {
+  scroll-snap-type: none;
+  scrollbar-width: none;
 }
 .migrated .gh-site .tg-commercial__list .tg-commercial__item {
-  flex: 0 0 138px;
-  height: 75px;
-  padding: 8px;
+  flex: 0 0 calc(100% / var(--per-row));
+  height: 84px;
+  padding: 0;
   border: 0;
+  border-radius: 0;
   background: transparent;
   box-shadow: none;
   scroll-snap-align: start;
 }
 .migrated .gh-site .tg-commercial__list .tg-commercial__logo {
-  width: 100%;
-  height: 100%;
-  max-height: 56px;
+  width: 72%;
+  height: auto;
+  max-height: 52px;
   object-fit: contain;
   filter: grayscale(100%);
+  transition: filter .3s ease;
 }
+.migrated .gh-site .tg-commercial__list .tg-commercial__item:hover .tg-commercial__logo {
+  filter: grayscale(0%);
+}
+.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="The Home Depot"]) img,
+.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Best Buy"]) img { width: 48%; }
+.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Dollar Tree"]) img,
+.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Pottery Barn Kids"]) img { width: 82%; }
+.migrated .gh-site .tg-commercial__note { margin-top: 16px; font-size: 12px; }
+@media (max-width: 999px) { .migrated .gh-site .tg-commercial__inner { --per-row: 7; } }
+@media (max-width: 799px) { .migrated .gh-site .tg-commercial__inner { --per-row: 6; } }
+@media (max-width: 619px) { .migrated .gh-site .tg-commercial__inner { --per-row: 4; } }
+@media (max-width: 399px) { .migrated .gh-site .tg-commercial__inner { --per-row: 3; } }
+@media (max-width: 600px) {
+  .migrated .gh-site .tg-commercial__inner { padding: 36px 20px; }
+  .migrated .gh-site .tg-commercial__eyebrow { letter-spacing: 1.3px; }
+  .migrated .gh-site .tg-commercial__list { margin-top: 14px; }
+  .migrated .gh-site .tg-commercial__list .tg-commercial__item { height: 72px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .migrated .gh-site .tg-commercial__list .tg-commercial__logo { transition: none; }
+}
+
 .migrated .gh-site .gh-handyman-work-grid img,
 .migrated .swipe-projects picture:not(.illustration) img { object-fit: cover; }
 .migrated .gh-site .gh-project-grid img { display: block; }
