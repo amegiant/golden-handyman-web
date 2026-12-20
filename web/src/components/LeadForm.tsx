@@ -7,9 +7,9 @@ import type { Offer } from "@/lib/booking";
 import { attributionKeys, firstVisit } from "@/lib/attribution";
 
 type Mode = "waiting" | "off" | "ready" | "demo";
-type Props = { children: ReactNode; label?: string; onConflict?: (offer: Offer | null, error: string) => void };
+type Props = { children: ReactNode; label?: string; partner?: boolean; onConflict?: (offer: Offer | null, error: string) => void };
 
-export function LeadForm({ children, label = "Request an estimate", onConflict }: Props) {
+export function LeadForm({ children, label = "Request an estimate", partner, onConflict }: Props) {
   const router = useRouter();
   const form = useRef<HTMLFormElement>(null);
   const ref = useRef("");
@@ -77,7 +77,7 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
           data.get("intent") === "partner" ? "partner_apply" : "estimate_submit";
         try { await submitted({ name, eventId: result.eventId }, data); } catch { /* The request is already saved. */ }
         const state = result.demo ? "?demo=1" : result.queued ? "?pending=1" : "";
-        router.replace("/thank-you/" + state);
+        router.replace("/thank-you/" + (partner && !result.demo ? "?partner=1" : state));
         return;
       }
       if (onConflict && response.status === 409 && result.code === "booking_changed") {
@@ -93,7 +93,7 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
   }
 
   return (
-    <form data-clarity-mask="true" data-intent={onConflict ? "booking" : "estimate"} ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
+    <form data-clarity-mask="true" data-intent={partner ? "partner" : onConflict ? "booking" : "estimate"} ref={form} method="dialog" autoComplete="off" aria-label={label} onSubmit={submit} aria-busy={busy}>
       <div className="bot-check" aria-hidden="true">
         <label>Leave this field empty<input name="website" autoComplete="off" tabIndex={-1} /></label>
       </div>
@@ -101,12 +101,12 @@ export function LeadForm({ children, label = "Request an estimate", onConflict }
       <div className="wide">
         {mode === "demo" && <p className="sample-note">Local test only. Use {onConflict ? "303-555-0101 and a fictional address" : "test@example.invalid"}. Nothing will be sent to the company.</p>}
         {mode === "off" && <p className="sample-note">Online requests are unavailable. Please call or text us.</p>}
-        <noscript><p>Please call or text us to request an estimate.</p></noscript>
+        <noscript><p>Please call or text us to {partner ? "discuss a partnership" : "request an estimate"}.</p></noscript>
         {error && <p className="form-error" role="alert">{error}</p>}
         <button className="button" type="submit" disabled={busy || mode === "waiting" || mode === "off"}>
           {busy ? "Saving request…" : label}
         </button>
-        <p className="confirmation-note">A request does not confirm a price or appointment.</p>
+        {!partner && <p className="confirmation-note">A request does not confirm a price or appointment.</p>}
       </div>
     </form>
   );

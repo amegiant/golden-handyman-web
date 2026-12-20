@@ -9,7 +9,8 @@ export type Lead = Attribution & {
   name?: string;
   phone?: string;
   email?: string;
-  zip: string;
+  zip?: string;
+  partnerApplication?: { company: string; activity: string; properties: number };
   message: string;
   address?: string;
   booking?: Booking;
@@ -86,14 +87,15 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
   const externalRef = checkMetadata(form, now);
   const contact = field(form, "contact", 254, true);
   const reply = field(form, "reply", 10, true);
-  const zip = field(form, "zip", 5, true);
+  const zip = field(form, "zip", 5) || undefined;
   const name = field(form, "name", 100).replace(/\s+/g, " ") || undefined;
   const intent = field(form, "intent", 20);
   const booking = intent === "booking";
-  if (intent && !booking) throw new InputError("Check the request type.");
-  const message = field(form, "message", 4000, !booking) || "Preferred visit requested.";
+  const partner = intent === "partner";
+  if (intent && !booking && !partner) throw new InputError("Check the request type.");
+  const message = field(form, "message", partner ? 1500 : 4000, !booking) || "Preferred visit requested.";
   const service = field(form, "service", 180) || field(form, "work", 180);
-  if (!/^\d{5}$/.test(zip)) throw new InputError("Enter a five-digit ZIP code.");
+  if ((!partner || zip) && !/^\d{5}$/.test(zip ?? "")) throw new InputError("Enter a five-digit ZIP code.");
 
   const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact) ? contact : undefined;
   const digits = contact.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
@@ -110,6 +112,16 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
     source: "WEBSITE", externalRef, receivedAt: new Date(now).toISOString(),
     phone, email, zip, name, message: details, ...source,
   };
+  if (partner) {
+    const company = field(form, "company", 120, true).replace(/\s+/g, " ");
+    const count = field(form, "properties", 7, true);
+    if (source.submitPage !== "/partners/" || !/^\d{1,7}$/.test(count) || form.has("photos")) {
+      throw new InputError("Check your company and number of properties.");
+    }
+    lead.source = "REFERRAL";
+    lead.partnerApplication = { company, activity: message, properties: Number(count) };
+    lead.message = ["Partnership request", "Company: " + company, "Properties: " + Number(count), details].join("\n");
+  }
   if (booking) {
     const address = field(form, "address", 250, true).replace(/\s+/g, " ");
     if (!phone || address.length < 5 || !/\p{L}/u.test(address)) {

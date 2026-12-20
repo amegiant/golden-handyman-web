@@ -37,19 +37,51 @@ export function landing(url: URL, referrer: string): Attribution {
   return fields;
 }
 
+const referralKey = "gh-referral-v1";
+const lifetime = 30 * 86_400_000;
+type Referral = { code: string; expires: number };
+let fallback: Referral | undefined;
+let captured: string | undefined;
+
+export function referral(previous: unknown, code: string | undefined, now: number): Referral | undefined {
+  const clean = code && safeCampaign("partnerCode", code);
+  if (clean) return { code: clean, expires: now + lifetime };
+  if (!previous || typeof previous !== "object") return;
+  const saved = previous as Partial<Referral>;
+  if (typeof saved.code !== "string" || !safeCampaign("partnerCode", saved.code) ||
+      typeof saved.expires !== "number" || !Number.isSafeInteger(saved.expires) ||
+      saved.expires <= now || saved.expires > now + lifetime) return;
+  return { code: saved.code, expires: saved.expires };
+}
+
+function partnerAttribution(code?: string) {
+  const incoming = captured === code ? undefined : code;
+  captured = code;
+  let previous: unknown = fallback;
+  try { previous = JSON.parse(localStorage.getItem(referralKey) ?? "null") ?? fallback; }
+  catch { /* Continue with the current document's referral. */ }
+  const active = referral(previous, incoming, Date.now());
+  fallback = active;
+  if (active && incoming) {
+    try { localStorage.setItem(referralKey, JSON.stringify(active)); } catch { /* Optional storage. */ }
+  }
+  return active?.code;
+}
+
 let visit: Attribution | undefined;
 const storageKey = "gh-visit-v1";
 
 export function firstVisit() {
-  if (visit) return visit;
   const current = landing(new URL(location.href), document.referrer);
+  const partnerCode = partnerAttribution(current.partnerCode);
+  if (visit) return { ...visit, partnerCode };
   try {
     const previous = JSON.parse(sessionStorage.getItem(storageKey) ?? "null") as Attribution | null;
     visit = previous && typeof previous.landingPage === "string" ? previous : current;
-    if (current.partnerCode) visit.partnerCode = current.partnerCode;
+    visit.partnerCode = partnerCode;
     sessionStorage.setItem(storageKey, JSON.stringify(visit));
   } catch {
-    visit = current;
+    visit = { ...current, partnerCode };
   }
   return visit;
 }
