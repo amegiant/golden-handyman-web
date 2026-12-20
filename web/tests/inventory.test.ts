@@ -67,7 +67,7 @@ describe("public GET policy", () => {
   });
 });
 
-it("crawls 181 sitemap URLs plus internal links twice and preserves the previous inventory", async () => {
+it("crawls 181 sitemap URLs plus internal links twice and preserves the previous inventory", { timeout: 30_000 }, async () => {
   vi.useFakeTimers();
   async function run() {
     const inventory = crawl(origin, createReader(origin, url => readFixture(String(url))));

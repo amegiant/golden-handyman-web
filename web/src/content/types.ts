@@ -6,9 +6,7 @@ export const pageKinds = [
 
 export type PageKind = (typeof pageKinds)[number];
 export type PageLink = { href: string; label: string };
-export type PageImage = { src: string; alt: string; width: number; height: number };
 export type Question = { question: string; answer: string };
-export type LinkGroup = { title: string; links: PageLink[] };
 
 export interface SitePage {
   path: string;
@@ -16,17 +14,19 @@ export interface SitePage {
   title: string;
   description: string;
   heading: string;
-  eyebrow: string;
-  promise: string;
-  lead: string;
+  h1: string | null;
+  canonical: string;
+  robots: string;
+  openGraph: Record<string, string[]>;
+  twitter: Record<string, string[]>;
+  schema: Record<string, unknown>[];
+  images: { src: string; alt: string }[];
   crumbs: PageLink[];
-  sections: { title: string; text: string; details?: string }[];
   faq: Question[];
-  groups: LinkGroup[];
   city?: string;
-  image?: PageImage;
-  icon?: string;
-  gallery?: PageImage[];
+  styles: string[];
+  css: string;
+  body: string;
   options?: string[];
   published?: string;
 }

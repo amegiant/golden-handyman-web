@@ -10,6 +10,8 @@ import "@fontsource/poppins/latin-900.css";
 import "./globals.css";
 import "./navigation.css";
 import "./templates.css";
+import "./content-base.css";
+import "./content.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.origin),

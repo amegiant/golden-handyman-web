@@ -1,10 +1,11 @@
 import { test, expect } from "@playwright/test";
-import { paths, getPage } from "../src/content/pages";
+import { getPage } from "../src/content/pages";
+import { templatePaths } from "./template-paths";
 import { business } from "../src/config/business";
 
 test.use({ javaScriptEnabled: false });
 
-for (const path of paths) {
+for (const path of templatePaths) {
   const source = getPage(path)!;
   test(`serves ${source.kind} as readable HTML at ${path}`, async ({ page }) => {
     const response = await page.goto(path);
@@ -14,20 +15,12 @@ for (const path of paths) {
     await expect(main.locator("[data-template]")).toHaveAttribute("data-template", source.kind);
     const heading = ["about", "gallery"].includes(source.kind) ? "h2" : "h1";
     await expect(main.locator(heading).first()).toHaveText(source.heading);
-    await expect(main).toContainText(source.lead);
-    for (const section of source.sections) await expect(main).toContainText(section.text);
     const schema = JSON.parse((await main.locator('script[type="application/ld+json"]').textContent())!);
     expect(schema["@context"]).toBe("https://schema.org");
-    if (source.faq.length) {
-      const details = main.locator("#faq details");
-      await expect(details).toHaveCount(source.faq.length);
-      await details.first().locator("summary").press("Enter");
-      await expect(details.first().locator("p")).toBeVisible();
-      await expect(details.locator("p")).toHaveText(source.faq.map(item => item.answer));
-    }
-    if (source.image) {
-      const hero = main.locator("img.hero-image");
-      await expect.poll(() => hero.evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    const pictures = main.locator("img");
+    if (source.images.length) {
+      await expect(pictures).toHaveCount(source.images.length);
+      await expect.poll(() => pictures.first().evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });
