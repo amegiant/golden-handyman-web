@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { business } from "@/config/business";
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
 import "@fontsource/poppins/latin-400.css";
 import "@fontsource/poppins/latin-700.css";
 import "@fontsource/poppins/latin-800.css";
 import "@fontsource/poppins/latin-900.css";
 import "./globals.css";
+import "./navigation.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.origin),
@@ -17,7 +20,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en">
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
+        <Header />
         <main id="main" tabIndex={-1}>{children}</main>
+        <Footer />
       </body>
     </html>
   );
