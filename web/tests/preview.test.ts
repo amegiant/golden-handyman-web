@@ -1,6 +1,6 @@
 import { randomBytes, randomUUID } from "node:crypto";
 import { once } from "node:events";
-import { createServer, type Server } from "node:http";
+import { createServer, request as httpRequest, type Server } from "node:http";
 import { afterEach, beforeEach, expect, it } from "vitest";
 import { load } from "cheerio";
 import { previewServer } from "../scripts/preview/server";
@@ -68,6 +68,47 @@ it("keeps the original noindex tag on hydrated pages and removes conflicting dir
   const $ = load(reviewHtml(source, "/thank-you/"));
   expect($('meta[name="robots"]')).toHaveLength(1);
   expect($('meta[name="robots"]').attr("content")).toBe("noindex, nofollow");
+});
+
+it("allows a hosted proxy to rewrite Host, pins the login origin and keeps the site private", async () => {
+  const host = "review.example.invalid";
+  const upstream = servers[0]!.address();
+  if (!upstream || typeof upstream === "string") throw new Error("Expected an HTTP port");
+  const port = await start(previewServer(Buffer.from(password), upstream.port, host));
+  const internal = "127.0.0.1:" + port;
+  const throughProxy = (authority: string, source?: string, cookie?: string, forwarded?: string) =>
+    new Promise<{ status?: number; text: string; session?: string }>((resolve, reject) => {
+      const body = source && new URLSearchParams({ password, next: "/" }).toString();
+      const req = httpRequest({
+        hostname: "127.0.0.1", port, method: source ? "POST" : "GET", path: source ? "/preview/login" : "/",
+        headers: { host: authority, accept: "text/html", ...(forwarded && { "x-forwarded-host": forwarded }),
+          ...(source && { origin: source, "content-type": "application/x-www-form-urlencoded" }),
+          ...(cookie && { cookie }) },
+      }, res => {
+        let text = "";
+        res.on("data", chunk => { text += chunk; });
+        res.on("end", () => resolve({ status: res.statusCode, text, session: res.headers["set-cookie"]?.[0] }));
+      });
+      req.on("error", reject);
+      req.end(body);
+    });
+  for (const authority of [host, host + ":443", internal, "localhost:" + port]) {
+    const page = await throughProxy(authority);
+    expect(page.status).toBe(200);
+    expect(page.text).toContain('name="password"');
+    expect(page.text).toContain('content="noindex');
+    expect(page.text).not.toContain("Review fixture");
+  }
+  expect((await throughProxy("unexpected.invalid")).status).toBe(400);
+  expect((await throughProxy("proxy.invalid", undefined, undefined, host)).status).toBe(200);
+  expect((await throughProxy(internal, "http://" + internal)).status).toBe(403);
+  expect(calls).toEqual([]);
+  const result = await throughProxy(internal, "https://" + host);
+  expect(result.status).toBe(303);
+  expect(result.session).toContain("Secure");
+  const home = await throughProxy(internal, undefined, result.session!.split(";")[0]);
+  expect(home.status).toBe(200);
+  expect(home.text).toContain("Review fixture");
 });
 
 it("locks documents, redirects, media, API routes and discovery files before rendering", async () => {

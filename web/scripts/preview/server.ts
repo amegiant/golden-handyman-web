@@ -26,6 +26,20 @@ function submission(req: IncomingMessage, origin: string) {
   return new Request(origin + "/api/lead", init);
 }
 
+// The hosted proxy may send its own socket authority instead of the public
+// hostname. Never derive a public origin, redirect or upstream from headers.
+function acceptsHost(req: IncomingMessage, host?: string) {
+  const port = req.socket.localPort;
+  const authority = req.headers.host?.toLowerCase();
+  if (!host) return authority === "127.0.0.1:" + port;
+  if (!authority) return false;
+  if (authority === host || authority === host + ":443" || authority === host + ":" + port) return true;
+  if (req.headers["x-forwarded-host"] === host) return true;
+  const local = req.socket.localAddress?.replace(/^::ffff:/, "");
+  return ["localhost", "127.0.0.1", "[::1]", "0.0.0.0", local].some(name =>
+    name && (authority === name || authority === name + ":" + port));
+}
+
 export function previewServer(password: Buffer, upstreamPort: number, host?: string) {
   if (host && (!/^[a-z0-9.-]+$/.test(host) || new URL("https://" + host).hostname !== host)) {
     throw new Error("Use the exact hosted preview hostname");
@@ -48,7 +62,7 @@ export function previewServer(password: Buffer, upstreamPort: number, host?: str
       const raw = req.url ?? "";
       const local = "127.0.0.1:" + req.socket.localPort;
       const origin = host ? "https://" + host : "http://" + local;
-      if (req.headers.host !== (host ?? local) || !raw.startsWith("/") || raw.startsWith("//") || raw.includes("\\")) {
+      if (!acceptsHost(req, host) || !raw.startsWith("/") || raw.startsWith("//") || raw.includes("\\")) {
         return send(400);
       }
       const { pathname, search, searchParams } = new URL(raw, origin);
@@ -66,7 +80,13 @@ export function previewServer(password: Buffer, upstreamPort: number, host?: str
         if (result.status === 429) res.setHeader("Retry-After", "60");
         return send(result.status, loginPage(result.next ?? "/", result.status), html);
       }
-      if (!accounts.authorized(req.headers.cookie)) return send(401, loginPage(pathname), html);
+      if (!accounts.authorized(req.headers.cookie)) {
+        // Some hosted browsers replace an HTTP 401 with their own error
+        // screen. Only a navigation gets the standalone login document.
+        const navigation = host && read && req.headers.accept?.includes("text/html") &&
+          !/^\/(?:api|_next|wp-content)\//.test(pathname);
+        return send(navigation ? 200 : 401, loginPage(pathname), html);
+      }
 
       // All POSTs terminate here. The renderer receives anonymous GETs only.
       if (pathname === "/api/lead") {
