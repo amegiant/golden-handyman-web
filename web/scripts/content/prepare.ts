@@ -209,6 +209,15 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
     images, styles, faq, schema: graph,
   };
   if (path === "/about/") {
+    // Keep the two owner-approved experience statements on reimport.
+    // Other seven-year periods (such as record retention) are unrelated.
+    $("p").contents().each((_, child) => {
+      if (child.type !== "text") return;
+      child.data = child.data.replace("With over seven years of experience, we prioritize",
+        "With 10 years of experience, we prioritize")
+        .replace("With 7 years of experience and over 3,500 satisfied clients",
+          "With 10 years of experience and over 3,500 satisfied clients");
+    });
     for (const p of $("p")) {
       if (norm($(p).text()) === "Monday–Saturday, 9:00 am–6:00 pm Mountain Time. Sunday closed.") {
         $(p).text("{{business.open}} · {{business.closed}}");
