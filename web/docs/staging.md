@@ -14,6 +14,8 @@ docker run --rm -i --network none --cap-drop ALL --security-opt no-new-privilege
 
 The check starts the real Node server in an offline container, exercises the health command, checks non-root execution and rejects mismatched site modes. It reads server HTML, a script, XML, robots and the public guide. It verifies a single 301, gzip, the noindex header and an unavailable form with an empty POST. It needs no local ports or external credentials. The application starts through `scripts/container.ts` and `scripts/start.ts`, including the public document renderer and ISR. Leave that command in place.
 
+The worker loads TypeScript files directly from the final image. The build imports its entry point with networking disabled to catch missing runtime dependencies. The offline image check also validates a request with email, no phone and a generated test image. It simulates an unavailable CRM, retries the same request and checks that replay creates no second upload. This uses an in-memory queue and local functions. No live worker or integration is enabled.
+
 On a network that uses a managed CA, keep TLS verification enabled. Mount the CA only as a temporary BuildKit secret for the three dependency installation commands and point the package managers at the mount. Exclude the CA and tool-specific configuration from the build context and image.
 
 ## Test the proxy without credentials
