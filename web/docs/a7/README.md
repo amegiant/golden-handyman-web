@@ -1,7 +1,8 @@
 # SEO parity check
 
-## Current finding
+## Original A7 finding
 
+The [later structured-data comparison](../seo-3v/README.md) records additional FAQ differences. Use a fresh report for the [release decision](../launch.md).
 
 Download the [HTML report](seo-parity.html) to open offline or inspect the [JSON results](seo-parity.json). Both contain only public page paths, field labels, array positions and counts.
 Launch remains **blocked**. The December 20 public snapshot and the local build have 181 corresponding URLs. 111 pass the document checks. All original pages have the expected 200 status, metadata, heading order, internal links, linked images and core structured data. No page has fewer words. These checks do not prove that every sentence or every pixel is identical.
