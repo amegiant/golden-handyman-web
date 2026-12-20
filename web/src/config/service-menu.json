@@ -1,0 +1,484 @@
+[
+  {
+    "label": "Renovation & Property Improvements",
+    "links": [
+      {
+        "label": "View larger-project overview",
+        "href": "/services/renovation-property-improvements/"
+      },
+      {
+        "label": "Office Renovation",
+        "href": "/services/renovation-property-improvements/office-renovation/"
+      },
+      {
+        "label": "Interior Painting",
+        "href": "/services/handyman-repairs/interior-painting/"
+      },
+      {
+        "label": "Wall Texture & Finishing",
+        "href": "/services/renovation-property-improvements/wall-texture-finishing/"
+      },
+      {
+        "label": "Flooring Installation",
+        "href": "/services/handyman-repairs/laminate-lvp-installation/"
+      },
+      {
+        "label": "Interior Door Installation",
+        "href": "/services/renovation-property-improvements/interior-door-installation/"
+      },
+      {
+        "label": "Deck Repair & Refinishing",
+        "href": "/services/outdoor-repairs-installations/deck-repair-painting-staining/"
+      },
+      {
+        "label": "Fence Painting",
+        "href": "/services/renovation-property-improvements/fence-painting/"
+      },
+      {
+        "label": "Selective Demolition",
+        "href": "/services/renovation-property-improvements/selective-demolition/"
+      }
+    ]
+  },
+  {
+    "label": "Assembly & Home Safety",
+    "links": [
+      {
+        "label": "View all assembly services",
+        "href": "/services/assembly-home-safety/"
+      },
+      {
+        "label": "Furniture Assembly",
+        "href": "/services/assembly-home-safety/furniture-assembly/"
+      },
+      {
+        "label": "Bed Frame Assembly",
+        "href": "/services/assembly-home-safety/bed-frame-assembly/"
+      },
+      {
+        "label": "Desk Assembly",
+        "href": "/services/assembly-home-safety/desk-assembly/"
+      },
+      {
+        "label": "Dresser Assembly",
+        "href": "/services/assembly-home-safety/dresser-assembly/"
+      },
+      {
+        "label": "Wardrobe Assembly",
+        "href": "/services/assembly-home-safety/wardrobe-assembly/"
+      },
+      {
+        "label": "Sofa Assembly",
+        "href": "/services/assembly-home-safety/sofa-assembly/"
+      },
+      {
+        "label": "Baby Furniture Assembly",
+        "href": "/services/assembly-home-safety/baby-furniture-assembly/"
+      },
+      {
+        "label": "Murphy Bed Assembly & Installation",
+        "href": "/services/assembly-home-safety/murphy-bed-assembly-installation/"
+      },
+      {
+        "label": "IKEA PAX Assembly",
+        "href": "/services/assembly-home-safety/ikea-pax-assembly/"
+      },
+      {
+        "label": "Closet System Installation",
+        "href": "/services/assembly-home-safety/closet-installation/"
+      },
+      {
+        "label": "Overhead Garage Storage Racks",
+        "href": "/services/assembly-home-safety/overhead-garage-storage-rack-installation/"
+      },
+      {
+        "label": "Gym Equipment Assembly",
+        "href": "/services/assembly-home-safety/gym-equipment-assembly/"
+      },
+      {
+        "label": "Game Table Assembly",
+        "href": "/services/assembly-home-safety/game-table-assembly/"
+      },
+      {
+        "label": "Grill Assembly",
+        "href": "/services/assembly-home-safety/grill-assembly/"
+      },
+      {
+        "label": "Trampoline Assembly",
+        "href": "/services/assembly-home-safety/trampoline-assembly/"
+      },
+      {
+        "label": "Gazebo and Pergola Assembly",
+        "href": "/services/assembly-home-safety/gazebo-pergola-assembly/"
+      },
+      {
+        "label": "Playset Assembly",
+        "href": "/services/assembly-home-safety/playset-assembly/"
+      },
+      {
+        "label": "Prefabricated Shed Assembly",
+        "href": "/services/assembly-home-safety/prefabricated-shed-assembly/"
+      },
+      {
+        "label": "Basketball Hoop Assembly",
+        "href": "/services/assembly-home-safety/basketball-hoop-assembly/"
+      },
+      {
+        "label": "Furniture Anti-Tip Anchoring",
+        "href": "/services/assembly-home-safety/furniture-anti-tip-anchoring/"
+      },
+      {
+        "label": "Cabinet Child Locks",
+        "href": "/services/assembly-home-safety/cabinet-child-locks/"
+      },
+      {
+        "label": "Smoke Detector Installation",
+        "href": "/services/assembly-home-safety/smoke-detector-installation/"
+      }
+    ]
+  },
+  {
+    "label": "Assembly by Brand",
+    "links": [
+      {
+        "label": "Browse assembly by brand",
+        "href": "/services/assembly-home-safety/#assembly-brands"
+      },
+      {
+        "label": "Academy Sports Equipment Assembly",
+        "href": "/services/assembly-home-safety/academy-sports-assembly/"
+      },
+      {
+        "label": "Amazon Furniture Assembly",
+        "href": "/services/assembly-home-safety/amazon-furniture-assembly/"
+      },
+      {
+        "label": "Article Furniture Assembly",
+        "href": "/services/assembly-home-safety/article-furniture-assembly/"
+      },
+      {
+        "label": "Ashley Furniture Assembly",
+        "href": "/services/assembly-home-safety/ashley-furniture-assembly/"
+      },
+      {
+        "label": "Bob’s Furniture Assembly",
+        "href": "/services/assembly-home-safety/bobs-furniture-assembly/"
+      },
+      {
+        "label": "ClosetMaid Installation",
+        "href": "/services/assembly-home-safety/closetmaid-installation/"
+      },
+      {
+        "label": "Costco Furniture & Kit Assembly",
+        "href": "/services/assembly-home-safety/costco-furniture-assembly/"
+      },
+      {
+        "label": "Crate & Barrel Furniture Assembly",
+        "href": "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/"
+      },
+      {
+        "label": "DICK’S Sporting Goods Equipment Assembly",
+        "href": "/services/assembly-home-safety/dicks-sporting-goods-assembly/"
+      },
+      {
+        "label": "IKEA Furniture Assembly",
+        "href": "/services/assembly-home-safety/ikea-furniture-assembly/"
+      },
+      {
+        "label": "Lowe’s Furniture & Outdoor Kit Assembly",
+        "href": "/services/assembly-home-safety/lowes-assembly/"
+      },
+      {
+        "label": "Macy’s Furniture Assembly",
+        "href": "/services/assembly-home-safety/macys-furniture-assembly/"
+      },
+      {
+        "label": "Office Depot Furniture Assembly",
+        "href": "/services/assembly-home-safety/office-depot-furniture-assembly/"
+      },
+      {
+        "label": "Pottery Barn Furniture Assembly",
+        "href": "/services/assembly-home-safety/pottery-barn-furniture-assembly/"
+      },
+      {
+        "label": "Sam’s Club Furniture & Kit Assembly",
+        "href": "/services/assembly-home-safety/sams-club-assembly/"
+      },
+      {
+        "label": "Target Furniture Assembly",
+        "href": "/services/assembly-home-safety/target-furniture-assembly/"
+      },
+      {
+        "label": "Walmart Furniture Assembly",
+        "href": "/services/assembly-home-safety/walmart-furniture-assembly/"
+      },
+      {
+        "label": "Wayfair Furniture Assembly",
+        "href": "/services/assembly-home-safety/wayfair-furniture-assembly/"
+      },
+      {
+        "label": "West Elm Furniture Assembly",
+        "href": "/services/assembly-home-safety/west-elm-furniture-assembly/"
+      }
+    ]
+  },
+  {
+    "label": "TV & Entertainment Setup",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/tv-entertainment-setup/"
+      },
+      {
+        "label": "TV Mounting",
+        "href": "/tv-mounting-in-the-denver-area/"
+      },
+      {
+        "label": "Cable Concealment and Soundbar Installation",
+        "href": "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/"
+      },
+      {
+        "label": "Mantel & Floating Shelf Installation",
+        "href": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/"
+      }
+    ]
+  },
+  {
+    "label": "Handyman Repairs",
+    "links": [
+      {
+        "label": "All handyman repairs",
+        "href": "/services/handyman-repairs/"
+      },
+      {
+        "label": "Handyman in Denver",
+        "href": "/handyman-denver/"
+      },
+      {
+        "label": "Shelf Installation",
+        "href": "/services/handyman-repairs/shelf-installation/"
+      },
+      {
+        "label": "Picture Hanging",
+        "href": "/services/handyman-repairs/picture-hanging/"
+      },
+      {
+        "label": "Mirror Mounting",
+        "href": "/services/handyman-repairs/mirror-mounting/"
+      },
+      {
+        "label": "Curtain Rod Installation",
+        "href": "/services/handyman-repairs/curtain-rod-installation/"
+      },
+      {
+        "label": "Blind Installation",
+        "href": "/services/handyman-repairs/blind-installation/"
+      },
+      {
+        "label": "Drywall Repair",
+        "href": "/services/drywall-repair/"
+      },
+      {
+        "label": "Interior Painting",
+        "href": "/services/handyman-repairs/interior-painting/"
+      },
+      {
+        "label": "Baseboard Installation",
+        "href": "/services/handyman-repairs/baseboard-installation/"
+      },
+      {
+        "label": "Laminate and LVP Installation",
+        "href": "/services/handyman-repairs/laminate-lvp-installation/"
+      },
+      {
+        "label": "Bath and Shower Caulking",
+        "href": "/services/handyman-repairs/bath-shower-caulking/"
+      }
+    ]
+  },
+  {
+    "label": "Doors & Window Screens",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/doors-window-screens/"
+      },
+      {
+        "label": "Sticking Door Adjustment",
+        "href": "/services/doors-window-screens/sticking-door-adjustment/"
+      },
+      {
+        "label": "Door Hinge Replacement",
+        "href": "/services/doors-window-screens/door-hinge-replacement/"
+      },
+      {
+        "label": "Door Handle Replacement",
+        "href": "/services/doors-window-screens/door-handle-replacement/"
+      },
+      {
+        "label": "Deadbolt Installation",
+        "href": "/services/doors-window-screens/deadbolt-installation/"
+      },
+      {
+        "label": "Door Closer Installation",
+        "href": "/services/doors-window-screens/door-closer-installation/"
+      },
+      {
+        "label": "Door Stop Installation",
+        "href": "/services/doors-window-screens/door-stop-installation/"
+      },
+      {
+        "label": "Door Weatherstripping Replacement",
+        "href": "/services/doors-window-screens/door-weatherstripping-replacement/"
+      },
+      {
+        "label": "Window Screen Mesh Replacement",
+        "href": "/services/doors-window-screens/window-screen-mesh-replacement/"
+      }
+    ]
+  },
+  {
+    "label": "Plumbing Fixtures",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/plumbing-fixtures/"
+      },
+      {
+        "label": "Faucet Replacement",
+        "href": "/services/plumbing-fixtures/faucet-replacement/"
+      },
+      {
+        "label": "Toilet Repair and Replacement",
+        "href": "/services/plumbing-fixtures/toilet-repair-replacement/"
+      },
+      {
+        "label": "Garbage Disposal Installation",
+        "href": "/services/plumbing-fixtures/garbage-disposal-installation/"
+      },
+      {
+        "label": "Showerhead Replacement",
+        "href": "/services/plumbing-fixtures/showerhead-replacement/"
+      },
+      {
+        "label": "Sink Drains and Minor Clogs",
+        "href": "/services/plumbing-fixtures/sink-drains-minor-clogs/"
+      },
+      {
+        "label": "Vanity Installation",
+        "href": "/services/plumbing-fixtures/vanity-installation/"
+      },
+      {
+        "label": "Bidet Attachment Installation",
+        "href": "/services/plumbing-fixtures/bidet-attachment-installation/"
+      },
+      {
+        "label": "Under-Sink Reverse Osmosis Installation",
+        "href": "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/"
+      }
+    ]
+  },
+  {
+    "label": "Kitchen & Bathroom Fittings",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/kitchen-bathroom-fittings/"
+      },
+      {
+        "label": "Bathroom Accessory Mounting",
+        "href": "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/"
+      },
+      {
+        "label": "Shower Curtain Rod Installation",
+        "href": "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/"
+      },
+      {
+        "label": "Cabinet Handle Replacement",
+        "href": "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/"
+      },
+      {
+        "label": "Cabinet Hinge Adjustment",
+        "href": "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/"
+      },
+      {
+        "label": "Dishwasher Installation",
+        "href": "/services/kitchen-bathroom-fittings/dishwasher-installation/"
+      },
+      {
+        "label": "Range Hood Installation",
+        "href": "/services/kitchen-bathroom-fittings/range-hood-installation/"
+      },
+      {
+        "label": "Over-the-Range Microwave Installation",
+        "href": "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/"
+      }
+    ]
+  },
+  {
+    "label": "Outdoor Repairs & Installations",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/outdoor-repairs-installations/"
+      },
+      {
+        "label": "Christmas Light Installation",
+        "href": "/services/outdoor-repairs-installations/christmas-light-installation/"
+      },
+      {
+        "label": "Fence Repair",
+        "href": "/services/outdoor-repairs-installations/fence-repair/"
+      },
+      {
+        "label": "Gate Repair",
+        "href": "/services/outdoor-repairs-installations/gate-repair/"
+      },
+      {
+        "label": "Deck Repair, Painting and Staining",
+        "href": "/services/outdoor-repairs-installations/deck-repair-painting-staining/"
+      },
+      {
+        "label": "Mailbox Installation",
+        "href": "/services/handyman-repairs/mailbox-installation/"
+      },
+      {
+        "label": "House Number Installation",
+        "href": "/services/handyman-repairs/house-number-installation/"
+      },
+      {
+        "label": "Small Debris Removal",
+        "href": "/services/outdoor-repairs-installations/small-debris-removal/"
+      }
+    ]
+  },
+  {
+    "label": "Property Maintenance",
+    "links": [
+      {
+        "label": "View overview",
+        "href": "/services/property-maintenance/"
+      },
+      {
+        "label": "Rental Turnover Repairs",
+        "href": "/services/property-maintenance/rental-turnover-repairs/"
+      },
+      {
+        "label": "Individual Property Maintenance",
+        "href": "/services/property-maintenance/recurring-property-maintenance/"
+      },
+      {
+        "label": "Office and Shop Repairs",
+        "href": "/services/property-maintenance/office-shop-repairs/"
+      },
+      {
+        "label": "Office Shelving, Signs and Boards",
+        "href": "/services/property-maintenance/office-shelving-signs-boards/"
+      },
+      {
+        "label": "Office Painting",
+        "href": "/services/property-maintenance/office-painting/"
+      }
+    ]
+  }
+]
