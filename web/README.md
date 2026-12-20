@@ -7,6 +7,11 @@ The development and production commands bind to loopback by default. Keep `SITE_
 so responses carry `X-Robots-Tag: noindex`. Local Node does not enforce a password. Keep it private. The [staging guide](docs/staging.md)
 covers local Docker checks and a separate password-protected reverse proxy.
 
+## Release review
+
+Tim and Claude can use the [launch and rollback checklist](docs/launch.md) for the two rehearsals,
+the switch, the decision to roll back and 28 days of observation. A failed or pending A7 check blocks launch.
+
 ## Local verification
 
 ```sh
