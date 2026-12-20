@@ -1,0 +1,24 @@
+import { timingSafeEqual } from "node:crypto";
+import { revalidateTag } from "next/cache";
+import { privateReply } from "@/server/admin/access";
+import { bounded, siteConnection } from "@/server/site-api";
+import { feedTags } from "@/server/feed-tags";
+
+export const runtime = "nodejs";
+
+export async function POST(request: Request) {
+  const expected = Buffer.from(process.env.SITE_REFRESH_SECRET ?? "");
+  const provided = Buffer.from(request.headers.get("x-site-refresh") ?? "");
+  if (process.env.SITE_ENV !== "production" || !siteConnection() || expected.length < 32 ||
+      provided.length !== expected.length || !timingSafeEqual(provided, expected)) return privateReply(404);
+  const query = new URL(request.url).searchParams;
+  const feed = query.get("feed");
+  if (query.size !== 1 || !feed || !Object.hasOwn(feedTags, feed)) return privateReply(400);
+  // Some Node adapters provide a readable stream even for zero-length POSTs.
+  if (request.body) {
+    const empty = await bounded(new Response(request.body, { headers: request.headers }), 0).catch(() => undefined);
+    if (!empty) return privateReply(400);
+  }
+  revalidateTag(feedTags[feed as keyof typeof feedTags], { expire: 0 });
+  return privateReply(200, "OK");
+}

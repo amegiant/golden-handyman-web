@@ -2,7 +2,9 @@
 // Do not put this file, fixture captures or fixture responses in an image.
 import assert from "node:assert/strict";
 import { execFile, spawn } from "node:child_process";
-import { mkdir } from "node:fs/promises";
+import sharp from "sharp";
+import { tmpdir } from "node:os";
+import { mkdir, mkdtemp } from "node:fs/promises";
 import { createServer, type Server } from "node:http";
 import { resolve } from "node:path";
 import { setTimeout as pause } from "node:timers/promises";
@@ -20,6 +22,12 @@ const examples = [
   { path: "/handyman-aurora/", city: "Aurora", zip: "80012" },
   { path: "/services/service-areas/centennial/", city: "Centennial", zip: "80112" },
 ];
+const sample = await sharp({ create: { width: 760, height: 570, channels: 3, background: "#ffd129" } })
+  .withExif({ IFD0: { ImageDescription: "PRIVATE-SAMPLE" } }).webp().toBuffer();
+const localPhoto = {
+  service: pricePage, city: "Denver", kind: "project", approved: true, privacyReviewed: true,
+  webp: sample.toString("base64"),
+};
 let offline = false;
 let unexpected = false;
 const api = createServer((request, response) => {
@@ -32,6 +40,14 @@ const api = createServer((request, response) => {
   const city = url.searchParams.get("city");
   const route = url.pathname;
   const send = (result: unknown) => response.writeHead(200, { "Content-Type": "application/json" }).end(JSON.stringify(result));
+  if (route === "/api/v1/site/gallery") return send({ items: [localPhoto] });
+  if (route === "/api/v1/site/photos") {
+    const service = url.searchParams.get("service");
+    if (!service && !city) unexpected = true;
+    // Return a valid Denver example even for other filters. The site must
+    // reject a mismatched feed independently of CRM-side filtering.
+    return send({ items: [localPhoto] });
+  }
   if (route === "/api/v1/site/jobs") {
     const example = examples.find(row => row.city === city);
     if (city && !example) return send({ city, jobs: [], popular: [], zips: [] });
@@ -81,6 +97,8 @@ const app = spawn(process.execPath, [resolve("node_modules/next/dist/bin/next"),
   env: {
     PATH: process.env.PATH, HOME: process.env.HOME, NEXT_TELEMETRY_DISABLED: "1",
     NODE_ENV: "development", SITE_ENV: "staging", LEAD_MODE: "off", ANALYTICS_MODE: "off",
+    SITE_ADMIN_MODE: "fixture", SITE_ADMIN_ORIGIN: origin, SITE_ADMIN_GATE: "", SITE_PHOTOS: "fixture",
+    SITE_DATA_DIR: await mkdtemp(resolve(tmpdir(), "site-fixture-")),
     CRM_PUBLIC_READS: "fixture", CRM_SITE_TOKEN: "", CRM_BASE_URL: fixture, NO_PROXY: host,
   },
 });
@@ -91,6 +109,7 @@ async function read(path: string) {
   const { found, structured } = inspectPage(path, stdout);
   assert.deepEqual(structured, [], path);
   assert.ok(!stdout.includes("PRIVATE-SAMPLE") && !stdout.includes(fixture));
+  assert.ok(!stdout.includes(localPhoto.webp));
   const $ = load(stdout);
   $("script, style, noscript, template, [hidden], [aria-hidden=true]").remove();
   return { $, found };
@@ -112,11 +131,79 @@ async function layout() {
       assert.ok(bounds);
       await page.setViewportSize({ width, height: Math.ceil(bounds.height + 330) });
       await story.screenshot({ path: "reports/public-blocks/sample-" + width + ".png" });
+      await page.goto(origin + pricePage, { waitUntil: "domcontentloaded" });
+      const image = page.locator("main [data-crm=photo] img");
+      await image.waitFor({ state: "visible" });
+      await image.scrollIntoViewIfNeeded();
+      await image.evaluate(async node => { await (node as HTMLImageElement).decode(); });
+      assert.equal(await image.evaluate(node => getComputedStyle(node).objectFit), "cover");
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await page.screenshot({ path: "reports/public-blocks/photo-" + width + ".png" });
+      const owner = await page.goto(origin + "/admin/", { waitUntil: "domcontentloaded" });
+      assert.ok(owner?.headers()["x-robots-tag"]?.includes("noindex"));
+      assert.ok(owner?.headers()["cache-control"]?.includes("no-store"));
+      await page.getByRole("heading", { name: "Project photo" }).waitFor({ state: "visible" });
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      assert.equal(await page.locator('input[name="approved"]').isChecked(), false);
+      await page.screenshot({ path: "reports/public-blocks/desk-" + width + ".png", fullPage: true });
       await page.close();
     }
   } finally {
     await browser.close();
   }
+}
+
+async function slotCheck() {
+  const admin = await fetch(origin + "/admin/");
+  assert.ok(admin.ok);
+  const before = load(await admin.text());
+  assert.equal(before("#reviewed form").length, 0);
+  assert.equal(before('select[name="service"] option').length, 105);
+  const opt = { method: "POST", redirect: "manual" } as const;
+  const url = origin + "/api/admin/photos";
+  const headers = { Origin: origin, "Sec-Fetch-Site": "same-origin" };
+  const flags = origin + "/api/admin/reshoots";
+  const weak = new URLSearchParams({ action: "flag", path: pricePage });
+  assert.equal((await fetch(flags, { ...opt, headers, body: weak })).status, 303);
+  const flagged = load(await (await fetch(origin + "/admin/")).text());
+  const revision = flagged('#reshoots input[name="version"]').val();
+  assert.equal(revision, "1");
+  weak.set("action", "resolve");
+  weak.set("version", String(revision));
+  assert.equal((await fetch(flags, { ...opt, headers, body: weak })).status, 303);
+  const form = new FormData();
+  const service = "/services/assembly-home-safety/ikea-furniture-assembly/";
+  const city = "Englewood";
+  for (const [key, value] of Object.entries({ action: "add", kind: "project", service, city,
+    verified: "yes", privacyReviewed: "yes" })) form.set(key, value);
+  form.set("photo", new File([new Uint8Array(sample)], "fixture-only.webp", { type: "image/webp" }));
+  const post = async (body: FormData) => (await fetch(url, { ...opt, headers, body })).status;
+  assert.equal((await fetch(url, { ...opt, headers: { ...headers, Origin: "https://example.invalid" } })).status, 404);
+  assert.equal(await post(form), 422);
+  form.set("approved", "yes");
+  assert.equal(await post(form), 303);
+  const brand = await read(service);
+  assert.equal(brand.$("[data-slot=photo] figcaption").text(), "Furniture assembly · our project");
+  const cityPage = await read("/handyman-englewood/");
+  assert.equal(cityPage.$("figure picture.illustration").length, 0);
+  assert.ok(cityPage.$("[data-slot=photo] img").attr("alt")!.includes(city));
+  assert.equal((await read("/gallery/")).$("[data-slot=photo]").length, 1);
+  const direct = origin + brand.$("[data-slot=photo] img").attr("src");
+  const served = await fetch(direct);
+  assert.ok(served.ok);
+  assert.equal(served.headers.get("content-type"), "image/webp");
+  assert.ok(served.headers.get("cache-control")!.includes("no-store"));
+  assert.equal((await sharp(await served.arrayBuffer()).metadata()).exif, undefined);
+  const after = load(await (await fetch(origin + "/admin/")).text());
+  const withdraw = new FormData();
+  after("#reviewed form input").each((_, input) => {
+    withdraw.set(after(input).attr("name")!, after(input).attr("value")!);
+  });
+  assert.equal(await post(withdraw), 303);
+  assert.equal((await fetch(direct)).status, 404);
+  assert.equal((await read(service)).$("[data-slot=photo]").length, 0);
+  assert.equal((await read("/handyman-englewood/")).$("figure picture.illustration").length, 1);
+  console.log("Admin fixture checks passed for review, city, furniture label, withdrawal and privacy.");
 }
 
 try {
@@ -131,6 +218,7 @@ try {
   }
   for (const { path, city, zip } of examples) {
     const { $, found } = await read(path);
+    assert.equal(found.includes("photo"), city === localPhoto.city);
     assert.ok(found.includes("reviews") && found.includes("jobs"), path);
     assert.equal($("[data-crm=jobs] li time").length, 3);
     assert.equal($("[data-crm=jobs] li a").last().text(), "Drywall Repair");
@@ -144,7 +232,13 @@ try {
   assert.equal(general.$("[data-crm=reviews] h2").text(), "Google reviews");
   assert.ok(!general.found.includes("jobs"));
   const service = await read(pricePage);
-  assert.ok(service.found.includes("price"));
+  assert.ok(service.found.includes("price") && service.found.includes("photo"));
+  assert.equal(service.$("main .desk-motion-fallback").length, 0);
+  const direct = origin + service.$("[data-crm=photo] img").attr("src");
+  const bytes = await fetch(direct);
+  assert.ok(bytes.ok);
+  assert.equal((await sharp(await bytes.arrayBuffer()).metadata()).exif, undefined);
+  assert.ok((await read("/gallery/")).found.includes("photo"));
   assert.ok(service.$("[data-crm=price]").text().includes("$123.45"));
   assert.equal(service.$("[data-crm=reviews] blockquote").first().text(), "General fixture only.");
   const directory = await read("/services/service-areas/");
@@ -152,6 +246,12 @@ try {
   const nested = await read("/services/service-areas/centennial/drywall-repair/");
   assert.equal(nested.$("[data-crm=reviews] h2").text(), "Reviews from Centennial");
   if (process.argv.includes("--layout")) await layout();
+  localPhoto.approved = false;
+  assert.equal((await fetch(direct)).status, 404);
+  const reverted = await read(pricePage);
+  assert.equal(reverted.found.includes("photo"), false);
+  assert.equal(reverted.$("main .desk-motion-fallback").length, 1);
+  await slotCheck();
   offline = true;
   const unavailable = await read("/handyman-parker/");
   assert.deepEqual(unavailable.found, []);

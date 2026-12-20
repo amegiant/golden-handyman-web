@@ -22,7 +22,7 @@ it("rejects a wrong image tag and external preview integrations before startup",
   for (const [built, mode] of [["production", "staging"], ["staging", "production"], ["unknown", "unknown"]] as const) {
     await expect(entryPoint(built, { SITE_ENV: mode })).rejects.toThrow(/must match/);
   }
-  for (const name of ["CRM_PUBLIC_READS", "LEAD_MODE", "ANALYTICS_MODE"]) {
+  for (const name of ["CRM_PUBLIC_READS", "LEAD_MODE", "ANALYTICS_MODE", "SITE_ADMIN_MODE", "SITE_PHOTOS"]) {
     await expect(entryPoint("staging", { [name]: "enabled" })).rejects.toThrow(/disabled/);
   }
 }, 30_000);

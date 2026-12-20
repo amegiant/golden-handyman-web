@@ -1,3 +1,4 @@
+import { feedTags } from "./feed-tags";
 import { getPage } from "@/content/pages";
 import { isService } from "@/content/types";
 import type { Offer } from "@/lib/booking";
@@ -14,7 +15,7 @@ export async function offers(path: string, fresh = false, transport = fetch, now
     if (fresh) headers.set("Cache-Control", "no-cache");
     const response = await transport(base + "/api/v1/site/" + part, {
       headers, redirect: "error", signal: AbortSignal.timeout(3000),
-      ...(fresh || fixture ? { cache: "no-store" } : { next: { revalidate: 300, tags: ["site-booking"] } }),
+      ...(fresh || fixture ? { cache: "no-store" } : { next: { revalidate: 300, tags: [feedTags.prices] } }),
     });
     if (!response.ok) throw new Error("Booking unavailable");
     return response.json();

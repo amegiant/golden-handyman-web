@@ -6,7 +6,8 @@ const mode = process.argv[2];
 if ((!production && expected !== "staging") || expected !== process.env.SITE_ENV) {
   throw new Error("Build and runtime site environments must match");
 }
-if (!production && [process.env.LEAD_MODE, process.env.CRM_PUBLIC_READS, process.env.ANALYTICS_MODE].includes("enabled")) {
+if (!production && [process.env.LEAD_MODE, process.env.CRM_PUBLIC_READS, process.env.ANALYTICS_MODE,
+  process.env.SITE_ADMIN_MODE, process.env.SITE_PHOTOS].includes("enabled")) {
   throw new Error("External integrations are disabled in the staging container");
 }
 

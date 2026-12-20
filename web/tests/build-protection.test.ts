@@ -2,10 +2,25 @@ import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { expect, it } from "vitest";
-import { verifyBuild } from "../scripts/parity/build";
+import { verifyBuild, verifyServerTraces } from "../scripts/parity/build";
 import { agents, files } from "../scripts/parity/launch";
 import { business } from "@/config/business";
 import { auxiliaryGraph, serializeGraph } from "@/content/schema";
+
+it("rejects server traces of private inventory, test output, secrets and indirect links", () => {
+  const root = mkdtempSync(join(tmpdir(), "trace-fixture-"));
+  const dir = join(root, ".next", "server");
+  mkdirSync(dir, { recursive: true });
+  const trace = (files: string[], symlinks: [number, string][] = []) => {
+    writeFileSync(join(dir, "page.js.nft.json"), JSON.stringify({ files, symlinks }));
+    return () => verifyServerTraces(join(root, ".next"));
+  };
+  expect(trace(["../../content/paths.json", "../../scripts/inventory/urls.ts"])).not.toThrow();
+  for (const file of ["inventory/live.json", "reports/result.json", ".env.local", "site.sqlite-wal", "tests/sample"]) {
+    expect(trace(["../../" + file])).toThrow(/server trace/);
+  }
+  expect(trace(["../../content/alias"], [[0, "../../inventory/live.json"]])).toThrow(/server trace/);
+});
 
 it("fails the production build for a leaked test origin or header, including bot-specific noindex", () => {
   const root = mkdtempSync(join(tmpdir(), "test-site-build-"));
