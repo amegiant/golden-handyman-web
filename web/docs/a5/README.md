@@ -42,7 +42,7 @@ report will also compare structured data and image descriptions.
 - The public business email replaces the other mailbox shown on the legal
   pages. About uses the hours from the contact page and footer. Have the
   owner confirm the legal mailbox, hours and experience wording before
-  launch. About mentions seven years and the trust line specifies ten.
+  launch. The owner confirmed ten years of experience on December 20; About now says ten.
 - Only the nine reviewed public quotes are retained. Names, avatars, profile
   links, identifiers and external scripts are omitted. Source notes remain
   readable in native disclosure controls. No static rating or review total
