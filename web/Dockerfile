@@ -31,9 +31,10 @@ COPY --from=production-dependencies /app/node_modules ./node_modules
 RUN --network=none --mount=type=bind,from=build,source=/app,target=/bundle \
     cd /bundle && cp -R --parents .next .enhance public content package.json next.config.ts redirects.json \
         scripts/container.ts scripts/start.ts scripts/lead-worker.ts scripts/performance/document.ts \
-        src/server/leads src/lib/attribution.ts /app && \
+        src/server/leads src/lib/attribution.ts src/lib/lead-contact.ts /app && \
     cd /app && chmod -R a+rX .next .enhance public content package.json next.config.ts redirects.json scripts src && \
-    mkdir -p .next/cache && chown -R node:node .next/cache .next/server/app
+    mkdir -p .next/cache && chown -R node:node .next/cache .next/server/app && \
+    node --input-type=module -e 'await import("./scripts/lead-worker.ts")'
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=8s --start-period=20s --retries=3 \

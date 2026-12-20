@@ -2,16 +2,68 @@
 import assert from "node:assert/strict";
 import { accessSync, constants, existsSync } from "node:fs";
 import { spawn, spawnSync } from "node:child_process";
+import { randomUUID } from "node:crypto";
+import { resolve } from "node:path";
 import { setTimeout as delay } from "node:timers/promises";
 import { load } from "cheerio";
+import sharp from "sharp";
 
 assert.ok(process.getuid() > 0);
-for (const path of ["scripts/start.ts", "content/paths.json", "content/publications.json", "next.config.ts", "public", "src/server/leads"]) {
+for (const path of ["scripts/start.ts", "scripts/lead-worker.ts", "content/paths.json", "content/publications.json",
+  "next.config.ts", "public", "src/server/leads", "src/lib/lead-contact.ts"]) {
   assert.throws(() => accessSync(path, constants.W_OK), { code: "EACCES" });
 }
 for (const path of [".next/cache", ".next/server/app"]) accessSync(path, constants.W_OK);
 for (const name of [".env", ".env.local", ".git", "docs", "inventory", "reports", "node_modules/vitest",
   "node_modules/@playwright/test", "scripts/prepare-publication.ts", "page-review.json", "/run/secrets/proxy_ca"]) assert.equal(existsSync(name), false, name);
+// The worker runs directly from the runtime filesystem, outside the Next.js
+// bundle. Importing the script loads its dependencies without starting delivery.
+await import(resolve("scripts/lead-worker.ts"));
+const { parseSubmission } = await import(resolve("src/server/leads/input.ts"));
+const { Outbox } = await import(resolve("src/server/leads/queue.ts"));
+const { processDue } = await import(resolve("src/server/leads/delivery.ts"));
+const queue = new Outbox(":memory:");
+try {
+  const now = Date.now();
+  const ref = randomUUID();
+  const form = new FormData();
+  for (const [field, value] of Object.entries({
+    externalRef: ref, startedAt: String(now - 3000), submitPage: "/contact/", zip: "80202",
+    reply: "Email", message: "Offline test",
+  })) form.set(field, value);
+  await assert.rejects(parseSubmission(form, now), { status: 400 });
+  form.set("email", "invalid");
+  await assert.rejects(parseSubmission(form, now), { status: 400 });
+  form.set("email", "sample@example.invalid");
+  const picture = await sharp({ create: { width: 8, height: 8, channels: 3, background: "white" } }).png().toBuffer();
+  form.append("photos", new File([picture], "sample.png", { type: "image/png" }));
+  const submission = await parseSubmission(form, now);
+  assert.equal(queue.enqueue(submission, now), true);
+  const attempts = [];
+  const target = {
+    async intake(lead) {
+      attempts.push([lead.externalRef, lead.email, lead.phone]);
+      if (attempts.length === 1) throw new Error("Simulated outage");
+      return "offline-job";
+    },
+    async upload(job, id, images) {
+      attempts.push([job, id, images.length, images[0].length]);
+    },
+    async alert() { attempts.push("unexpected alert"); },
+  };
+  await processDue(queue, target, () => now);
+  assert.equal(queue.status(ref).delivered, false);
+  await processDue(queue, target, () => now + 60_000);
+  assert.equal(queue.status(ref).delivered, true);
+  assert.equal(queue.enqueue(submission, now + 61_000), false);
+  await processDue(queue, target, () => now + 62_000);
+  const expected = [ref, "sample@example.invalid", undefined];
+  assert.deepEqual(attempts, [expected, expected, ["offline-job", ref, 1, submission.photos[0].length]]);
+  console.log("Offline delivery retry and replay checks passed");
+} finally {
+  queue.close();
+}
+
 const production = process.env.SITE_ENV === "production";
 const web = "http://127.0.0.1:3000";
 const read = (path, init) => fetch(web + path, {
