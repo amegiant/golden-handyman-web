@@ -1,8 +1,9 @@
 import { timingSafeEqual } from "node:crypto";
-import { revalidateTag } from "next/cache";
+import { revalidatePath, revalidateTag } from "next/cache";
 import { privateReply } from "@/server/admin/access";
 import { bounded, siteConnection } from "@/server/site-api";
 import { feedTags } from "@/server/feed-tags";
+import { refreshPages } from "@/server/refresh-pages";
 
 export const runtime = "nodejs";
 
@@ -19,6 +20,8 @@ export async function POST(request: Request) {
     const empty = await bounded(new Response(request.body, { headers: request.headers }), 0).catch(() => undefined);
     if (!empty) return privateReply(400);
   }
-  revalidateTag(feedTags[feed as keyof typeof feedTags], { expire: 0 });
+  const name = feed as keyof typeof feedTags;
+  revalidateTag(feedTags[name], { expire: 0 });
+  for (const path of refreshPages(name)) revalidatePath(path);
   return privateReply(200, "OK");
 }

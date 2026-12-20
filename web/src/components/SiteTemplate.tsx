@@ -8,7 +8,7 @@ import type { AnyNode } from "domhandler";
 import type { CheerioAPI } from "cheerio";
 import { pageGraph, serializeGraph } from "@/content/schema";
 import { prepareDocument } from "@/content/document";
-import { isService, type SitePage, type ReviewSummary } from "@/content/types";
+import { isService, readsPrices, readsReviews, type SitePage, type ReviewSummary } from "@/content/types";
 import { ProjectPage } from "./ProjectPage";
 import { Breadcrumbs, SocialTags } from "./PageSeo";
 import { EstimateForm } from "./EstimateForm";
@@ -71,9 +71,9 @@ export async function SiteTemplate({ page }: Props) {
   const project = isService(page.kind) || page.kind === "city";
   const service = isService(page.kind);
   const [reviews, work, prices, pictures] = await Promise.all([
-    project || ["home", "areas", "section", "directory"].includes(page.kind) ? reviewSummary(fetch, page.city) : undefined,
+    readsReviews(page.kind) ? reviewSummary(fetch, page.city) : undefined,
     localWork(page),
-    service || page.kind === "booking" ? offers(page.path) : [],
+    readsPrices(page.kind) ? offers(page.path) : [],
     projectPictures(page),
   ]);
   const $ = prepareDocument(page);

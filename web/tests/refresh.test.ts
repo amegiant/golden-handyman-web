@@ -1,0 +1,79 @@
+import { randomBytes } from "node:crypto";
+import { afterEach, beforeEach, expect, it, vi } from "vitest";
+import { revalidatePath, revalidateTag } from "next/cache";
+import { POST } from "@/app/api/site/refresh/route";
+import { paths } from "@/content/pages";
+import { feedTags } from "@/server/feed-tags";
+
+vi.mock("next/cache", () => ({ revalidatePath: vi.fn(), revalidateTag: vi.fn() }));
+const proof = randomBytes(32).toString("hex");
+const send = (query: string, secret = proof, body?: string) =>
+  POST(new Request("https://example.invalid/api/site/refresh?" + query, {
+    method: "POST", headers: { "x-site-refresh": secret }, body,
+  }));
+
+beforeEach(() => {
+  vi.stubEnv("SITE_ENV", "production");
+  vi.stubEnv("SITE_REFRESH_SECRET", proof);
+  vi.stubEnv("CRM_BASE_URL", "https://crm.golden-handyman.com");
+  vi.stubEnv("CRM_PUBLIC_READS", "enabled");
+  vi.stubEnv("CRM_SITE_TOKEN", "unused-fixture");
+  vi.stubGlobal("fetch", vi.fn(() => { throw new Error("Unexpected network request"); }));
+});
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+  vi.unstubAllGlobals();
+  vi.clearAllMocks();
+});
+
+const examples: Record<string, (keyof typeof feedTags)[]> = {
+  "/": ["reviews"],
+  "/services/": ["reviews"],
+  "/book-online/": ["prices"],
+  "/gallery/": ["photos"],
+  "/services/service-areas/": ["reviews", "jobs"],
+  "/handyman-denver/": ["reviews", "jobs", "photos"],
+  "/services/plumbing-fixtures/faucet-replacement/": ["reviews", "photos", "prices"],
+  "/services/service-areas/centennial/deck-repair-painting-staining/": ["reviews", "jobs", "photos", "prices"],
+  "/tv-mounting-in-the-denver-area/lg-tv-mounting/": ["reviews", "photos", "prices"],
+  "/services/assembly-home-safety/": ["reviews"],
+  "/about/": [],
+  "/privacy/": [],
+  "/terms/": [],
+  "/contact/": [],
+};
+
+it.each(Object.keys(feedTags) as (keyof typeof feedTags)[])("expires %s and its prerendered readers without fetching", async feed => {
+  expect((await send("feed=" + feed)).status).toBe(200);
+  expect(revalidateTag).toHaveBeenCalledExactlyOnceWith(feedTags[feed], { expire: 0 });
+  const refreshed = vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
+  expect(refreshed).toEqual(paths.filter(path => refreshed.includes(path)));
+  for (const [path, feeds] of Object.entries(examples)) {
+    expect(paths).toContain(path);
+    expect(refreshed.includes(path), path).toBe(feeds.includes(feed));
+  }
+  expect(fetch).not.toHaveBeenCalled();
+});
+
+it("leaves both caches alone on unauthorized and malformed requests", async () => {
+  expect((await send("feed=jobs", "")).status).toBe(404);
+  expect((await send("feed=jobs", "x".repeat(proof.length))).status).toBe(404);
+  for (const query of ["feed=unknown", "feed=constructor", "feed=jobs&feed=jobs", "feed=jobs&path=/about/"]) {
+    expect((await send(query)).status).toBe(400);
+  }
+  expect((await send("feed=jobs", proof, "x")).status).toBe(400);
+  vi.stubEnv("SITE_ENV", "staging");
+  expect((await send("feed=jobs")).status).toBe(404);
+  vi.stubEnv("SITE_ENV", "production");
+  vi.stubEnv("CRM_PUBLIC_READS", "off");
+  expect((await send("feed=jobs")).status).toBe(404);
+  expect(revalidatePath).not.toHaveBeenCalled();
+  expect(revalidateTag).not.toHaveBeenCalled();
+});
+
+it("accepts the zero-length POST stream supplied by Node adapters", async () => {
+  expect((await send("feed=jobs", proof, "")).status).toBe(200);
+  expect(revalidateTag).toHaveBeenCalledExactlyOnceWith(feedTags.jobs, { expire: 0 });
+  expect(revalidatePath).toHaveBeenCalledWith("/handyman-denver/");
+});

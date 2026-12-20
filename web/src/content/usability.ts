@@ -1,5 +1,5 @@
 import type { CheerioAPI } from "cheerio";
-import { isService, type SitePage } from "./types.ts";
+import { isService, readsReviews, type SitePage } from "./types.ts";
 
 function consolidateNotices($: CheerioAPI) {
   // The source documents remain intact. Only collapse repeated submission
@@ -25,7 +25,7 @@ function consolidateNotices($: CheerioAPI) {
 export function prepareUsability($: CheerioAPI, page: SitePage) {
   const project = isService(page.kind) || page.kind === "city";
   if (project || $(".slot-estimate").length) consolidateNotices($);
-  if (project || ["home", "areas", "section", "directory"].includes(page.kind)) {
+  if (readsReviews(page.kind)) {
     const first = $(".gh-actions").first();
     first.after('<div class="slot-trust"></div>');
     if (isService(page.kind)) first.prepend('<div class="slot-booking-link"></div>');

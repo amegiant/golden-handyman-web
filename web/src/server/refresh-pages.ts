@@ -1,0 +1,26 @@
+import { getPage, paths } from "@/content/pages";
+import { readsPrices, readsReviews } from "@/content/types";
+import type { feedTags } from "./feed-tags";
+import { isAreaPage } from "./local-work";
+import { photoScope } from "./photos/catalog";
+
+type Feed = keyof typeof feedTags;
+let consumers: Record<Feed, string[]> | undefined;
+
+// The build has no CRM credentials. Before the first runtime render the page
+// cache has path tags only, even when the template will read a tagged feed.
+export function refreshPages(feed: Feed): readonly string[] {
+  if (!consumers) {
+    const index: Record<Feed, string[]> = { reviews: [], jobs: [], prices: [], photos: [] };
+    for (const path of paths) {
+      const page = getPage(path);
+      if (!page) continue;
+      if (readsReviews(page.kind)) index.reviews.push(path);
+      if (isAreaPage(page)) index.jobs.push(path);
+      if (readsPrices(page.kind)) index.prices.push(path);
+      if (photoScope(page)) index.photos.push(path);
+    }
+    consumers = index;
+  }
+  return consumers[feed];
+}

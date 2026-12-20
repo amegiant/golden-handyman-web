@@ -1,6 +1,8 @@
 import { getPage, pageMetadata } from "@/content/pages";
 import { SiteTemplate } from "@/components/SiteTemplate";
 
+export const revalidate = 300;
+
 const verification = process.env.SITE_ENV === "production" && process.env.GOOGLE_SITE_VERIFICATION;
 export const metadata = {
   ...pageMetadata("/"),
