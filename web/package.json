@@ -1,0 +1,20 @@
+{
+  "name": "golden-handyman-web",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.5" },
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run --exclude 'dist/**'",
+    "inventory": "node --use-env-proxy scripts/inventory.ts"
+  },
+  "dependencies": {
+    "cheerio": "1.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
