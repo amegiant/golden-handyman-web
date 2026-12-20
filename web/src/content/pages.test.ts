@@ -25,15 +25,13 @@ describe.each(paths)("%s", path => {
   it("resolves internal navigation, media and metadata", () => {
     expect(page.path).toMatch(/^\/(?:[^/]+\/)*$/);
     expect(pageMetadata(path).title).toBe(page.title);
-    expect(pageMetadata(path).alternates?.canonical).toBe(path);
-    for (const link of [...page.crumbs, ...page.groups.flatMap(group => group.links)]) {
+    expect(pageMetadata(path).alternates?.canonical).toBe(page.canonical);
+    for (const link of page.crumbs) {
       expect(getPage(link.href), link.href).toBeDefined();
     }
-    for (const image of [page.image, ...(page.gallery ?? [])]) {
+    for (const image of page.images) {
       if (!image) continue;
       expect(existsSync(join(process.cwd(), "public", image.src))).toBe(true);
-      expect(image.width).toBeGreaterThan(0);
-      expect(image.height).toBeGreaterThan(0);
       expect(typeof image.alt).toBe("string");
     }
   });

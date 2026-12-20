@@ -3,5 +3,5 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
-  test: { include: ["{scripts,src,tests}/**/*.test.{ts,tsx}"] },
+  test: { maxWorkers: 3, include: ["{scripts,src,tests}/**/*.test.{ts,tsx}"] },
 });

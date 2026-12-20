@@ -16,14 +16,17 @@
     "e2e": "playwright test",
     "screenshots": "playwright test --config playwright.screenshots.ts",
     "lighthouse": "lhci autorun --config=./lighthouserc.cjs",
+    "import:content": "node scripts/import-content.ts",
     "inventory": "node --use-env-proxy scripts/inventory.ts"
   },
   "dependencies": {
     "@fontsource/poppins": "5.3.1",
     "cheerio": "1.2.0",
+    "marked": "18.4.2",
     "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "sanitize-html": "2.19.0",
     "sharp": "0.35.6"
   },
   "devDependencies": {
@@ -33,9 +36,12 @@
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@types/sanitize-html": "2.16.2",
+    "domhandler": "5.0.3",
     "eslint": "9.39.5",
     "eslint-config-next": "16.5.3",
     "jsonld": "9.0.0",
+    "postcss": "8.5.35",
     "schema-dts": "2.1.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"

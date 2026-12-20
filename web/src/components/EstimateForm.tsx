@@ -1,11 +1,11 @@
 // Until the intake adapter is installed, the form must never send a request.
 // A dialog form has no network submission, even without JavaScript.
-export function EstimateForm({ options }: { options?: string[] }) {
+export function EstimateForm({ options, embedded }: { options?: string[]; embedded?: boolean }) {
   return (
-    <section id="request-estimate" className="shell estimate">
+    <section id={embedded ? "project-form" : "request-estimate"} className="shell estimate">
       <div>
         <div className="eyebrow">Your project</div>
-        <h2>Request an estimate</h2>
+        <div className="estimate-title">Request an estimate</div>
         <p>Test form. Use sample details only. Nothing will be sent.</p>
       </div>
       <form method="dialog" autoComplete="off" aria-label="Request an estimate">

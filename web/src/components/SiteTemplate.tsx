@@ -1,79 +1,52 @@
-import { business } from "@/config/business";
+import { createElement, type ReactNode } from "react";
+import type { AnyNode } from "domhandler";
+import { load } from "cheerio";
 import { pageGraph, serializeGraph } from "@/content/schema";
+import { renderMarkdown } from "@/content/public-html";
 import { isService, type SitePage } from "@/content/types";
-import {
-  Actions, Breadcrumbs, ContactDetails, Faq, Gallery, HeroImage, LinkGroups, Sections,
-} from "./ContentBlocks";
-import { EstimateForm } from "./EstimateForm";
 import { ProjectPage } from "./ProjectPage";
+import { EstimateForm } from "./EstimateForm";
+import { SourceReviews, Trust } from "./ContentBlocks";
 
 type Props = { page: SitePage };
 
-function HomePage({ page }: Props) {
-  return (
-    <>
-      <div className="shell home-hero">
-        <div>
-          <div className="eyebrow">{page.eyebrow}</div>
-          <h1>{page.heading.endsWith(" in Denver")
-            ? <>{page.heading.slice(0, -"in Denver".length)}<br /><em>in Denver</em></>
-            : page.heading}</h1>
-          <p className="lead">{page.lead}</p>
-          <Actions home />
-          <p className="home-note">We offer discounts for seniors, military personnel, and people with disabilities.</p>
-        </div>
-        {page.image && (
-          <figure>
-            <HeroImage image={page.image} />
-            <figcaption>{business.name}<span>Your next project starts here.</span></figcaption>
-          </figure>
-        )}
-      </div>
-      <LinkGroups groups={page.groups.slice(0, 1)} />
-      <Gallery images={page.gallery} />
-      <LinkGroups groups={page.groups.slice(1)} />
-    </>
-  );
-}
-
-function InformationPage({ page }: Props) {
-  const Title = page.kind === "about" || page.kind === "gallery" ? "h2" : "h1";
-  const Wrapper = page.kind === "article" ? "article" : "div";
-  return (
-    <Wrapper>
-      <div className="shell info-hero">
-        <Breadcrumbs links={page.crumbs} />
-        {page.eyebrow && <div className="eyebrow">{page.eyebrow}</div>}
-        <Title>{page.heading}</Title>
-        {page.published && (
-          <p className="byline">
-            By {business.name} · <time dateTime={page.published}>{new Date(page.published)
-              .toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}</time>
-          </p>
-        )}
-        {page.promise && <p className="promise">{page.promise}</p>}
-        <p className="lead">{page.lead}</p>
-        {page.kind === "contact" && <ContactDetails />}
-      </div>
-      {["contact", "booking"].includes(page.kind) && <EstimateForm />}
-      <Gallery images={page.gallery} />
-      <div className="shell copy">
-        <Sections page={page} />
-        <Faq questions={page.faq} />
-      </div>
-      <LinkGroups groups={page.groups} />
-    </Wrapper>
-  );
+// Render just the ancestors of interactive regions as React elements. The
+// sanitized public copy remains static HTML and works without hydration.
+export function PageContent({ page }: Props) {
+  const $ = load(renderMarkdown(page.body), null, false);
+  $("br").before(" ");
+  if (isService(page.kind) || page.kind === "city") {
+    const actions = $("h1").first().parent().find(".gh-actions").first();
+    if (actions.length) actions.after('<div class="slot-trust"></div>');
+  }
+  const slots = ".slot-estimate, .slot-reviews, .slot-trust";
+  const parents = new Set($(slots).parents().toArray());
+  function render(node: AnyNode, key: number): ReactNode {
+    if (node.type === "text") return node.data;
+    if (node.type !== "tag") return null;
+    const el = $(node);
+    if (el.hasClass("slot-estimate")) return <EstimateForm key={key} embedded options={page.options} />;
+    if (el.hasClass("slot-reviews")) return <SourceReviews key={key} />;
+    if (el.hasClass("slot-trust")) return <Trust key={key} />;
+    const { class: className, ...attrs } = node.attribs;
+    const props = { ...attrs, className, key };
+    if (parents.has(node)) return createElement(node.name, props, node.children.map(render));
+    if (!node.children.length) return createElement(node.name, props);
+    return createElement(node.name, {
+      ...props, dangerouslySetInnerHTML: { __html: el.html() ?? "" },
+    });
+  }
+  return <>{$.root().contents().toArray().map(render)}</>;
 }
 
 export function SiteTemplate({ page }: Props) {
+  const project = isService(page.kind) || page.kind === "city";
+  const source = <PageContent page={page} />;
   return (
-    <div className="template" data-template={page.kind}>
+    <div className="migrated" data-template={page.kind}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page)) }} />
-      {page.kind === "home" ? <HomePage page={page} />
-        : isService(page.kind) || page.kind === "city"
-          ? <ProjectPage page={page} />
-          : <InformationPage page={page} />}
+      {page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
+      {project ? <ProjectPage page={page}>{source}</ProjectPage> : source}
     </div>
   );
 }
