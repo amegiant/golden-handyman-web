@@ -4,6 +4,8 @@ coverage/
 .env*
 !.env.example
 /inventory/
+/content/publications.json.pending
+/page-review*.json
 .next/
 out/
 next-env.d.ts

@@ -1,5 +1,5 @@
 import type { CheerioAPI } from "cheerio";
-import { isService, type SitePage } from "./types";
+import { isService, type SitePage } from "./types.ts";
 
 function consolidateNotices($: CheerioAPI) {
   // The source documents remain intact. Only collapse repeated submission

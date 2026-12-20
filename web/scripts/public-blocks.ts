@@ -97,7 +97,7 @@ const app = spawn(process.execPath, [resolve("node_modules/next/dist/bin/next"),
   env: {
     PATH: process.env.PATH, HOME: process.env.HOME, NEXT_TELEMETRY_DISABLED: "1",
     NODE_ENV: "development", SITE_ENV: "staging", LEAD_MODE: "off", ANALYTICS_MODE: "off",
-    SITE_ADMIN_MODE: "fixture", SITE_ADMIN_ORIGIN: origin, SITE_ADMIN_GATE: "", SITE_PHOTOS: "fixture",
+    SITE_EDITOR_MODE: "fixture", SITE_ADMIN_MODE: "fixture", SITE_ADMIN_ORIGIN: origin, SITE_ADMIN_GATE: "", SITE_PHOTOS: "fixture",
     SITE_DATA_DIR: await mkdtemp(resolve(tmpdir(), "site-fixture-")),
     CRM_PUBLIC_READS: "fixture", CRM_SITE_TOKEN: "", CRM_BASE_URL: fixture, NO_PROXY: host,
   },
@@ -146,11 +146,58 @@ async function layout() {
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       assert.equal(await page.locator('input[name="approved"]').isChecked(), false);
       await page.screenshot({ path: "reports/public-blocks/desk-" + width + ".png", fullPage: true });
+      await page.goto(origin + "/admin/editor/?path=" + encodeURIComponent(pricePage), { waitUntil: "domcontentloaded" });
+      await page.getByRole("heading", { name: "Page drafts" }).waitFor({ state: "visible" });
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      assert.equal(await page.locator(".mobile-actions").isVisible(), false);
+      assert.ok(await page.locator('input[name="title"]').inputValue());
+      assert.ok(await page.locator('textarea[name="description"]').inputValue());
+      assert.ok(await page.locator('input[name="h1"]').inputValue());
+      assert.ok((await page.locator('input[name="question"]').count()) > 1);
+      await page.screenshot({ path: "reports/public-blocks/editor-" + width + ".png", fullPage: true });
       await page.close();
     }
   } finally {
     await browser.close();
   }
+}
+
+async function draftCheck() {
+  const url = origin + "/admin/editor/?path=" + encodeURIComponent(pricePage);
+  const admin = await fetch(url);
+  assert.ok(admin.ok);
+  assert.ok(admin.headers.get("cache-control")?.includes("no-store"));
+  assert.ok(admin.headers.get("x-robots-tag")?.includes("noindex"));
+  const $ = load(await admin.text());
+  const form = new URLSearchParams();
+  $('#draft form input, #draft form textarea').each((_, el) => {
+    form.append($(el).attr("name")!, String($(el).val()));
+  });
+  assert.equal(form.get("path"), pricePage);
+  assert.equal(form.get("version"), "0");
+  const title = "PRIVATE-SAMPLE";
+  form.set("title", title);
+  const save = (source: string) => fetch(origin + "/api/admin/editor", {
+    method: "POST", redirect: "manual", body: form,
+    headers: { Origin: source, "Sec-Fetch-Site": "same-origin" },
+  });
+  assert.equal((await save("https://example.invalid")).status, 404);
+  assert.equal((await save(origin)).status, 303);
+  assert.equal((await save(origin)).status, 422);
+  const draft = load(await (await fetch(url)).text());
+  assert.equal(draft('#draft input[name="title"]').val(), title);
+  const file = draft("#draft a[download]").attr("href");
+  assert.ok(file?.startsWith("/api/admin/editor?"));
+  const review = await fetch(origin + file);
+  assert.ok(review.headers.get("content-disposition")?.includes("attachment"));
+  assert.deepEqual(await review.json(), { path: pricePage, base: form.get("base"), changes: { title } });
+  const after = await read(pricePage);
+  assert.notEqual(after.$("title").text(), title);
+  for (const route of ["/sitemap_index.xml", "/page-sitemap.xml"]) {
+    const xml = await (await fetch(origin + route)).text();
+    assert.ok(xml.includes("<loc>") && !xml.includes("lastmod") && !xml.includes(title));
+  }
+  console.log("Private draft and export checked. Public title, HTML, schema and sitemap remain unchanged.");
 }
 
 async function slotCheck() {
@@ -252,6 +299,7 @@ try {
   assert.equal(reverted.found.includes("photo"), false);
   assert.equal(reverted.$("main .desk-motion-fallback").length, 1);
   await slotCheck();
+  await draftCheck();
   offline = true;
   const unavailable = await read("/handyman-parker/");
   assert.deepEqual(unavailable.found, []);

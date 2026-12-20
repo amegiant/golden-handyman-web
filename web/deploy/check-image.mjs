@@ -6,12 +6,12 @@ import { setTimeout as delay } from "node:timers/promises";
 import { load } from "cheerio";
 
 assert.ok(process.getuid() > 0);
-for (const path of ["scripts/start.ts", "content/paths.json", "next.config.ts", "public", "src/server/leads"]) {
+for (const path of ["scripts/start.ts", "content/paths.json", "content/publications.json", "next.config.ts", "public", "src/server/leads"]) {
   assert.throws(() => accessSync(path, constants.W_OK), { code: "EACCES" });
 }
 for (const path of [".next/cache", ".next/server/app"]) accessSync(path, constants.W_OK);
 for (const name of [".env", ".env.local", ".git", "docs", "inventory", "reports", "node_modules/vitest",
-  "node_modules/@playwright/test", "/run/secrets/proxy_ca"]) assert.equal(existsSync(name), false, name);
+  "node_modules/@playwright/test", "scripts/prepare-publication.ts", "page-review.json", "/run/secrets/proxy_ca"]) assert.equal(existsSync(name), false, name);
 const production = process.env.SITE_ENV === "production";
 const web = "http://127.0.0.1:3000";
 const read = (path, init) => fetch(web + path, {
@@ -35,7 +35,7 @@ try {
   assert.equal(health.status, 0, health.stderr);
   const wrong = execute("health", { SITE_ENV: production ? "staging" : "production" });
   assert.match(wrong.stderr, /must match/);
-  if (!production) for (const name of ["LEAD_MODE", "CRM_PUBLIC_READS", "ANALYTICS_MODE"]) {
+  if (!production) for (const name of ["LEAD_MODE", "CRM_PUBLIC_READS", "ANALYTICS_MODE", "SITE_ADMIN_MODE", "SITE_PHOTOS"]) {
     const guarded = execute("health", { [name]: "enabled" });
     assert.match(guarded.stderr, /disabled/);
   }
@@ -64,6 +64,18 @@ try {
     const response = await read(from);
     assert.equal(response.status, 301);
     assert.equal(new URL(response.headers.get("location"), web).pathname, target);
+    await response.body?.cancel();
+  }
+  for (const path of ["/admin/", "/admin/editor/", "/api/admin/editor"]) {
+    const response = await read(path);
+    assert.equal(response.status, 404, path);
+    assert.match(response.headers.get("cache-control"), /no-store/);
+    assert.match(response.headers.get("x-robots-tag"), /noindex/);
+    assert.ok(!(await response.text()).includes("Save private draft"));
+  }
+  for (const path of ["/api/admin/editor", "/api/admin/photos", "/api/admin/reshoots", "/api/site/refresh?feed=photos"]) {
+    const response = await read(path, { method: "POST" });
+    assert.equal(response.status, 404, path);
     await response.body?.cancel();
   }
   const api = await read("/api/lead");

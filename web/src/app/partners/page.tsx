@@ -2,13 +2,13 @@ import Image from "next/image";
 import { AuxiliaryNavigation } from "@/components/PageSeo";
 import type { Metadata } from "next";
 import { business } from "@/config/business";
+import { editorSource, partnerSource } from "@/content/editor-source";
 import { publicPartners } from "@/content/partners";
 import { PartnerForm } from "@/components/PartnerForm";
 import "./partners.css";
 
 const url = business.origin + "/partners/";
-const title = "Partners | " + business.name;
-const description = "Partnership inquiries for real estate agents, property managers, trades and suppliers in the Denver area.";
+const { title, description, h1, faq, modified } = editorSource(partnerSource.path);
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: url },
@@ -19,10 +19,10 @@ export default function Partners() {
   const partners = publicPartners();
   return (
     <div className="migrated partners" data-template="partners">
-      <AuxiliaryNavigation path="/partners/" title="Our partners" description={description} />
+      <AuxiliaryNavigation path="/partners/" title={h1!} description={description} faq={faq} modified={modified} />
       <section className="shell partners-intro">
         <div className="eyebrow">{business.name} · Denver area</div>
-        <h1>Our <em>partners</em></h1>
+        <h1>{h1 === partnerSource.h1 ? <>Our <em>partners</em></> : h1}</h1>
         {partners.length ? (
           <ul className="partner-list">
             {partners.map(partner => (
@@ -36,6 +36,10 @@ export default function Partners() {
           </ul>
         ) : <p className="lead">No partner profiles are published yet.</p>}
       </section>
+      {faq.length > 0 && <section className="shell">
+        <h2>Frequently asked questions</h2>
+        {faq.map(({ question, answer }) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
+      </section>}
       <section className="shell estimate" aria-labelledby="partner-heading">
         <div>
           <div className="eyebrow">Partnership inquiries</div>
