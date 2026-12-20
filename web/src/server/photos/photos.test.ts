@@ -73,7 +73,11 @@ it("maps all service, city, gallery and local-service URLs to matching projects"
   expect(services).toHaveLength(104);
   expect(services.filter(p => p.rank < 100)).toHaveLength(20);
   expect(services[0]?.path).toMatch(/garbage-disposal/);
-  expect(reshoots.map(row => row.path)).toEqual(expect.arrayContaining(["/handyman-englewood/", "/gallery/", "/handyman-highlands-ranch/"]));
+  const pending = reshoots.map(row => row.path);
+  expect(pending).toEqual(expect.arrayContaining(["/gallery/", "/handyman-highlands-ranch/"]));
+  for (const path of ["/handyman-englewood/", "/handyman-castle-rock/", "/handyman-cherry-hills-village/", "/tv-mounting-in-the-denver-area/"]) {
+    expect(pending).not.toContain(path);
+  }
 }, 15_000);
 
 it("requires same origin, an explicit mode and an isolated development listener", async () => {

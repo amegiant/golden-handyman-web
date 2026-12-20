@@ -66,6 +66,14 @@
       "alt": "Illustration of a refreshed office with painted walls, plank flooring and an interior door"
     },
     {
+      "src": "/media/brand-019.png",
+      "alt": "DAP"
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
       "src": "/media/inline-0206a22b402ce897.webp",
       "alt": "Pergo"
     }
@@ -464,7 +472,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-office-renovation-brands-title"><div class="gh-eyebrow">REVIEW THE EXACT MATERIALS</div><h2 id="gh-office-renovation-brands-title">Materials for office finish improvements</h2>
 <p>DAP repair products, Sherwin-Williams paints and Pergo laminate or vinyl collections relate to different stages of interior finish work. The exact product, surface condition and installation instructions need review. A brand name does not establish suitability for every commercial space or extend the agreed service scope.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DAP</span></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="DAP" width="176" height="186" loading="lazy" decoding="async" /></picture></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2607-6">Office renovation questions</h2>
 <div class="gh-added-faq"><h3>How much does Office Renovation cost in Denver?</h3>

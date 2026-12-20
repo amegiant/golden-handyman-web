@@ -60,6 +60,14 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-062.png",
+      "alt": "DEWALT"
+    },
+    {
+      "src": "/media/brand-101.png",
+      "alt": "STANLEY"
     }
   ],
   "styles": [
@@ -445,7 +453,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-selective-demo-brands-title"><div class="gh-eyebrow">TOOLS FOR DEFINED REMOVAL TASKS</div><h2 id="gh-selective-demo-brands-title">Relevant removal-tool brands</h2>
 <p>DEWALT and STANLEY offer prying and removal hand tools for different attachment points and clearances. These examples explain the type of equipment involved; the exact method is chosen after reviewing what must be removed and protected. Tool capability does not expand this service to wall removal or structural demolition.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.dewalt.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars-0" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DEWALT</span></span><strong>DEWALT</strong><small>Prying and removal hand tools ↗</small></a><a href="https://www.stanleytools.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">STANLEY</span></span><strong>STANLEY</strong><small>Pry bars and molding bars ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.dewalt.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars-0" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-062.webp"></source><img src="/media/brand-062.png" alt="DEWALT" width="1680" height="643" loading="lazy" decoding="async" /></picture></span><strong>DEWALT</strong><small>Prying and removal hand tools ↗</small></a><a href="https://www.stanleytools.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-101.webp"></source><img src="/media/brand-101.png" alt="STANLEY" width="1680" height="444" loading="lazy" decoding="async" /></picture></span><strong>STANLEY</strong><small>Pry bars and molding bars ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2679-4">Selective demolition services</h2>
 <p>Selective demolition removes specific parts of a space, such as cabinets, shelving, partitions or finishes, while leaving the rest in place. Send photos of what should be removed and what must stay, and describe access, stairs and parking.</p>

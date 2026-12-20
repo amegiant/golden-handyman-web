@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-031.png",
+      "alt": "LUXE Bidet"
+    },
+    {
+      "src": "/media/brand-013.png",
+      "alt": "Brondell"
+    },
+    {
+      "src": "/media/brand-004.png",
+      "alt": "TUSHY"
     }
   ],
   "styles": [
@@ -436,7 +448,7 @@
 <p>Use the top-view photo link above to attach images through Contact, and identify the service as Bidet Attachment Installation. A photo of the seat mounting area and the existing supply connection helps us review the fit. Selecting a product type or sending a request does not confirm compatibility, a final price or an appointment.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-bidet-brands-title"><div class="gh-eyebrow">START WITH THE EXACT MODEL</div><h2 id="gh-bidet-brands-title">Bidet attachment brands and fit guides</h2>
 <p>LUXE Bidet, Brondell and TUSHY offer attachment models with different mounting and connection requirements. These official guides help identify your product; they do not mean every model fits every toilet. For an electric bidet seat from these or another brand, send the exact model and instructions so its fit and existing power supply can be reviewed.</p>
-<div class="gh-hinge-brand-grid"><a href="https://luxebidet.com/pages/toilet-compatibility-checker" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">LUXE Bidet</span></span><strong>LUXE Bidet</strong><small>Toilet compatibility guide ↗</small></a><a href="https://www.brondell.com/bidets/bidet-attachments/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Brondell</span></span><strong>Brondell</strong><small>Bidet attachment options ↗</small></a><a href="https://support.hellotushy.com/en-US/articles/bidet-attachments-classic-fresh-spa-and-handheld-bidet-sprayer-205967" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">TUSHY</span></span><strong>TUSHY</strong><small>Model instructions and guidance ↗</small></a></div><p class="gh-hinge-brand-note">Brand names identify products and their instructions. They do not imply a manufacturer partnership, authorization or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://luxebidet.com/pages/toilet-compatibility-checker" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-031.webp"></source><img src="/media/brand-031.png" alt="LUXE Bidet" width="360" height="67" loading="lazy" decoding="async" /></picture></span><strong>LUXE Bidet</strong><small>Toilet compatibility guide ↗</small></a><a href="https://www.brondell.com/bidets/bidet-attachments/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-013.webp"></source><img src="/media/brand-013.png" alt="Brondell" width="250" height="100" loading="lazy" decoding="async" /></picture></span><strong>Brondell</strong><small>Bidet attachment options ↗</small></a><a href="https://support.hellotushy.com/en-US/articles/bidet-attachments-classic-fresh-spa-and-handheld-bidet-sprayer-205967" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-004.webp"></source><img src="/media/brand-004.png" alt="TUSHY" width="384" height="57" loading="lazy" decoding="async" /></picture></span><strong>TUSHY</strong><small>Model instructions and guidance ↗</small></a></div><p class="gh-hinge-brand-note">Brand names identify products and their instructions. They do not imply a manufacturer partnership, authorization or certification.</p>
 </section>
 <h2 id="gh-topic-2314-5">Bidet installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Bidet Attachment Installation cost in Denver?</h3>

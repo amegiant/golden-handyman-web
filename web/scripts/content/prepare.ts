@@ -36,7 +36,31 @@ export function mediaKey(src: string, url: string) {
     : new URL(src, url).pathname;
 }
 
+// These photos were only declared in Elementor's page-specific stylesheets.
+// Import the reviewed files through the regular picture pipeline. Never copy
+// arbitrary CSS URLs or restore the hidden alternate About banner.
+function prepareBackgrounds($: CheerioAPI, path: string) {
+  function photo(file: string, alt = "") {
+    return $("<img>").attr({ src: "/wp-content/uploads/2024/12/" + file, alt });
+  }
+  if (path === "/about/") {
+    const portrait = $(".elementor-element-7715cde");
+    portrait.parent().addClass("gh-about-intro");
+    portrait.addClass("gh-about-portrait").prepend(
+      photo("DC2E50C9-0F3E-4958-A08D-2E69614840C3.png", "Tim Golden Hands team member in uniform"),
+    );
+    $(".elementor-element-ca80ed0").addClass("gh-about-benefits").prepend(
+      photo("8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.jpeg"),
+    );
+  } else if (path === "/gallery/") {
+    $(".elementor-element-dccbee3").addClass("gh-gallery-intro").prepend(
+      photo("5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"),
+    );
+  }
+}
+
 function prepareImages($: CheerioAPI, ctx: ImportContext, path: string) {
+  prepareBackgrounds($, path);
   const images: { src: string; alt: string }[] = [];
   for (const link of $("a.e-gallery-item")) {
     const item = $(link);
@@ -55,12 +79,15 @@ function prepareImages($: CheerioAPI, ctx: ImportContext, path: string) {
     if (!raw) { el.remove(); continue; }
     const url = new URL(raw, origin + path);
     const alt = image.attribs.alt ?? "";
-    if (!raw.startsWith("data:image/") && url.origin !== origin) {
-      // Brand logos hosted by third parties require an approved local copy.
-      // Include the existing brand label but never request an external file.
-      if (url.protocol === "https:" && !/trustindex|googleusercontent|gravatar/.test(url.hostname)
-        && !url.username && !url.password) {
-        const ref = url.origin + url.pathname;
+    const remote = !raw.startsWith("data:image/") && url.origin !== origin;
+    const eligible = remote && url.protocol === "https:" && !url.username && !url.password
+      && !/trustindex|googleusercontent|gravatar/.test(url.hostname);
+    // A reviewed brand can be served only through the local manifest. Never
+    // persist query strings, copy a profile image or fetch a URL at runtime.
+    const ref = url.origin + url.pathname;
+    const asset = remote ? (eligible && ctx.assets[ref]) : ctx.assets[mediaKey(raw, origin + path)];
+    if (remote && !asset) {
+      if (eligible) {
         const item = ctx.remote.get(ref) ?? { alt, pages: new Set<string>() };
         item.pages.add(path);
         ctx.remote.set(ref, item);
@@ -70,9 +97,9 @@ function prepareImages($: CheerioAPI, ctx: ImportContext, path: string) {
       else el.remove();
       continue;
     }
-    const key = mediaKey(raw, origin + path);
-    const asset = ctx.assets[key];
     if (!asset) throw new Error("Unreviewed local image on " + path);
+    if (remote && (!/^\/media\/brand-\d{3}\.png$/.test(asset.src) ||
+        asset.webp !== asset.src.replace(/\.png$/, ".webp"))) throw new Error("Invalid brand asset on " + path);
     const shownAlt = asset.substituteAlt ?? (alt || asset.fallbackAlt || "");
     const first = !images.length && !el.closest(".gh-hinge-brands, .tg-commercial").length;
     const picture = $("<picture>");
@@ -83,6 +110,10 @@ function prepareImages($: CheerioAPI, ctx: ImportContext, path: string) {
     });
     if (first) img.attr("fetchpriority", "high");
     if (image.attribs.class) img.addClass(image.attribs.class);
+    // Preserve the two reviewed contrast treatments without accepting inline CSS.
+    if (remote && image.attribs.style === "filter:brightness(0)") img.addClass("gh-brand-ink");
+    if (remote && el.parent().attr("style") === "background:#26372e;border-radius:4px")
+      el.parent().addClass("gh-brand-backdrop");
     if (asset.substituteAlt?.endsWith("illustration")) picture.addClass("illustration");
     picture.append(img);
     images.push({ src: asset.src, alt: shownAlt });

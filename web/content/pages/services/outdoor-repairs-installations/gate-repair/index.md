@@ -60,6 +60,26 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-045.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-090.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-001.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-024.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-085.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -436,7 +456,7 @@
 </section>
 <section class="gh-gate-brand-reference" aria-labelledby="gh-gate-brands-title"><h2 id="gh-gate-brands-title">Gate and hardware brands we work with</h2>
 <p>We review repairs to existing manual gates and compatible hardware from these brands. The gate’s material, weight, mounting arrangement and condition determine which parts are suitable.</p>
-<div class="gh-gate-brand-grid"><a href="https://us.ddtech.com/" rel="noopener noreferrer"><span class="gh-gate-logo-cell gh-gate-logo-dark"></span><span class="gh-gate-brand-label">D&amp;D Technologies</span><small>Gate hinges and latches</small></a><a href="https://www.national-hardware.com/c/gate-hardware" rel="noopener noreferrer"><span class="gh-gate-logo-cell"></span><span class="gh-gate-brand-label">National Hardware</span><small>Hinges, latches and gate repair hardware</small></a><a href="https://trexfencing.com/products/gates/" rel="noopener noreferrer"><span class="gh-gate-logo-cell"></span><span class="gh-gate-brand-label">Trex</span><small>Composite gates and matching hardware</small></a><a href="https://www.ameristarperimeter.com/us/en/products/ornamental-fence-gates/montage/montage-residential" rel="noopener noreferrer"><span class="gh-gate-logo-cell"></span><span class="gh-gate-brand-label">Ameristar</span><small>Residential manual gate components</small></a><a href="https://www.masterhalco.com/vinyl/catalyst" rel="noopener noreferrer"><span class="gh-gate-logo-cell"></span><span class="gh-gate-brand-label">Catalyst</span><small>Vinyl gates and compatible components</small></a></div><p>Another brand or an unmarked gate? Include clear hinge and latch photos with your <a class="gh-request" href="#request-estimate">gate repair request</a>. Existing holes, mounting plates and the manufacturer’s instructions matter more than a similar-looking replacement part.</p>
+<div class="gh-gate-brand-grid"><a href="https://us.ddtech.com/" rel="noopener noreferrer"><span class="gh-gate-logo-cell gh-gate-logo-dark"><picture><source type="image/webp" srcset="/media/brand-045.webp"></source><img src="/media/brand-045.png" alt="" width="560" height="210" loading="lazy" decoding="async" /></picture></span><span class="gh-gate-brand-label">D&amp;D Technologies</span><small>Gate hinges and latches</small></a><a href="https://www.national-hardware.com/c/gate-hardware" rel="noopener noreferrer"><span class="gh-gate-logo-cell"><picture><source type="image/webp" srcset="/media/brand-090.webp"></source><img src="/media/brand-090.png" alt="" width="522" height="313" loading="lazy" decoding="async" /></picture></span><span class="gh-gate-brand-label">National Hardware</span><small>Hinges, latches and gate repair hardware</small></a><a href="https://trexfencing.com/products/gates/" rel="noopener noreferrer"><span class="gh-gate-logo-cell"><picture><source type="image/webp" srcset="/media/brand-001.webp"></source><img src="/media/brand-001.png" alt="" width="400" height="60" loading="lazy" decoding="async" /></picture></span><span class="gh-gate-brand-label">Trex</span><small>Composite gates and matching hardware</small></a><a href="https://www.ameristarperimeter.com/us/en/products/ornamental-fence-gates/montage/montage-residential" rel="noopener noreferrer"><span class="gh-gate-logo-cell"><picture><source type="image/webp" srcset="/media/brand-024.webp"></source><img src="/media/brand-024.png" alt="" width="560" height="234" loading="lazy" decoding="async" /></picture></span><span class="gh-gate-brand-label">Ameristar</span><small>Residential manual gate components</small></a><a href="https://www.masterhalco.com/vinyl/catalyst" rel="noopener noreferrer"><span class="gh-gate-logo-cell"><picture><source type="image/webp" srcset="/media/brand-085.webp"></source><img src="/media/brand-085.png" alt="" width="534" height="127" loading="lazy" decoding="async" /></picture></span><span class="gh-gate-brand-label">Catalyst</span><small>Vinyl gates and compatible components</small></a></div><p>Another brand or an unmarked gate? Include clear hinge and latch photos with your <a class="gh-request" href="#request-estimate">gate repair request</a>. Existing holes, mounting plates and the manufacturer’s instructions matter more than a similar-looking replacement part.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2089-4">Manual gate repair</h2>
 <p>Manual gate repair covers existing gates that drag, sag, stick or miss their latch. It does not cover powered operators or electrical controls. Send photos of the whole gate, the hinges, the latch and the posts from each side, and tell us the gate material and size.</p>

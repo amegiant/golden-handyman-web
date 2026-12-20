@@ -39,7 +39,8 @@ export function cleanMarkup(html: string) {
       "code", "pre", ...vectorTags,
     ],
     allowedAttributes: {
-      "*": ["id", "class", "lang", "aria-label", "aria-labelledby", "aria-current", "aria-hidden", "data-page"],
+      "*": ["id", "class", "lang", "aria-label", "aria-labelledby", "aria-current", "aria-hidden", "data-page",
+        "data-assembly-candidate", "data-assembly-navigation-candidate"],
       ...Object.fromEntries(vectorTags.map(tag => [tag, vectorAttrs])),
       a: ["href", "rel", "title"],
       time: ["datetime"],
@@ -53,6 +54,9 @@ export function cleanMarkup(html: string) {
     transformTags: {
       "*": (tagName, attribs) => {
         for (const [key, value] of Object.entries(attribs)) {
+          // Retain only the public layout selectors used by the reviewed style bank.
+          if (key === "data-assembly-candidate" && !/^ASM-S(?:02|04|05|06|12|14|18|19)$/.test(value)) delete attribs[key];
+          if (key === "data-assembly-navigation-candidate" && !/^ASM-S(?:01|05|07|15)-brands$/.test(value)) delete attribs[key];
           if ((key === "src" || key === "srcset") && !localMedia.test(value)) delete attribs[key];
           if ((key === "fill" || key === "stroke") && !/^(?:#[\da-f]{3,8}|currentColor|none|black|white)$/i.test(value)) delete attribs[key];
           if (key === "viewbox") attribs.viewBox = value;

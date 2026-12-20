@@ -63,6 +63,14 @@
       "alt": ""
     },
     {
+      "src": "/media/brand-019.png",
+      "alt": "DAP"
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
       "src": "/media/inline-6f611964307afcf4.webp",
       "alt": "Blum"
     }
@@ -305,7 +313,7 @@
 <p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-rental-brands-title"><div class="gh-eyebrow">MATCH THE MATERIALS AND HARDWARE</div><h2 id="gh-rental-brands-title">Products for a turnover repair list</h2>
 <p>DAP patching materials, Sherwin-Williams interior paints and Blum cabinet fittings relate to different tasks on a rental repair list. Identify the existing surface, finish or hardware model before choosing a replacement. Product examples do not expand the repair scope or establish compatibility by brand alone.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DAP</span></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="DAP" width="176" height="186" loading="lazy" decoding="async" /></picture></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>

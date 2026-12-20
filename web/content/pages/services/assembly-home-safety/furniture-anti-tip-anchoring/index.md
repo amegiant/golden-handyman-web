@@ -68,6 +68,10 @@
     {
       "src": "/wp-content/uploads/2026/10/asm-b04-official-brand-logo.png",
       "alt": "Ashley"
+    },
+    {
+      "src": "/media/brand-005.png",
+      "alt": "KidCo"
     }
   ],
   "styles": [
@@ -455,7 +459,7 @@
 <p>In the estimate form, include your city or ZIP code and use the optional details field for furniture models, restraint parts and access restrictions. We will clarify the agreed work before installation; a request does not book an appointment.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-anti-tip-brands-title"><div class="gh-eyebrow">FURNITURE &amp; RESTRAINT INFORMATION</div><h2 id="gh-anti-tip-brands-title">Start with the furniture model and restraint</h2>
 <p>For IKEA or Ashley furniture, identify the exact model and its anchoring instructions. KidCo also makes furniture restraint products. The furniture, restraint and wall must be compatible; a brand name alone does not establish the right attachment.</p>
-<div class="gh-hinge-brand-grid"><a href="/services/assembly-home-safety/ikea-furniture-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/ikea-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/ikea-logo-commons.png" alt="IKEA" width="330" height="132" loading="lazy" decoding="async" /></picture></span><strong>IKEA</strong><small>IKEA furniture assembly ↗</small></a><a href="/services/assembly-home-safety/ashley-furniture-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b04-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b04-official-brand-logo.png" alt="Ashley" width="540" height="83" loading="lazy" decoding="async" /></picture></span><strong>Ashley</strong><small>Ashley furniture assembly ↗</small></a><a href="https://www.kidco.com/product/s142/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">KidCo</span></span><strong>KidCo</strong><small>Furniture restraint information ↗</small></a></div><p class="gh-hinge-brand-note">IKEA and Ashley links open our furniture assembly pages. KidCo opens official restraint information. These references do not imply manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="/services/assembly-home-safety/ikea-furniture-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/ikea-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/ikea-logo-commons.png" alt="IKEA" width="330" height="132" loading="lazy" decoding="async" /></picture></span><strong>IKEA</strong><small>IKEA furniture assembly ↗</small></a><a href="/services/assembly-home-safety/ashley-furniture-assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b04-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b04-official-brand-logo.png" alt="Ashley" width="540" height="83" loading="lazy" decoding="async" /></picture></span><strong>Ashley</strong><small>Ashley furniture assembly ↗</small></a><a href="https://www.kidco.com/product/s142/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-005.webp"></source><img src="/media/brand-005.png" alt="KidCo" width="432" height="144" loading="lazy" decoding="async" /></picture></span><strong>KidCo</strong><small>Furniture restraint information ↗</small></a></div><p class="gh-hinge-brand-note">IKEA and Ashley links open our furniture assembly pages. KidCo opens official restraint information. These references do not imply manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-1996-4">Furniture Anti-Tip Anchoring questions</h2>
 <div class="gh-added-faq"><h3>How much does Furniture Anti-Tip Anchoring cost in Denver?</h3>

@@ -66,6 +66,10 @@
       "alt": "Springfree"
     },
     {
+      "src": "/media/brand-100.png",
+      "alt": "Skywalker Trampolines"
+    },
+    {
       "src": "/media/inline-205c2a72c9a08e7f.webp",
       "alt": "Jumpflex"
     }
@@ -438,7 +442,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-trampoline-brands-title"><div class="gh-eyebrow">ASSEMBLY STARTS WITH THE MODEL</div><h2 id="gh-trampoline-brands-title">Trampoline brands and instructions</h2>
 <p>Springfree, Skywalker Trampolines and Jumpflex have different frame, mat and enclosure systems. Send the exact model, size and included accessories. We review the instructions for that kit rather than treating every trampoline of the same diameter as equivalent.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.springfreetrampoline.com/pages/manual-installation-guides" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-4eed48aab0d6b5de.webp" alt="Springfree" width="383" height="69" loading="lazy" decoding="async" /></picture></span><strong>Springfree</strong><small>Model-specific assembly guides ↗</small></a><a href="https://www.skywalkertrampolines.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Skywalker Trampolines</span></span><strong>Skywalker Trampolines</strong><small>Trampoline models and resources ↗</small></a><a href="https://www.jumpflex.com/collections/trampolines" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-205c2a72c9a08e7f.webp" alt="Jumpflex" width="1198" height="276" loading="lazy" decoding="async" /></picture></span><strong>Jumpflex</strong><small>Sizes and configurations ↗</small></a></div><p class="gh-hinge-brand-note">Official links help identify the product and instructions. Individual assembly is reviewed before confirmation; these references do not imply manufacturer authorization, certification or warranty service.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.springfreetrampoline.com/pages/manual-installation-guides" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-4eed48aab0d6b5de.webp" alt="Springfree" width="383" height="69" loading="lazy" decoding="async" /></picture></span><strong>Springfree</strong><small>Model-specific assembly guides ↗</small></a><a href="https://www.skywalkertrampolines.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-100.webp"></source><img src="/media/brand-100.png" alt="Skywalker Trampolines" width="280" height="86" loading="lazy" decoding="async" /></picture></span><strong>Skywalker Trampolines</strong><small>Trampoline models and resources ↗</small></a><a href="https://www.jumpflex.com/collections/trampolines" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-205c2a72c9a08e7f.webp" alt="Jumpflex" width="1198" height="276" loading="lazy" decoding="async" /></picture></span><strong>Jumpflex</strong><small>Sizes and configurations ↗</small></a></div><p class="gh-hinge-brand-note">Official links help identify the product and instructions. Individual assembly is reviewed before confirmation; these references do not imply manufacturer authorization, certification or warranty service.</p>
 </section>
 <h2 id="gh-topic-1991-4">Trampoline Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Trampoline Assembly cost in Denver?</h3>

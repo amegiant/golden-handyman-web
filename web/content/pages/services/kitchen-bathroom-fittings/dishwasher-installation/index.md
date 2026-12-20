@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-054.png",
+      "alt": "Bosch"
+    },
+    {
+      "src": "/media/brand-111.png",
+      "alt": "Whirlpool"
+    },
+    {
+      "src": "/media/brand-110.png",
+      "alt": "KitchenAid"
     }
   ],
   "styles": [
@@ -428,7 +440,7 @@
 <p>Photos of the full opening, the current appliance and visible connections help identify preparation needs. A request does not reserve an appointment or confirm a price; we agree on the work before starting.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-dishwasher-brands-title"><div class="gh-eyebrow">START WITH THE EXACT MODEL</div><h2 id="gh-dishwasher-brands-title">Dishwasher brands and installation details</h2>
 <p>Bosch, Whirlpool and KitchenAid offer dishwasher models with different dimensions, mounting hardware and connection requirements. Send the complete model number and installation instructions, if available. The model and the kitchen setup determine whether the proposed installation is suitable.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.bosch-home.com/us/en/category/dishwashers" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Bosch</span></span><strong>Bosch</strong><small>Dishwasher models and dimensions ↗</small></a><a href="https://www.whirlpool.com/kitchen/dishwasher-and-cleaning/dishwashers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Whirlpool</span></span><strong>Whirlpool</strong><small>Built-in dishwasher options ↗</small></a><a href="https://www.kitchenaid.com/major-appliances/dishwashers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">KitchenAid</span></span><strong>KitchenAid</strong><small>Dishwasher models and fit ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.bosch-home.com/us/en/category/dishwashers" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-054.webp"></source><img src="/media/brand-054.png" alt="Bosch" width="522" height="117" loading="lazy" decoding="async" /></picture></span><strong>Bosch</strong><small>Dishwasher models and dimensions ↗</small></a><a href="https://www.whirlpool.com/kitchen/dishwasher-and-cleaning/dishwashers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-111.webp"></source><img src="/media/brand-111.png" alt="Whirlpool" width="520" height="156" loading="lazy" decoding="async" /></picture></span><strong>Whirlpool</strong><small>Built-in dishwasher options ↗</small></a><a href="https://www.kitchenaid.com/major-appliances/dishwashers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-110.webp"></source><img src="/media/brand-110.png" alt="KitchenAid" width="521" height="55" loading="lazy" decoding="async" /></picture></span><strong>KitchenAid</strong><small>Dishwasher models and fit ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2080-4">Dishwasher installation and hookup</h2>
 <p>Dishwasher installation and hookup depend on the space under the counter, the water supply, the drain and the existing power. Send the product link and photos of the opening, the connections and the floor. Tell us if an old dishwasher is being replaced.</p>

@@ -67,8 +67,16 @@
       "alt": "Pergo"
     },
     {
+      "src": "/media/brand-039.png",
+      "alt": "Shaw Floors"
+    },
+    {
       "src": "/media/inline-66e50ad2d7706cda.webp",
       "alt": "Mohawk"
+    },
+    {
+      "src": "/media/brand-040.png",
+      "alt": "COREtec"
     }
   ],
   "styles": [
@@ -313,7 +321,7 @@
 <p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-flooring-brands-title"><div class="gh-eyebrow">START WITH THE EXACT PRODUCT</div><h2 id="gh-flooring-brands-title">Laminate and LVP flooring brands</h2>
 <p>Pergo, Shaw Floors, Mohawk and COREtec offer relevant plank flooring options. Send the collection and product number, not only the brand: installation method, supporting-floor requirements, accessories and preparation vary by product. We review the selected laminate or LVP and the room before confirming the work.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a><a href="https://shawfloors.com/en-us/vinyl-collections" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Shaw Floors</span></span><strong>Shaw Floors</strong><small>Luxury vinyl collections ↗</small></a><a href="https://www.mohawkflooring.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-66e50ad2d7706cda.webp" alt="Mohawk" width="177" height="55" loading="lazy" decoding="async" /></picture></span><strong>Mohawk</strong><small>Laminate and vinyl product options ↗</small></a><a href="https://coretecfloors.com/en-us/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">COREtec</span></span><strong>COREtec</strong><small>Luxury vinyl plank options ↗</small></a></div><p class="gh-hinge-brand-note">Official manufacturer links help identify your selected product. They do not imply a dealer relationship, certification or a manufacturer warranty on our installation.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a><a href="https://shawfloors.com/en-us/vinyl-collections" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-039.webp"></source><img src="/media/brand-039.png" alt="Shaw Floors" width="384" height="120" loading="lazy" decoding="async" /></picture></span><strong>Shaw Floors</strong><small>Luxury vinyl collections ↗</small></a><a href="https://www.mohawkflooring.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-66e50ad2d7706cda.webp" alt="Mohawk" width="177" height="55" loading="lazy" decoding="async" /></picture></span><strong>Mohawk</strong><small>Laminate and vinyl product options ↗</small></a><a href="https://coretecfloors.com/en-us/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-040.webp"></source><img src="/media/brand-040.png" alt="COREtec" width="300" height="180" loading="lazy" decoding="async" /></picture></span><strong>COREtec</strong><small>Luxury vinyl plank options ↗</small></a></div><p class="gh-hinge-brand-note">Official manufacturer links help identify your selected product. They do not imply a dealer relationship, certification or a manufacturer warranty on our installation.</p>
 </section>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>

@@ -64,6 +64,18 @@
     {
       "src": "/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg",
       "alt": "Illustration of a refreshed office with painted walls, plank flooring and an interior door"
+    },
+    {
+      "src": "/media/brand-006.png",
+      "alt": "USG"
+    },
+    {
+      "src": "/media/brand-008.png",
+      "alt": "Homax"
+    },
+    {
+      "src": "/media/brand-019.png",
+      "alt": "DAP"
     }
   ],
   "styles": [
@@ -458,7 +470,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-wall-texture-brands-title"><div class="gh-eyebrow">MATCH THE PRODUCT TO THE SURFACE</div><h2 id="gh-wall-texture-brands-title">Wall texture and preparation brands</h2>
 <p>USG Sheetrock texture materials, Homax wall texture products and DAP patching products serve different preparation and finishing tasks. The exact product and method depend on the wall and the agreed appearance. A product described as matching texture does not guarantee an invisible repair in your room.</p>
-<div class="gh-hinge-brand-grid"><a href="https://assemblies-tools.usg.com/content/usgcom/en/products/walls/drywall/textures/sheetrock-tuf-tex-wall-and-ceiling-texture.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">USG</span></span><strong>USG</strong><small>Sheetrock texture materials ↗</small></a><a href="https://www.pittsburghpaints.com/homax/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Homax</span></span><strong>Homax</strong><small>Interior wall texture products ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DAP</span></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://assemblies-tools.usg.com/content/usgcom/en/products/walls/drywall/textures/sheetrock-tuf-tex-wall-and-ceiling-texture.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-006.webp"></source><img src="/media/brand-006.png" alt="USG" width="306" height="306" loading="lazy" decoding="async" /></picture></span><strong>USG</strong><small>Sheetrock texture materials ↗</small></a><a href="https://www.pittsburghpaints.com/homax/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-008.webp"></source><img src="/media/brand-008.png" alt="Homax" width="779" height="320" loading="lazy" decoding="async" /></picture></span><strong>Homax</strong><small>Interior wall texture products ↗</small></a><a href="https://www.dap.com/products/patch-repair" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="DAP" width="176" height="186" loading="lazy" decoding="async" /></picture></span><strong>DAP</strong><small>Patch and repair materials ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <h2 id="gh-topic-2609-6">Wall texture questions</h2>
 <div class="gh-added-faq"><h3>How much does Wall Texture and Finishing cost in Denver?</h3>

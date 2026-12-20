@@ -94,8 +94,16 @@
       "alt": "Pergo"
     },
     {
+      "src": "/media/brand-039.png",
+      "alt": "Shaw Floors"
+    },
+    {
       "src": "/media/inline-66e50ad2d7706cda.webp",
       "alt": "Mohawk"
+    },
+    {
+      "src": "/media/brand-040.png",
+      "alt": "COREtec"
     }
   ],
   "styles": [
@@ -491,7 +499,7 @@
 <p>Share approximate dimensions and photos of the current floor, thresholds and any problem areas. If you already have a product, include its name or packaging details. This helps us assess the installation without assuming that every plank system is the same.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-flooring-brands-title"><div class="gh-eyebrow">START WITH THE EXACT PRODUCT</div><h2 id="gh-flooring-brands-title">Laminate and LVP flooring brands</h2>
 <p>Pergo, Shaw Floors, Mohawk and COREtec offer relevant plank flooring options. Send the collection and product number, not only the brand: installation method, supporting-floor requirements, accessories and preparation vary by product. We review the selected laminate or LVP and the room before confirming the work.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a><a href="https://shawfloors.com/en-us/vinyl-collections" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Shaw Floors</span></span><strong>Shaw Floors</strong><small>Luxury vinyl collections ↗</small></a><a href="https://www.mohawkflooring.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-66e50ad2d7706cda.webp" alt="Mohawk" width="177" height="55" loading="lazy" decoding="async" /></picture></span><strong>Mohawk</strong><small>Laminate and vinyl product options ↗</small></a><a href="https://coretecfloors.com/en-us/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">COREtec</span></span><strong>COREtec</strong><small>Luxury vinyl plank options ↗</small></a></div><p class="gh-hinge-brand-note">Official manufacturer links help identify your selected product. They do not imply a dealer relationship, certification or a manufacturer warranty on our installation.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.pergoflooring.com/shop" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-0206a22b402ce897.webp" alt="Pergo" width="423" height="102" loading="lazy" decoding="async" /></picture></span><strong>Pergo</strong><small>Laminate and vinyl collections ↗</small></a><a href="https://shawfloors.com/en-us/vinyl-collections" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-039.webp"></source><img src="/media/brand-039.png" alt="Shaw Floors" width="384" height="120" loading="lazy" decoding="async" /></picture></span><strong>Shaw Floors</strong><small>Luxury vinyl collections ↗</small></a><a href="https://www.mohawkflooring.com/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-66e50ad2d7706cda.webp" alt="Mohawk" width="177" height="55" loading="lazy" decoding="async" /></picture></span><strong>Mohawk</strong><small>Laminate and vinyl product options ↗</small></a><a href="https://coretecfloors.com/en-us/products" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-040.webp"></source><img src="/media/brand-040.png" alt="COREtec" width="300" height="180" loading="lazy" decoding="async" /></picture></span><strong>COREtec</strong><small>Luxury vinyl plank options ↗</small></a></div><p class="gh-hinge-brand-note">Official manufacturer links help identify your selected product. They do not imply a dealer relationship, certification or a manufacturer warranty on our installation.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2016-6">Laminate and LVP flooring installation</h2>
 <p>Laminate and LVP (luxury vinyl plank) are installed as floating floors or as directed by the product instructions. Tell us which product you have or plan to buy, the approximate square footage and how many rooms are involved. A product link helps us check the installation method, the underlayment and any trim that will be needed.</p>

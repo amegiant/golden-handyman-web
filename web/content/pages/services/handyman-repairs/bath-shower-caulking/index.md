@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-019.png",
+      "alt": "DAP"
+    },
+    {
+      "src": "/media/brand-022.png",
+      "alt": "GE Sealants"
+    },
+    {
+      "src": "/media/brand-009.png",
+      "alt": "Gorilla"
     }
   ],
   "styles": [
@@ -432,7 +444,7 @@
 </div></div></section>
 <section class="gh-hinge-brands" aria-labelledby="gh-caulking-brands-title"><div class="gh-eyebrow">MATCH THE SEALANT TO THE JOINT</div><h2 id="gh-caulking-brands-title">Bath and shower sealant brands</h2>
 <p>DAP, GE Sealants and Gorilla offer products for bath and shower applications. The exact product, surface compatibility, color and water-exposure instructions matter more than the brand name alone. Tell us about refinished tubs, natural stone or an existing product you want matched before work is agreed.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/caulks-sealants/silicone-max-kitchen-and-bath-sealant" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DAP</span></span><strong>DAP</strong><small>Kitchen &amp; bath sealant ↗</small></a><a href="https://gesealants.com/kitchen-bath/" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">GE Sealants</span></span><strong>GE Sealants</strong><small>Kitchen &amp; bath product range ↗</small></a><a href="https://gorillatough.com/product/gorilla-silicone-sealant-clear" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Gorilla</span></span><strong>Gorilla</strong><small>Silicone product information ↗</small></a></div><p class="gh-hinge-brand-note">These official product links help identify options for the agreed joints. They do not imply a manufacturer partnership, certification or a warranty on our work.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.dap.com/products/caulks-sealants/silicone-max-kitchen-and-bath-sealant" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-019.webp"></source><img src="/media/brand-019.png" alt="DAP" width="176" height="186" loading="lazy" decoding="async" /></picture></span><strong>DAP</strong><small>Kitchen &amp; bath sealant ↗</small></a><a href="https://gesealants.com/kitchen-bath/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-022.webp"></source><img src="/media/brand-022.png" alt="GE Sealants" width="115" height="109" loading="lazy" decoding="async" /></picture></span><strong>GE Sealants</strong><small>Kitchen &amp; bath product range ↗</small></a><a href="https://gorillatough.com/product/gorilla-silicone-sealant-clear" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-009.webp"></source><img src="/media/brand-009.png" alt="Gorilla" width="220" height="193" loading="lazy" decoding="async" /></picture></span><strong>Gorilla</strong><small>Silicone product information ↗</small></a></div><p class="gh-hinge-brand-note">These official product links help identify options for the agreed joints. They do not imply a manufacturer partnership, certification or a warranty on our work.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2019-4">Bath and shower caulking</h2>
 <p>Bath and shower caulking renews failing joints where the tub or shower meets the wall, floor or surround. Send photos of the joints, including any cracked, stained or peeling caulk, and say if there is mold or moisture behind it.</p>

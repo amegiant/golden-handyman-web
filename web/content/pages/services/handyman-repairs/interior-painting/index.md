@@ -64,6 +64,18 @@
     {
       "src": "/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg",
       "alt": "Interior room with edges taped and a ladder ready for painting"
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
+      "src": "/media/brand-002.png",
+      "alt": "Benjamin Moore"
+    },
+    {
+      "src": "/media/brand-053.png",
+      "alt": "BEHR"
     }
   ],
   "styles": [
@@ -453,7 +465,7 @@
 <p>We agree on scope, price and schedule, then perform the work in the planned order. We also discuss drying time and when the rooms can return to normal use. At the end, we review the agreed painted areas with you.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-painting-brands-title"><div class="gh-eyebrow">SPECIFY THE PRODUCT, COLOR AND SHEEN</div><h2 id="gh-painting-brands-title">Interior paint brands</h2>
 <p>Sherwin-Williams, Benjamin Moore and BEHR offer interior paint options. We review the product line as well as the color and sheen, because the surface, preparation, coverage and return-to-use instructions vary. Send any existing paint label or product details and tell us whether you want a touch-up, a full wall or a room repainted.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.benjaminmoore.com/en-us/product-catalog" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Benjamin Moore</span></span><strong>Benjamin Moore</strong><small>Paint products and finishes ↗</small></a><a href="https://www.behr.com/products/paint/interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">BEHR</span></span><strong>BEHR</strong><small>Interior paint products ↗</small></a></div><p class="gh-hinge-brand-note">These official links help identify paint and finish options. They do not imply manufacturer authorization, partnership or a warranty on our work.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/en-us/project-center/paint/how-to-choose-interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>Choosing an interior paint ↗</small></a><a href="https://www.benjaminmoore.com/en-us/product-catalog" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-002.webp"></source><img src="/media/brand-002.png" alt="Benjamin Moore" width="372" height="60" loading="lazy" decoding="async" /></picture></span><strong>Benjamin Moore</strong><small>Paint products and finishes ↗</small></a><a href="https://www.behr.com/products/paint/interior-paint" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-053.webp"></source><img src="/media/brand-053.png" alt="BEHR" width="520" height="130" loading="lazy" decoding="async" /></picture></span><strong>BEHR</strong><small>Interior paint products ↗</small></a></div><p class="gh-hinge-brand-note">These official links help identify paint and finish options. They do not imply manufacturer authorization, partnership or a warranty on our work.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2012-5">Interior painting by a handyman painter</h2>
 <p>Interior painting by a handyman painter is a good fit for rooms, walls, ceilings and trim that need refreshing. Send photos of each room, the approximate size, the ceiling height and whether walls need patching first. Tell us the paint color and finish if you have chosen them, and whether you have paint on hand.</p>

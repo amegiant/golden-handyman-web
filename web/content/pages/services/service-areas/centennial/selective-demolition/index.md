@@ -61,6 +61,14 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-062.png",
+      "alt": "DEWALT"
+    },
+    {
+      "src": "/media/brand-101.png",
+      "alt": "STANLEY"
     }
   ],
   "styles": [
@@ -306,7 +314,7 @@
 <p>The estimate form on this page identifies Selective Demolition in Centennial. Add your ZIP code and the exact removal list, approximate dimensions and access in “Anything else?”. Contact remains available for optional photos; identify the service and city there. A request starts a scope review and does not confirm a price or appointment.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-selective-demo-brands-title"><div class="gh-eyebrow">TOOLS FOR DEFINED REMOVAL TASKS</div><h2 id="gh-selective-demo-brands-title">Relevant removal-tool brands</h2>
 <p>DEWALT and STANLEY offer prying and removal hand tools for different attachment points and clearances. These examples explain the type of equipment involved; the exact method is chosen after reviewing what must be removed and protected. Tool capability does not expand this service to wall removal or structural demolition.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.dewalt.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars-0" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">DEWALT</span></span><strong>DEWALT</strong><small>Prying and removal hand tools ↗</small></a><a href="https://www.stanleytools.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">STANLEY</span></span><strong>STANLEY</strong><small>Pry bars and molding bars ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.dewalt.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars-0" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-062.webp"></source><img src="/media/brand-062.png" alt="DEWALT" width="1680" height="643" loading="lazy" decoding="async" /></picture></span><strong>DEWALT</strong><small>Prying and removal hand tools ↗</small></a><a href="https://www.stanleytools.com/en-us/products/hand-tools/scraping-prying/wrecking-pry-bars" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-101.webp"></source><img src="/media/brand-101.png" alt="STANLEY" width="1680" height="444" loading="lazy" decoding="async" /></picture></span><strong>STANLEY</strong><small>Pry bars and molding bars ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>

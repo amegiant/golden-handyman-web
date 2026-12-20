@@ -60,6 +60,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-074.png",
+      "alt": "InSinkErator"
+    },
+    {
+      "src": "/media/brand-088.png",
+      "alt": "Moen"
+    },
+    {
+      "src": "/media/brand-106.png",
+      "alt": "Waste King"
     }
   ],
   "styles": [
@@ -461,7 +473,7 @@
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-disposal-brands-title"><div class="gh-eyebrow">CHECK THE COMPLETE INSTALLATION REQUIREMENTS</div><h2 id="gh-disposal-brands-title">Garbage disposal brands</h2>
 <p>InSinkErator, Moen and Waste King offer disposal models with different dimensions, mounts and connection requirements. Share both the old and proposed model when replacing a unit. We confirm the mounting parts, discharge position, dishwasher connection where present and suitable existing power; a similar horsepower rating or familiar brand is not a fit guarantee.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.insinkerator.com/en-us/shop/insinkerator/products/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">InSinkErator</span></span><strong>InSinkErator</strong><small>Disposal models and product details ↗</small></a><a href="https://www.moen.com/collections/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Moen</span></span><strong>Moen</strong><small>Kitchen garbage disposals ↗</small></a><a href="https://www.wasteking.com/residential/disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Waste King</span></span><strong>Waste King</strong><small>Residential disposal product lines ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.insinkerator.com/en-us/shop/insinkerator/products/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-074.webp"></source><img src="/media/brand-074.png" alt="InSinkErator" width="508" height="318" loading="lazy" decoding="async" /></picture></span><strong>InSinkErator</strong><small>Disposal models and product details ↗</small></a><a href="https://www.moen.com/collections/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-088.webp"></source><img src="/media/brand-088.png" alt="Moen" width="521" height="124" loading="lazy" decoding="async" /></picture></span><strong>Moen</strong><small>Kitchen garbage disposals ↗</small></a><a href="https://www.wasteking.com/residential/disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-106.webp"></source><img src="/media/brand-106.png" alt="Waste King" width="521" height="59" loading="lazy" decoding="async" /></picture></span><strong>Waste King</strong><small>Residential disposal product lines ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2061-7">Garbage disposal replacement and installation</h2>
 <p>Replacing a garbage disposal is usually simpler when the new unit uses the same type of mounting as the old one. Send the model or product link of the replacement and a photo of the space under the sink, including the drain pipes and the power cord or switch. If the old unit leaks, hums or will not turn, describe the symptom without guessing the cause.</p>

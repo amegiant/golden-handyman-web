@@ -61,6 +61,18 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-037.png",
+      "alt": "Sherwin-Williams"
+    },
+    {
+      "src": "/media/brand-002.png",
+      "alt": "Benjamin Moore"
+    },
+    {
+      "src": "/media/brand-053.png",
+      "alt": "BEHR"
     }
   ],
   "styles": [
@@ -305,7 +317,7 @@
 <p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-deck-brands-title"><div class="gh-eyebrow">MATCH THE FINISH TO THE DECK</div><h2 id="gh-deck-brands-title">Deck stain and finish brands</h2>
 <p>Sherwin-Williams, Benjamin Moore and BEHR offer exterior deck coatings. The exact product matters more than the brand alone: we review the deck material, existing coating, exposure and desired appearance before agreeing on preparation and application. A new finish does not correct damaged boards or structural problems.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/homeowners/products/superdeck-exterior-waterborne-solid-color-deck-stain" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Sherwin-Williams</span></span><strong>Sherwin-Williams</strong><small>SuperDeck exterior deck stain ↗</small></a><a href="https://www.benjaminmoore.com/en-us/c/exterior-stains" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">Benjamin Moore</span></span><strong>Benjamin Moore</strong><small>Wood and deck stains ↗</small></a><a href="https://www.behr.com/consumer/products/filter/exterior-wood-stains-and-finishes" rel="noopener noreferrer"><span class="gh-hinge-logo"><span class="brand-label">BEHR</span></span><strong>BEHR</strong><small>Exterior wood stains and finishes ↗</small></a></div><p class="gh-hinge-brand-note">These links identify exterior coating options and instructions. They do not imply manufacturer authorization, a partnership or a warranty on our work.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.sherwin-williams.com/homeowners/products/superdeck-exterior-waterborne-solid-color-deck-stain" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-037.webp"></source><img src="/media/brand-037.png" alt="Sherwin-Williams" width="262" height="88" loading="lazy" decoding="async" /></picture></span><strong>Sherwin-Williams</strong><small>SuperDeck exterior deck stain ↗</small></a><a href="https://www.benjaminmoore.com/en-us/c/exterior-stains" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-002.webp"></source><img src="/media/brand-002.png" alt="Benjamin Moore" width="372" height="60" loading="lazy" decoding="async" /></picture></span><strong>Benjamin Moore</strong><small>Wood and deck stains ↗</small></a><a href="https://www.behr.com/consumer/products/filter/exterior-wood-stains-and-finishes" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-053.webp"></source><img src="/media/brand-053.png" alt="BEHR" width="520" height="130" loading="lazy" decoding="async" /></picture></span><strong>BEHR</strong><small>Exterior wood stains and finishes ↗</small></a></div><p class="gh-hinge-brand-note">These links identify exterior coating options and instructions. They do not imply manufacturer authorization, a partnership or a warranty on our work.</p>
 </section>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>

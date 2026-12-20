@@ -60,6 +60,22 @@
     {
       "src": "/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
       "alt": ""
+    },
+    {
+      "src": "/media/brand-032.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-068.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-003.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/brand-065.png",
+      "alt": ""
     }
   ],
   "styles": [
@@ -451,7 +467,7 @@
 </section>
 <section class="gh-weather-brand-reference" aria-labelledby="gh-weather-brands-title"><h2 id="gh-weather-brands-title">Door-seal brands we work with</h2>
 <p>We work with suitable door-sealing products from M-D Building Products, Frost King, Therma-Tru and Endura. Some are general replacement profiles; others belong to a particular door system. The existing attachment, gap and seal shape determine which part is suitable.</p>
-<div class="gh-weather-brand-grid"><a href="https://mdbuildingproducts.com/collections/under-door-seal" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"></span><span class="gh-weather-brand-label">M-D Building Products</span><small>Door-bottom seals and replacement inserts ↗</small></a><a href="https://www.frostking.com/products/door-sets" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"></span><span class="gh-weather-brand-label">Frost King</span><small>Door seal profiles and attachment styles ↗</small></a><a href="https://projectcenter.thermatru.com/knowledge/how-to-replace-door-weather-stripping" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"></span><span class="gh-weather-brand-label">Therma-Tru</span><small>Door-system weatherstrip guidance ↗</small></a><a href="https://www.enduraproducts.com/weathersealing/weatherstrip/" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"></span><span class="gh-weather-brand-label">Endura</span><small>Exterior-door weatherstrip reference ↗</small></a></div><p>These official product and care references help identify the material. Share the door-system name or a clear photo of the current seal if available. We confirm compatibility before replacement rather than selecting a strip by brand, color or thickness alone.</p>
+<div class="gh-weather-brand-grid"><a href="https://mdbuildingproducts.com/collections/under-door-seal" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-032.webp"></source><img src="/media/brand-032.png" alt="" width="100" height="52" loading="lazy" decoding="async" /></picture></span><span class="gh-weather-brand-label">M-D Building Products</span><small>Door-bottom seals and replacement inserts ↗</small></a><a href="https://www.frostking.com/products/door-sets" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-068.webp"></source><img src="/media/brand-068.png" alt="" width="520" height="183" loading="lazy" decoding="async" /></picture></span><span class="gh-weather-brand-label">Frost King</span><small>Door seal profiles and attachment styles ↗</small></a><a href="https://projectcenter.thermatru.com/knowledge/how-to-replace-door-weather-stripping" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-003.webp"></source><img src="/media/brand-003.png" alt="" width="350" height="82" loading="lazy" decoding="async" /></picture></span><span class="gh-weather-brand-label">Therma-Tru</span><small>Door-system weatherstrip guidance ↗</small></a><a href="https://www.enduraproducts.com/weathersealing/weatherstrip/" rel="noopener noreferrer"><span class="gh-weather-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-065.webp"></source><img src="/media/brand-065.png" alt="" width="1258" height="410" loading="lazy" decoding="async" /></picture></span><span class="gh-weather-brand-label">Endura</span><small>Exterior-door weatherstrip reference ↗</small></a></div><p>These official product and care references help identify the material. Share the door-system name or a clear photo of the current seal if available. We confirm compatibility before replacement rather than selecting a strip by brand, color or thickness alone.</p>
 </section>
 <h2 id="gh-topic-2042-5">Door weatherstripping replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Weatherstripping Replacement cost in Denver?</h3>

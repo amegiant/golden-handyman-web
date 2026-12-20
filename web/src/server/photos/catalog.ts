@@ -45,7 +45,7 @@ export function photoAudit(page: SitePage) {
   const files = page.images.map(img => img.src.split("/").at(-1)!);
   const illustration = files.some(file => /service-illustration/i.test(file));
   const image = files.some(file =>
-    !/spark|^inline-|logo|asm-b|commons|official|commercial|illustration/i.test(file));
+    !/spark|^inline-|^brand-\d+\.|logo|asm-b|commons|official|commercial|illustration/i.test(file));
   const poster = page.body.includes("desk-motion-fallback");
   const priority = first.indexOf(slug(page.path));
   return {
@@ -63,7 +63,7 @@ export function photoChecklist() {
   }).sort((a, b) => a.rank - b.rank || a.heading.localeCompare(b.heading, "en"));
   const reshoots = paths.flatMap(path => {
     const page = getPage(path)!;
-    if (page.kind === "gallery") return [{ path, issue: "Replace withheld images and the old background after visual review." }];
+    if (page.kind === "gallery") return [{ path, issue: "Review the mailbox photo. Keep the house number hidden." }];
     if (path.endsWith("/house-number-installation/"))
       return [{ path, issue: "Reshoot the mounting detail without showing house numbers." }];
     if (page.kind === "city" && (page.body.includes('class="illustration"') || !page.images.length))
