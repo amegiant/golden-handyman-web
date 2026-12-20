@@ -2,7 +2,8 @@
 
 Run from `web/` using Node.js 24.5+ and pnpm 11.25.0. Use
 `pnpm install --frozen-lockfile` and `pnpm dev` for local development.
-Both Next.js commands bind to loopback. Keep `SITE_ENV` empty while testing
+After `pnpm build`, run `pnpm start` to include the public page optimizations.
+The development and production commands bind to loopback by default. Keep `SITE_ENV` empty while testing
 so responses carry `X-Robots-Tag: noindex`. The scaffold does not provide
 password protection. Do not expose this server publicly.
 
@@ -15,7 +16,7 @@ pnpm test
 pnpm build
 pnpm e2e
 pnpm screenshots
-pnpm lighthouse
+pnpm ci:performance
 ```
 
 Playwright starts the production build on port 3100. Run the two browser
@@ -27,7 +28,8 @@ Vitest uses synthetic inventory data. Neither test suite needs WordPress,
 a CRM connection or any credentials.
 
 Lighthouse CI starts the production build on port 3101 and saves its reports
-under `reports/lighthouse/`. Set `CHROME_PATH` if discovery fails. Leave
+under `reports/lighthouse/`. A separate mobile interaction check uses port 3103.
+See [performance checks](docs/a13/README.md). Set `CHROME_PATH` if discovery fails. Leave
 `LIGHTHOUSE_LOCAL_CONTAINER` unset by default. Setting it to `1` runs Chrome
 without its inner sandbox for the loopback-only checks in an isolated
 container that cannot run sandboxed Chrome. Never use that option against

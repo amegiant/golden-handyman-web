@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { observeNavigation, layer as captured } from "./measurement";
 import { business } from "../src/config/business";
 import { parseSitemap } from "../scripts/inventory/parse";
 
@@ -40,6 +41,7 @@ test("keeps a partner referral across tabs, submits a demo request and records t
   });
   expect(entry).toEqual({ code: "fixture-12", days: 30 });
   const next = await context.newPage();
+  await next.addInitScript(observeNavigation);
   await next.goto("/partners/?ref=invalid%2Fcode");
   await next.getByRole("button", { name: "Allow", exact: true }).click();
   await expect.poll(() => next.evaluate(() => window.dataLayer?.length ?? 0)).toBeGreaterThan(0);
@@ -58,7 +60,7 @@ test("keeps a partner referral across tabs, submits a demo request and records t
   expect(submissions).toHaveLength(1);
   expect(submissions[0]).toContain('name="partnerCode"\r\n\r\nfixture-12');
   expect(submissions[0]).toContain('name="intent"\r\n\r\npartner');
-  const layer = await next.evaluate(() => JSON.stringify(window.dataLayer));
+  const layer = await captured(next);
   expect(layer).toContain('"event":"partner_apply"');
   expect(layer).not.toMatch(/test@example|Fixture company|fixture-12|estimate_submit|estimate_start/);
   expect(external).toEqual([]);

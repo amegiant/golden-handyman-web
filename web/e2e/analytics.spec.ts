@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import sharp from "sharp";
+import { observeNavigation, events, layer } from "./measurement";
 import { pages } from "./pages";
 
 const path = pages[1].url;
@@ -28,6 +29,7 @@ async function mock(page: Page, origin: string, config: object) {
     }
     return route.continue();
   });
+  await page.addInitScript(observeNavigation);
   await page.addInitScript(() => {
     document.addEventListener("click", event => {
       if (event.target instanceof Element && event.target.closest('a[href^="tel:"],a[href^="sms:"]')) event.preventDefault();
@@ -36,8 +38,6 @@ async function mock(page: Page, origin: string, config: object) {
   return { scripts, submissions };
 }
 
-const events = (page: Page) => page.evaluate(() => (window.dataLayer ?? []).map(entry => (entry as { event: string }).event).filter(Boolean));
-const layer = (page: Page) => page.evaluate(() => JSON.stringify(window.dataLayer ?? []));
 async function estimate(page: Page) {
   const form = page.getByRole("form", { name: "Request an estimate" });
   await form.scrollIntoViewIfNeeded();
@@ -117,11 +117,14 @@ test("activates only consented tags, keeps matching optional and supports withdr
   expect(data).toContain("AW-00000/fixture");
   expect(data).not.toContain("fixture@example.invalid");
   expect(data).not.toContain("Never track");
+  // A document navigation starts a new consented page with its own tags.
+  await expect.poll(() => scripts.length).toBe(8);
+  const beforeWithdrawal = scripts.length;
   await page.getByRole("button", { name: "Cookie settings" }).click();
   await banner.getByRole("button", { name: "Decline" }).click();
   await expect.poll(() => events(page)).toEqual([]);
   await page.reload({ waitUntil: "networkidle" });
-  expect(scripts).toHaveLength(4);
+  expect(scripts).toHaveLength(beforeWithdrawal);
 });
 
 test("counts a booking request once and keeps address and phone outside the event", async ({ page, baseURL }) => {

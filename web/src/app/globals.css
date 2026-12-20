@@ -8,6 +8,7 @@
 }
 
 * { box-sizing: border-box; }
+.enhance { display: contents; }
 body {
   margin: 0;
   background: white;

@@ -16,3 +16,6 @@ next-env.d.ts
 *.sqlite-*
 *.db
 *.db-*
+
+/.enhance/
+/public/enhance/
