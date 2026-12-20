@@ -47,3 +47,11 @@ export interface ReviewSummary {
 export function isService(kind: PageKind) {
   return ["service", "city-service", "tv", "brand"].includes(kind);
 }
+
+export function readsReviews(kind: PageKind) {
+  return isService(kind) || ["city", "home", "areas", "section", "directory"].includes(kind);
+}
+
+export function readsPrices(kind: PageKind) {
+  return isService(kind) || kind === "booking";
+}

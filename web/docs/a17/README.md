@@ -42,6 +42,8 @@ The site validates association and re-encodes the file even if the source alread
 
 For C5 and C7, an authenticated, bodyless `POST /api/site/refresh?feed=photos` can expire a cached public feed. The other accepted feed names are `jobs`, `reviews`, and `prices`. Only the production reader accepts the separate server-only `X-Site-Refresh` proof from `SITE_REFRESH_SECRET`. Keep the secret and all request headers out of logs. The caller cannot supply an arbitrary cache tag or page. The next request refreshes the feed. Ordinary ISR remains the fallback.
 
+The offline build never reads from the CRM. Its initial HTML has no CRM fetch tags. Each accepted notification also marks the public paths that consume the named feed for regeneration on their next visit, including the home page for reviews and the booking directory for prices. The server derives these paths from the local page catalogue. It does not crawl the site or contact the CRM during the webhook. The home and content pages have a five-minute regeneration interval if a notification is missed.
+
 ## Offline verification
 
 Run `pnpm exec vitest run src/server/photos/photos.test.ts` and `pnpm verify:public-blocks --layout` in sequence from `web/`. The latter tests real local HTTP, raw HTML, matching and mismatched city filters, no flag, revocation, file metadata, cross-origin denial, local owner upload, gallery, brand caption and return of the original illustration. A flat color is a synthetic file fixture only. Development captures stay in ignored reports. The disconnected build tests the closed routes separately. Keep A7 pending until approved data and the remaining migration differences have been checked.
