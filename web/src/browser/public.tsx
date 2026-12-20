@@ -12,6 +12,8 @@ firstVisit();
 
 const header = document.querySelector<HTMLElement>(".site-header");
 if (header) attachHeader(header);
+const commercial = document.querySelector<HTMLUListElement>(".tg-commercial__list");
+if (commercial) void import("./commercial").then(({ commercialCarousel }) => commercialCarousel(commercial));
 const lighting = document.querySelector<HTMLElement>("[data-light-estimate]");
 if (lighting) void import("./lighting").then(({ enableLighting }) => enableLighting(lighting));
 const search = document.querySelector("[data-search-root]");

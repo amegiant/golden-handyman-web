@@ -1,5 +1,26 @@
 # Usability review
 
+## Commercial locations on the current home page
+
+The original 14 location marks, heading, introduction and non-affiliation
+statement are in the initial HTML. The row shows three marks at 390 px
+and eight at 1440 px. A single item advances after a three-second pause.
+Hovering pauses rotation and restores the source color. Focus on the list,
+swiping or choosing an arrow stops automatic rotation until the visitor
+restarts it. Reduced motion starts paused and disables slide transitions.
+Without scripts the same row scrolls natively.
+
+| View | First position | After advancing |
+| --- | --- | --- |
+| 390 px | [Mobile](commercial/commercial-390.png) | [Mobile](commercial/commercial-alt-390.png) |
+| 1440 px | [Desktop](commercial/commercial-1440.png) | [Desktop](commercial/commercial-alt-1440.png) |
+
+Run `pnpm exec playwright test e2e/commercial.spec.ts` after the build.
+It checks the complete cycle, keyboard and pointer control, motion
+preferences, the original order, image loading and the no-script version.
+
+## Historical A8 screenshots
+
 Compare the local A7 baseline with the A8 build. The images are captured without external resources or live integrations. The homepage reflects the privacy-safe substitute described in the A5 notes.
 
 | Page | Width | Before | After |
