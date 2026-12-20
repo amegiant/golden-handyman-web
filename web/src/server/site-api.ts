@@ -1,3 +1,5 @@
+import { feedTags } from "./feed-tags";
+
 const liveOrigin = "https://crm.golden-handyman.com";
 const limit = 256 * 1024;
 
@@ -56,7 +58,7 @@ export async function publicFeed(route: "jobs" | "reviews", city?: string, trans
       ...(connection.fixture ? { cache: "no-store" } : {
         cache: "force-cache", next: {
           revalidate: route === "reviews" ? 86_400 : 3600,
-          tags: [route === "reviews" ? "public-reviews" : "site-jobs"],
+          tags: [feedTags[route]],
         },
       }),
     });

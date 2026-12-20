@@ -1,0 +1,507 @@
+{
+  "lighthouse": "13.9.0",
+  "profile": "mobile, simulated 4G, three visits, median LCP/CLS, separate synthetic interactions",
+  "reference": "Local A1 snapshot with third parties, scripts and embeds disabled",
+  "pages": [
+    {
+      "path": "/",
+      "lcpMs": 1401,
+      "cls": 0,
+      "inpMs": 168,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1499,
+          1384,
+          1401
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          168,
+          352,
+          136
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 2808,
+        "cls": 0.00003,
+        "faster": true,
+        "lcpMsSaved": 1408,
+        "trials": [
+          {
+            "lcpMs": 3045,
+            "cls": 0.00103
+          },
+          {
+            "lcpMs": 2749,
+            "cls": 0.00003
+          },
+          {
+            "lcpMs": 2808,
+            "cls": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "/handyman-denver/",
+      "lcpMs": 958,
+      "cls": 0,
+      "inpMs": 112,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1470,
+          933,
+          958
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          112,
+          152,
+          112
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 2584,
+        "cls": 0,
+        "faster": true,
+        "lcpMsSaved": 1626,
+        "trials": [
+          {
+            "lcpMs": 1517,
+            "cls": 0.00003
+          },
+          {
+            "lcpMs": 2623,
+            "cls": 0
+          },
+          {
+            "lcpMs": 2584,
+            "cls": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/service-areas/centennial/",
+      "lcpMs": 1469,
+      "cls": 0,
+      "inpMs": 176,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1476,
+          1398,
+          1469
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          96,
+          176,
+          216
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 2430,
+        "cls": 0.00004,
+        "faster": true,
+        "lcpMsSaved": 960,
+        "trials": [
+          {
+            "lcpMs": 2431,
+            "cls": 0.00004
+          },
+          {
+            "lcpMs": 2419,
+            "cls": 0.00003
+          },
+          {
+            "lcpMs": 2430,
+            "cls": 0.00004
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
+      "lcpMs": 1171,
+      "cls": 0,
+      "inpMs": 152,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          941,
+          1285,
+          1171
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          152,
+          112,
+          208
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 3919,
+        "cls": 0,
+        "faster": true,
+        "lcpMsSaved": 2748,
+        "trials": [
+          {
+            "lcpMs": 5221,
+            "cls": 0
+          },
+          {
+            "lcpMs": 3919,
+            "cls": 0
+          },
+          {
+            "lcpMs": 2672,
+            "cls": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/plumbing-fixtures/faucet-replacement/",
+      "lcpMs": 1237,
+      "cls": 0,
+      "inpMs": 120,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1324,
+          953,
+          1237
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          120,
+          96,
+          240
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 4491,
+        "cls": 0,
+        "faster": true,
+        "lcpMsSaved": 3254,
+        "trials": [
+          {
+            "lcpMs": 5136,
+            "cls": 0
+          },
+          {
+            "lcpMs": 4314,
+            "cls": 0.00128
+          },
+          {
+            "lcpMs": 4491,
+            "cls": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "/services/drywall-repair/",
+      "lcpMs": 947,
+      "cls": 0,
+      "inpMs": 128,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1375,
+          947,
+          933
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          96,
+          392,
+          128
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 4841,
+        "cls": 0.00004,
+        "faster": true,
+        "lcpMsSaved": 3894,
+        "trials": [
+          {
+            "lcpMs": 4603,
+            "cls": 0.00128
+          },
+          {
+            "lcpMs": 5158,
+            "cls": 0
+          },
+          {
+            "lcpMs": 4841,
+            "cls": 0.00004
+          }
+        ]
+      }
+    },
+    {
+      "path": "/tv-mounting-in-the-denver-area/",
+      "lcpMs": 1251,
+      "cls": 0,
+      "inpMs": 128,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          946,
+          1251,
+          1310
+        ],
+        "cls": [
+          0,
+          0,
+          0
+        ],
+        "inpMs": [
+          128,
+          136,
+          112
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 3548,
+        "cls": 0,
+        "faster": true,
+        "lcpMsSaved": 2297,
+        "trials": [
+          {
+            "lcpMs": 4760,
+            "cls": 0.00004
+          },
+          {
+            "lcpMs": 2571,
+            "cls": 0
+          },
+          {
+            "lcpMs": 3548,
+            "cls": 0
+          }
+        ]
+      }
+    },
+    {
+      "path": "/2026/10/09/loose-towel-bar-check-mount/",
+      "lcpMs": 892,
+      "cls": 0.00079,
+      "inpMs": 104,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          798,
+          892,
+          946
+        ],
+        "cls": [
+          0,
+          0.00079,
+          0.00079
+        ],
+        "inpMs": [
+          104,
+          128,
+          88
+        ],
+        "interactions": [
+          12,
+          12,
+          11
+        ]
+      },
+      "reference": {
+        "lcpMs": 1666,
+        "cls": 0.00003,
+        "faster": true,
+        "lcpMsSaved": 773,
+        "trials": [
+          {
+            "lcpMs": 1670,
+            "cls": 0
+          },
+          {
+            "lcpMs": 1663,
+            "cls": 0.00003
+          },
+          {
+            "lcpMs": 1666,
+            "cls": 0.00119
+          }
+        ]
+      }
+    },
+    {
+      "path": "/gallery/",
+      "lcpMs": 1111,
+      "cls": 0.00006,
+      "inpMs": 112,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          1111,
+          1090,
+          1234
+        ],
+        "cls": [
+          0.00006,
+          0.00006,
+          0
+        ],
+        "inpMs": [
+          112,
+          224,
+          104
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 34291,
+        "cls": 0,
+        "faster": true,
+        "lcpMsSaved": 33179,
+        "trials": [
+          {
+            "lcpMs": 34294,
+            "cls": 0
+          },
+          {
+            "lcpMs": 34229,
+            "cls": 0
+          },
+          {
+            "lcpMs": 34291,
+            "cls": 0.0211
+          }
+        ]
+      }
+    },
+    {
+      "path": "/contact/",
+      "lcpMs": 781,
+      "cls": 0,
+      "inpMs": 152,
+      "scriptGzipBytes": 17517,
+      "exceeded": [],
+      "trials": {
+        "lcpMs": [
+          781,
+          784,
+          780
+        ],
+        "cls": [
+          0,
+          0,
+          0.00019
+        ],
+        "inpMs": [
+          152,
+          256,
+          136
+        ],
+        "interactions": [
+          12,
+          12,
+          12
+        ]
+      },
+      "reference": {
+        "lcpMs": 2168,
+        "cls": 0.00016,
+        "faster": true,
+        "lcpMsSaved": 1387,
+        "trials": [
+          {
+            "lcpMs": 2168,
+            "cls": 0.00016
+          },
+          {
+            "lcpMs": 2136,
+            "cls": 0.00016
+          },
+          {
+            "lcpMs": 2176,
+            "cls": 0
+          }
+        ]
+      }
+    }
+  ]
+}

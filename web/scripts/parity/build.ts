@@ -1,6 +1,38 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { globSync, readFileSync } from "node:fs";
+import { dirname, join, relative, resolve } from "node:path";
 import { files, guideValid, inspectPage, mapsValid, protection, robotsValid } from "./launch.ts";
+
+type Trace = { files: string[]; symlinks?: [number, string, number?][] };
+
+export function verifyServerTraces(root: string) {
+  const app = dirname(resolve(root));
+  const entries = globSync(["*.nft.json", "server/**/*.nft.json"], { cwd: root });
+  for (const name of entries) {
+    const file = join(root, name);
+    const output = JSON.parse(readFileSync(file, "utf8")) as Trace & { additionalRoots?: (Trace & { path: string })[] };
+    const source = (base: string, filename: string) => {
+      const path = relative(app, resolve(base, filename)).replaceAll("\\", "/");
+      if (path.startsWith("node_modules/")) return;
+      const privateFolder = /(?:^|\/)(?:inventory|reports|test-results|playwright-report|\.lighthouseci|\.git)(?:\/|$)/;
+      const restricted = /(?:^|\/)\.env(?:\.|$)|\.(?:pem|key|db|sqlite)(?:-|$)/;
+      if ((privateFolder.test(path) && !path.startsWith("scripts/inventory/")) ||
+          restricted.test(path) || /^(?:docs|e2e|tests)\//.test(path)) {
+        throw new Error("Private or development paths included in server trace");
+      }
+    };
+    const check = (trace: Trace, base: string) => {
+      for (const path of trace.files) source(base, path);
+      for (const [, target, index] of trace.symlinks ?? []) {
+        const root = index === undefined ? base : index === -1 ? dirname(file) :
+          resolve(dirname(file), output.additionalRoots![index]!.path);
+        source(root, target);
+      }
+    };
+    check(output, dirname(file));
+    for (const extra of output.additionalRoots ?? []) check(extra, resolve(dirname(file), extra.path));
+  }
+  console.log("Checked server traces for private files", entries.length);
+}
 
 export function verifyBuild(root: string, paths: string[], production: boolean) {
   const directory = join(root, "server/app");
@@ -34,6 +66,7 @@ export function verifyBuild(root: string, paths: string[], production: boolean) 
 }
 
 if (import.meta.main) {
+  verifyServerTraces(".next");
   const paths: string[] = JSON.parse(readFileSync("content/paths.json", "utf8"));
   verifyBuild(".next", [...paths, "/partners/"], process.env.SITE_ENV === "production");
 }

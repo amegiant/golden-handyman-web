@@ -1,3 +1,5 @@
+import { projectPictures } from "@/server/photos/feed";
+import { placePictures } from "@/content/project-pictures";
 import { getPage } from "@/content/pages";
 import { laborPrice, type Offer } from "@/lib/booking";
 import { offers } from "@/server/booking";
@@ -66,12 +68,14 @@ function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI
 export async function SiteTemplate({ page }: Props) {
   const project = isService(page.kind) || page.kind === "city";
   const service = isService(page.kind);
-  const [reviews, work, prices] = await Promise.all([
+  const [reviews, work, prices, pictures] = await Promise.all([
     project || ["home", "areas", "section", "directory"].includes(page.kind) ? reviewSummary(fetch, page.city) : undefined,
     localWork(page),
     service || page.kind === "booking" ? offers(page.path) : [],
+    projectPictures(page),
   ]);
   const $ = prepareDocument(page);
+  placePictures($, page, pictures);
   const hasReviews = reviews?.items.some(item => !page.city || !item.city || item.city === page.city);
   if (work || ((isAreaPage(page) || service) && hasReviews)) {
     const site = $(".gh-site").first();

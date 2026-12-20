@@ -92,3 +92,33 @@
   .migrated .recent-list li { display: grid; gap: 0; padding: 6px 0 14px; }
   .recent-list time { font-size: 14px; }
 }
+.migrated .approved-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+  margin-block: 24px;
+}
+.migrated .approved-example { margin-block: clamp(28px, 4vw, 48px); }
+.migrated .approved-example figure { max-width: 660px; margin-inline: auto; }
+.migrated figure.approved-work {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  justify-self: center;
+}
+.migrated .approved-work > a { display: block; }
+.migrated figure.approved-work > a > img {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  padding: 0;
+}
+.migrated figure.approved-work > figcaption {
+  margin-top: 10px;
+  font: 700 15px/1.45 var(--accent-font);
+  color: var(--ink);
+}
