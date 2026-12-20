@@ -1,0 +1,94 @@
+.migrated .gh-site .local-story {
+  margin-block: clamp(30px, 5vw, 64px);
+  color: var(--ink);
+}
+.local-story .local-projects {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(310px, 1fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: start;
+}
+.local-projects > :only-child { grid-column: 1 / -1; }
+.migrated .gh-site .local-story h2 {
+  color: var(--ink);
+  margin: 0;
+  font: 800 clamp(25px, 2.4vw, 36px)/1.2 var(--accent-font);
+  letter-spacing: -.04em;
+}
+.migrated .gh-site .local-story h3 {
+  margin: 16px 0 0;
+  font: 700 16px/1.4 var(--accent-font);
+  letter-spacing: -.02em;
+}
+.migrated .local-story ul {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+.migrated .local-story li { margin: 0; padding: 0; }
+.migrated .local-story li::before { display: none; }
+.migrated .local-story a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.migrated .recent-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+.recent-list time { flex-shrink: 0; color: #535e57; font: 15px/1.4 Arial, sans-serif; }
+.migrated .gh-site .recent-list a { text-decoration: underline; text-underline-offset: 4px; }
+.local-lists section + section { margin-top: 32px; }
+.migrated .local-story .popular-list, .migrated .local-story .area-zips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.migrated .gh-site .popular-list a {
+  background: var(--gold);
+  padding: 9px 15px;
+  border-radius: 7px;
+}
+.migrated .gh-site .local-story a:hover { color: #fff; background: var(--ink); }
+.local-story .area-diagram { padding: clamp(18px, 2vw, 30px); background: #f5f6f3; border-radius: 16px; }
+.local-story .area-diagram figure { margin: 12px 0; text-align: center; }
+.local-story .coverage-map { display: block; width: 100%; max-width: 390px; margin: auto; }
+.local-story .area-diagram figcaption { font: 14px/1.4 Arial, sans-serif; color: #515b53; }
+.migrated .local-story .area-zips { margin: 10px 0; }
+.migrated .area-zips li {
+  padding: 4px 9px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  border-radius: 5px;
+  background: #fff;
+}
+.migrated .gh-site .local-story p { margin-top: 10px; color: #49534b; font-size: 16px; line-height: 1.6; }
+.local-projects + .approved-reviews { margin-top: clamp(28px, 4vw, 48px); }
+.approved-quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 275px), 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+.migrated .approved-quotes blockquote {
+  border-left: 5px solid var(--gold);
+  background-color: #f5f6f3;
+  color: var(--ink);
+  font: 18px/1.5 Arial, sans-serif;
+  margin: 0;
+  padding: 20px 22px;
+}
+@media (max-width: 820px) {
+  .local-story .local-projects { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .migrated .recent-list li { display: grid; gap: 0; padding: 6px 0 14px; }
+  .recent-list time { font-size: 14px; }
+}

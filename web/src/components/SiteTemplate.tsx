@@ -10,23 +10,31 @@ import { isService, type SitePage, type ReviewSummary } from "@/content/types";
 import { ProjectPage } from "./ProjectPage";
 import { Breadcrumbs, SocialTags } from "./PageSeo";
 import { EstimateForm } from "./EstimateForm";
-import { SourceReviews, Trust } from "./ContentBlocks";
+import { LocalProjects } from "./LocalWork";
+import { isAreaPage, localWork, type LocalWork } from "@/server/local-work";
+import { Reviews, SourceReviews, Trust } from "./ContentBlocks";
 import { optionsFor } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
 import { visibleQuestions } from "@/content/questions";
 import { BookingLink, BookingPanel, BookingProvider } from "./RequestPaths";
 
-type Props = { page: SitePage; reviews?: ReviewSummary; prices?: Offer[] };
+type Props = { page: SitePage; reviews?: ReviewSummary; prices?: Offer[]; work?: LocalWork };
 
 // Render just the ancestors of interactive regions as React elements. The
 // sanitized public copy remains static HTML and works without hydration.
-function PageContent({ page, reviews, prices, $ }: Props & { $: CheerioAPI }) {
-  const slots = ".slot-estimate, .slot-reviews, .slot-trust, .slot-booking-link";
+function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI }) {
+  const slots = ".slot-local-projects, .slot-estimate, .slot-reviews, .slot-trust, .slot-booking-link";
   const parents = new Set($(slots).parents().toArray());
   function render(node: AnyNode, key: number): ReactNode {
     if (node.type === "text") return node.data;
     if (node.type !== "tag") return null;
     const el = $(node);
+    if (el.hasClass("slot-local-projects")) return (
+      <div className="gh-shell local-story" key={key}>
+        <LocalProjects page={page} work={work} />
+        <Reviews page={page} reviews={reviews} />
+      </div>
+    );
     if (el.hasClass("slot-estimate")) return (
       <Fragment key={key}>
         {isService(page.kind) && <div className="enhance" data-window-root><BookingPanel /></div>}
@@ -57,12 +65,22 @@ function PageContent({ page, reviews, prices, $ }: Props & { $: CheerioAPI }) {
 
 export async function SiteTemplate({ page }: Props) {
   const project = isService(page.kind) || page.kind === "city";
-  const reviews = project || ["home", "areas", "section", "directory"].includes(page.kind)
-    ? await reviewSummary() : undefined;
   const service = isService(page.kind);
-  const prices = service || page.kind === "booking" ? await offers(page.path) : [];
+  const [reviews, work, prices] = await Promise.all([
+    project || ["home", "areas", "section", "directory"].includes(page.kind) ? reviewSummary(fetch, page.city) : undefined,
+    localWork(page),
+    service || page.kind === "booking" ? offers(page.path) : [],
+  ]);
   const $ = prepareDocument(page);
-  const source = <PageContent $={$} page={page} reviews={reviews} prices={prices} />;
+  const hasReviews = reviews?.items.some(item => !page.city || !item.city || item.city === page.city);
+  if (work || ((isAreaPage(page) || service) && hasReviews)) {
+    const site = $(".gh-site").first();
+    const view = site.children(".gh-view").first();
+    const first = (view.length ? view : site).children().first();
+    const intro = first.next(".gh-city-local");
+    (intro.length ? intro : first).after('<div class="slot-local-projects"></div>');
+  }
+  const source = <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
   const content = project ? <ProjectPage page={page}>{source}</ProjectPage> : source;
   return (

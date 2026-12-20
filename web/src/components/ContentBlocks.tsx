@@ -35,15 +35,16 @@ export function Trust({ reviews }: { reviews?: ReviewSummary }) {
 
 export function Reviews({ page, reviews }: { page: SitePage; reviews?: ReviewSummary }) {
   if (!reviews?.items.length || !reviews.count) return null;
-  const local = page.kind === "city" ? reviews.items.filter(item => item.city === page.city) : [];
-  const relevant = local.length ? local : reviews.items;
+  const local = page.city ? reviews.items.filter(item => item.city === page.city) : [];
+  const relevant = local.length ? local : page.city ? reviews.items.filter(item => !item.city) : reviews.items;
+  if (!relevant.length) return null;
   const rank = (item: (typeof relevant)[number]) => Number(item.services.includes(page.path));
-  const ordered = relevant.toSorted((a, b) => rank(b) - rank(a));
+  const ordered = relevant.toSorted((a, b) => rank(b) - rank(a)).slice(0, 3);
   return (
-    <section className="shell reviews" data-crm="reviews">
+    <section className="approved-reviews" data-crm="reviews">
       <h2>{local.length ? `Reviews from ${page.city}` : "Google reviews"}</h2>
-      <p>{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>
-      {ordered.map(({ text }, i) => <blockquote key={i}>{text}</blockquote>)}
+      <p>{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews overall</p>
+      <div className="approved-quotes">{ordered.map(({ text }, i) => <blockquote key={i}>{text}</blockquote>)}</div>
     </section>
   );
 }

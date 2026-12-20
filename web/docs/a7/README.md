@@ -57,3 +57,7 @@ After building, run `pnpm ci:counters` on an idle local machine and provide `--c
 ## Structured data checks (3v)
 
 The [production-mode report](../seo-3v/seo-parity.html) includes five raw HTML checks for the local provider and services, linked Offer and visible price, internal breadcrumbs, visible FAQ pairs, and BlogPosting. Build validation also runs these checks independently of the private A1 snapshot. The JSON report adds a per-page FAQ breakdown. An unmatched entry is numbered from 1 in the historical FAQ. This breakdown does not exempt any changed source property from the original comparison. See [the review notes](../seo-3v/README.md) for the overlapping launch blockers and disabled automatic links.
+
+## Data-backed locations (A16)
+
+The [area route list and offline checks](../a16/README.md) distinguish the 35 cities, ten local service pages and single directory. Use approved locations from the actual candidate for the release check. A keyless development fixture can prove that a block renders in HTML but cannot approve production data.
