@@ -54,7 +54,7 @@ html { scroll-padding-top: 110px; }
   .mobile-actions a { min-height: 48px; font-size: 15px; }
   .mobile-actions .text-action { background: var(--ink); color: white; }
   .navigation nav { gap: 0; }
-  .menu-toggle[open] + nav, .search-panel { max-height: calc(100dvh - var(--actions-space) - 110px); overflow-y: auto; }
+  .navigation nav, .search-panel { max-height: calc(100dvh - var(--actions-space) - 110px); overflow-y: auto; }
   .navigation { gap: 8px; }
 }
 @media (max-height: 530px) and (min-width: 1025px) {

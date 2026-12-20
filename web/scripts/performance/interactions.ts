@@ -8,10 +8,11 @@ import { setTimeout as pause } from "node:timers/promises";
 import { median, syntheticINP, violations } from "./limits.ts";
 import paths from "./pages.json" with { type: "json" };
 
-const origin = "http://127.0.0.1:3103";
+const counters = process.argv.includes("--counters");
+const origin = counters ? "http://127.0.0.1:3104" : "http://127.0.0.1:3103";
 const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH ||
   (existsSync("/usr/bin/chromium") ? "/usr/bin/chromium" : undefined);
-const server = spawn(process.execPath, ["scripts/start.ts", "--port", "3103"], {
+const server = spawn(process.execPath, counters ? ["scripts/performance/counters.ts"] : ["scripts/start.ts", "--port", "3103"], {
   stdio: ["ignore", "inherit", "inherit"],
   env: { ...process.env, LEAD_MODE: "demo", ANALYTICS_MODE: "", CRM_PUBLIC_READS: "off" },
 });
@@ -52,14 +53,17 @@ try {
         if (response.request().resourceType() === "script") scripts.push(response.body());
       });
       await page.addInitScript(() => {
-        const timings: { interactionId: number; duration: number; event: string; inputDelay: number; processing: number }[] = [];
+        const timings: { interactionId: number; duration: number; event: string; control: string; inputDelay: number; processing: number }[] = [];
         Object.assign(window, { timings });
         const save = (list: PerformanceObserverEntryList) => {
           for (const entry of list.getEntries()) {
             const { interactionId, duration } = entry as PerformanceEventTiming;
             const { processingStart, processingEnd } = entry as PerformanceEventTiming;
+            const target = (entry as PerformanceEventTiming).target;
             if (interactionId) timings.push({
               interactionId, duration, event: entry.name,
+              control: target instanceof Element ? ["menu-toggle", "services-toggle", "service-search", "call-action", "text-action"]
+                .find(key => target.closest("." + key)) ?? "other" : "other",
               inputDelay: Math.round(processingStart - entry.startTime),
               processing: Math.round(processingEnd - processingStart),
             });
@@ -74,6 +78,12 @@ try {
       });
       const response = await page.goto(origin + path, { waitUntil: "networkidle", timeout: 60_000 });
       if (response?.status() !== 200 || blocked || !scripts.length) throw new Error("Unmeasurable page " + path);
+      if (counters) {
+        await page.waitForFunction(() => (window as Window & { labCounters?: string[] }).labCounters?.length === 4,
+          undefined, { timeout: 6000 });
+        const tags = await page.evaluate(() => (window as Window & { labCounters?: string[] }).labCounters!.sort().join(","));
+        if (tags !== "clarity,gtag,gtm,pixel") throw new Error("Consent or counters missing");
+      }
       const inline = await page.evaluate(() => [...document.scripts]
         .filter(tag => !tag.src && tag.type !== "application/ld+json").map(tag => tag.textContent ?? ""));
       const scriptGzipBytes = [...await Promise.all(scripts), ...inline.map(value => Buffer.from(value))]
@@ -96,7 +106,7 @@ try {
       const inpMs = syntheticINP(entries);
       const exceeded = violations({ inpMs, scriptGzipBytes }, service ? ["inpMs", "scriptGzipBytes"] : ["inpMs"]);
       const slowest = entries.find(entry => entry.duration === inpMs);
-      const row = { path, service, inpMs, slowest, scriptGzipBytes, interactions: new Set(entries.map(e => e.interactionId)).size, exceeded };
+      const row = { path, service, inpMs, slowest, loadedTags: counters ? 4 : 0, scriptGzipBytes, interactions: new Set(entries.map(e => e.interactionId)).size, exceeded };
       results.push(row);
       console.log(JSON.stringify(row));
       // Keep every visit, including slow outliers, in the local report.
@@ -114,7 +124,7 @@ try {
       }
     }
     await mkdir("reports", { recursive: true });
-    await writeFile("reports/interactions.json", JSON.stringify(results, null, 2) + "\n");
+    await writeFile(counters ? "reports/interactions-counters.json" : "reports/interactions.json", JSON.stringify(results, null, 2) + "\n");
   } finally { await browser.close(); }
 } finally {
   if (server.exitCode === null) {

@@ -17,6 +17,7 @@ pnpm build
 pnpm e2e
 pnpm screenshots
 pnpm ci:performance
+pnpm ci:counters
 ```
 
 Playwright starts the production build on port 3100. Run the two browser

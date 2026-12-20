@@ -7,7 +7,7 @@ export default defineConfig([
   ...typescript,
   // LHCI loads these two configuration files through CommonJS.
   {
-    files: ["lighthouserc.cjs", "scripts/performance/replay.cjs"],
+    files: ["lighthouserc.cjs", "scripts/performance/replay.cjs", "scripts/performance/counters.cjs"],
     rules: { "@typescript-eslint/no-require-imports": "off" },
   },
   globalIgnores([

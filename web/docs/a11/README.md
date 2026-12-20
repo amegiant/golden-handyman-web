@@ -45,3 +45,7 @@ Keep the values in `.env.example` blank. Production requires both `SITE_ENV=prod
 | `GOOGLE_SITE_VERIFICATION` | Optional public homepage verification field at production build. A1 found a Google verification tag on the home page. The value was excluded from this repository. |
 
 Before any live use, review the privacy notice, vendor settings, consent and retention terms with the owner. Check Google Tag Assistant, GA4 DebugView, Ads diagnostics, Meta Test Events and Clarity in an approved non-customer environment. Confirm a single receipt per request and no extra tags on decline. Confirm Search Console access and business profile ownership with the authorized owner. Do not change DNS for these checks. The public phone number is unchanged. No accounts, IDs, tokens or paid services were set up here.
+
+## Script scheduling
+
+Google tags run asynchronously after the interactive document and consent. The single Google tag configures both GA4 and Ads. Pixel and Clarity wait for the load event and idle time. Pending insertions recheck permission and are cancelled on withdrawal. No vendor script is present in the original HTML. The [consented performance lab](../a13/README.md#consented-run) tests both loading phases on loopback.

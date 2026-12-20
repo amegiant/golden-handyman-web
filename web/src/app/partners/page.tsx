@@ -18,6 +18,9 @@ export default function Partners() {
   const partners = publicPartners();
   return (
     <div className="migrated partners" data-template="partners">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org", "@type": "WebPage", "@id": url, url, name: title, description,
+      }).replaceAll("<", "\\u003c") }} />
       <section className="shell partners-intro">
         <div className="eyebrow">{business.name} · Denver area</div>
         <h1>Our <em>partners</em></h1>

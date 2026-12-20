@@ -5,7 +5,7 @@ import publicReviews from "../../content/google-reviews.json";
 export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   return (
     <>
-      {reviews && <p className="review-count">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
+      {reviews && <p className="review-count" data-crm="rating">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
       <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
         {publicReviews.map((text, i) => (
           <figure key={i}>
@@ -27,7 +27,7 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
 export function Trust({ reviews }: { reviews?: ReviewSummary }) {
   return (
     <p className="trust">
-      {reviews && reviews.count > 0 && <span>{reviews.rating.toFixed(1)} on Google ({reviews.count} reviews)</span>}
+      {reviews && reviews.count > 0 && <span data-crm="rating">{reviews.rating.toFixed(1)} on Google ({reviews.count} reviews)</span>}
       {business.trust.map(item => <span key={item}>{item}</span>)}
     </p>
   );
@@ -40,7 +40,7 @@ export function Reviews({ page, reviews }: { page: SitePage; reviews?: ReviewSum
   const rank = (item: (typeof relevant)[number]) => Number(item.services.includes(page.path));
   const ordered = relevant.toSorted((a, b) => rank(b) - rank(a));
   return (
-    <section className="shell reviews">
+    <section className="shell reviews" data-crm="reviews">
       <h2>{local.length ? `Reviews from ${page.city}` : "Google reviews"}</h2>
       <p>{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>
       {ordered.map(({ text }, i) => <blockquote key={i}>{text}</blockquote>)}

@@ -4,7 +4,7 @@ import { median, violations } from "./limits.ts";
 import paths from "./pages.json" with { type: "json" };
 
 type InteractionSample = {
-  path: string; service: boolean; inpMs: number; scriptGzipBytes: number; interactions: number;
+  path: string; loadedTags?: number; service: boolean; inpMs: number; scriptGzipBytes: number; interactions: number;
 };
 type LabSample = { path: string; lcpMs: number; cls: number; version: string };
 
@@ -33,6 +33,13 @@ async function readLab(directory: string, port: number): Promise<LabSample[]> {
     type RequestRecord = {
       url: string; resourceType: string; statusCode: number; transferSize: number; protocol: string;
     };
+    if (port === 3104) {
+      const tags = requests.filter((request: RequestRecord) => request.resourceType === "Script" &&
+        request.statusCode === 200 && request.url.startsWith(url.origin + "/__lab/"));
+      if (new Set(tags.map((tag: RequestRecord) => new URL(tag.url).pathname)).size !== 4) {
+        throw new Error("Expected four local counter scripts per page");
+      }
+    }
     if (requests.some((request: RequestRecord) => {
       if (port === 3102 && request.resourceType === "Script") return true;
       if (!request.url.startsWith("http") || new URL(request.url).origin === url.origin) return false;
@@ -58,9 +65,10 @@ function three<T extends { path: string }>(items: T[], path: string) {
   return rows;
 }
 
-const current = await readLab("reports/lighthouse", 3101);
+const counters = process.argv.includes("--counters");
+const current = counters ? await readLab("reports/lighthouse-counters", 3104) : await readLab("reports/lighthouse", 3101);
 const legacy = process.argv.includes("--compare") ? await readLab("reports/legacy", 3102) : undefined;
-const measurements: InteractionSample[] = await json("reports/interactions.json");
+const measurements: InteractionSample[] = await json(counters ? "reports/interactions-counters.json" : "reports/interactions.json");
 if (measurements.length !== paths.length * 3) throw new Error("Unexpected interaction run count");
 if (new Set([...current, ...legacy ?? []].map(entry => entry.version)).size !== 1) {
   throw new Error("Lighthouse versions must match");
@@ -70,6 +78,7 @@ const pages = paths.map(path => {
   const lab = three(current, path);
   const samples = three(measurements, path);
   if (samples.some(sample => !sample.interactions)) throw new Error("Missing interaction samples");
+  if (counters && samples.some(s => s.loadedTags !== 4)) throw new Error("Missing consented scripts");
   const original = legacy && three(legacy, path);
   const oldLcp = original && median(original.map(v => v.lcpMs));
   const oldCls = original && median(original.map(v => v.cls));
@@ -83,7 +92,7 @@ const pages = paths.map(path => {
     ? ["lcpMs", "cls", "inpMs", "scriptGzipBytes"] : ["lcpMs", "cls", "inpMs"]);
   if (exceeded.length || (oldLcp !== undefined && values.lcpMs >= oldLcp)) process.exitCode = 1;
   return {
-    path, lcpMs: Math.round(values.lcpMs), cls: Number(values.cls.toFixed(5)),
+    path, loadedTags: counters ? samples[0]!.loadedTags : undefined, lcpMs: Math.round(values.lcpMs), cls: Number(values.cls.toFixed(5)),
     inpMs: values.inpMs, scriptGzipBytes: values.scriptGzipBytes, exceeded,
     trials: {
       lcpMs: lab.map(v => Math.round(v.lcpMs)),
@@ -101,10 +110,11 @@ const pages = paths.map(path => {
 
 const summary = {
   lighthouse: current[0]!.version,
+  counters: counters ? "consented loopback fixtures" : undefined,
   profile: "mobile, simulated 4G, three visits, median LCP/CLS, separate synthetic interactions",
   reference: legacy ? "Local A1 snapshot with third parties, scripts and embeds disabled" : undefined,
   pages,
 };
-await writeFile("reports/performance.json", JSON.stringify(summary, null, 2) + "\n");
+await writeFile(counters ? "reports/performance-counters.json" : "reports/performance.json", JSON.stringify(summary, null, 2) + "\n");
 console.log("Pages checked", pages.length, "over budget", pages.filter(p => p.exceeded.length).length);
 if (legacy) console.log("Lower median LCP than the offline snapshot", pages.filter(p => p.reference?.faster).length);

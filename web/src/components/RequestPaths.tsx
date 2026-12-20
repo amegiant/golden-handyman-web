@@ -53,7 +53,7 @@ export function BookingLink({ choice }: { choice?: BookingChoice }) {
   const { offer } = useContext(Availability);
   const price = offer?.slots.length ? offer.laborCents : choice?.available && choice.laborCents;
   if (!price || !Number.isSafeInteger(price) || price <= 0) return null;
-  return <a href="#pick-a-time" className="button booking-link">Pick a time <span>from {laborPrice(price)}, labor</span></a>;
+  return <a href="#pick-a-time" className="button booking-link" data-crm="price">Pick a time <span>from {laborPrice(price)}, labor</span></a>;
 }
 
 export function BookingPanel() {

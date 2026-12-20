@@ -38,3 +38,21 @@ it("leaves public pages and non-navigation requests alone", () => {
   expect(match("/index.php?page_id=12&url=https://example.invalid")?.headers.get("location")).toBe("http://localhost/");
   expect(match("/?paged=2")?.headers.get("location")).toBe("http://localhost/blog/");
 });
+
+it("normalizes each A1 variant and legacy alias in one step", () => {
+  for (const path of [...paths, "/partners/"]) {
+    if (path === "/") continue;
+    expect(path.endsWith("/")).toBe(true);
+    const response = match(path.slice(0, -1) + "?ref=fixture");
+    expect(response?.status, path).toBe(301);
+    expect(response?.headers.get("location")).toBe("http://localhost" + path + "?ref=fixture");
+    expect(match(path)).toBeUndefined();
+  }
+  for (const [path, target] of Object.entries(rules.paths)) {
+    const response = match(path.endsWith("/") ? path.slice(0, -1) : path + "/");
+    expect(response?.status, path).toBe(target ? 301 : 410);
+    expect(response?.headers.get("location")).toBe(target ? "http://localhost" + target : null);
+  }
+  expect(match("/robots.txt/")?.headers.get("location")).toBe("http://localhost/robots.txt");
+  expect(match("/api/lead", "POST")).toBeUndefined();
+});
