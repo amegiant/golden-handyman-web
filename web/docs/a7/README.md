@@ -1,5 +1,11 @@
 # SEO parity check
 
+## Public pricing
+
+The [pricing amendment](pricing.md) lists the only approved pricing changes.
+Both appear separately in the report. The original word counts, metadata,
+heading order and all unrelated FAQ entries remain mandatory.
+
 ## Follow-up on images
 
 The [photo list](photos-needed.csv) now points to the restored originals.

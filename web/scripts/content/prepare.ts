@@ -3,6 +3,8 @@ import { load, type CheerioAPI } from "cheerio";
 import { business } from "../../src/config/business.ts";
 import { cleanMarkup } from "../../src/content/public-html.ts";
 import type { PageContent } from "../inventory/parse.ts";
+import { applyPricingRule } from "../pricing-change.ts";
+import { hasTimeRate } from "../../src/lib/price-policy.ts";
 import { cityName, pageKind, publicGraph, questions, replaceContacts } from "./metadata.ts";
 import { pageStyles, type StyleBank } from "./styles.ts";
 
@@ -167,6 +169,7 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
   $("main, #main").removeAttr("id");
   for (const el of $("main")) $(el).replaceWith($("<div>").append($(el).contents()));
   replaceReviews($, ctx);
+  const graph = publicGraph(applyPricingRule($, path, meta.jsonLd));
   prepareForms($);
   const images = prepareImages($, ctx, path);
   for (const anchor of $("a")) {
@@ -190,7 +193,6 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
   }
   const kind = pageKind(path);
   const heading = meta.headings.find(h => h.level === 1)?.text;
-  const graph = publicGraph(meta.jsonLd);
   const crumbs = $(".gh-breadcrumb a").toArray().flatMap(a => {
     const target = $(a).attr("href");
     return target && simpleSlug.test(target) && target !== path ? [{ href: target, label: norm($(a).text()) }] : [];
@@ -218,6 +220,7 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
     .replace(/(<\/(?:section|p|article|h[1-4]|details|aside|ul|ol|figure)>)(?=<)/g, "$1\n")
     .replace(/ *\n */g, "\n");
   const markdown = replaceContacts("---\n" + JSON.stringify(front, null, 2) + "\n---\n\n" + markup + "\n");
+  if (hasTimeRate([front, $.text()])) throw new Error("Review the public pricing on " + path);
   if (/ti-review-|wpnonce|wordpress_logged_in|wp-admin|\/author\/|gravatar|(?:[\w.+-]+)@[\w.-]+\.[a-z]{2,}|data:image|<script|\bonclick=/i.test(markdown)) {
     throw new Error("Unapproved markup or contact on " + path);
   }

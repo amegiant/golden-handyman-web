@@ -1,5 +1,6 @@
 import type { PublicReview, ReviewSummary } from "@/content/types";
 import { isCity } from "@/content/service-areas";
+import { mentionsTimeRate } from "@/lib/price-policy";
 import { serviceFor } from "./local-work";
 import { only, publicFeed, record } from "./site-api";
 
@@ -11,7 +12,7 @@ function publicReview(raw: unknown): PublicReview[] {
       (raw.city != null && !isCity(raw.city)) || typeof raw.text !== "string" ||
       !raw.text.trim() || raw.text.length > 1800 || !Array.isArray(raw.services)) return [];
   const normalized = raw.text.normalize("NFKC");
-  if (/[<>@\p{Cc}\p{Cf}]|https?:|www\.|\d{4,}|\d(?:[-+().\s]*\d){6}/iu.test(normalized) ||
+  if (mentionsTimeRate(normalized) || /[<>@\p{Cc}\p{Cf}]|https?:|www\.|\d{4,}|\d(?:[-+().\s]*\d){6}/iu.test(normalized) ||
       /\b(?:street|avenue|boulevard|road|drive|lane|apartment|apt\.?|unit|suite|p\.?o\.? box)\s*#?\s*\d/i.test(normalized) ||
       /\b\d+\s+(?:[a-z]+\s+){1,4}(?:st|street|ave|avenue|blvd|boulevard|rd|road|dr|drive|ct|court|ln|lane|way|pl|place)\b/i.test(normalized) ||
       /\b(?:my name is|i am called|signed by|mrs?\.|ms\.)\s/iu.test(normalized) ||

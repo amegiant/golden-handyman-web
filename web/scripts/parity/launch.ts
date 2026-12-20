@@ -1,5 +1,6 @@
 import { load } from "cheerio";
 import { business } from "../../src/config/business.ts";
+import { hasTimeRate, mentionsTimeRate } from "../../src/lib/price-policy.ts";
 import { structuredIssues } from "./structured.ts";
 import { parseSitemap } from "../inventory/parse.ts";
 
@@ -33,6 +34,14 @@ export function inspectPage(path: string, html: string) {
   const $ = load(html);
   const issues: string[] = [];
   const expected = site + path;
+  const copy = $("body").clone();
+  copy.find("script,style").remove();
+  copy.find("br").before(" ");
+  copy.find("p,h1,h2,h3,h4,h5,h6,section,div,li,label,summary,td,th,footer,header").before(" ").after(" ");
+  const fields = $("meta[content],[title],[alt],[placeholder],[aria-label],input[value]").toArray()
+    .flatMap(element => ["content", "title", "alt", "placeholder", "aria-label", "value"]
+      .map(key => element.attribs[key] ?? ""));
+  if ([$("title").text(), copy.text(), ...fields].some(mentionsTimeRate)) issues.push("time-based pricing");
   if (temporary.test(html)) issues.push("temporary host");
   if (!$("main#main").length || $("template[data-dgst]").length) issues.push("incomplete HTML");
   if ($("meta[name]").toArray().some(node =>
@@ -49,6 +58,7 @@ export function inspectPage(path: string, html: string) {
   let structured = ["invalid JSON-LD"];
   try {
     const docs = $('script[type="application/ld+json"]').toArray().map(node => JSON.parse($(node).text()));
+    if (hasTimeRate(docs) && !issues.includes("time-based pricing")) issues.push("time-based pricing");
     structured = structuredIssues(path, $, docs);
     if (!containsPage(docs, expected) || invalidOrigin(docs) || temporary.test(JSON.stringify(docs))) issues.push("structured origin");
   } catch {
@@ -99,7 +109,8 @@ export function robotsValid(text: string) {
 
 export function guideValid(text: string, paths: string[]) {
   const links = [...text.matchAll(/\]\(([^)]+)\)/g)].map(match => match[1]!);
-  return !temporary.test(text) && [business.phone, business.email, business.name, "## Services", "## Cities"].every(s => text.includes(s)) &&
+  return !temporary.test(text) && !mentionsTimeRate(text) &&
+    [business.phone, business.email, business.name, "## Services", "## Cities"].every(s => text.includes(s)) &&
     ["/", "/services/", "/contact/", "/services/service-areas/", "/handyman-denver/"].every(p => links.includes(site + p)) &&
     links.every(url => url.startsWith(site + "/") && paths.includes(url.slice(site.length)));
 }

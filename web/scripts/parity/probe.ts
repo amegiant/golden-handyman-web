@@ -1,5 +1,6 @@
 import { setTimeout as pause } from "node:timers/promises";
 import { business } from "../../src/config/business.ts";
+import { mentionsTimeRate } from "../../src/lib/price-policy.ts";
 import { blocks, directRedirect, files, guideValid, inspectPage, mapsValid, protection, robotsValid, type Block } from "./launch.ts";
 import controls from "../performance/pages.json" with { type: "json" };
 import { violations } from "../performance/limits.ts";
@@ -80,7 +81,11 @@ export function createProbe(origin: string, production: boolean, read: ReturnTyp
       if (result.status !== 200 || !protection(result.robots, production)) documentsFailed.push(path);
       docs.set(path, result.text);
     }
-    const failed = paths.filter(path => !pages.get(path)?.ok || pages.get(path)!.issues.length);
+    const failed = paths.filter(path => !pages.get(path)?.ok ||
+      pages.get(path)!.issues.some(issue => issue !== "time-based pricing"));
+    const prices = paths.filter(path => !pages.get(path)?.ok || pages.get(path)?.issues.includes("time-based pricing"));
+    if (!docs.get("/llms.txt") || mentionsTimeRate(docs.get("/llms.txt")!)) prices.push("/llms.txt");
+    row("A7 Public pricing", "Reviewed page copy, rates, FAQ, markup and llms.txt for prohibited time-based pricing.", prices);
     if (!mapsValid(docs, paths)) documentsFailed.push("/sitemap_index.xml");
     const robots = robotsValid(docs.get("/robots.txt") ?? "");
     if (!robots) documentsFailed.push("/robots.txt");

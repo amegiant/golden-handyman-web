@@ -1,4 +1,5 @@
 import type { Price, Slot } from "../lib/booking.ts";
+import { hasTimeRate } from "../lib/price-policy.ts";
 
 const timeZone = "America/Denver";
 const local = new Intl.DateTimeFormat("en-CA", {
@@ -79,7 +80,7 @@ export function approvedPrices(raw: unknown): Price[] {
   const entries = new Map<string, number>();
   for (const item of raw.items) {
     if (!record(item) || typeof item.path !== "string" || !/^\/(?:[a-z0-9-]+\/)+$/.test(item.path)) continue;
-    const valid = integer(item.laborCents, 1, Number.MAX_SAFE_INTEGER) && item.visible === true;
+    const valid = integer(item.laborCents, 1, Number.MAX_SAFE_INTEGER) && item.visible === true && !hasTimeRate(item);
     entries.set(item.path, entries.has(item.path) || !valid ? 0 : Number(item.laborCents));
   }
   return Array.from(entries, ([path, laborCents]) => ({ path, laborCents })).filter(p => p.laborCents);

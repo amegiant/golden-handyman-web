@@ -202,3 +202,36 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate [role="alert"] { color: #892b13; margin: 8px 0; font-weight: 700; }
 .migrated .estimate form .sample-note { margin: 0 0 14px; }
 .back-home { margin-top: 24px; }
+
+/* Retain the original length planner. One rate table now spans the row. */
+.migrated #gh-lights-planner .gh-lights-rates { display: block; }
+.migrated #gh-lights-planner .gh-lights-fields { min-width: 0; border: 0; padding: 0; margin: 0; }
+.migrated #gh-lights-planner legend { font-size: 20px; font-weight: 700; }
+.migrated #gh-lights-planner label { display: block; margin-block: 16px 6px; font-weight: 600; }
+.migrated #gh-lights-planner :is(select,input,textarea) {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  background: white;
+  color: var(--ink);
+  border: 1px solid #67736a;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 16px;
+}
+.migrated #gh-lights-planner button {
+  background: var(--gold);
+  color: var(--ink);
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 5px;
+  min-height: 46px;
+  cursor: pointer;
+}
+.migrated #gh-lights-planner button[data-reset] { background: white; border-color: currentColor; }
+.migrated #gh-lights-planner button:disabled { opacity: .65; cursor: default; }
+.migrated #gh-lights-planner summary { margin-top: 10px; }
+.migrated #gh-lights-planner textarea { resize: vertical; }

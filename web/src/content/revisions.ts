@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import type { Question } from "./types";
+import { mentionsTimeRate } from "../lib/price-policy.ts";
 
 export type Copy = {
   title: string;
@@ -26,6 +27,7 @@ function object(value: unknown, keys: string[]): value is Record<string, unknown
 function field(value: unknown, name: string, max: number) {
   requireThat(typeof value === "string" && value.trim() && value.length <= max,
     name + " needs 1 to " + max + " characters.");
+  requireThat(!mentionsTimeRate(value), "Use an approved project price.");
   requireThat(!/[<>{}\p{Cc}\p{Cf}]/u.test(value.replace(/[\n\r\t]/g, "")) &&
     !/(?:https?:\/\/|www\.|javascript:|data:|[\w.+-]+@[\w.-]+\.[a-z]{2,}|\d[\s().-]*(?:\d[\s().-]*){9})/i.test(value),
   "Use plain text without links, phone numbers, email or markup.");

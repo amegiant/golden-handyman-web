@@ -4,6 +4,7 @@ import type { Page } from "../inventory/crawl.ts";
 import type { PageContent } from "../inventory/parse.ts";
 import { site } from "../inventory/request.ts";
 import { compareSchema, explainFaq } from "./schema.ts";
+import { priceComparison } from "../pricing-change.ts";
 
 export type Manifest = Record<string, { src: string; webp?: string }>;
 
@@ -81,9 +82,11 @@ export function comparePage(reference: Page, status: number, current: PageConten
     if (!isDeepStrictEqual(before[key], current[key])) failures.push(key);
   }
   const h1 = (p: PageContent) => p.headings.filter(h => h.level === 1);
-  const sections = (p: PageContent) => p.headings.filter(h => h.level !== 1);
+  const price = priceComparison(path, before, current);
+  if (price.issue) failures.push("time-based pricing");
+  const sections = (headings: PageContent["headings"]) => headings.filter(h => h.level !== 1);
   if (!isDeepStrictEqual(h1(before), h1(current))) failures.push("H1");
-  if (!ordered(sections(before), sections(current))) failures.push("H2/H3");
+  if (!ordered(sections(price.headings), sections(current.headings))) failures.push("H2/H3");
   const words = { before: count(before.mainText), after: count(current.mainText) };
   if (words.after < words.before) failures.push("words");
   const absent = (items: string[], targets: string[]) => {
@@ -94,15 +97,17 @@ export function comparePage(reference: Page, status: number, current: PageConten
   if (links.length) failures.push("internal links");
   const linkedImages = absent(before.linkedImages, current.linkedImages);
   if (linkedImages.length) failures.push("linked images");
-  const schema = compareSchema(before.jsonLd, current.jsonLd);
+  const schema = compareSchema(price.graph, current.jsonLd);
   if (schema.missing.length || schema.changed.length || schema.duplicateIds || schema.contextChanged ||
       before.invalidJsonLd || current.invalidJsonLd) failures.push("JSON-LD");
-  const faq = explainFaq(before.jsonLd, current.jsonLd, current.mainText);
+  const faq = explainFaq(price.graph, current.jsonLd, current.mainText);
+  const revised = price.allowed.includes("FAQPage") ? 1 : 0;
+  faq.exact -= revised;
   const images = compareImages(before.images, current.images, media);
   if (images.missing.length) failures.push("local images");
   if (images.external.length) failures.push("external images");
   if (images.changed.length || images.withoutAlt) failures.push("alt");
-  return { ...base, words, links, linkedImages, schema, faq, images };
+  return { ...base, words, links, linkedImages, schema, faq: { ...faq, revised }, images, priceChanges: price.allowed };
 }
 
 export type Comparison = ReturnType<typeof comparePage>;
