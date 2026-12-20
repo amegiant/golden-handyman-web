@@ -19,18 +19,20 @@ import { optionsFor } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
 import { visibleQuestions } from "@/content/questions";
 import { BookingLink, BookingPanel, BookingProvider } from "./RequestPaths";
+import { LightEstimate } from "./LightEstimate";
 
 type Props = { page: SitePage; reviews?: ReviewSummary; prices?: Offer[]; work?: LocalWork };
 
 // Render just the ancestors of interactive regions as React elements. The
 // sanitized public copy remains static HTML and works without hydration.
 function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI }) {
-  const slots = ".slot-local-projects, .slot-estimate, .slot-reviews, .slot-trust, .slot-booking-link";
+  const slots = ".slot-local-projects, .slot-estimate, .slot-reviews, .slot-trust, .slot-booking-link, .slot-light-estimate";
   const parents = new Set($(slots).parents().toArray());
   function render(node: AnyNode, key: number): ReactNode {
     if (node.type === "text") return node.data;
     if (node.type !== "tag") return null;
     const el = $(node);
+    if (el.hasClass("slot-light-estimate")) return <LightEstimate key={key} />;
     if (el.hasClass("slot-local-projects")) return (
       <div className="gh-shell local-story" key={key}>
         <LocalProjects page={page} work={work} />

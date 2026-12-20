@@ -28,6 +28,8 @@ it("renders an approved price and its matching Offer in HTML and hides both toge
     </BookingProvider>,
   );
   expect(render()).toBe("");
+  const ambiguous = { ...offer, unit: "hour" };
+  expect(render(ambiguous)).toBe("");
   const html = render(offer);
   expect(html).toContain("from $1.23, labor");
   expect(html).toContain('"minPrice":1.23');

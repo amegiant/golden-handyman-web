@@ -4,7 +4,8 @@ import type { Check } from "./probe.ts";
 export function summarize(pages: Comparison[]) {
   const counts: Record<string, number> = {};
   const media = { missing: 0, external: 0, changed: 0, withoutAlt: 0, widget: 0, posters: 0 };
-  const faq = { exact: 0, typography: 0, consolidated: 0, split: 0, added: 0, unmatched: 0 };
+  const faq = { exact: 0, revised: 0, typography: 0, consolidated: 0, split: 0, added: 0, unmatched: 0 };
+  let priceChanges = 0;
   let profiles = 0;
   for (const page of pages) {
     for (const field of page.failures) counts[field] = (counts[field] ?? 0) + 1;
@@ -17,12 +18,13 @@ export function summarize(pages: Comparison[]) {
     media.widget += images.widget;
     media.posters += images.posters;
     profiles += schema.profiles.length;
-    for (const key of ["exact", "typography", "consolidated", "split", "added"] as const) faq[key] += page.faq[key];
+    if (page.priceChanges.length) priceChanges++;
+    for (const key of ["exact", "revised", "typography", "consolidated", "split", "added"] as const) faq[key] += page.faq[key];
     faq.unmatched += page.faq.unmatched.length;
   }
   const failed = pages.filter(row => row.failures.length).length;
   return {
-    total: pages.length, failed, passed: pages.length - failed, counts, media, profiles, faq,
+    total: pages.length, failed, passed: pages.length - failed, counts, media, profiles, faq, priceChanges,
     status: failed || !pages.length ? "BLOCKED" : "PASS",
   };
 }
@@ -39,6 +41,8 @@ function escape(input: string) {
 }
 
 export function renderReport({ summary: s, pages, source, checks }: ParityReport) {
+  const approvals = pages.flatMap(page => "priceChanges" in page && page.priceChanges.length
+    ? ["<li><strong>" + escape(page.path) + "</strong> · " + page.priceChanges.map(escape).join(", ") + "</li>"] : []);
   const launch = checks.map(check =>
     '<li><strong class="' + (check.status === "PASS" ? "ok" : "bad") + '">' + check.status +
     " · " + escape(check.title) + "</strong><br>" + escape(check.detail) +
@@ -76,10 +80,11 @@ ${s.media.changed} alternative texts changed and ${s.media.withoutAlt} images la
 <p>Separate privacy and markup differences include ${s.media.widget} removed review widget images,
 ${s.profiles} author profiles and ${s.media.posters} duplicate video posters with a checked fallback.
 These counts do not certify visual equivalence or authorize publication.</p>
-<p>FAQ audit of source entries found ${s.faq.exact} exact pairs, ${s.faq.typography} typographic differences,
+<p>FAQ audit of source entries found ${s.faq.exact} exact pairs, ${s.faq.revised} approved pricing changes, ${s.faq.typography} typographic differences,
 ${s.faq.consolidated} notices consolidated beside forms, ${s.faq.split} combined questions split into three,
 and ${s.faq.unmatched} unmatched pairs. The current markup includes ${s.faq.added} additional pairs.
-The original JSON-LD comparison remains strict, including answer text and order.</p>
+Only the approved pricing revision is applied before comparing JSON-LD, including answer text and order.</p>
+${approvals.length ? '<h2>Approved pricing changes</h2><p>Billing by time was removed. Other findings on the same pages still block launch.</p><ul data-price-changes>' + approvals.join("") + "</ul>" : ""}
 ${launch && "<h2>Launch checks</h2><ul>" + launch + "</ul>"}
 <div class="scroll" role="region" aria-label="Page comparison" tabindex="0">
 <table><thead><tr><th>Path</th><th>HTTP</th><th>Words</th><th>Missing images</th><th>Alt issues</th><th>Fields to review</th></tr></thead>

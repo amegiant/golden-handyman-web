@@ -12,7 +12,10 @@ export function BookingProvider({ path, initial, serviceId, children }: {
   path: string; initial?: Offer; serviceId?: string; children: ReactNode;
 }) {
   const [current, setOffer] = useState(initial);
-  const offer = current?.path === path && current.slots?.length &&
+  // The public API sends only a project amount. Reject ambiguous offers
+  // before displaying the amount or creating the corresponding Offer.
+  const offer = current?.path === path && Object.keys(current).every(key => ["path", "laborCents", "slots"].includes(key)) &&
+    Array.isArray(current.slots) && current.slots.length &&
     Number.isSafeInteger(current.laborCents) && current.laborCents > 0 ? current : undefined;
   const [notice, setNotice] = useState("");
   const changed = useRef(false);
