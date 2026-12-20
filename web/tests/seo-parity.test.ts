@@ -26,6 +26,21 @@ const page = { url, status: 200, finalStatus: 200, finalUrl: url, content: parse
 const inventory = { pages: [page], sitemapUrls: [url], sitemaps: [] };
 const compare = (s: string) => comparePage(page, 200, parsePage(s, url), {});
 
+it("reports the approved TV guarantee while rejecting any other heading change or missing range", () => {
+  const tv = site + "/tv-mounting-in-the-denver-area/";
+  const source = html.replace("One", "30-day workmanship guarantee");
+  const current = html.replace("One", "Workmanship guarantee of up to 180 days")
+    .replace("Tests", "We guarantee our workmanship for 30 to 180 days. Tests");
+  const check = (text: string, path = tv) => comparePage(
+    { ...page, url: path, content: parsePage(source, path) }, 200, parsePage(text, path), {});
+  expect(check(current).failures).toEqual([]);
+  expect(renderReport(makeReport([check(current)], "inventory"))).toContain("data-warranty-changes");
+  expect(check(current.replace("Two", "Renamed")).failures).toContain("H2/H3");
+  expect(check(current, url).failures).toContain("H2/H3");
+  expect(check(current.replace("30 to 180 days", "180 days")).failures).toContain("workmanship guarantee");
+  expect(check(source).failures).toContain("workmanship guarantee");
+});
+
 it("passes preserved content with additions and never requires fewer words", () => {
   const changes = html.replace("</main>", "<h3>Extra question</h3><p>New copy</p></main>")
     .replace('"@type":"Service"', '"@type":["Service","Thing"],"name":"Example"');

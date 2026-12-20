@@ -18,6 +18,8 @@ export const contactFields = {
   zip: business.address.zip,
   open: business.hours.open,
   closed: business.hours.closed,
+  warrantymax: business.warranty.maximum,
+  warrantyterm: business.warranty.duration,
 };
 
 export function expandContacts(text: string) {

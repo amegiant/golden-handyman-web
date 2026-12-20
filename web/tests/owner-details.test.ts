@@ -1,8 +1,8 @@
 import { load } from "cheerio";
 import { expect, it } from "vitest";
 import { business } from "@/config/business";
-import { getPage } from "@/content/pages";
-import { renderMarkdown } from "@/content/public-html";
+import { getPage, paths } from "@/content/pages";
+import { expandContacts, renderMarkdown } from "@/content/public-html";
 
 function copy(path: string) {
   return load(renderMarkdown(getPage(path)!.body)).text().replace(/\s+/g, " ");
@@ -26,3 +26,18 @@ it.each([["/privacy/", 3], ["/terms/", 2]] as const)(
     expect(addresses).toEqual(Array(count).fill("timgoldenhandsllc@gmail.com"));
   },
 );
+
+it("distinguishes the maximum guarantee from the coverage range and other deadlines", () => {
+  expect(business.trust).toContain("Workmanship guarantee of up to 180 days");
+  const coverage = paths.filter(path => {
+    const source = expandContacts(getPage(path)!.body);
+    expect(source, path).not.toMatch(/30-day (workmanship |quality )?guarantee/i);
+    return source.includes("30 to 180 days");
+  });
+  expect(coverage).toHaveLength(22);
+  for (const path of ["/about/", "/tv-mounting-in-the-denver-area/"]) {
+    expect(copy(path)).toContain("up to 180 days");
+    expect(copy(path)).toContain("30 to 180 days");
+  }
+  expect(copy("/privacy/")).toContain("normally within 30 days");
+});
