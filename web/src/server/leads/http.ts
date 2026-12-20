@@ -75,8 +75,9 @@ export async function receive(request: Request, runtime: IntakeRuntime) {
     if (!queue.allow(address, now())) return reply({ error: "Please wait a minute and try again." }, 429);
     const form = await decode(request);
     const input = await parseSubmission(form, now());
-    if (demo && !input.lead.email?.endsWith("@example.invalid") && !/^\+1\d{3}55501\d{2}$/.test(input.lead.phone ?? "")) {
-      throw new InputError("Use a sample contact such as test@example.invalid.");
+    if (demo && (!input.lead.email?.toLowerCase().endsWith("@example.invalid") ||
+      (input.lead.phone && !/^\+1\d{3}55501\d{2}$/.test(input.lead.phone)))) {
+      throw new InputError("Use test@example.invalid and leave the phone blank or use 303-555-0101.");
     }
     const { booking, externalRef: ref } = input.lead;
     function conflict(offer?: Offer) {

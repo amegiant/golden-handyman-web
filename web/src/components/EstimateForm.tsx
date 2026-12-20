@@ -1,5 +1,6 @@
 import { serviceNames } from "@/lib/request-options";
 import { LeadForm } from "./LeadForm";
+import { ContactFields } from "./ContactFields";
 import { ProjectPhotos } from "./ProjectPhotos";
 
 type Props = { options?: string[]; embedded?: boolean; directory?: boolean };
@@ -35,13 +36,7 @@ export function EstimateFields({ options, embedded, directory }: Props) {
             ))}
           </fieldset>
         )}
-        <label>Phone or email<input name="contact" type="text" required maxLength={254} /></label>
-        <label>How should we reply?
-          <select name="reply" required defaultValue="">
-            <option value="" disabled>Select a reply method</option>
-            <option>Call</option><option>SMS</option><option>Email</option>
-          </select>
-        </label>
+        <ContactFields />
         <label>ZIP code<input name="zip" type="text" inputMode="numeric" pattern="[0-9]{5}" maxLength={5} required /></label>
         <label>Name (optional)<input name="name" type="text" maxLength={100} /></label>
         <label className="wide">Project details<textarea name="message" maxLength={4000} rows={3} required /></label>

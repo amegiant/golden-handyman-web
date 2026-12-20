@@ -2,6 +2,12 @@
 
 ## Local verification
 
+Compare the local captures for [an estimate](forms/estimate-390.png),
+[a booking request](forms/booking-390.png) and [a partnership request](../a12/partners-390.png).
+All three require email. A phone number is optional, and only a valid
+number enables replies by call or SMS. The captures use a simulated
+calendar and local form configuration. No form was submitted.
+
 The default is off. A disabled or incomplete installation returns HTTP 503 for submissions. No credentials, external messages or CRM calls are needed for these checks.
 
 ```sh
@@ -13,6 +19,25 @@ pnpm exec playwright test e2e/lead.spec.ts
 The Playwright server sets `LEAD_MODE=demo` on loopback. It uses a memory database and a receipt stub. The sample email domain is `example.invalid`. The demo rejects normal contacts and is unavailable in the production site mode. Do not use real contact details or photos for testing.
 
 The automated checks include a file-backed SQLite restart, two workers claiming the same reference, repeated delivery after a failed receipt, a failed upload, a failed alert, a database write failure and three types of spam checks. Browser tests verify cross-page attribution, a single same-origin POST and the noindex thank-you page. They also verify that the API path does not redirect.
+
+## Contact fields for website requests
+
+Every estimate, time request and partner inquiry requires one valid email
+address. A US phone number is optional. Email is the default reply preference.
+Call and SMS become available with a valid number and reset to Email if the
+number is cleared. The selected preference is saved with the request.
+Choosing it does not trigger a message.
+
+Use `email`, optional `phone` and `reply` (Email, Call or SMS) with
+`POST /api/lead`. A phone alone or a previous `contact` field cannot replace
+the email. The server validates both supplied fields before checking a
+booking or writing the retry queue. It preserves pending records and the
+existing CRM endpoints. The demo accepts only `@example.invalid` plus an
+optional sample number such as 303-555-0101.
+
+Run `pnpm exec playwright test e2e/lead.spec.ts e2e/partners.spec.ts e2e/booking.spec.ts`
+after building. Test email alone, an invalid email and a phone cleared
+after selecting a call. Keep real contact information out of test runs.
 
 ## Receipt and retry contract
 

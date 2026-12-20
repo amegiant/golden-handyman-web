@@ -1,4 +1,5 @@
 import type { Booking } from "../../lib/booking.ts";
+import { leadPhone, validLeadEmail } from "../../lib/lead-contact.ts";
 import sharp from "sharp";
 import { attributionKeys, pagePath, safeCampaign, safeReferrer, type Attribution } from "../../lib/attribution.ts";
 
@@ -85,8 +86,15 @@ async function readPhotos(form: FormData) {
 
 export async function parseSubmission(form: FormData, now: number): Promise<Submission> {
   const externalRef = checkMetadata(form, now);
-  const contact = field(form, "contact", 254, true);
+  const email = field(form, "email", 254, true);
+  if (!validLeadEmail(email)) throw new InputError("Enter a valid email address.");
+  const number = field(form, "phone", 25);
+  const phone = leadPhone(number);
+  if (number && !phone) throw new InputError("Enter a US phone number or leave this field blank.");
   const reply = field(form, "reply", 10, true);
+  if (reply !== "Email" && !(phone && (reply === "Call" || reply === "SMS"))) {
+    throw new InputError("Choose Email or enter a US phone number for Call or SMS.");
+  }
   const zip = field(form, "zip", 5) || undefined;
   const name = field(form, "name", 100).replace(/\s+/g, " ") || undefined;
   const intent = field(form, "intent", 20);
@@ -97,12 +105,6 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
   const service = field(form, "service", 180) || field(form, "work", 180);
   if ((!partner || zip) && !/^\d{5}$/.test(zip ?? "")) throw new InputError("Enter a five-digit ZIP code.");
 
-  const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact) ? contact : undefined;
-  const digits = contact.replace(/\D/g, "").replace(/^1(?=\d{10}$)/, "");
-  const phone = /^\+?[\d .()-]+$/.test(contact) && /^[2-9]\d{2}[2-9]\d{6}$/.test(digits) ? "+1" + digits : undefined;
-  if (!(reply === "Email" ? email : ["Call", "SMS"].includes(reply) && phone)) {
-    throw new InputError("Use an email address for Email or a US phone number for Call or SMS.");
-  }
   const source = attribution(form);
   const details = [
     message, service && "Work requested: " + service.replace(/\s+/g, " "),
@@ -124,8 +126,8 @@ export async function parseSubmission(form: FormData, now: number): Promise<Subm
   }
   if (booking) {
     const address = field(form, "address", 250, true).replace(/\s+/g, " ");
-    if (!phone || address.length < 5 || !/\p{L}/u.test(address)) {
-      throw new InputError("Enter a phone number and the full service address.");
+    if (address.length < 5 || !/\p{L}/u.test(address)) {
+      throw new InputError("Enter the full service address.");
     }
     const start = field(form, "start", 24, true);
     const end = field(form, "end", 24, true);

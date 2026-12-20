@@ -3,6 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { laborPrice, type Offer } from "@/lib/booking";
 import { LeadForm } from "./LeadForm";
+import { ContactFields } from "./ContactFields";
 
 export type BookingChoice = { laborCents: number; available: boolean };
 type BookingState = { offer?: Offer; change?: (next: Offer | null, message: string) => void; notice?: string };
@@ -89,10 +90,7 @@ export function BookingPanel() {
           </select>
         </label>
         <small id="chosen-time" className="wide" aria-live="polite">{selected?.label}</small>
-        <label>Phone number<input name="contact" type="tel" required maxLength={25} autoComplete="tel" /></label>
-        <label>How should we reply?
-          <select name="reply" defaultValue="Call" required><option>Call</option><option>SMS</option></select>
-        </label>
+        <ContactFields />
         <label className="wide">Service address and city
           <input name="address" required minLength={5} maxLength={250} autoComplete="street-address" />
         </label>

@@ -10,7 +10,7 @@ import { processDue, WindowConflict, crmDelivery } from "./delivery";
 const origin = "http://127.0.0.1:3000";
 const initial = Date.UTC(2026, 0, 10);
 const fixture = () => ({
-  externalRef: randomUUID(), reply: "Email", contact: "test@example.invalid", startedAt: String(initial - 5000),
+  externalRef: randomUUID(), reply: "Email", email: "test@example.invalid", startedAt: String(initial - 5000),
   zip: "00000", landingPage: "/fixture/", submitPage: "/contact/", message: "Fixture details",
 });
 const databases: Outbox[] = [];
@@ -61,7 +61,7 @@ it("captures only allowed fields and stores a single stable receipt", async () =
 
 it("acknowledges an outage only after durable enqueue and replays the same externalRef", async () => {
   const runtime = setup();
-  const fields = { ...fixture(), contact: "(303) 555-0101", reply: "SMS" };
+  const fields = { ...fixture(), phone: "(303) 555-0101", reply: "SMS" };
   runtime.delivery.intake.mockRejectedValueOnce(new Error("mock unavailable"));
   const queued = await send(runtime, fields);
   expect(queued.status).toBe(202);
@@ -73,6 +73,7 @@ it("acknowledges an outage only after durable enqueue and replays the same exter
   const calls = runtime.delivery.intake.mock.calls;
   expect(calls[0]![0]).toEqual(calls[1]![0]);
   expect(calls[1]![0].phone).toBe("+13035550101");
+  expect(calls[1]![0].email).toBe("test@example.invalid");
   expect(runtime.queue.status(fields.externalRef)?.delivered).toBe(true);
 });
 
@@ -86,7 +87,7 @@ it("does not acknowledge a failed local write or expose its exception", async ()
 });
 
 it.each([
-  { website: "bot" }, { contact: "not-an-email" }, { reply: "Call" }, { zip: "x" }, { name: "a".repeat(101) },
+  { website: "bot" }, { email: "not-an-email" }, { reply: "Call" }, { zip: "x" }, { name: "a".repeat(101) },
   { startedAt: String(initial) }, { startedAt: "bad" }, { startedAt: "1" }, { externalRef: "bad" },
   { submitPage: "//example.invalid/" }, { message: "" }, { message: "x".repeat(4001) },
 ])("rejects bad submissions without creating a job %#", async fields => {
@@ -135,14 +136,62 @@ const slots = [1, 3].map(hour => ({
 }));
 const offer = { path: "/services/fixture/", laborCents: 123, slots };
 const booking = () => ({
-  ...fixture(), intent: "booking", contact: "303-555-0101", reply: "SMS", address: "Fixture street",
+  ...fixture(), intent: "booking", phone: "303-555-0101", reply: "SMS", address: "Fixture street",
   ...slots[0]!, laborCents: 123, submitPage: offer.path,
 });
 
-it("validates phone, address, price and time before saving and passes the verified window", async () => {
+const partner = () => ({ ...fixture(), intent: "partner", submitPage: "/partners/",
+  company: "Fixture", properties: "0" });
+for (const [type, sample] of Object.entries({ estimate: fixture, booking, partner })) {
+  it(type + " requires email even with a phone and accepts email alone", async () => {
+    const runtime = { ...setup(), offer: vi.fn(async () => offer) };
+    const data = { ...sample(), reply: "Email", phone: undefined };
+    for (const email of [undefined, "    ", "bad@address", "a..b@example.invalid"]) {
+      const request = { ...data, email, phone: "303-555-0101", reply: "Call" };
+      expect((await send(runtime, request)).status).toBe(400);
+    }
+    expect(runtime.delivery.intake).not.toHaveBeenCalled();
+    expect(runtime.queue.status(data.externalRef)).toBeUndefined();
+    expect((await send(runtime, data)).status).toBe(201);
+    const payload = runtime.delivery.intake.mock.calls[0]![0];
+    expect(payload.email).toBe(data.email);
+    expect(payload.phone).toBeUndefined();
+    expect(payload.message).toContain("Reply by Email");
+  });
+
+  it(type + " checks optional numbers and respects the requested reply method", async () => {
+    const runtime = { ...setup(), offer: vi.fn(async () => offer) };
+    for (const reply of ["Call", "SMS"]) {
+      expect((await send(runtime, { ...sample(), reply, phone: "" })).status).toBe(400);
+    }
+    expect((await send(runtime, { ...sample(), reply: "Email", phone: "bad" })).status).toBe(400);
+    for (const reply of ["Call", "SMS"]) {
+      const data = { ...sample(), reply, phone: "+1 (303) 555-0101" };
+      expect((await send(runtime, data)).status).toBe(201);
+      const last = runtime.delivery.intake.mock.calls.at(-1)![0];
+      expect(last.email).toBe(data.email);
+      expect(last.phone).toBe("+13035550101");
+      expect(last.message).toContain("Reply by " + reply);
+    }
+  });
+}
+
+it("keeps both fields synthetic in the local demo and rejects duplicate multipart emails", async () => {
+  const runtime = { ...setup(), demo: true };
+  expect((await send(runtime, { ...fixture(), phone: "303-555-0150", email: "demo@example.org" })).status).toBe(400);
+  expect((await send(runtime, { ...fixture(), phone: "303-555-0200" })).status).toBe(400);
+  const fields = new FormData();
+  for (const [name, value] of Object.entries(fixture())) fields.append(name, value);
+  fields.append("email", "second@example.invalid");
+  expect((await send(runtime, fields)).status).toBe(400);
+  expect(runtime.delivery.intake).not.toHaveBeenCalled();
+  expect((await send(runtime, { ...fixture(), phone: "303-555-0150" })).status).toBe(201);
+});
+
+it("validates email, address, price and time before saving and passes the verified window", async () => {
   const runtime = { ...setup(), offer: vi.fn(async () => offer) };
   const fields = booking();
-  expect((await send(runtime, { ...fields, contact: "test@example.invalid", reply: "Email" })).status).toBe(400);
+  expect((await send(runtime, { ...fields, email: "", reply: "SMS" })).status).toBe(400);
   expect((await send(runtime, { ...fields, address: "" })).status).toBe(400);
   expect((await send(runtime, { ...fields, laborCents: 999 })).status).toBe(409);
   const taken = await send(runtime, { ...fields, start: new Date(initial).toISOString() });
@@ -154,7 +203,7 @@ it("validates phone, address, price and time before saving and passes the verifi
   expect(runtime.delivery.intake).toHaveBeenCalledTimes(1);
   expect(runtime.delivery.intake.mock.calls[0]![0]).toMatchObject({
     booking: { path: offer.path, laborCents: 123, start: fields.start, end: fields.end },
-    address: fields.address, phone: "+13035550101",
+    address: fields.address, phone: "+13035550101", email: fields.email,
   });
 });
 
@@ -227,7 +276,7 @@ it("delivers the partnership type and referral code, independently from ordinary
   expect((await send(runtime, { ...fixture(), partnerCode: "sample", source: "REFERRAL" })).status).toBe(201);
   const [application, lead] = runtime.delivery.intake.mock.calls.map(call => call[0]);
   expect(application).toMatchObject({
-    source: "REFERRAL", partnerCode: "sample",
+    source: "REFERRAL", partnerCode: "sample", email: fields.email,
     partnerApplication: { company: fields.company, activity: fields.message, properties: 0 },
   });
   expect(application?.zip).toBeUndefined();
