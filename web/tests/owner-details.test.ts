@@ -18,3 +18,11 @@ it("shows ten years in both About paragraphs and keeps the client count and hour
   expect(business.hours.schema).toBe("Mo-Sa 08:30-21:00");
   expect(copy("/privacy/")).toContain("up to 7 years");
 });
+
+it.each([["/privacy/", 3], ["/terms/", 2]] as const)(
+  "uses the approved company inbox at every contact on %s",
+  (path, count) => {
+    const addresses = copy(path).match(/[a-z0-9._+-]+@[a-z0-9.-]+\.[a-z]{2,}/gi);
+    expect(addresses).toEqual(Array(count).fill("timgoldenhandsllc@gmail.com"));
+  },
+);
