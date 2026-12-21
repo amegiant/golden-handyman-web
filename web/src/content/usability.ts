@@ -1,3 +1,4 @@
+import { business } from "../config/business.ts";
 import type { CheerioAPI } from "cheerio";
 import { isService, readsReviews, type SitePage } from "./types.ts";
 
@@ -52,6 +53,13 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
     estimate.text("Request an estimate");
     if (project) estimate.attr("href", "#request-estimate");
   }
+
+  // The import strips query parameters. Use the public profile from the
+  // original review links without carrying arbitrary URL parameters over.
+  $('a[href="https://www.google.com/maps"]').filter((_, anchor) =>
+    $(anchor).closest("#gh-google-reviews").length > 0 ||
+    $(anchor).text().trim() === "read Tim Golden Hands reviews on Google"
+  ).attr("href", business.googleMaps);
 
   if (page.kind === "home") {
     $("#gh-google-reviews .gh-text-link").text("Read reviews on Google");
