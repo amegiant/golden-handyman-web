@@ -31,6 +31,17 @@
 .migrated summary { padding-block: 12px; cursor: pointer; }
 .migrated .project-fields label, .migrated .project-fields span { display: block; }
 .migrated .project-fields ul { display: flex; gap: 8px 26px; flex-wrap: wrap; }
+/* Opening a service category must not stretch the adjacent column. */
+#centennial-services .gh-centennial-cards { align-items: start; gap: 12px; }
+#centennial-services .gh-centennial-cards > div { display: grid; gap: 12px; }
+#centennial-services details.gh-centennial-card { padding: 0; }
+#centennial-services summary { padding: 16px 20px; }
+#centennial-services summary:focus-visible { outline: 3px solid #806409; outline-offset: 2px; border-radius: 16px; }
+#centennial-services details ul { padding-inline: 38px 18px; margin: 0 0 18px; }
+.migrated .gh-city-svc.centennial-priority a { font-weight: 700; }
+.migrated .local-service-question { border-bottom: 1px solid var(--line); }
+.migrated .local-service-question summary { font-weight: 700; padding-block: 16px; }
+.migrated .local-service-question summary:focus-visible { outline: 3px solid #806409; outline-offset: 2px; }
 .migrated .source-reviews {
   display: flex;
   gap: 16px;
