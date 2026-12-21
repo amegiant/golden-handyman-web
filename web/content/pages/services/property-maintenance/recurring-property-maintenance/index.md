@@ -2,8 +2,8 @@
 {
   "path": "/services/property-maintenance/recurring-property-maintenance/",
   "kind": "service",
-  "title": "Property Maintenance in Denver, CO | Tim Golden Hands",
-  "description": "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate.",
+  "title": "Home Maintenance & Small Repairs in Denver, CO",
+  "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
   "canonical": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Property Maintenance in Denver, CO | Tim Golden Hands"
+      "Home Maintenance & Small Repairs in Denver, CO"
     ],
     "og:description": [
-      "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate."
+      "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental."
     ],
     "og:url": [
       "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/"
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "name": "Property Maintenance in Denver, CO | Tim Golden Hands",
+      "name": "Home Maintenance & Small Repairs in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -147,7 +147,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:42:06+00:00",
       "dateModified": "2026-12-19T21:05:49+00:00",
-      "description": "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate.",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#breadcrumb"
       },
@@ -442,10 +442,11 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2100"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/property-maintenance/">Property Maintenance</a><span>/</span><span aria-current="page">Individual Property Maintenance</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Individual Property Maintenance in Denver</h1>
-<div class="gh-service-promise">Take care of the repairs on your property list.</div><p class="gh-service-summary">Bring selected handyman tasks together for your Denver home or rental. Share the repair list, priorities and access details so the work can be reviewed and agreed for your property.</p>
+<div class="gh-service-promise">Take care of the repairs on your property list.</div><p class="gh-service-summary">Group small repairs at a Denver home or occupied rental into a single request. We’ll check which jobs can share a visit, what parts to bring and when access is available.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-property-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2100-1">Individual Property Maintenance options</a></li><li><a href="#gh-property-prep">Turn your home repair list into a clear request</a></li><li><a href="#gh-property-brands-title">Hardware and storage brands on your repair list</a></li><li><a href="#gh-topic-2100-4">Individual property maintenance</a></li><li><a href="#gh-topic-2100-5">Individual Property Maintenance questions</a></li></ul>
 </nav><h2 id="gh-topic-2100-1">Individual Property Maintenance options</h2>
 <p>Tim Golden Hands helps define a visit around the work your property actually needs. Cabinet adjustments, small wall repairs and mounting tasks can be considered together, with materials and access arranged for the agreed job.</p>
+<p class="service-location-guide">For a property in Centennial, <a href="/services/service-areas/centennial/recurring-property-maintenance/">see a sample maintenance list by room</a> and how to group repairs into an individual visit.</p>
 <ul><li>Individual visits for agreed handyman tasks.</li><li>Several compatible repairs considered in one estimate.</li><li>Home and rental requests, with a separate page for office and shop repairs.</li></ul>
 <section class="gh-hinge-prep" aria-labelledby="gh-property-prep"><h2 id="gh-property-prep">Turn your home repair list into a clear request</h2>
 <p>For a home or rental in Denver, list each item separately and say which room it is in. A cabinet door that no longer lines up, a small wall patch and a shelf that needs attention may be considered together, but the work is agreed from the actual condition and access.</p>
@@ -455,7 +456,7 @@
 <p>Identify the most important items first. Mention occupied rooms, pets, stairs, parking or an access contact, without posting entry codes or other private access information. Materials, preparation and drying time can affect how work is grouped; submitting a list does not promise completion in one visit.</p>
 <h3>Use the right service for the property</h3>
 <p>For a business interior, use <a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a>. For work between tenants, see <a href="/services/property-maintenance/rental-turnover-repairs/">Rental Turnover Repairs</a>. If the main task is a wall patch, the <a href="/services/drywall-repair/">Drywall Repair</a> page helps describe that work.</p>
-<p>Select your main need in the form and enter the task list in “Anything else?”. Include your city or ZIP code. The request is reviewed before a scope, price or appointment is confirmed.</p>
+<p>Add the room-by-room task list to Project details and enter your ZIP code. We’ll review the list with you before confirming the work, price and timing.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-property-brands-title"><div class="gh-eyebrow">IDENTIFY WHAT NEEDS ATTENTION</div><h2 id="gh-property-brands-title">Hardware and storage brands on your repair list</h2>
 <p>Brand and model details help identify an existing component when your list includes cabinet adjustment, ordinary door hardware or shelving. Blum, Schlage and ClosetMaid are examples for those specific tasks. Compatibility and the condition of the item still need review; this is not a blanket offer to repair every product from a brand.</p>
@@ -491,7 +492,7 @@
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
-<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. Local versions: <a href="/services/service-areas/centennial/recurring-property-maintenance/">Property Maintenance in Centennial</a>. <a href="/services/property-maintenance/">More property maintenance services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
+<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/property-maintenance/">More property maintenance services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
 <p>We’ll discuss the work and pricing with you.</p>

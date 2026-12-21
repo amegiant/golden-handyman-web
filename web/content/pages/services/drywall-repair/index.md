@@ -2,8 +2,8 @@
 {
   "path": "/services/drywall-repair/",
   "kind": "service",
-  "title": "Drywall Repair in Denver, CO | Tim Golden Hands",
-  "description": "Drywall patching in Denver and Golden, CO. Send a photo and hole size for an estimate that specifies patching, texture matching and any requested painting.",
+  "title": "Drywall Repair & Patching in Denver, CO | Tim Golden Hands",
+  "description": "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up.",
   "canonical": "https://golden-handyman.com/services/drywall-repair/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Drywall Repair in Denver, CO | Tim Golden Hands"
+      "Drywall Repair & Patching in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Drywall patching in Denver and Golden, CO. Send a photo and hole size for an estimate that specifies patching, texture matching and any requested painting."
+      "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up."
     ],
     "og:url": [
       "https://golden-handyman.com/services/drywall-repair/"
@@ -148,7 +148,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/drywall-repair/",
       "url": "https://golden-handyman.com/services/drywall-repair/",
-      "name": "Drywall Repair in Denver, CO | Tim Golden Hands",
+      "name": "Drywall Repair & Patching in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -161,7 +161,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
       "datePublished": "2026-10-09T03:48:42+00:00",
       "dateModified": "2026-12-09T13:14:25+00:00",
-      "description": "Drywall patching in Denver and Golden, CO. Send a photo and hole size for an estimate that specifies patching, texture matching and any requested painting.",
+      "description": "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/drywall-repair/#breadcrumb"
       },
@@ -450,10 +450,11 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1937"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Drywall Repair</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="50" height="48" rx="0"></rect><path d="m24 12 9 12-8 7 13 13-5 8M21 20h24v25H21zM17 24h4m24 0h4M17 40h4m24 0h4"></path></svg></span><h1>Drywall Repair in Denver</h1>
-<div class="gh-service-promise">From small wall patches to larger damaged areas, we agree on the repair and finish before work begins.</div><p class="gh-service-summary">Repair holes, dents and damaged wall areas in Denver, Centennial and Aurora. We review the damage and agree on patching, texture and any interior painting included in your estimate.</p>
+<div class="gh-service-promise">From a few anchor holes to a ceiling patch.</div><p class="gh-service-summary">Choose the finish you need for your Denver repair. We’ll review the opening, the texture around it and how much of the wall or ceiling you want painted.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Drywall-Repair-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1937-1">Drywall repair with a clear finishing plan</a></li><li><a href="#gh-drywall-request-plan-title">What to include in your repair request</a></li><li><a href="#gh-drywall-stages-title">From patching to the agreed finish</a></li><li><a href="#gh-drywall-brands-title">Drywall material brands we work with</a></li><li><a href="#gh-topic-1937-5">Drywall patching and repair</a></li><li><a href="#gh-topic-1937-6">Drywall repair questions</a></li></ul>
 </nav><h2 id="gh-topic-1937-1">Drywall repair with a clear finishing plan</h2>
 <p>Old mounting holes, dents and larger damaged areas need more than the same quick fill. Tim Golden Hands reviews the wall condition and the extent of the damage, then helps define the repair and the finish you want.</p>
+<p class="service-location-guide">For a Centennial address, see <a href="/services/service-areas/centennial/drywall-repair/">drywall repair in Centennial</a> for examples of wall patches, dry ceiling openings and touch-up options.</p>
 <p>The scope can cover patching only, painting the repair or repainting a larger section when agreed. This keeps the estimate tied to the actual wall and avoids confusion about where patching ends and decorating begins.</p>
 <ul><li><strong>Old anchor holes and small damage:</strong> localized repairs after pictures, shelves or other wall fixtures are removed.</li><li><strong>Larger damaged areas:</strong> repair needs and the surrounding wall assessed before the work is accepted.</li><li><strong>An agreed finish:</strong> texture, primer and interior painting included when specified in the estimate.</li></ul>
 <section class="gh-drywall-request-plan" aria-labelledby="gh-drywall-request-plan-title"><h2 id="gh-drywall-request-plan-title">What to include in your repair request</h2>
@@ -488,7 +489,7 @@
 <h3>Can I add other small jobs to the same visit?</h3>
 <p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and the key details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Use the <a href="#request-estimate">estimate form on this page</a> and include your ZIP code, the size, number and location of damaged spots and whether you want texture or paint included. Photos are optional. You can also call {{business.phone}}. We confirm the price with you before work begins.</p>
 </div><h3>Does a small drywall repair create dust?</h3>
 <p>Sanding can create dust even when the repair is small. Protection and cleanup are discussed as part of the agreed repair. Let us know about nearby furnishings or an occupied work area so we can plan access and preparation.</p>
 <h3>Will the patch disappear after a paint touch-up?</h3>
@@ -505,7 +506,7 @@
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
-<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. Local versions: <a href="/services/service-areas/centennial/drywall-repair/">Drywall Repair in Centennial</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
+<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
 <p>We’ll discuss the work and pricing with you.</p>

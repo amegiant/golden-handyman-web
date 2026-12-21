@@ -2,8 +2,8 @@
 {
   "path": "/services/outdoor-repairs-installations/fence-repair/",
   "kind": "service",
-  "title": "Fence Repair in Denver, CO | Fence Handyman",
-  "description": "Fence repair in Denver for loose boards and damaged sections. Review supports, replacement pieces and access with Tim Golden Hands before agreeing on the work.",
+  "title": "Fence Repair in Denver & Golden, CO | Tim Golden Hands",
+  "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
   "canonical": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Fence Repair in Denver, CO | Fence Handyman"
+      "Fence Repair in Denver & Golden, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Fence repair in Denver and nearby for loose boards or damaged sections. Share photos for a review of the affected area and supports."
+      "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues."
     ],
     "og:url": [
       "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/"
@@ -131,7 +131,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
-      "name": "Fence Repair in Denver, CO | Fence Handyman",
+      "name": "Fence Repair in Denver & Golden, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -144,7 +144,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Fence-Repair-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:33:26+00:00",
       "dateModified": "2026-12-19T22:27:05+00:00",
-      "description": "Fence repair in Denver and nearby for loose boards or damaged sections. Share photos for a review of the affected area and supports.",
+      "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/#breadcrumb"
       },
@@ -431,7 +431,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2087"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">Fence Repair</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 14 8l8 10v40H6zM25 18l8-10 8 10v40H25zM44 18l8-10 8 10v40H44zM22 28h3m16 0h3M22 45h3m16 0h3"></path></svg></span><h1>Fence Repair in Denver</h1>
-<div class="gh-service-promise">Help for loose boards and damaged fence sections.</div><p class="gh-service-summary">Tell us what is loose, broken or leaning. We’ll review the affected area and its supports, then discuss a suitable repair and pricing with you. Whether you call it fence repair or need a fence handyman for a leaning section or loose boards, send photos of the damaged area.</p>
+<div class="gh-service-promise">Is it a loose board, a moving post or a gate that catches?</div><p class="gh-service-summary">Show the whole fence section and a close view of the damage. We’ll identify the repair you need, the parts to match and whether access is needed from both sides.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Fence-Repair-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Fence-Repair-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2087-1">Repair the damaged section, with the surrounding fence in mind</a></li><li><a href="#gh-topic-2087-2">Help us understand your fence repair</a></li><li><a href="#gh-topic-2087-3">What affects the cost of fence repair?</a></li><li><a href="#gh-topic-2087-4">Fence hardware and replacement parts</a></li><li><a href="#gh-fence-brands-title">Fence and hardware brands we work with</a></li><li><a href="#gh-topic-2087-7">Fence repair questions</a></li></ul>
 </nav> <h2 id="gh-topic-2087-1">Repair the damaged section, with the surrounding fence in mind</h2> <p>A loose board and a leaning section can need different kinds of attention. Tim Golden Hands reviews the affected area together with its posts and neighboring fence before agreeing on a limited repair. The condition of those supports helps determine what work is suitable.</p> <ul> <li><strong>Loose or damaged boards.</strong> Identify the pieces that are loose, broken or missing and check the structure they attach to.</li> <li><strong>Damage within an existing section.</strong> Review replacement pieces against the fence’s current construction and the condition of the surrounding materials.</li> <li><strong>A leaning section.</strong> Assess the supporting posts and adjacent fence first. Reattaching a surface piece does not resolve a damaged or moving support.</li> </ul> <p>If the problem also affects how a gate opens or closes, include that in your request. <a href="/services/outdoor-repairs-installations/gate-repair/">Gate repair</a> is reviewed as a separate part of the job.</p> <h2 id="gh-topic-2087-2">Help us understand your fence repair</h2> <p>A short description of the affected area is more useful than a guess at the repair method. You can choose “Not sure” in the request form if you do not know which part has failed.</p> <div class="gh-fence-plan"> <div><h3>Describe the problem</h3>
 <p>Tell us whether boards are loose or broken, a section is leaning, or several areas need attention. Include the approximate length or number of affected sections and when you first noticed the problem.</p>
@@ -439,7 +439,7 @@
 <p>Include the fence material, approximate height and anything that makes the damaged area difficult to reach. Mention whether the issue is limited to one section or continues along the fence.</p>
 </div> <div><h3>Agree on the work</h3>
 <p>We’ll discuss the affected section, the surrounding support and any replacement pieces before agreeing on the scope and pricing. Removal, painting and debris handling are discussed separately.</p>
-</div> </div> <p>Choose the closest option under <strong>Main issue</strong>, then add the details under <strong>Anything else?</strong> in the <a href="#request-estimate" class="gh-request">Fence Repair request form</a>. Include your city or ZIP code and preferred way to reply.</p> <section id="fence-repair-estimate"><h2 id="gh-topic-2087-3">What affects the cost of fence repair?</h2>
+</div> </div> <p>In the <a href="#request-estimate">fence repair request</a>, describe the affected section and any gate problems. Add your ZIP code and photos showing the posts and access.</p> <section id="fence-repair-estimate"><h2 id="gh-topic-2087-3">What affects the cost of fence repair?</h2>
 <p>The useful starting point is the damaged area and what supports it. A few loose boards and a leaning section should not receive the same assumed repair.</p>
 <ul><li><strong>Boards and replacement pieces:</strong> the number, dimensions and material matter, together with the condition of the rails or frame they attach to.</li><li><strong>Posts and surrounding sections:</strong> a moving support needs assessment before a limited repair can be agreed. A complete new fence or structural rebuild is outside this service.</li><li><strong>Access and finishing:</strong> describe obstacles, removal and cleanup needs. If you also want <a href="/services/renovation-property-improvements/fence-painting/">fence painting</a>, keep the repair and coating areas clear in the request.</li></ul>
 <p>Send a wide photo of the affected section, a closer view of the damage and the approximate number of pieces or length involved. Add photos through the <a href="/contact/#gh-request-section">contact form</a>, or start with the short request on this page. We discuss scope and pricing before the work is agreed.</p>
@@ -462,7 +462,7 @@
 <h3>Can I add other small jobs to the same visit?</h3>
 <p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the area and how to reach it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Use the <a href="#request-estimate">estimate form on this page</a> and include your ZIP code, the damaged sections, post condition and access to both sides. Photos are optional. You can also call {{business.phone}}. We confirm the price with you before work begins.</p>
 </div> <h3>Can one damaged section be repaired?</h3> <p>A limited repair may be suitable when the surrounding fence can support it. We review the damaged pieces, posts and neighboring section before confirming the work, rather than assuming the entire fence needs replacing.</p> <h3>Can a leaning section be repaired?</h3> <p>It depends on the supporting posts and surrounding condition. A surface fix does not necessarily correct damaged or moving supports. Describe the lean and any loose or broken pieces so the cause can be assessed.</p> <h3>How much will the repair cost?</h3> <p>We’ll discuss the work and pricing with you. The affected area, its supporting structure, replacement pieces and access help define the scope. Any removal or debris handling is discussed separately before the job is agreed.</p> <h3>Does this service include a new fence or a full rebuild?</h3> <p>No. This service covers agreed repairs to an existing fence, not a complete new fence or rebuild. Describe the extent of the damage so we can review whether it fits a limited repair.</p> <h3>Are painting and debris removal included?</h3> <p>They are separate items to discuss for the agreed job. If the fence also needs finishing, see <a href="/services/renovation-property-improvements/fence-painting/">fence painting</a>. Include any removal or cleanup needs in your request.</p> <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

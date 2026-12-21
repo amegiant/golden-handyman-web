@@ -2,8 +2,8 @@
 {
   "path": "/handyman-golden/",
   "kind": "city",
-  "title": "Golden Handyman | Deck, Fence & Repairs | Tim Golden Hands",
-  "description": "Handyman in Golden for deck repair and staining, fence repair, fixtures and home repairs. Send photos and your address to plan the work.",
+  "title": "Handyman in Golden, CO | Drywall, Fence & Deck Repair",
+  "description": "Need a handyman in Golden? Get help with drywall patches, shelving, fence and gate repair, deck staining or a list of small jobs. Send photos for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-golden/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Golden Handyman | Deck, Fence & Repairs | Tim Golden Hands"
+      "Handyman in Golden, CO | Drywall, Fence & Deck Repair"
     ],
     "og:description": [
-      "Handyman in Golden for deck repair and staining, fence repair, fixtures and home repairs. Send photos and your address to plan the work."
+      "Need a handyman in Golden? Get help with drywall patches, shelving, fence and gate repair, deck staining or a list of small jobs. Send photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-golden/"
@@ -34,8 +34,8 @@
       "summary_large_image"
     ]
   },
-  "h1": "Handyman in Golden",
-  "heading": "Handyman in Golden",
+  "h1": "Handyman in Golden, CO",
+  "heading": "Handyman in Golden, CO",
   "crumbs": [
     {
       "href": "/",
@@ -88,7 +88,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/handyman-golden/",
       "url": "https://golden-handyman.com/handyman-golden/",
-      "name": "Golden Handyman | Deck, Fence & Repairs | Tim Golden Hands",
+      "name": "Handyman in Golden, CO | Drywall, Fence & Deck Repair",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -101,7 +101,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043.jpeg",
       "datePublished": "2026-11-27T01:08:39+00:00",
       "dateModified": "2026-12-19T22:10:33+00:00",
-      "description": "Handyman in Golden for deck repair and staining, fence repair, fixtures and home repairs. Send photos and your address to plan the work.",
+      "description": "Need a handyman in Golden? Get help with drywall patches, shelving, fence and gate repair, deck staining or a list of small jobs. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-golden/#breadcrumb"
       },
@@ -258,33 +258,32 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-golden-landing"> <section class="gh-shell gh-golden-hero" aria-labelledby="golden-title"><div><span class="gh-golden-kicker">Handyman repairs · Fixture installation</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Golden</span></nav><h1 id="golden-title">Handyman in Golden</h1>
-<p class="gh-lead">Tim Golden Hands serves Golden with everyday home repairs and installations, including garbage disposal installation and replacement. Start with the problem you want resolved, then tell us about the property and access.</p>
-<p>A clear request helps separate a small adjustment from work that changes the fixture, finish or building. We’ll review the existing conditions and agree on the scope before arranging a visit.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div><p class="gh-golden-small">Service at your property by arrangement. Send the work location and ZIP to confirm coverage.</p>
-</div><aside class="gh-golden-note"><span class="gh-golden-kicker">Plan the visit</span><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4313-1">Three details worth including</a></li><li><a href="#gh-topic-4313-2">Handyman work in Golden</a></li><li><a href="#golden-services">Repair and installation work for your property</a></li><li><a href="#gh-topic-4313-4">Outdoor repairs for an existing fence or deck</a></li><li><a href="#golden-local">Check the address, parking and any property restrictions</a></li><li><a href="#golden-questions">Questions about arranging work in Golden</a></li></ul>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-golden-landing"> <section class="gh-shell gh-golden-hero" aria-labelledby="golden-title"><div><span class="gh-golden-kicker">HOME REPAIRS &amp; INSTALLATION</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Golden</span></nav><h1 id="golden-title">Handyman in Golden, CO</h1>
+<p class="gh-lead">Need a wall patched, a shelf mounted or a fence fixed in Golden? We handle indoor repairs, deck maintenance and installation work at your home.</p>
+<p>Send a photo of the problem and one of the surrounding area. For several jobs, list the rooms and tell us which repair you want priced first.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div><p class="gh-golden-small">Based in Denver. We travel to Golden by appointment.</p>
+</div><aside class="gh-golden-note"><span class="gh-golden-kicker">Plan the visit</span><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4313-1">Three details worth including</a></li><li><a href="#gh-topic-4313-2">Planning a visit</a></li><li><a href="#golden-services">Repair and installation work for your property</a></li><li><a href="#gh-topic-4313-4">Fence and deck repairs</a></li><li><a href="#golden-local">Check the address, parking and any property restrictions</a></li><li><a href="#golden-questions">Questions about arranging work in Golden</a></li></ul>
 </nav><h2 id="gh-topic-4313-1">Three details worth including</h2>
 <ol class="gh-golden-checklist"><li><strong>The job:</strong> describe what is loose, damaged or being replaced.</li><li><strong>The property:</strong> mention any known restrictions or approvals relevant to the work.</li><li><strong>Access:</strong> explain where a service vehicle can park and how to reach the work area.</li></ol>
 <p>For addresses in a neighborhood parking zone, include the guest-parking arrangement when the visit is agreed.</p>
 </aside>
 </section>
-<section class="gh-city-local gh-city-extra" aria-label="About handyman work in Golden"><div class="gh-shell"><h2 id="gh-topic-4313-2">Handyman work in Golden</h2>
-<p>Golden is the Jefferson County seat and sits right at the foothills, home to the Colorado School of Mines and a historic downtown. Decks and fences here take strong sun, wind and freeze-thaw cycles, so staining, sealing and repairs to boards, rails and gates are common requests alongside indoor work.</p>
-<p>Tim Golden Hands LLC works in Golden from its base in southeast Denver. Send the address, photos of the area and notes on parking, steep driveways or stairs so we can plan the visit.</p>
+<section class="gh-city-local gh-city-extra" aria-label="About handyman work in Golden"><div class="gh-shell"><h2 id="gh-topic-4313-2">Planning a handyman visit in Golden</h2>
+<p>For a home near downtown, tell us where to unload and whether parking is restricted. For a foothills property, include steep driveway access, exterior stairs or a narrow route to the backyard. These details matter when bringing a ladder, long boards or a large shelf.</p>
+<p>A Golden mailing address can cover different locations. Include the city and ZIP code on your request. We’ll confirm the service address and timing with you.</p>
 </div></section> <figure class="gh-shell"><a href="/gallery/" aria-label="View more examples in our project gallery"><picture><source type="image/webp" srcset="/media/IMG_7043-768x576.webp"></source><img src="/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg" alt="Two rows of framed concert posters on a gallery wall" width="768" height="576" loading="eager" decoding="async" fetchpriority="high" /></picture></a><figcaption>Framed posters arranged on an interior wall. Example from our project gallery.</figcaption></figure> <section class="gh-golden-section" aria-labelledby="golden-services"><div class="gh-shell"><span class="gh-golden-kicker">Choose the work you need</span><h2 id="golden-services">Repair and installation work for your property</h2>
-<div class="gh-golden-grid"><article><h3>General repairs and adjustments</h3>
-<p>For drywall patching in Golden, send a close-up with a ruler and a wider photo showing the wall texture. Let us know if you have matching paint or want a patch ready for painting.</p>
-<p>For a door that rubs or hardware that feels loose, describe where it catches or moves.</p>
-<p>For <a href="/services/handyman-repairs/shelf-installation/">shelf installation</a>, include the shelf dimensions, intended use and a wide photo of the wall.</p>
-<p>If there are several tasks, group them by room and identify any item that affects normal use of the space.</p>
-<div class="gh-golden-links"><a class="gh-text-link" href="/services/handyman-repairs/">Handyman Repairs →</a><a class="gh-text-link" href="/services/drywall-repair/">Drywall Repair →</a><a class="gh-text-link" href="/services/doors-window-screens/sticking-door-adjustment/">Sticking Door Adjustment →</a></div></article>
-<article><h3>Garbage disposal installation / replacement</h3>
-<p>Send the current disposal model, the model you plan to install and a photo showing the available space under the sink. Include the existing drain arrangement and power connection.</p>
-<p>Describe leaks, noise or drainage problems separately from the replacement request. Those symptoms alone do not establish the cause. The linked service covers installation and replacement, without a promise of internal mechanism repair or new electrical wiring.</p>
-<div class="gh-golden-links"><a class="gh-text-link" href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage Disposal Installation / Replacement →</a></div></article>
+<div class="gh-golden-grid"><article><h3>Drywall patches and shelving</h3>
+<p>After taking down a TV or bookcase, mark the holes you want filled and where the new hardware should go. We can review <a href="/services/drywall-repair/">drywall patching and texture</a> before planning the new layout.</p>
+<p>For <a href="/services/handyman-repairs/shelf-installation/">wall shelf installation</a>, share the shelf length, bracket style and what it will hold. A photo of the whole wall shows trim, outlets and space for doors to open.</p>
+<p>If several rooms need attention, see <a href="/services/property-maintenance/recurring-property-maintenance/">one-time home maintenance</a> for help grouping the list.</p></article>
+<article><h3>Doors, fixtures and small repairs</h3>
+<p>For <a href="/services/doors-window-screens/sticking-door-adjustment/">a door that catches</a>, show where it rubs and whether the latch still closes. That helps us distinguish an adjustment from a hardware replacement.</p>
+<p>For <a href="/services/plumbing-fixtures/garbage-disposal-installation/">a garbage disposal replacement</a>, send both model numbers if available and a photo under the sink. Include any leaks or drainage concerns. New wiring and repairs inside the disposal fall outside a standard swap.</p>
+<p><a href="/services/handyman-repairs/">Explore other home repairs</a></p></article>
 </div><p class="gh-local-service-options"><strong>More service guides for your Golden project.</strong> <a href="/services/assembly-home-safety/">Assembly and home safety</a> · <a href="/services/tv-entertainment-setup/">TV and entertainment setup</a> · <a href="/services/kitchen-bathroom-fittings/">Kitchen and bathroom fittings</a> · <a href="/services/property-maintenance/">Property maintenance</a> · <a href="/services/renovation-property-improvements/">Property improvements</a>. <a href="/services/">Browse all services</a> and list the tasks you want considered; each scope is reviewed before work is agreed.</p>
-</div></section> <section class="gh-golden-section gh-tint" aria-labelledby="golden-local"><div class="gh-shell"><span class="gh-golden-kicker">Golden planning notes</span><section id="golden-outdoor-repairs"><h2 id="gh-topic-4313-4">Outdoor repairs for an existing fence or deck</h2>
-<p>For <a href="/services/outdoor-repairs-installations/fence-repair/">fence repair</a>, describe loose boards or the affected section and show its supports. For <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">deck repair, painting and staining</a>, separate damaged pieces from the area you want refinished. Include your Golden address or ZIP to confirm coverage and discuss access; new structures and full rebuilds are outside these defined services.</p>
+</div></section> <section class="gh-golden-section gh-tint" aria-labelledby="golden-local"><div class="gh-shell"><span class="gh-golden-kicker">Golden planning notes</span><section id="golden-outdoor-repairs"><h2 id="gh-topic-4313-4">Fence repair and deck maintenance in Golden</h2>
+<p>For <a href="/services/outdoor-repairs-installations/fence-repair/">fence repair</a>, count the affected boards or sections and include a wide view of the posts. If a gate drags after a windstorm, show the hinges and the point where it catches. Mention which side of the fence is accessible from your yard.</p>
+<p>For <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">deck repair, sanding and staining</a>, list worn steps and loose boards separately from the surface you want refinished. Send the previous finish label if you have it. We review repairs to existing structures. New construction and full rebuilds are outside this service.</p>
 </section>
 <h2 id="golden-local">Check the address, parking and any property restrictions</h2>
 <div class="gh-golden-grid"><article><h3>Parking for the visit</h3>
@@ -304,15 +303,24 @@
 <p>Share access details privately through Contact when needed.</p>
 </aside>
 </div></section> <section class="gh-golden-section gh-golden-faq" aria-labelledby="golden-questions"><div class="gh-shell"><h2 id="golden-questions">Questions about arranging work in Golden</h2>
-<details><summary>Can I request indoor repairs without planning an exterior project?</summary><p>Yes. Describe the indoor tasks you need. The historic-property information above is a planning resource for relevant exterior changes, not a requirement to combine different kinds of work.</p>
+<details><summary>Can you patch the wall and install shelves on the same visit?</summary><p>Send the old and new mounting locations together. If new brackets need to go over a repaired area, drying time and suitable support may affect the order of work or require a second visit.</p>
 </details>
 <details><summary>Can you confirm service from the ZIP code alone?</summary><p>Send the actual work location as well as the ZIP. We’ll confirm coverage and discuss the scope and access before agreeing on a visit.</p>
 </details>
 <details><summary>Should I buy a replacement disposal before contacting you?</summary><p>You can send the model you are considering along with the existing setup first. That allows compatibility and the installation scope to be reviewed before arrangements are made.</p>
 </details>
-</div></section> <section class="gh-city-main gh-city-extra"><div class="gh-shell"><h2 id="gh-topic-4313-8">Main handyman services in Golden</h2>
-<p>These service pages explain what to include in a request for each type of job in Golden.</p>
-<ul class="gh-city-svc"><li><a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">Deck Repair and Refinishing</a><span>repairs, cleaning, staining and sealing</span></li><li><a href="/services/outdoor-repairs-installations/fence-repair/">Fence Repair</a><span>loose boards, leaning sections and gates</span></li><li><a href="/services/renovation-property-improvements/fence-painting/">Fence Painting</a><span>painting or staining wood fences</span></li><li><a href="/services/outdoor-repairs-installations/gate-repair/">Manual Gate Repair</a><span>dragging gates, latches and hinges</span></li><li><a href="/services/drywall-repair/">Drywall Repair</a><span>patches, holes and damaged corners</span></li><li><a href="/services/doors-window-screens/sticking-door-adjustment/">Sticking Door Adjustment</a><span>doors that rub, catch or will not latch</span></li><li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a><span>replacing interior doors</span></li><li><a href="/services/doors-window-screens/door-weatherstripping-replacement/">Door Weatherstripping Replacement</a><span>worn exterior door seals</span></li><li><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet Replacement</a><span>kitchen and bathroom faucets</span></li><li><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair and Replacement</a><span>running, loose or replacement toilets</span></li><li><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage Disposal Installation</a><span>installing or replacing a compatible unit</span></li><li><a href="/services/handyman-repairs/bath-shower-caulking/">Bath and Shower Caulking</a><span>removing and renewing tired caulk</span></li><li><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>wall mounting with a customer-supplied or agreed mount</span></li><li><a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a><span>wall shelves matched to the wall and load</span></li><li><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a><span>flat-pack and boxed furniture</span></li><li><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a><span>rooms, walls and trim</span></li></ul>
+</div></section> <section class="gh-city-main gh-city-extra"><div class="gh-shell"><h2 id="gh-topic-4313-8">More services for your Golden home</h2>
+<p>For a different task, choose the closest guide below or add it to the same estimate request.</p>
+<ul class="gh-city-svc"><li><a href="/services/renovation-property-improvements/fence-painting/">Fence Painting</a><span>painting or staining wood fences</span></li>
+<li><a href="/services/outdoor-repairs-installations/gate-repair/">Manual Gate Repair</a><span>dragging gates, latches and hinges</span></li>
+<li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a><span>replacing interior doors</span></li>
+<li><a href="/services/doors-window-screens/door-weatherstripping-replacement/">Door Weatherstripping Replacement</a><span>worn exterior door seals</span></li>
+<li><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet Replacement</a><span>kitchen and bathroom faucets</span></li>
+<li><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair and Replacement</a><span>running, loose or replacement toilets</span></li>
+<li><a href="/services/handyman-repairs/bath-shower-caulking/">Bath and Shower Caulking</a><span>removing and renewing tired caulk</span></li>
+<li><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>wall mounting with a customer-supplied or agreed mount</span></li>
+<li><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a><span>flat-pack and boxed furniture</span></li>
+<li><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a><span>rooms, walls and trim</span></li></ul>
 <p><a href="/services/">See all services</a> · <a href="/services/service-areas/">All service areas</a></p>
 <h2 id="gh-topic-4313-9">How booking works in Golden</h2>
 <ol><li>Send your list of tasks, your Golden address or ZIP code and a few photos through the estimate form, or call {{business.phone}}.</li><li>We review the scope, the access and any products involved, and ask for missing details.</li><li>The price is confirmed after reviewing photos or an estimate visit, before any work begins.</li><li>We agree on a time for the visit and complete the agreed work.</li></ol>

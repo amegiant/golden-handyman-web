@@ -2,8 +2,8 @@
 {
   "path": "/services/handyman-repairs/shelf-installation/",
   "kind": "service",
-  "title": "Shelf and Shelving Installation in Denver, CO",
-  "description": "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate.",
+  "title": "Shelf Installation in Denver, CO | Wall & Floating Shelves",
+  "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
   "canonical": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Shelf and Shelving Installation in Denver, CO"
+      "Shelf Installation in Denver, CO | Wall & Floating Shelves"
     ],
     "og:description": [
-      "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate."
+      "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/handyman-repairs/shelf-installation/"
@@ -156,7 +156,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
       "url": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
-      "name": "Shelf and Shelving Installation in Denver, CO",
+      "name": "Shelf Installation in Denver, CO | Wall & Floating Shelves",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -169,7 +169,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:27:55+00:00",
       "dateModified": "2026-12-19T22:25:26+00:00",
-      "description": "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate.",
+      "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/#breadcrumb"
       },
@@ -464,7 +464,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2000"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Shelf Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 23h54v6H5zM5 47h54v6H5zM14 29v12l12-12M43 29v12l12-12M12 23V8h7v15m6 0V12h8v11M43 23v-9h9v9"></path></svg></span><h1>Shelf and Shelving Installation in Denver</h1>
-<div class="gh-service-promise">Useful storage, exactly where you want it.</div><p class="gh-service-summary">Wall shelf installation in Denver, Centennial, Aurora and <a href="/handyman-golden/">Golden</a>. Add display space or everyday storage with a layout and mounting system suited to your shelves, intended use and supporting wall.</p>
+<div class="gh-service-promise">Shelves for books, display or everyday storage.</div><p class="gh-service-summary">For wall shelves, tell us what they will hold and where you want them. We’ll review bracket spacing, the wall surface and available support before mounting.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2000-1">Wall shelves planned for your space</a></li><li><a href="#gh-shelf-preparation-title">Plan the shelf around what it will hold</a></li><li><a href="#gh-shelf-brands-title">Shelving brands we work with</a></li><li><a href="#gh-topic-2000-4">Shelf and shelving installation</a></li><li><a href="#gh-topic-2000-5">Shelf installation questions</a></li><li><a href="#gh-topic-2000-6">Plan your shelf installation</a></li></ul>
 </nav><section class="gh-approved-work-gallery" id="gh-shelf-denver-projects" aria-label="Shelf installation projects"><div class="gh-approved-work-grid"><figure class="gh-service-visual"><picture><source type="image/webp" srcset="/media/gallery-13-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-13-web.jpg" alt="Wall-mounted TV with gray and white cube shelves beside and beneath it" width="750" height="1000" loading="lazy" decoding="async" /></picture><figcaption>From the Tim Golden Hands project gallery</figcaption></figure>
 <figure class="gh-service-visual"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Floating shelves mounted on both sides of a television above a mantel" width="768" height="1019" loading="lazy" decoding="async" /></picture><figcaption>Floating shelf mounting in Denver, shown with the TV and mantel installation.</figcaption></figure>
@@ -479,7 +479,7 @@
 </li><li><h3>Keep the product and wall details together</h3>
 <p>Have the shelf instructions, supplied brackets and fittings ready. Tell us the wall material if known and mention tile, old holes, loose plaster or a previous repair. You do not need to open the wall to identify it; the visible surface alone may not reveal the support behind it.</p>
 </li><li><h3>Prepare access to the mounting area</h3>
-<p>Clear fragile items and loose belongings below the proposed location. In the form, choose the shelf quantity and use “Anything else?” for the layout and intended contents. Photos of the whole wall and the shelf’s mounting hardware are useful when the details are clarified.</p>
+<p>Clear fragile items below the proposed location. In Project details, include the number of shelves, the layout and what they will hold. Photos of the wall and mounting hardware help us review the plan.</p>
 </li></ol>
 </section>
 <section class="gh-shelf-brand-reference" aria-labelledby="gh-shelf-brands-title"><h2 id="gh-shelf-brands-title">Shelving brands we work with</h2>
@@ -501,7 +501,7 @@
 <h3>Can I add other small jobs to the same visit?</h3>
 <p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Use the <a href="#request-estimate">estimate form on this page</a> and include your ZIP code, the shelf count, dimensions and wall material. Photos are optional. You can also call {{business.phone}}. We confirm the price with you before work begins.</p>
 </div><h3>Can you install floating shelves or a fireplace mantel?</h3>
 <p>Yes. <a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">Mantel &amp; Floating Shelf Installation</a> covers those requests, including review of fireplace clearances where relevant. Share the exact product and location so the mounting requirements can be considered before the work is agreed.</p>
 <h3>Does the job include removing an old shelf?</h3>

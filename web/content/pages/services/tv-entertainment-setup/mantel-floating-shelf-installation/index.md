@@ -2,8 +2,8 @@
 {
   "path": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
   "kind": "service",
-  "title": "Mantel and Floating Shelf Installation in Denver, CO",
-  "description": "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate.",
+  "title": "Mantel & Floating Shelf Installation in Denver, CO",
+  "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
   "canonical": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Mantel and Floating Shelf Installation in Denver, CO"
+      "Mantel & Floating Shelf Installation in Denver, CO"
     ],
     "og:description": [
-      "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate."
+      "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/"
@@ -143,7 +143,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
       "url": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
-      "name": "Mantel and Floating Shelf Installation in Denver, CO",
+      "name": "Mantel & Floating Shelf Installation in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -156,7 +156,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:28:59+00:00",
       "dateModified": "2026-12-19T21:19:17+00:00",
-      "description": "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate.",
+      "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/#breadcrumb"
       },
@@ -451,13 +451,14 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15h50v6H7zM13 21v35m38-35v35M8 56h48M20 56V31h24v25"></path><path d="M31 48c-5-4-1-8 2-13 0 5 7 7 5 12-1 4-5 6-7 1Z"></path></svg></span><h1>Mantel &amp; Floating Shelf Installation in Denver</h1>
-<div class="gh-service-promise">Finish your media wall with a well-placed shelf or mantel.</div><p class="gh-service-summary">Mantel and floating shelf installation in Denver, Centennial and Aurora. Fit your supplied product to suitable support, with placement planned around its use and nearby fixtures.</p>
+<div class="gh-service-promise">Finish your media wall with a well-placed shelf or mantel.</div><p class="gh-service-summary">For a Denver fireplace or media wall, include the mantel depth, bracket design and what the shelves will hold. We’ll review the layout and supporting surface.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-mantel-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-mantel-photo-title">A mantel and floating shelf installation in Denver</a></li><li><a href="#gh-topic-2318-2">Mantel &amp; Floating Shelf Installation options</a></li><li><a href="#gh-mantel-prep-title">Plan the shelf, support and location together</a></li><li><a href="#gh-mantel-brands-title">Mantel and floating shelf brands we work with</a></li><li><a href="#gh-topic-2318-5">Mantel and floating shelf installation questions</a></li><li><a href="#gh-topic-2318-6">Plan your mantel or floating shelf installation</a></li></ul>
 </nav><section id="gh-mantel-denver-project" class="gh-approved-work-gallery" aria-labelledby="gh-mantel-photo-title"><h2 id="gh-mantel-photo-title">A mantel and floating shelf installation in Denver</h2>
 <figure><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Mounted wood mantel below a television, with three floating shelves on each side" width="768" height="1019" loading="lazy" decoding="async" /></picture><figcaption>Mounting of the mantel and floating shelves in Denver, shown with the TV installation.</figcaption></figure>
 </section>
 <h2 id="gh-topic-2318-2">Mantel &amp; Floating Shelf Installation options</h2>
 <p>A mantel can finish a fireplace wall, while floating shelves can give a media wall useful display space. Tim Golden Hands reviews your selected product, mounting system and supporting wall together before agreeing the installation.<br /><br />For homes in Denver, Centennial and Aurora, we plan the position around how you will use the shelf and the fixtures already in place. Around a fireplace, the product’s heat clearances and required access guide the position before mounting. No one-size-fits-all height or weight rating is assumed.</p>
+<p class="service-location-guide">Planning a fireplace wall? See <a href="/services/service-areas/centennial/mantel-floating-shelf-installation/">mantels and floating shelves in Centennial</a>. For a home or office in Greenwood Village, use the <a href="/services/service-areas/greenwood-village/mantel-floating-shelf-installation/">Greenwood Village mounting guide</a>.</p>
 <ul><li>Supplied mantels and floating shelves.</li><li>Compatible concealed supports or brackets.</li><li>Layouts around TVs and media walls.</li></ul>
 <section class="gh-mantel-prep" aria-labelledby="gh-mantel-prep-title"><h2 id="gh-mantel-prep-title">Plan the shelf, support and location together</h2>
 <h3>A mantel near a fireplace</h3>
@@ -466,7 +467,7 @@
 <p>Tell us what the shelves will hold and provide their width, depth and mounting hardware. We review suitable support and the layout around the TV, outlets and nearby fixtures. A product’s advertised capacity is not automatically the capacity of every wall installation.</p>
 <h3>What to include in your estimate request</h3>
 <ul><li>The mantel or shelf model, quantity, dimensions and instruction link.</li><li>A photo of the full wall and any existing brackets, mantel or damaged finish.</li><li>Your preferred position and what you plan to place on each shelf.</li><li>Whether the wall is drywall, masonry or another finish, if known; “Not sure” is fine.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a mantel or floating shelf estimate</a> with your city or ZIP code. Use “Anything else?” for the model details and any removal or wall repairs that may be needed. Keep the supplied mounting parts and instructions together for the visit.</p>
+<p><a href="#request-estimate">Request a mantel or floating shelf estimate</a> with your ZIP code, model details and any removal or wall repairs you need. Keep the supplied mounting parts and instructions together for the visit.</p>
 </section>
 <section class="gh-mantel-brand-reference" aria-labelledby="gh-mantel-brands-title"><h2 id="gh-mantel-brands-title">Mantel and floating shelf brands we work with</h2>
 <p>We work with suitable supplied products from Pearl Mantels, Mantels Direct, Dogberry and Shelfology. Share the exact model and its mounting instructions: shelves with a similar appearance can use different cleats, rods or brackets.</p>
@@ -498,7 +499,7 @@
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
-<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. Local versions: <a href="/services/service-areas/centennial/mantel-floating-shelf-installation/">Mantel and Floating Shelf Installation in Centennial</a> · <a href="/services/service-areas/greenwood-village/mantel-floating-shelf-installation/">Mantel and Floating Shelf Installation in Greenwood Village</a>. <a href="/services/tv-entertainment-setup/">More tv entertainment setup services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
+<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/tv-entertainment-setup/">More tv entertainment setup services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
 <p>We’ll discuss the work and pricing with you.</p>

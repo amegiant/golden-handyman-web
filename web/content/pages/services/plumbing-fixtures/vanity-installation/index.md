@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/vanity-installation/",
   "kind": "service",
-  "title": "Vanity Installation in Denver, CO | Tim Golden Hands",
-  "description": "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate.",
+  "title": "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands",
+  "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Vanity Installation in Denver, CO | Tim Golden Hands"
+      "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate."
+      "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/"
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
-      "name": "Vanity Installation in Denver, CO | Tim Golden Hands",
+      "name": "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -147,7 +147,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:15:14+00:00",
       "dateModified": "2026-12-19T21:15:29+00:00",
-      "description": "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate.",
+      "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/#breadcrumb"
       },
@@ -442,10 +442,11 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2067"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Vanity Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31h48v12H8zM16 43v15m32-15v15M27 31V18a10 10 0 0 1 20 0v7h-7M12 18h8m-4-4v8"></path><rect x="13" y="43" width="38" height="15" rx="0"></rect><path d="M32 43v15M25 49h2m10 0h2"></path></svg></span><h1>Vanity Installation in Denver</h1>
-<div class="gh-service-promise">A new vanity, planned around your bathroom.</div><p class="gh-service-summary">Plan a vanity installation in your Denver bathroom with the selected cabinet, sink and top reviewed together. Share the model, dimensions and existing setup so fit, support and preparation can be agreed before work begins.</p>
+<div class="gh-service-promise">Check the cabinet, top and sink together.</div><p class="gh-service-summary">Share the vanity you’ve selected and a photo of the current bathroom. We’ll review the opening, wall support and the position of the existing drain and supply lines.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Vanity-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-vanity-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2067-1">Vanity Installation options</a></li><li><a href="#gh-vanity-prep">Plan the cabinet, sink and top together</a></li><li><a href="#gh-vanity-brands-title">Vanity brands and fit details</a></li><li><a href="#gh-topic-2067-4">Bathroom vanity installation</a></li><li><a href="#gh-topic-2067-5">Vanity Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2067-1">Vanity Installation options</h2>
 <p>Tim Golden Hands assesses the existing space and the replacement unit before defining the installation. Wall-mounted and floor-standing designs have different support and access needs.</p>
+<p class="service-location-guide">Replacing a cabinet in Centennial? Use the <a href="/services/service-areas/centennial/vanity-installation/">Centennial bathroom vanity checklist</a> to compare the top width and drawer layout with the space under your sink.</p>
 <ul><li>Compatible bathroom units.</li><li>Cabinet, sink and top components identified in the scope.</li><li>Faucet and drain work considered separately where needed.</li></ul>
 <section class="gh-hinge-prep" aria-labelledby="gh-vanity-prep"><h2 id="gh-vanity-prep">Plan the cabinet, sink and top together</h2>
 <p>For a vanity installation in your Denver bathroom, share the exact product link and overall dimensions before confirming the work. Say whether the package includes the sink, top, faucet, drain and mounting hardware or whether those are separate purchases.</p>
@@ -454,7 +455,7 @@
 <h3>Identify the support and access needs</h3>
 <p>Tell us whether the vanity is floor-standing or wall-mounted. A wall-mounted model needs its specified support arrangement; installation is not confirmed from a picture of the cabinet alone. Mention stairs, narrow turns and where the delivered pieces will be located so handling can be assessed.</p>
 <h3>Describe the existing condition</h3>
-<p>Use “Anything else?” in the form for the model, dimensions, included pieces and whether the old vanity is still installed. Mention known leaks, loose flooring or damaged walls. Clear toiletries and stored items before the agreed visit, but leave removal and disconnection for the confirmed scope.</p>
+<p>Include the model, dimensions, parts supplied and whether the old vanity is still in place. Mention known leaks, loose flooring or damaged walls. Leave any removal or disconnection for the agreed work.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-vanity-brands-title"><div class="gh-eyebrow">MATCH THE COMPLETE UNIT</div><h2 id="gh-vanity-brands-title">Vanity brands and fit details</h2>
 <p>IKEA, KOHLER and Wyndham Collection offer bathroom vanity configurations with different cabinet layouts, sink positions and supplied components. Compare the exact model and instructions with your room and connections. Brand selection alone does not confirm wall support, plumbing compatibility or which installation tasks are included.</p>
@@ -463,7 +464,7 @@
 <section class="gh-gsc-section"><h2 id="gh-topic-2067-4">Bathroom vanity installation</h2>
 <p>Bathroom vanity installation depends on the cabinet, sink and top and on the existing water and drain positions. Send photos of the old and new vanity, the dimensions and the plumbing connections.</p>
 <p>Mention if the old vanity is being removed and if the new one is already at the property.</p>
-<p>We install bathroom vanities in Denver and <a href="/services/service-areas/centennial/">Centennial</a> and nearby cities.</p>
+<p>For a like-for-like swap, send the dimensions of both cabinets and a photo of the existing connections. Mention any countertop, backsplash or mirror you want to keep.</p>
 </section>
 <h2 id="gh-topic-2067-5">Vanity Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Vanity Installation cost in Denver?</h3>
@@ -475,7 +476,7 @@
 <h3>Can I add other small jobs to the same visit?</h3>
 <p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Use the <a href="#request-estimate">estimate form on this page</a> and include your ZIP code, the vanity model and width, the existing plumbing layout and what needs to come out. Photos are optional. You can also call {{business.phone}}. We confirm the price with you before work begins.</p>
 </div><h3>Does the job include removing the old vanity?</h3>
 <p>Removal, handling of the old unit and any wall or floor repairs need to be agreed separately. They are not assumed from the new product alone.</p>
 <h3>Can you move a heavy vanity through the property?</h3>
@@ -491,7 +492,7 @@
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
-<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. Local versions: <a href="/services/service-areas/centennial/vanity-installation/">Vanity Installation in Centennial</a>. <a href="/services/plumbing-fixtures/">More plumbing fixtures services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
+<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/plumbing-fixtures/">More plumbing fixtures services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, Centennial and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
 <p>We’ll discuss the work and pricing with you.</p>
