@@ -89,5 +89,29 @@ it("uses reviewed photos for their actual service without implying a brand or ci
   expect(sources(assembly + "sunjoy-gazebo-assembly/")).toEqual([]);
   expect(sources("/services/service-areas/centennial/gazebo-pergola-assembly/")).toEqual([]);
   expect(sources("/services/property-maintenance/office-shop-repairs/")).toHaveLength(2);
-  expect(sources("/services/outdoor-repairs-installations/")).toHaveLength(3);
+  expect(sources("/services/outdoor-repairs-installations/")).toHaveLength(4);
+});
+
+it("shows the relevant view on each service and keeps detail shots out of the main gallery", () => {
+  const sources = (path: string) => portfolio(getPage(path)!).map(photo => photo.src);
+  const gallery = sources("/gallery/");
+  const fence = sources("/services/outdoor-repairs-installations/fence-repair/");
+  expect(fence).toEqual(["/media/white-privacy-fence-panels.webp", "/media/white-fence-corner.webp"]);
+  expect(gallery).toEqual(expect.arrayContaining(fence));
+  expect(sources("/services/renovation-property-improvements/fence-painting/")).toEqual([]);
+  expect(sources("/services/assembly-home-safety/closet-installation/")).toEqual(["/media/wire-closet-shelves-and-rod.webp"]);
+  expect(sources("/services/assembly-home-safety/closetmaid-installation/")).toEqual([]);
+  expect(sources("/services/assembly-home-safety/baby-furniture-assembly/")).toEqual([
+    "/media/compact-white-crib.webp", "/media/white-dresser-with-changing-tray.webp",
+  ]);
+  expect(sources("/services/plumbing-fixtures/vanity-installation/")).toEqual(["/media/bathroom-vanity-in-progress.webp"]);
+  expect(sources("/services/service-areas/centennial/vanity-installation/")).toEqual([]);
+  expect(sources("/services/service-areas/centennial/recurring-property-maintenance/")).toEqual([]);
+  for (const [path, photo] of [
+    ["/services/assembly-home-safety/overhead-garage-storage-rack-installation/", "/media/garage-rack-ceiling-brackets.webp"],
+    ["/services/plumbing-fixtures/toilet-repair-replacement/", "/media/wall-hung-toilet-tile.webp"],
+  ] as const) {
+    expect(sources(path)).toContain(photo);
+    expect(gallery).not.toContain(photo);
+  }
 });

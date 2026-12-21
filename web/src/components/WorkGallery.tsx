@@ -18,7 +18,7 @@ function Filters({ photos }: { photos: ProjectPhoto[] }) {
       {categories.length > 5 && (
         <details>
           <summary>More services</summary>
-          <div>{categories.slice(5).map(chip)}</div>
+          <div>{categories.slice(5).sort((a, b) => a.localeCompare(b, "en")).map(chip)}</div>
         </details>
       )}
       <span role="status" className="screen-reader-text" />
@@ -46,6 +46,19 @@ const serviceByCategory = new Map([
   ["Painting", "/services/handyman-repairs/interior-painting/"],
   ["Office signs & boards", "/services/property-maintenance/office-shelving-signs-boards/"],
   ["Mailboxes", "/services/handyman-repairs/mailbox-installation/"],
+  ["Bidet seats", "/services/plumbing-fixtures/bidet-attachment-installation/"],
+  ["Cabinet hardware", "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/"],
+  ["Closets", "/services/assembly-home-safety/closet-installation/"],
+  ["Dishwashers", "/services/kitchen-bathroom-fittings/dishwasher-installation/"],
+  ["Dressers", "/services/assembly-home-safety/dresser-assembly/"],
+  ["Faucets", "/services/plumbing-fixtures/faucet-replacement/"],
+  ["Fences", "/services/outdoor-repairs-installations/fence-repair/"],
+  ["Interior finishes", "/services/renovation-property-improvements/"],
+  ["Mirrors", "/services/handyman-repairs/mirror-mounting/"],
+  ["Nursery furniture", "/services/assembly-home-safety/baby-furniture-assembly/"],
+  ["Property maintenance", "/services/property-maintenance/recurring-property-maintenance/"],
+  ["Shelves", "/services/handyman-repairs/shelf-installation/"],
+  ["Vanities", "/services/plumbing-fixtures/vanity-installation/"],
 ]);
 
 function ProjectCaption({ category, caption }: Pick<ProjectPhoto, "category" | "caption">) {
