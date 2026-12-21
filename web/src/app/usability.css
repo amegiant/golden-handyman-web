@@ -149,25 +149,33 @@ html { scroll-padding-top: 110px; }
 /* Each logo crosses the visible cells once, then wraps outside the clip.
    Native scrolling stays available to keyboard users and reduced motion. */
 @keyframes commercial-loop {
-  from { transform: translateX(calc((var(--marks) - 1) * 100%)); }
-  to { transform: translateX(-100%); }
+  from { transform: translate3d(calc((var(--marks) - 1) * 100%), 0, 0); }
+  to { transform: translate3d(-100%, 0, 0); }
 }
 @media (prefers-reduced-motion: no-preference) {
   .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) {
     --interval: 3.4s;
-    /* Skip offscreen animation work while reserving the row's exact height. */
-    content-visibility: auto;
-    contain-intrinsic-block-size: var(--logo-height);
+    /* Keep the animation timeline alive as the row enters the viewport in WebKit. */
     display: grid;
     grid-template-columns: calc(100% / var(--per-row));
     overflow: clip;
     scroll-snap-type: none;
   }
+  .migrated .gh-site .tg-commercial__list[data-swipe]:not(:focus-visible) {
+    touch-action: pan-y pinch-zoom;
+    user-select: none;
+    cursor: grab;
+  }
+  .migrated .gh-site .tg-commercial__list[data-swipe="dragging"]:not(:focus-visible) {
+    --logo-play: paused;
+    cursor: grabbing;
+  }
   .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) .tg-commercial__item {
     grid-area: 1 / 1;
     scroll-snap-align: none;
     animation: commercial-loop calc(var(--marks) * var(--interval)) linear infinite;
-    animation-delay: calc((var(--position) + 1 - var(--marks)) * var(--interval));
+    animation-delay: calc((var(--position) + 1 - var(--marks) - var(--logo-shift, 0)) * var(--interval));
+    animation-play-state: var(--logo-play, running);
   }
 }
 @media (max-width: 999px) { .migrated .gh-site .tg-commercial__inner { --per-row: 7; } }

@@ -7,11 +7,14 @@ import { PrivacyChoices } from "@/components/PrivacyChoices";
 import { PartnerForm } from "@/components/PartnerForm";
 import { BookingProvider, BookingLink, BookingPanel } from "@/components/RequestPaths";
 import { firstVisit } from "@/lib/attribution";
+import { enableLogoSwipe } from "./commercial";
 
 firstVisit();
 
 const header = document.querySelector<HTMLElement>(".site-header");
 if (header) attachHeader(header);
+const logos = document.getElementById("commercial-locations");
+if (logos) enableLogoSwipe(logos);
 const galleries = document.querySelectorAll<HTMLElement>("[data-project-gallery]");
 if (galleries.length) void import("./gallery").then(({ enableGallery }) => galleries.forEach(enableGallery));
 const search = document.querySelector("[data-search-root]");
