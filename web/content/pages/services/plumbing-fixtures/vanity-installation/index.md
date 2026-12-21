@@ -249,7 +249,7 @@
       "name": "Vanity Installation in Denver, CO",
       "serviceType": "Vanity Installation",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
-      "description": "Vanity Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
       "provider": {
         "@type": [
           "Organization",

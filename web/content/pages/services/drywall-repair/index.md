@@ -257,7 +257,7 @@
       "name": "Drywall Repair in Denver, CO",
       "serviceType": "Drywall Repair",
       "url": "https://golden-handyman.com/services/drywall-repair/",
-      "description": "Drywall patching in Denver and Golden, CO. Send a photo and hole size for an estimate that specifies patching, texture matching and any requested painting.",
+      "description": "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up.",
       "provider": {
         "@type": [
           "Organization",

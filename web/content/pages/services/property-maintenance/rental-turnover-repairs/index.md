@@ -249,7 +249,7 @@
       "name": "Rental Turnover Repairs in Denver, CO",
       "serviceType": "Rental Turnover Repairs",
       "url": "https://golden-handyman.com/services/property-maintenance/rental-turnover-repairs/",
-      "description": "Rental Turnover Repairs in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Rental turnover repairs in Denver and nearby: walls, painting and hardware. Send your task list and photos for an estimate.",
       "provider": {
         "@type": [
           "Organization",

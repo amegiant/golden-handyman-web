@@ -251,7 +251,7 @@
       "name": "Deck Repair and Refinishing in Denver, CO",
       "serviceType": "Deck Repair and Refinishing",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/",
-      "description": "Deck Repair and Refinishing in Denver, Centennial, Aurora and nearby. Free on-site estimate for larger projects (a day or more).",
+      "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
       "provider": {
         "@type": [
           "Organization",

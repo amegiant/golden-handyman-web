@@ -244,7 +244,7 @@
       "name": "Selective Demolition in Denver, CO",
       "serviceType": "Selective Demolition",
       "url": "https://golden-handyman.com/services/renovation-property-improvements/selective-demolition/",
-      "description": "Selective Demolition in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Selective demolition in Denver and nearby for selected fixtures, built-ins or finishes. Share photos for a scope review and estimate.",
       "provider": {
         "@type": [
           "Organization",

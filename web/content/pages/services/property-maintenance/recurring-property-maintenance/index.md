@@ -249,7 +249,7 @@
       "name": "Property Maintenance in Denver, CO",
       "serviceType": "Property Maintenance",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "description": "Property Maintenance in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "provider": {
         "@type": [
           "Organization",

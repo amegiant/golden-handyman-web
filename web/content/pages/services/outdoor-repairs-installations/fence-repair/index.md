@@ -246,7 +246,7 @@
       "name": "Fence Repair in Denver, CO",
       "serviceType": "Fence Repair",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
-      "description": "Fence Repair in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
       "provider": {
         "@type": [
           "Organization",

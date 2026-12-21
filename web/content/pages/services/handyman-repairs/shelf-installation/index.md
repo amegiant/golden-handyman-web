@@ -271,7 +271,7 @@
       "name": "Shelf Installation in Denver, CO",
       "serviceType": "Shelf Installation",
       "url": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
-      "description": "Shelf Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
       "provider": {
         "@type": [
           "Organization",

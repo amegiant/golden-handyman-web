@@ -258,7 +258,7 @@
       "name": "Mantel and Floating Shelf Installation in Denver, CO",
       "serviceType": "Mantel and Floating Shelf Installation",
       "url": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
-      "description": "Mantel and Floating Shelf Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
       "provider": {
         "@type": [
           "Organization",
