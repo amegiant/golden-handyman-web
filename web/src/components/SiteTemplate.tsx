@@ -88,17 +88,16 @@ export async function SiteTemplate({ page }: Props) {
   }
   const source = unified
     ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work} />
-    : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} $={$} /> :
+    : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} /> :
       <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
   const initial = service ? pricePreview(prices[0]) : undefined;
   const crumbs = <Breadcrumbs page={page} />;
-  const crumbsBelow = page.kind === "about" || page.kind === "gallery";
   const content = page.kind === "city" ? <ProjectPage page={page}>{source}</ProjectPage> : source;
   return (
     <div className="migrated" data-template={page.kind} data-service-layout={unified || undefined}>
       <SocialTags page={page} />
-      {!crumbsBelow && crumbs}
+      {crumbs}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page, questions)) }} />
       {!unified && page.kind !== "gallery" && page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {service && <div className="enhance" data-booking-root={JSON.stringify({
@@ -106,7 +105,6 @@ export async function SiteTemplate({ page }: Props) {
       })} />}
       {service ? <BookingProvider key={page.path} path={page.path} initial={initial}
         serviceId={typeof serviceId === "string" ? serviceId : undefined}>{content}</BookingProvider> : content}
-      {crumbsBelow && crumbs}
     </div>
   );
 }

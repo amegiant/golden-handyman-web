@@ -1,4 +1,3 @@
-import type { CheerioAPI } from "cheerio";
 import Link from "next/link";
 import { portfolio, type ProjectPhoto } from "@/content/portfolio";
 import type { SitePage } from "@/content/types";
@@ -94,13 +93,11 @@ export function WorkGallery({ photos, filters = false }: { photos: ProjectPhoto[
   );
 }
 
-export function GalleryPage({ page, pictures, $ }: { page: SitePage; pictures: VisiblePicture[]; $: CheerioAPI }) {
-  const background = $(".gh-gallery-intro > picture").first();
+export function GalleryPage({ page, pictures }: { page: SitePage; pictures: VisiblePicture[] }) {
   return (
     <>
       <section className="gh-gallery-intro">
-        {/* Keep the original WordPress background and the short introduction. */}
-        <picture dangerouslySetInnerHTML={{ __html: background.html() ?? "" }} />
+        {/* A light introduction, like the other page heroes on the site. */}
         <div>
           <h1>{page.heading}</h1>
           <p>Browse our work by service. Select a photo for a closer look or follow the caption to see what’s included.</p>

@@ -5,7 +5,6 @@ import { business } from "../src/config/business";
 for (const [url, selector, file] of [
   ["/", ".gh-hero-visual", "tim-golden-hands-hero-1672-1024x576.jpg"],
   ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
-  ["/gallery/", ".gh-gallery-intro", "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"],
 ] as const) {
   test(`renders the original local photo on ${url}`, async ({ page, baseURL }) => {
     await page.goto(url);
@@ -20,6 +19,20 @@ for (const [url, selector, file] of [
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   });
 }
+
+test("the gallery starts with breadcrumbs and a light introduction above the filters", async ({ page }) => {
+  await page.goto("/gallery/");
+  const intro = page.locator(".gh-gallery-intro");
+  const crumbs = page.getByRole("navigation", { name: "Breadcrumb" });
+  await expect(crumbs).toBeVisible();
+  await expect(intro.locator("h1")).toHaveText("Our Gallery");
+  await expect(intro.locator("picture")).toHaveCount(0);
+  await expect(intro).toHaveCSS("background-color", "rgb(255, 255, 255)");
+  const trail = (await crumbs.boundingBox())!;
+  const panel = (await intro.boundingBox())!;
+  expect(trail.y + trail.height).toBeLessThanOrEqual(panel.y + 1);
+  expect(panel.y + panel.height).toBeLessThanOrEqual((await page.locator(".work-filters").boundingBox())!.y + 1);
+});
 
 for (const [slug, selector, property, value] of [
   ["handyman-repairs/blind-installation", ".gh-brand-ink", "filter", "brightness(0)"],
