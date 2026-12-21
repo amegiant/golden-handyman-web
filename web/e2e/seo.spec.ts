@@ -42,6 +42,29 @@ test("shows the regular 404 for unavailable WordPress IDs and comment feeds", as
   }
 });
 
+test("keeps missing WordPress links internal behind an HTTPS proxy", async ({ request }) => {
+  const headers = { "x-forwarded-proto": "https", "x-forwarded-host": "site.example.invalid" };
+  for (const method of ["GET", "HEAD"]) {
+    for (const path of ["/comments/feed/", "/?p=999999999", "/index.php?page_id=999999999"]) {
+      const response = await request.fetch(path, { method, headers, maxRedirects: 0 });
+      expect(response.status(), method + " " + path).toBe(404);
+      expect(response.headers().location).toBeUndefined();
+      expect(response.headers()["x-robots-tag"]).toBe("noindex");
+      expect(response.headers()["cache-control"]).toContain("no-store");
+      const body = await response.text();
+      if (method === "GET") {
+        expect(body).toContain("Page not found");
+        expect(body).toContain("Find a service");
+      } else expect(body).toBe("");
+      await response.dispose();
+    }
+    const redirect = await request.fetch("/about", { method, headers, maxRedirects: 0 });
+    expect(redirect.status()).toBe(301);
+    expect(new URL(redirect.headers().location!, business.origin).href).toBe(business.origin + "/about/");
+    await redirect.dispose();
+  }
+});
+
 test("serves XML, the declared index and original social tags in the document head", async ({ request, page }) => {
   const robots = await request.get("/robots.txt");
   expect(await robots.text()).toContain("Sitemap: " + business.origin + "/sitemap_index.xml");

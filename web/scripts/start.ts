@@ -13,7 +13,11 @@ if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error("Invali
 const paths = new Set<string>(JSON.parse(readFileSync("content/paths.json", "utf8")));
 paths.add("/partners/");
 const assets: Assets = JSON.parse(readFileSync(".enhance/assets.json", "utf8"));
-const app = next({ dev: false, hostname, port });
+// Next normalizes 127.0.0.1 to localhost in Proxy URLs. Match that origin
+// so a local 404 rewrite stays in-process after TLS termination. The HTTP
+// listener still binds to the configured address.
+const routingHost = hostname === "127.0.0.1" ? "localhost" : hostname;
+const app = next({ dev: false, hostname: routingHost, port });
 await app.prepare();
 const handle = app.getRequestHandler();
 
