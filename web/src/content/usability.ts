@@ -1,10 +1,29 @@
 import type { CheerioAPI } from "cheerio";
 import { isService, readsReviews, type SitePage } from "./types.ts";
 
+// The import preserved a read-only copy of the old WordPress controls.
+// Leave unrelated disclosures and pages without the live form intact.
+function alignEstimateCopy($: CheerioAPI) {
+  $(".slot-estimate + details.project-fields").filter((_, el) =>
+    $(el).children("summary").first().text().trim() === "Project information"
+  ).remove();
+
+  const request = $("#request-estimate");
+  if (!request.find(".slot-estimate").length) return;
+  request.children("p").filter((_, el) =>
+    !$(el).children().length &&
+    /^A few quick details help us review your request\.(?: Choose “Not sure” wherever you need help\.)?$/.test($(el).text().trim())
+  ).remove();
+  $('.gh-added-faq a[href="/contact/#gh-request-section"]').filter((_, link) =>
+    $(link).text().trim() === "Contact form"
+  ).attr("href", "#request-estimate").text("estimate form on this page");
+}
+
 function consolidateNotices($: CheerioAPI) {
   // The source documents remain intact. Only collapse repeated submission
   // notices on pages with the new adjacent explanation at the submit button.
   $(".gh-photo-option").remove();
+  alignEstimateCopy($);
   $("p, small, li").each((_, item) => {
     const paragraph = $(item);
     paragraph.contents().each((_, child) => {
