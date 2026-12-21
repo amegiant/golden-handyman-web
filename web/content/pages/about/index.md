@@ -3,7 +3,7 @@
   "path": "/about/",
   "kind": "about",
   "title": "About Tim Golden Hands | Denver Handyman Services",
-  "description": "Meet Tim Golden Hands, offering handyman repairs, furniture assembly, TV installation and property maintenance in the Denver area.",
+  "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
   "canonical": "https://golden-handyman.com/about/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "About Tim Golden Hands | Denver Handyman Services"
     ],
     "og:description": [
-      "Meet Tim Golden Hands, offering handyman repairs, furniture assembly, TV installation and property maintenance in the Denver area."
+      "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/about/"
@@ -105,7 +105,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
       "datePublished": "2024-11-19T09:50:15+00:00",
       "dateModified": "2026-12-11T05:49:13+00:00",
-      "description": "Meet Tim Golden Hands, offering handyman repairs, furniture assembly, TV installation and property maintenance in the Denver area.",
+      "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/about/#breadcrumb"
       },

@@ -2,8 +2,8 @@
 {
   "path": "/services/service-areas/",
   "kind": "areas",
-  "title": "Denver Handyman Service Areas | Tim Golden Hands",
-  "description": "Explore handyman service areas around Denver, including Centennial, Aurora, Lakewood, Castle Rock and Boulder. Request service.",
+  "title": "Denver Metro Handyman Service Areas | Tim Golden Hands",
+  "description": "Check handyman service areas across metro Denver, including Centennial, Golden and Greenwood Village. Choose your city or send your ZIP code and repair list.",
   "canonical": "https://golden-handyman.com/services/service-areas/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Denver Handyman Service Areas | Tim Golden Hands"
+      "Denver Metro Handyman Service Areas | Tim Golden Hands"
     ],
     "og:description": [
-      "Explore handyman service areas around Denver, including Centennial, Aurora, Lakewood, Castle Rock and Boulder. Request service."
+      "Check handyman service areas across metro Denver, including Centennial, Golden and Greenwood Village. Choose your city or send your ZIP code and repair list."
     ],
     "og:url": [
       "https://golden-handyman.com/services/service-areas/"
@@ -69,13 +69,13 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/service-areas/",
       "url": "https://golden-handyman.com/services/service-areas/",
-      "name": "Denver Handyman Service Areas | Tim Golden Hands",
+      "name": "Denver Metro Handyman Service Areas | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-09T10:29:34+00:00",
       "dateModified": "2026-12-09T11:39:29+00:00",
-      "description": "Explore handyman service areas around Denver, including Centennial, Aurora, Lakewood, Castle Rock and Boulder. Request service.",
+      "description": "Check handyman service areas across metro Denver, including Centennial, Golden and Greenwood Village. Choose your city or send your ZIP code and repair list.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/service-areas/#breadcrumb"
       },
@@ -160,8 +160,8 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="service-areas"><div class="gh-shell gh-page-intro"><div class="gh-eyebrow">HANDYMAN SERVICE AREAS</div><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/">Services</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Service Areas Around Denver</span></nav><h1>Handyman Service Areas Around Denver</h1> <p class="gh-lead">Our coverage includes Denver and the cities, towns and communities listed below. Tim Golden Hands helps homeowners, renters and businesses with practical repairs, installations, assembly and property maintenance. Use this guide to find your location, then get in touch to discuss the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="gh-shell gh-prose gh-coverage-main"> <h2>Handyman service areas: cities and towns</h2> <p>We serve these cities, towns and nearby communities across the Denver area, including Boulder, Lakewood and Castle Rock. The six groups below are a convenient way to browse our service area. Cities and towns are listed separately from nearby communities and census-designated places. Cherry Creek (CDP) refers to the census-designated place; Denver neighborhoods are covered under Denver:</p> <div class="gh-area-groups"> <section class="gh-area-group"><h3>Denver</h3>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="service-areas"><div class="gh-shell gh-page-intro"><div class="gh-eyebrow">HANDYMAN SERVICE AREAS</div><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/">Services</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Service Areas Around Denver</span></nav><h1>Handyman Service Areas Around Denver</h1> <p class="gh-lead">Find your city to see the work we handle nearby. If you already have a repair list, send your ZIP code and the job details so we can confirm the service address.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="gh-shell gh-prose gh-coverage-main"> <h2>Handyman service areas: cities and towns</h2> <p>Choose the area closest to the property. Your city guide includes repair examples and details to send for an estimate.</p> <div class="gh-area-groups"> <section class="gh-area-group"><h3>Denver</h3>
 <h4>Cities and towns</h4>
 <ul> <li><a href="/handyman-denver/">Denver</a></li> <li><a href="/handyman-glendale/">Glendale</a></li> </ul>
 <h4>Nearby communities</h4>
@@ -189,7 +189,16 @@
 <ul> <li><a href="/handyman-aurora/">Aurora</a></li> <li><a href="/services/service-areas/centennial/">Centennial</a></li> <li><a href="/handyman-cherry-hills-village/">Cherry Hills Village</a></li> <li><a href="/handyman-elizabeth/">Elizabeth</a></li> <li><a href="/handyman-foxfield/">Foxfield</a></li> <li><a href="/services/service-areas/greenwood-village/">Greenwood Village</a></li> <li><a href="/handyman-parker/">Parker</a></li> </ul>
 <h4>Nearby communities</h4>
 <ul><li>Aetna Estates</li><li>Brick Center</li><li>Dove Valley</li><li>Franktown</li><li>Grand View Estates</li><li>Inverness</li><li>Meridian</li><li>Meridian Village</li><li>Ponderosa Park</li><li>Sierra Ridge</li><li>Stepping Stone</li><li>Stonegate</li><li>The Pinery</li><li>Watkins</li></ul>
-</section> </div> <h2>Share the location and access details</h2>
+</section> </div>
+<h2>Planning a specific job?</h2>
+<p>For a replacement or installation, the product and the space both matter. These local guides explain what to measure before ordering.</p>
+<ul>
+<li><a href="/services/service-areas/centennial/vanity-installation/">Bathroom vanity installation in Centennial</a> — cabinet width, sink layout and existing connections.</li>
+<li><a href="/services/service-areas/centennial/gazebo-pergola-assembly/">Pergola or gazebo assembly in Centennial</a> — kit dimensions, base and delivery access.</li>
+<li><a href="/services/service-areas/greenwood-village/mantel-floating-shelf-installation/">Mantels and floating shelves in Greenwood Village</a> — bracket type, fireplace details and wall support.</li>
+<li><a href="/handyman-golden/#golden-outdoor-repairs">Outdoor repairs in Golden</a> — damaged fence sections and deck surfaces.</li>
+<li><a href="/handyman-denver/#denver-projects">Denver project examples</a> — gym equipment, office whiteboards and TV mounting.</li>
+</ul> <h2>Share the location and access details</h2>
 <p>Include the property address or ZIP code with the city name. Mention apartment or building access, parking restrictions, stairs and any gate arrangements that affect the work. We review the task and location together before confirming a visit.</p>
 <h2>Let’s talk about your project</h2>
 <p>Browse <a href="/services/">all services</a> to find the work you need. Several tasks can be discussed together, and we’ll confirm the scope, pricing and availability for your location.</p>

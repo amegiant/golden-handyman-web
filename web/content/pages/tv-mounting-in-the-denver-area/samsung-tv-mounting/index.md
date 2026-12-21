@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
   "kind": "brand",
   "title": "Samsung TV Mounting in Denver, CO | Tim Golden Hands",
-  "description": "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate.",
+  "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Samsung TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate."
+      "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "datePublished": "2026-11-10T19:17:43+00:00",
       "dateModified": "2026-12-19T21:02:29+00:00",
-      "description": "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate.",
+      "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "Samsung TV Mounting in Denver, CO",
       "serviceType": "Samsung TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
-      "description": "Samsung TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "provider": {
         "@type": [
           "Organization",

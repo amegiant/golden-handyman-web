@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/vanity-installation/",
   "kind": "service",
-  "title": "Vanity Installation in Denver, CO | Tim Golden Hands",
-  "description": "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate.",
+  "title": "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands",
+  "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Vanity Installation in Denver, CO | Tim Golden Hands"
+      "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate."
+      "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/"
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
-      "name": "Vanity Installation in Denver, CO | Tim Golden Hands",
+      "name": "Bathroom Vanity Installation in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -147,7 +147,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:15:14+00:00",
       "dateModified": "2026-12-19T21:15:29+00:00",
-      "description": "Vanity installation in Denver and nearby. Share your model, dimensions and existing setup for a scope review and estimate.",
+      "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/#breadcrumb"
       },
@@ -249,7 +249,7 @@
       "name": "Vanity Installation in Denver, CO",
       "serviceType": "Vanity Installation",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/",
-      "description": "Vanity Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
       "provider": {
         "@type": [
           "Organization",

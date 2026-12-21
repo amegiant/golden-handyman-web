@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
   "kind": "brand",
   "title": "SANUS TV Mount Installation in Denver, CO | Tim Golden Hands",
-  "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+  "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "SANUS TV Mount Installation in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate."
+      "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sanus-logo-official.png",
       "datePublished": "2026-11-10T19:30:19+00:00",
       "dateModified": "2026-12-19T22:16:43+00:00",
-      "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "SANUS TV Mount Installation in Denver, CO",
       "serviceType": "SANUS TV Mount Installation",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
-      "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "provider": {
         "@type": [
           "Organization",

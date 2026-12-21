@@ -2,8 +2,8 @@
 {
   "path": "/services/service-areas/centennial/mantel-floating-shelf-installation/",
   "kind": "city-service",
-  "title": "Mantels & Floating Shelves, Centennial | Tim Golden Hands",
-  "description": "Mantel and floating shelf installation in Centennial homes. Send the product details, wall photos and planned layout to plan the work.",
+  "title": "Mantel & Floating Shelf Installation in Centennial, CO",
+  "description": "Plan mantel and floating shelf installation in Centennial. Share your wall photo, shelf depth, brackets and fireplace model for a fit and mounting review.",
   "canonical": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Mantels & Floating Shelves, Centennial | Tim Golden Hands"
+      "Mantel & Floating Shelf Installation in Centennial, CO"
     ],
     "og:description": [
-      "Mantel and floating shelf installation in Centennial homes. Send the product details, wall photos and planned layout to plan the work."
+      "Plan mantel and floating shelf installation in Centennial. Share your wall photo, shelf depth, brackets and fireplace model for a fit and mounting review."
     ],
     "og:url": [
       "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/"
@@ -40,8 +40,8 @@
       "5 minutes"
     ]
   },
-  "h1": "Mantel & Floating Shelf Installation in Centennial",
-  "heading": "Mantel & Floating Shelf Installation in Centennial",
+  "h1": "Mantel and Floating Shelf Installation in Centennial, CO",
+  "heading": "Mantel and Floating Shelf Installation in Centennial, CO",
   "crumbs": [
     {
       "href": "/services/service-areas/",
@@ -111,7 +111,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/",
       "url": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/",
-      "name": "Mantels & Floating Shelves, Centennial | Tim Golden Hands",
+      "name": "Mantel & Floating Shelf Installation in Centennial, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -124,7 +124,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-11-22T10:23:12+00:00",
       "dateModified": "2026-12-19T22:15:43+00:00",
-      "description": "Mantel and floating shelf installation in Centennial homes. Send the product details, wall photos and planned layout to plan the work.",
+      "description": "Plan mantel and floating shelf installation in Centennial. Share your wall photo, shelf depth, brackets and fireplace model for a fit and mounting review.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/#breadcrumb"
       },
@@ -286,36 +286,48 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Mantel &amp; Floating Shelf Installation in Centennial</h1>
-<div class="gh-service-promise">Match a clean layout with the support behind it.</div><p class="gh-service-summary">Plan installation of supplied mantels and floating shelves in Centennial. The selected mounting system, wall structure and intended use guide placement; appearance alone does not establish a suitable fixing.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div id="gh-local-form-position-3791"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3791-1">Mantel and floating shelf installation in Centennial: what to know</a></li><li><a href="#gh-topic-3791-2">Identify the shelf and what it will hold</a></li><li><a href="#gh-topic-3791-3">Treat a fireplace mantel as a specific installation</a></li><li><a href="#gh-topic-3791-4">Plan a media wall without crowding it</a></li><li><a href="#gh-topic-3791-5">Mantel and floating shelf questions</a></li><li><a href="#gh-topic-3791-6">Request the work for your Centennial property</a></li></ul>
-</nav><div class="gh-combo-local"><h2 id="gh-topic-3791-1">Mantel and floating shelf installation in Centennial: what to know</h2>
-<p>Centennial living rooms often combine a fireplace, a wall-mounted TV and shelves on either side. Planning these together, including the mantel height, shelf spacing and the wall material, gives a balanced result and avoids extra holes later.</p>
-<p>Send the product links, the planned layout and a photo of the full wall. Centennial addresses can carry a Centennial, Englewood, Littleton or Aurora mailing city, so include the street address and ZIP code with your request.</p>
-</div><h2 id="gh-topic-3791-2">Identify the shelf and what it will hold</h2>
-<p>Send each product model, quantity, width, depth and installation instructions. Include the supplied rods, cleat or brackets rather than assuming concealed supports are interchangeable. Tell us whether the shelf will hold light decoration, books or equipment.</p>
-<p>A manufacturer’s advertised capacity does not automatically apply to every wall installation. Photos help describe the finish and layout, but the available support still needs assessment. If the preferred position cannot provide suitable support, the location or scope must change.</p>
-<h2 id="gh-topic-3791-3">Treat a fireplace mantel as a specific installation</h2>
-<p>For a mantel near a fireplace, include the fireplace make and model, mantel material and depth. The required clearances must be resolved from the applicable product instructions before mounting. A preferred visual height is not evidence of adequate heat clearance.</p>
-<p>This request covers supplied-product installation. Custom fabrication, fireplace alterations, gas or electrical work are not assumed. Old-mantel removal, damaged finishes and missing structural support need separate discussion.</p>
-<h2 id="gh-topic-3791-4">Plan a media wall without crowding it</h2>
-<p>Show the full wall with the TV, outlets and nearby fixtures. Mark the preferred shelf positions and leave room for the items you intend to use. Include any existing brackets or holes that could affect the layout.</p>
-<p>Related <a href="/tv-mounting-in-the-denver-area/">TV Mounting in Centennial</a> can be requested as a separate task. For ordinary brackets or a broader storage layout, see <a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a>. Neither task is automatically included with a mantel.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Mantel and Floating Shelf Installation in Centennial, CO</h1>
+<div class="gh-service-promise">Plan the whole wall before choosing the mounting height.</div><p class="gh-service-summary">A mantel, TV and pair of shelves can compete for the same space. Show us the entire wall and the products you want to use so we can review the layout together.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div id="gh-local-form-position-3791"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<ul>
+<li><a href="#gh-topic-3791-1">Choose the reference point</a></li>
+<li><a href="#gh-topic-3791-2">Check the mantel and fireplace together</a></li>
+<li><a href="#gh-topic-3791-3">Match floating shelves to their use</a></li>
+<li><a href="#gh-topic-3791-4">Leave room for equipment and repairs</a></li>
+<li><a href="#gh-topic-3791-5">Mantel and floating shelf questions</a></li>
+</ul>
+</nav>
+<div class="gh-combo-local">
+<h2 class="local-project-tip" id="gh-topic-3791-1">Choose the reference point</h2>
+<p>For a fireplace wall in Centennial, tell us what should look centered from your seat. The firebox, TV and full wall may have different centerlines. An uncropped photo showing the hearth, adjacent corners and any built-ins helps us see which one matters to you.</p>
+</div>
+<h2 id="gh-topic-3791-2">Check the mantel and fireplace together</h2>
+<p>Send the fireplace make and model, its installation instructions and the depth and material of the mantel. A narrow ledge and a deep wood beam may have different placement limits. We need to review the applicable clearances for that combination before agreeing on the location.</p>
+<p>If the existing mantel has to come down, include photos of the ends and underside. Identify any tile, stone or trim you want preserved.</p>
+<h2 id="gh-topic-3791-3">Match floating shelves to their use</h2>
+<ul>
+<li>Share the shelf length, depth and estimated weight, plus the bracket or mounting kit supplied with it.</li>
+<li>Describe the load. A short row of books, audio equipment and a decorative frame place different demands on the shelf.</li>
+<li>Tell us what you know about the wall surface and backing. Photos alone can’t verify concealed support.</li>
+</ul>
+<p>For utility shelving away from a fireplace, the <a href="/services/handyman-repairs/shelf-installation/">shelf installation guide</a> covers brackets and wall storage.</p>
+<h2 id="gh-topic-3791-4">Leave room for equipment and repairs</h2>
+<p>If the plan includes <a href="/tv-mounting-in-the-denver-area/">TV mounting</a>, share the screen size, mount type and soundbar dimensions. Mark any outlets or cable openings that need to stay accessible. Request <a href="/services/service-areas/centennial/drywall-repair/">patching of old mount holes</a> before the new layout is set.</p>
 <h2 id="gh-topic-3791-5">Mantel and floating shelf questions</h2>
-<div class="gh-added-faq gh-combo-faq"><h3>Can you install a mantel and shelves around a TV in one visit?</h3>
-<p>Often, yes. Send photos of the whole wall and the planned positions, and we will confirm what fits into one visit.</p>
-<h3>Can a mantel go above a fireplace?</h3>
-<p>It depends on the product instructions and the fireplace clearance requirements. Send the mantel and fireplace details first.</p>
-<h3>How is the price confirmed?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit, before the work begins.</p>
-</div><h3>Is there one standard height above a fireplace?</h3>
-<p>No. Fireplace instructions, mantel material and projection affect the permitted position. Send both models before deciding on a final height.</p>
-<h3>Can you install the shelves I purchased?</h3>
-<p>Suitable supplied products can be reviewed with their complete hardware and instructions. Missing parts and incompatible mounting systems need resolution before work proceeds.</p>
-<h3>What details help with a Centennial estimate?</h3>
-<p>Include your ZIP code, product links, wall photos, dimensions, intended loads and any removal needs. Describe the wall finish if known; “Not sure” is a useful answer when its structure is unclear.</p>
-<h2 id="gh-topic-3791-6">Request the work for your Centennial property</h2>
-<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
+<details class="local-service-question"><summary>Can you install shelves I already bought?</summary>
+<p>Yes, subject to the wall and hardware review. Include the product link, the number of shelves and photos of the supplied fixings.</p></details>
+<details class="local-service-question"><summary>Is there a standard height for a fireplace mantel?</summary>
+<p>The fireplace instructions, mantel dimensions and surrounding material determine where it can go. We’ll compare your preferred position with those requirements before mounting.</p></details>
+<details class="local-service-question"><summary>Can the mantel, shelves and TV go up in one visit?</summary>
+<p>Sometimes. Send the details together so we can identify missing hardware, backing questions or finishing work that might require another visit.</p></details>
+<details class="local-service-question"><summary>What if the ideal shelf position has insufficient support?</summary>
+<p>We’ll discuss a different position, hardware or additional preparation before proceeding. A shelf’s advertised capacity alone doesn’t establish what your wall can support.</p></details>
+<details class="local-service-question"><summary>Can you mount a shelf on brick or a stone surround?</summary>
+<p>Show the surface and any information you have about what is behind it. We’ll review the bracket, finish and support before confirming that location.</p></details>
+<details class="local-service-question"><summary>How should I show the spacing for several shelves?</summary>
+<p>A photo marked with each shelf’s length and desired position is useful. Include the height of the tallest item that needs to fit between them.</p></details>
+<h2 id="gh-topic-3791-6">Send the wall view and product details</h2>
+<p>A simple sketch with the intended positions is useful. Add your Centennial ZIP code and identify anything that is already mounted. <a href="#request-estimate">Request a mounting estimate</a></p>
 <section class="gh-mantel-brand-reference" aria-labelledby="gh-mantel-brands-title"><h2 id="gh-mantel-brands-title">Mantel and floating shelf brands we work with</h2>
 <p>We work with suitable supplied products from Pearl Mantels, Mantels Direct, Dogberry and Shelfology. Share the exact model and its mounting instructions: shelves with a similar appearance can use different cleats, rods or brackets.</p>
 <div class="gh-mantel-brand-grid"><a href="https://www.pearlmantels.com/installation.html" rel="noopener noreferrer"><span class="gh-mantel-logo-cell gh-brand-backdrop" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-092.webp"></source><img src="/media/brand-092.png" alt="" width="525" height="43" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Pearl Mantels</span><small>Mantel and shelf installation references ↗</small></a><a href="https://www.mantelsdirect.com/collections/floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-083.webp"></source><img src="/media/brand-083.png" alt="" width="520" height="52" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Mantels Direct</span><small>Floating shelf models and dimensions ↗</small></a><a href="https://dogberrycollections.com/pages/how-to-install-dogberry-products" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-017.webp"></source><img src="/media/brand-017.png" alt="" width="500" height="115" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Dogberry</span><small>Wood mantel installation guidance ↗</small></a><a href="https://shelfology.com/pages/the-ultimate-guide-to-floating-shelves" rel="noopener noreferrer"><span class="gh-mantel-logo-cell" aria-hidden="true"><picture><source type="image/webp" srcset="/media/brand-041.webp"></source><img src="/media/brand-041.png" alt="" width="522" height="111" loading="lazy" decoding="async" /></picture></span><span class="gh-mantel-brand-label">Shelfology</span><small>Floating shelf and support systems ↗</small></a></div><p>These links lead to official product or installation references. Brand alone does not establish compatibility with your wall or fireplace. We review the selected item, support and location together before agreeing the work.</p>
@@ -326,12 +338,11 @@
 <p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/centennial/">Handyman services in Centennial</a><a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">Full service guide</a><a href="/contact/">Contact with photos</a></div></aside>
-</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
-<p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>
+<p>Include the dimensions of each shelf, the bracket or mounting plate and what it will hold. For a mantel, add the fireplace model and instructions.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/centennial/">Handyman services in Centennial</a><a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">Mantels and floating shelves</a><a href="/contact/">Contact Tim Golden Hands</a></div></aside>
+</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Get an estimate for your wall layout</h2>
+<p>We’ll review the details with you and confirm the price and timing before work begins.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
 </section>
-</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Mantel &amp; Floating Shelf Installation in Centennial</h2> <p>A few quick details help us review your request. Choose “Not sure” wherever you need help.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Mantel &amp; Floating Shelf Installation in Centennial</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
-</div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
+</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Mantel &amp; Floating Shelf Installation in Centennial</h2>  <div class="slot-estimate"></div>
 </section> </div> </div> </article> </div> </div> </div> </div>

@@ -2,7 +2,7 @@
 {
   "path": "/tv-mounting-in-the-denver-area/",
   "kind": "tv",
-  "title": "TV Mounting Service in Denver, CO | Tim Golden Hands",
+  "title": "TV Mounting in Denver, CO | Tim Golden Hands",
   "description": "TV mounting in Denver for one screen or several. Share your TV model, wall type and bracket details to request an estimate from Tim Golden Hands.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
@@ -14,7 +14,7 @@
       "article"
     ],
     "og:title": [
-      "TV Mounting Service in Denver, CO | Tim Golden Hands"
+      "TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
       "TV mounting in Denver for one screen or several. Share your TV model, wall type and bracket details to request an estimate from Tim Golden Hands."
@@ -158,7 +158,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
-      "name": "TV Mounting Service in Denver, CO | Tim Golden Hands",
+      "name": "TV Mounting in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },

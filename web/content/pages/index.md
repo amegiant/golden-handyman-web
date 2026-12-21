@@ -2,8 +2,8 @@
 {
   "path": "/",
   "kind": "home",
-  "title": "Handyman in Denver | Tim Golden Hands",
-  "description": "Handyman in Denver for repairs, furniture assembly, TV mounting and individual property maintenance. Tell us about your project.",
+  "title": "Handyman Services in Denver, CO | Tim Golden Hands",
+  "description": "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate.",
   "canonical": "https://golden-handyman.com/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "website"
     ],
     "og:title": [
-      "Handyman in Denver | Tim Golden Hands"
+      "Handyman Services in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Denver for repairs, furniture assembly, TV mounting and individual property maintenance. Tell us about your project."
+      "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/"
@@ -125,7 +125,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/",
       "url": "https://golden-handyman.com/",
-      "name": "Handyman in Denver | Tim Golden Hands",
+      "name": "Handyman Services in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -141,7 +141,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:49:46+00:00",
       "dateModified": "2026-12-02",
-      "description": "Handyman in Denver for repairs, furniture assembly, TV mounting and individual property maintenance. Tell us about your project.",
+      "description": "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/#breadcrumb"
       },
@@ -224,7 +224,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site"><section class="gh-view" data-page="home"><div class="gh-shell gh-hero gh-home-wide-photo"><div class="gh-hero-copy"><div class="gh-eyebrow">TIM GOLDEN HANDS · DENVER AREA</div><h1>Handyman Services<br /><em>in Denver</em></h1>
-<p class="gh-lead">Your handyman in Denver for practical repairs and thoughtful home improvements. Tell us what you need — let’s get it done.</p>
+<p class="gh-lead">Need a drywall patch, a TV mounted or furniture assembled? Send photos or list a few jobs together for a Denver-area estimate.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Request Service</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><p class="gh-hero-small">We offer discounts for seniors, military personnel, and people with disabilities.</p>
 </div><div class="gh-hero-visual"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672-1024x576.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg" alt="Promotional composition of three people beside a white van" width="1024" height="576" loading="eager" decoding="async" fetchpriority="high" class="gh-hero-photo" /></picture><div class="gh-photo-label">Tim Golden Hands<span>Your next project starts here.</span></div></div></div> <section class="gh-section gh-tint gh-home-services"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FIND THE HELP YOU NEED</p>
 <h2>Small fixes.<br />Meaningful improvements.</h2>
@@ -280,7 +280,16 @@
 </article>
 </div></div></section> <section id="gh-google-reviews" class="gh-section gh-google-reviews"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FROM OUR CUSTOMERS</p>
 <h2>What our customers say.</h2>
-</div><a class="gh-text-link" href="https://www.google.com/maps" rel="noopener noreferrer">5.0 on Google <span aria-hidden="true">↗</span></a></div> <div class="slot-reviews"></div> </div></section> <section id="gh-home-coverage" class="gh-section gh-home-coverage"><div class="gh-shell gh-coverage-layout"><div class="gh-area-art" aria-hidden="true"><svg viewBox="0 0 460 300" fill="none"><circle cx="230" cy="140" r="114" fill="#fff2b7"></circle><path d="m20 214 76-85 51 56 75-99 87 113 39-49 90 94" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M51 252h352M91 252v-64l35-29 35 29v64m-53 0v-38h36v38m73 0v-85l47-36 46 36v85m-74 0v-43h54v43m48 0v-48l27-23 27 23v48" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M236 90c-29-35-53-62-53-88a53 53 0 0 1 106 0c0 26-24 53-53 88Z" transform="translate(0 53) scale(.76 .76) translate(74 0)" fill="#ffd129" stroke="#19201e" stroke-width="4"></path><circle cx="236" cy="52" r="14" fill="#19201e"></circle></svg></div><div><p class="gh-eyebrow">LOCAL HELP, ACROSS THE DENVER AREA</p>
+</div><a class="gh-text-link" href="https://www.google.com/maps" rel="noopener noreferrer">5.0 on Google <span aria-hidden="true">↗</span></a></div> <div class="slot-reviews"></div> </div></section> <section class="gh-shell home-guides" aria-labelledby="home-guides-title">
+<h2 id="home-guides-title">Before you plan a repair</h2>
+<ul>
+<li><a href="/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/">Spackle or joint compound for a drywall repair?</a><p>Lightweight spackle suits small, shallow dents. Taped seams need a suitable joint compound.</p></li>
+<li><a href="/2026/10/10/toilet-refills-by-itself/">Why does the toilet refill between flushes?</a><p>Short refill cycles can signal water leaking from the tank into the bowl.</p></li>
+<li><a href="/2026/10/28/paint-touch-up-or-repaint-whole-wall/">Can a paint touch-up blend into the wall?</a><p>Judge the dry patch in the room’s usual light. Check the sheen and texture as well as the color.</p></li>
+</ul>
+<a href="/blog/">Browse all repair guides</a>
+</section>
+<section id="gh-home-coverage" class="gh-section gh-home-coverage"><div class="gh-shell gh-coverage-layout"><div class="gh-area-art" aria-hidden="true"><svg viewBox="0 0 460 300" fill="none"><circle cx="230" cy="140" r="114" fill="#fff2b7"></circle><path d="m20 214 76-85 51 56 75-99 87 113 39-49 90 94" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M51 252h352M91 252v-64l35-29 35 29v64m-53 0v-38h36v38m73 0v-85l47-36 46 36v85m-74 0v-43h54v43m48 0v-48l27-23 27 23v48" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M236 90c-29-35-53-62-53-88a53 53 0 0 1 106 0c0 26-24 53-53 88Z" transform="translate(0 53) scale(.76 .76) translate(74 0)" fill="#ffd129" stroke="#19201e" stroke-width="4"></path><circle cx="236" cy="52" r="14" fill="#19201e"></circle></svg></div><div><p class="gh-eyebrow">LOCAL HELP, ACROSS THE DENVER AREA</p>
 <h2>Your handyman in Denver<br />and nearby communities</h2>
 <p class="gh-lead">We serve <a href="/handyman-denver/">Denver</a>, <a href="/services/service-areas/centennial/">Centennial</a>, <a href="/handyman-golden/">Golden</a>, Aurora, Lakewood, Boulder, Castle Rock and surrounding communities.</p>
 <details class="gh-coverage-details"><summary>See the full city list</summary><ul><li>Arvada</li><li>Aurora</li><li>Boulder</li><li>Bow Mar</li><li>Brighton</li><li>Broomfield</li><li>Castle Pines</li><li>Castle Rock</li><li>Centennial</li><li>Cherry Hills Village</li><li>Columbine Valley</li><li>Commerce City</li><li>Denver</li><li>Edgewater</li><li>Elizabeth</li><li>Englewood</li><li>Federal Heights</li><li>Foxfield</li><li>Glendale</li><li>Golden</li><li>Greenwood Village</li><li>Lakeside</li><li>Lakewood</li><li>Littleton</li><li>Lone Tree</li><li>Morrison</li><li>Mountain View</li><li>Northglenn</li><li>Parker</li><li>Sheridan</li><li>Superior</li><li>Thornton</li><li>Westminster</li><li>Wheat Ridge</li></ul>

@@ -3,7 +3,7 @@
   "path": "/services/assembly-home-safety/furniture-assembly/",
   "kind": "service",
   "title": "Furniture Assembly in Denver, CO | Tim Golden Hands",
-  "description": "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate.",
+  "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
   "canonical": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Furniture Assembly in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate."
+      "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/"
@@ -198,7 +198,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:18:18+00:00",
       "dateModified": "2026-12-19T21:02:07+00:00",
-      "description": "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate.",
+      "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#breadcrumb"
       },
@@ -300,7 +300,7 @@
       "name": "Furniture Assembly in Denver, CO",
       "serviceType": "Furniture Assembly",
       "url": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/",
-      "description": "Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
+      "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "provider": {
         "@type": [
           "Organization",

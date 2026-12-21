@@ -2,8 +2,8 @@
 {
   "path": "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
   "kind": "service",
-  "title": "Deck Repair & Staining in Denver | Tim Golden Hands",
-  "description": "Deck repair, painting and staining in Denver. Share your deck size, condition and existing finish to plan preparation, repairs and an agreed project estimate.",
+  "title": "Deck Repair, Refinishing & Staining in Denver, CO",
+  "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
   "canonical": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Deck Repair and Refinishing in Denver, CO | Tim Golden Hands"
+      "Deck Repair, Refinishing & Staining in Denver, CO"
     ],
     "og:description": [
-      "Deck Repair and Refinishing in Denver, Centennial, Aurora and nearby. Free on-site estimate for larger projects (a day or more)."
+      "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck."
     ],
     "og:url": [
       "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/"
@@ -136,7 +136,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/",
-      "name": "Deck Repair and Refinishing in Denver, CO | Tim Golden Hands",
+      "name": "Deck Repair, Refinishing & Staining in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -149,7 +149,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:35:38+00:00",
       "dateModified": "2026-12-09T12:55:47+00:00",
-      "description": "Deck Repair and Refinishing in Denver, Centennial, Aurora and nearby. Free on-site estimate for larger projects (a day or more).",
+      "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/#breadcrumb"
       },
@@ -251,7 +251,7 @@
       "name": "Deck Repair and Refinishing in Denver, CO",
       "serviceType": "Deck Repair and Refinishing",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/",
-      "description": "Deck Repair and Refinishing in Denver, Centennial, Aurora and nearby. Free on-site estimate for larger projects (a day or more).",
+      "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
       "provider": {
         "@type": [
           "Organization",

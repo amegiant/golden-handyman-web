@@ -2,7 +2,7 @@ import Link from "next/link";
 import { business } from "@/config/business";
 import { portfolio, team } from "@/content/portfolio";
 import { serviceBrief } from "@/content/service-briefs";
-import { type serviceLayout, cityLinks } from "@/content/service-layout";
+import { type serviceLayout, cityLinks, locationGuides } from "@/content/service-layout";
 import { isService, type SitePage, type ReviewSummary } from "@/content/types";
 import { requestOptions } from "@/lib/request-options";
 import type { LocalWork } from "@/server/local-work";
@@ -42,7 +42,9 @@ function Quotes({ items }: { items: typeof googleReviews }) {
   );
 }
 
-function Areas({ city }: { city?: string }) {
+function Areas({ page }: { page: SitePage }) {
+  const { city } = page;
+  const guides = locationGuides(page.path);
   const current = cityLinks.filter(link => link.label === city);
   const popular = [city, "Denver", "Aurora", "Centennial", "Lakewood", "Boulder"];
   const first = [...current, ...cityLinks.filter(link => link.label !== city && popular.includes(link.label))];
@@ -51,6 +53,11 @@ function Areas({ city }: { city?: string }) {
   return (
     <section className="service-places">
       <h2>Service areas</h2>
+      {guides.length > 0 && (
+        <ul className="service-location-guides">
+          {guides.map(({ href, label }) => <li key={href}><a href={href}>{label}</a></li>)}
+        </ul>
+      )}
       <div className="area-chips">
         {first.map(chip)}
         <details>
@@ -66,7 +73,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
   const brief = serviceBrief(page.path);
   const projects = portfolio(page, pictures);
   const bookable = isService(page.kind);
-  const name = data.h1.replace(/ in (?:the )?(?:Denver(?: Area)?|Centennial|Greenwood Village)$/i, "");
+  const name = data.h1.replace(/ in (?:the )?(?:Denver(?: Area)?|Centennial|Greenwood Village)(?:, CO)?$/i, "");
   return (
     <article className="service-page">
       <div className="shell service-top" data-layout={projects.length <= 2 ? "paired" : "wide"}>
@@ -109,7 +116,9 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         <div className="shell service-request-inner">
           <div className="service-form-title">
             <h2 id="ghsr-heading">{data.form?.text ?? "Request an estimate"}</h2>
-            <p>Tell us what you need. You can include up to five photos.</p>
+            <p id={brief.estimate?.id}>
+              {brief.estimate?.prompt ?? "Tell us what you need."} You can include up to five photos.
+            </p>
             <a href={business.tel}>Prefer to talk? Call {business.phone}</a>
           </div>
           <EstimateForm embedded {...requestOptions(page)} />
@@ -117,6 +126,12 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
       </section>
 
       <div className="shell service-body">
+        {data.tip && (
+          <section className="service-tip" aria-labelledby={data.tip.id}>
+            <h2 id={data.tip.id}>{data.tip.title}</h2>
+            <p>{data.tip.text}</p>
+          </section>
+        )}
         <section className="service-steps">
           <h2>How it works</h2>
           <ol>{steps.map(([title, copy]) => <li key={title}><h3>{title}</h3><p>{copy}</p></li>)}</ol>
@@ -137,6 +152,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         <section className="service-reviews" id="gh-google-reviews">
           <h2 id={data.review?.id}>{data.review?.text ?? "What our customers say on Google"}</h2>
           <Quotes items={byLength.slice(0, 3)} />
+          <a className="review-profile" href={business.googleMaps}>Read reviews on Google</a>
           <details>
             <summary>Show more</summary>
             <Reviews page={page} reviews={reviews} />
@@ -156,7 +172,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
             <a href={href} key={href}>{label}<Arrow /></a>
           ))}</div>
         </section>
-        <Areas city={page.city} />
+        <Areas page={page} />
       </div>
     </article>
   );

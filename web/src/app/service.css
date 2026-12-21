@@ -200,7 +200,8 @@
 }
 .service-steps h3 { font: 700 20px/1.3 var(--accent-font); }
 .service-steps p { max-width: 32ch; line-height: 1.5; color: #505c56; }
-.service-faq {
+.service-tip p { line-height: 1.65; max-width: 68ch; }
+.service-tip, .service-faq {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
   gap: var(--service-gap);
@@ -358,6 +359,19 @@
 .service-arrow { color: #806409; flex: 0 0 auto; }
 .service-work-heading .service-arrow { width: 16px; }
 .service-body .service-places { padding-bottom: 0; }
+.service-location-guides { padding: 0; margin: 0 0 16px; list-style: none; }
+.service-location-guides a, .service-reviews .review-profile {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: #806409;
+  text-underline-offset: 4px;
+}
+.service-reviews .review-profile { margin-top: 12px; }
 .area-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .area-chips :is(a, summary) {
   display: inline-flex;
@@ -375,7 +389,7 @@
 .area-chips details[open] { flex-basis: 100%; }
 .area-chips details .area-chips { margin-top: 10px; }
 @media (max-width: 939px) {
-  .service-top, .service-request-inner, .service-faq { grid-template-columns: minmax(0, 1fr); }
+  .service-top, .service-request-inner, .service-tip, .service-faq { grid-template-columns: minmax(0, 1fr); }
   .service-top { gap: 24px; }
   .service-intro h1 { max-width: 23ch; }
   .service-work:has(.work-grid[data-count="1"]) { width: min(100%, 510px); }
@@ -384,7 +398,7 @@
   .service-request-inner { gap: 24px; }
   .service-intro > p:first-of-type { max-width: 54ch; }
   .service-body > section > h2 { margin-bottom: 20px; }
-  .service-faq { gap: 0; }
+  .service-tip, .service-faq { gap: 0; }
   .service-faq details:first-child summary { padding-top: 10px; }
   .service-quotes, .service-steps ol { grid-template-columns: minmax(0, 1fr); }
   .service-steps p { max-width: none; }

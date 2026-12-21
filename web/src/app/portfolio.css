@@ -59,6 +59,14 @@
   gap: 28px 20px;
 }
 .work-grid figure { margin: 0; }
+.work-grid figcaption a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-decoration-color: #806409;
+  text-underline-offset: 4px;
+}
 .work-grid figcaption {
   margin-top: 10px;
   font: 700 16px/1.35 var(--accent-font);

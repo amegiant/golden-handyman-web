@@ -25,7 +25,8 @@ pnpm ci:performance
 pnpm ci:counters
 ```
 
-Playwright starts the production build on port 3100. Run the two browser
+Playwright starts separate local demo processes on ports 3100 and 3106.
+Each viewport gets its own in-memory request counter. Run the two browser
 commands sequentially. Use the installed Chromium at `/usr/bin/chromium`,
 set `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH` to the local browser executable,
 or install the matching browser with `pnpm exec playwright install chromium`.

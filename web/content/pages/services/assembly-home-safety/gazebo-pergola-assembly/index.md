@@ -3,7 +3,7 @@
   "path": "/services/assembly-home-safety/gazebo-pergola-assembly/",
   "kind": "service",
   "title": "Gazebo and Pergola Assembly in Denver, CO | Tim Golden Hands",
-  "description": "Gazebo and pergola assembly in Denver and nearby. We review the kit, prepared site and anchoring. Share a product link for an estimate.",
+  "description": "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO.",
   "canonical": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Gazebo and Pergola Assembly in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Gazebo and pergola assembly in Denver and nearby. We review the kit, prepared site and anchoring. Share a product link for an estimate."
+      "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO."
     ],
     "og:url": [
       "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/"
@@ -149,7 +149,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T07:54:36+00:00",
       "dateModified": "2026-12-19T21:11:43+00:00",
-      "description": "Gazebo and pergola assembly in Denver and nearby. We review the kit, prepared site and anchoring. Share a product link for an estimate.",
+      "description": "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/#breadcrumb"
       },
@@ -251,7 +251,7 @@
       "name": "Gazebo and Pergola Assembly in Denver, CO",
       "serviceType": "Gazebo and Pergola Assembly",
       "url": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/",
-      "description": "Gazebo and Pergola Assembly in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO.",
       "provider": {
         "@type": [
           "Organization",

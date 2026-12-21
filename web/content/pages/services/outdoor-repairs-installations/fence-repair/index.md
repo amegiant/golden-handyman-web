@@ -2,8 +2,8 @@
 {
   "path": "/services/outdoor-repairs-installations/fence-repair/",
   "kind": "service",
-  "title": "Fence Repair in Denver, CO | Fence Handyman",
-  "description": "Fence repair in Denver for loose boards and damaged sections. Review supports, replacement pieces and access with Tim Golden Hands before agreeing on the work.",
+  "title": "Fence Repair in Denver & Golden, CO | Tim Golden Hands",
+  "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
   "canonical": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Fence Repair in Denver, CO | Fence Handyman"
+      "Fence Repair in Denver & Golden, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Fence repair in Denver and nearby for loose boards or damaged sections. Share photos for a review of the affected area and supports."
+      "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues."
     ],
     "og:url": [
       "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/"
@@ -131,7 +131,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
-      "name": "Fence Repair in Denver, CO | Fence Handyman",
+      "name": "Fence Repair in Denver & Golden, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -144,7 +144,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Fence-Repair-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:33:26+00:00",
       "dateModified": "2026-12-19T22:27:05+00:00",
-      "description": "Fence repair in Denver and nearby for loose boards or damaged sections. Share photos for a review of the affected area and supports.",
+      "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/#breadcrumb"
       },
@@ -246,7 +246,7 @@
       "name": "Fence Repair in Denver, CO",
       "serviceType": "Fence Repair",
       "url": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/",
-      "description": "Fence Repair in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
       "provider": {
         "@type": [
           "Organization",

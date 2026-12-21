@@ -26,6 +26,32 @@ function Filters({ photos }: { photos: ProjectPhoto[] }) {
   );
 }
 
+const serviceByCategory = new Map([
+  ["Pergolas", "/services/assembly-home-safety/gazebo-pergola-assembly/"],
+  ["TV mounting", "/tv-mounting-in-the-denver-area/"],
+  ["Flooring", "/services/handyman-repairs/laminate-lvp-installation/"],
+  ["Desks", "/services/assembly-home-safety/desk-assembly/"],
+  ["Picture hanging", "/services/handyman-repairs/picture-hanging/"],
+  ["Holiday lights", "/services/outdoor-repairs-installations/christmas-light-installation/"],
+  ["Bed frames", "/services/assembly-home-safety/bed-frame-assembly/"],
+  ["Blinds", "/services/handyman-repairs/blind-installation/"],
+  ["Curtain rods", "/services/handyman-repairs/curtain-rod-installation/"],
+  ["Toilets", "/services/plumbing-fixtures/toilet-repair-replacement/"],
+  ["Furniture", "/services/assembly-home-safety/furniture-assembly/"],
+  ["Microwaves", "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/"],
+  ["Garage storage", "/services/assembly-home-safety/overhead-garage-storage-rack-installation/"],
+  ["Home gyms", "/services/assembly-home-safety/gym-equipment-assembly/"],
+  ["Painting", "/services/handyman-repairs/interior-painting/"],
+  ["Office signs & boards", "/services/property-maintenance/office-shelving-signs-boards/"],
+  ["Mailboxes", "/services/handyman-repairs/mailbox-installation/"],
+]);
+
+function ProjectCaption({ category, caption }: Pick<ProjectPhoto, "category" | "caption">) {
+  const href = serviceByCategory.get(category);
+  if (!href) return caption;
+  return <a href={href} aria-label={caption + " — " + category + " service"}>{caption}</a>;
+}
+
 export function WorkGallery({ photos, filters = false }: { photos: ProjectPhoto[]; filters?: boolean }) {
   if (!photos.length) return null;
   return (
@@ -43,7 +69,9 @@ export function WorkGallery({ photos, filters = false }: { photos: ProjectPhoto[
                   style={position ? { objectPosition: position } : undefined} src={src} />
               </picture>
             </div>
-            <figcaption>{caption}</figcaption>
+            <figcaption>
+              {filters ? <ProjectCaption caption={caption} category={category} /> : caption}
+            </figcaption>
           </figure>
         ))}
       </div>

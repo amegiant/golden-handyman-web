@@ -2,8 +2,8 @@
 {
   "path": "/services/service-areas/centennial/",
   "kind": "city",
-  "title": "Handyman in Centennial, CO | Home Repairs | Tim Golden Hands",
-  "description": "Handyman services in Centennial for repairs, installation, assembly and fixture replacement. Send your task list and photos to plan the work.",
+  "title": "Handyman in Centennial, CO | Repairs & Installation",
+  "description": "Need a handyman in Centennial, CO? Tim Golden Hands handles drywall, vanity installation, deck repairs and more. Add photos for an estimate.",
   "canonical": "https://golden-handyman.com/services/service-areas/centennial/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Handyman in Centennial, CO | Home Repairs | Tim Golden Hands"
+      "Handyman in Centennial, CO | Repairs & Installation"
     ],
     "og:description": [
-      "Handyman services in Centennial for repairs, installation, assembly and fixture replacement. Send your task list and photos to plan the work."
+      "Need a handyman in Centennial, CO? Tim Golden Hands handles drywall, vanity installation, deck repairs and more. Add photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/service-areas/centennial/"
@@ -40,8 +40,8 @@
       "7 minutes"
     ]
   },
-  "h1": "Handyman Services in Centennial",
-  "heading": "Handyman Services in Centennial",
+  "h1": "Handyman Services in Centennial, CO",
+  "heading": "Handyman Services in Centennial, CO",
   "crumbs": [
     {
       "href": "/services/service-areas/",
@@ -92,7 +92,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/",
       "url": "https://golden-handyman.com/services/service-areas/centennial/",
-      "name": "Handyman in Centennial, CO | Home Repairs | Tim Golden Hands",
+      "name": "Handyman in Centennial, CO | Repairs & Installation",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -105,7 +105,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg",
       "datePublished": "2026-11-22T04:41:30+00:00",
       "dateModified": "2026-12-19T22:16:00+00:00",
-      "description": "Handyman services in Centennial for repairs, installation, assembly and fixture replacement. Send your task list and photos to plan the work.",
+      "description": "Need a handyman in Centennial, CO? Tim Golden Hands handles drywall, vanity installation, deck repairs and more. Add photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/#breadcrumb"
       },
@@ -274,102 +274,181 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-centennial"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><span aria-current="page">Centennial</span></div><div class="gh-centennial-hero-grid"><div class="gh-centennial-hero-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Handyman Services in Centennial</h1>
-<div class="gh-service-promise">One repair or a list of jobs around your home.</div><p class="gh-service-summary">Need a wall patched, a TV mounted or a vanity installed in Centennial, CO? Send your ZIP code and a photo of each job so we can review the work together.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-centennial"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><span aria-current="page">Centennial</span></div><div class="gh-centennial-hero-grid"><div class="gh-centennial-hero-copy"><div class="gh-eyebrow">HOME REPAIRS &amp; INSTALLATION</div><h1>Handyman Services in Centennial, CO</h1>
+<div class="gh-service-promise">One repair or a list of jobs around the house.</div><p class="gh-service-summary">Tim Golden Hands serves Centennial from our Denver base. Tell us what needs fixing, where it is and which job comes first. You can attach photos right here.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><figure class="gh-centennial-hero-photo"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg" alt="Wall-mounted television above a mantel with floating shelves on both sides" width="1089" height="1445" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>TV, mantel and floating shelf mounting — a completed project by Tim Golden Hands.</figcaption></figure>
-</div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3551-1">Handyman work in Centennial</a></li><li><a href="#gh-topic-3551-2">Start with the work your home needs</a></li><li><a href="#centennial-project-example">A recent Centennial project</a></li><li><a href="#gh-topic-3551-4">Explore services in Centennial</a></li><li><a href="#gh-topic-3551-5">How to prepare a useful repair list</a></li><li><a href="#gh-topic-3551-7">Questions about handyman service in Centennial</a></li></ul>
-</nav><div class="gh-city-local"><h2 id="gh-topic-3551-1">Handyman work in Centennial</h2>
-<p>Centennial is a largely residential city in Arapahoe County, made up mostly of single-family neighborhoods and townhome communities, many with HOA guidelines for exterior work. Typical requests include worn drywall and trim, sticking doors, fixture replacements and furniture or outdoor kit assembly.</p>
-<p>Tim Golden Hands LLC is based a short drive away in southeast Denver. Tell us the Centennial address or ZIP code, the rooms involved and any HOA requirements for exterior work, and we will review the list before agreeing on the scope.</p>
-</div><h2 id="gh-topic-3551-2">Start with the work your home needs</h2>
-<p>A bathroom vanity replacement and a door that drops against its frame need different preparation. Tell Tim Golden Hands what you want fixed or installed at your Centennial property, and we can review the details before agreeing on the work. A short list is useful even when you are not sure which service fits.</p>
-<div class="gh-centennial-cards"><section class="gh-centennial-card"><h3>Vanity installation</h3>
-<p>Plan the cabinet, sink and top as one setup. The new footprint, drawer clearance, wall support and existing water and drain positions all matter.</p>
-<a href="/services/service-areas/centennial/vanity-installation/">View the vanity installation guide →</a></section>
-<section class="gh-centennial-card"><h3>Door hinge replacement</h3>
-<p>Match the hinge size and corner profile to the existing door and frame. Describe rubbing, sagging or loose fixings so the cause can be reviewed along with the hardware.</p>
-<a href="/services/doors-window-screens/door-hinge-replacement/">View the door hinge replacement guide →</a></section>
-</div><section aria-labelledby="centennial-project-example"><h2 id="centennial-project-example">A recent Centennial project</h2>
-<p>We replaced a kitchen garbage disposal and installed a countertop air switch at a Centennial home. If you’re planning a similar replacement, share the new disposal’s product link and tell us whether you already have a switch.</p>
-<p><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Explore garbage disposal installation in Centennial</a></p>
+</div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<ul>
+<li><a href="#gh-topic-3551-2">Choose a repair or installation</a></li>
+<li><a href="#centennial-project-example">A Centennial kitchen project</a></li>
+<li><a href="#centennial-services">Other services by room or task</a></li>
+<li><a href="#gh-topic-3551-5">What to send for an estimate</a></li>
+<li><a href="#gh-topic-3551-7">Centennial service questions</a></li>
+</ul>
+</nav>
+<div class="gh-city-local">
+<h2 id="gh-topic-3551-1">What needs attention at your home?</h2>
+<p>For a single repair, choose the closest service below. For a longer list, <a href="#request-estimate">request one estimate</a> and put the jobs in priority order. Include your Centennial ZIP code so we can check the address and plan access.</p>
+</div>
+<div class="gh-city-main gh-city-extra">
+<h2 id="gh-topic-3551-2">Repairs and installations in Centennial</h2>
+<ul class="gh-city-svc centennial-priority" id="gh-topic-3551-9">
+<li><a href="/services/service-areas/centennial/drywall-repair/">Drywall repair</a><span>Holes, damaged corners and ceiling patches</span></li>
+<li><a href="/services/service-areas/centennial/vanity-installation/">Bathroom vanity installation</a><span>Cabinet dimensions, sink position and plumbing access</span></li>
+<li><a href="/services/service-areas/centennial/deck-repair-painting-staining/">Deck repair and staining</a><span>Damaged boards, rails and worn finishes</span></li>
+<li><a href="/services/service-areas/centennial/gazebo-pergola-assembly/">Gazebo and pergola assembly</a><span>Your kit, its footprint and the existing base</span></li>
+<li><a href="/services/service-areas/centennial/mantel-floating-shelf-installation/">Mantels and floating shelves</a><span>Shelf brackets, fireplace surrounds and wall layout</span></li>
+<li><a href="/services/service-areas/centennial/laminate-lvp-installation/">Laminate and LVP installation</a><span>Rooms, door clearances and floor transitions</span></li>
+<li><a href="/services/service-areas/centennial/selective-demolition/">Selective demolition</a><span>Specific items to remove and finishes to protect</span></li>
+<li><a href="/services/service-areas/centennial/recurring-property-maintenance/">Home maintenance visits</a><span>A one-time list of repairs for an occupied home</span></li>
+<li><a href="/services/service-areas/centennial/rental-turnover-repairs/">Rental turnover repairs</a><span>Move-out damage, approvals and move-in priorities</span></li>
+</ul>
+</div>
+<section aria-labelledby="centennial-project-example">
+<h2 id="centennial-project-example">A kitchen disposal replacement in Centennial</h2>
+<p>At a Centennial home, we replaced the kitchen garbage disposal and installed a countertop air switch. For a similar job, a photo under the sink shows the plumbing layout. A second photo of the counter shows where the switch would go.</p>
+<p><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Plan a garbage disposal replacement</a></p>
 </section>
-<section id="centennial-services"><h2 id="gh-topic-3551-4">Explore services in Centennial</h2>
-<p>Choose the work you need for preparation details and the appropriate estimate request.</p>
-<div class="gh-centennial-cards"><section class="gh-centennial-card"><h3>Walls and hanging</h3>
-<ul><li><a href="/services/service-areas/centennial/drywall-repair/">Drywall Repair</a></li><li><a href="/services/handyman-repairs/picture-hanging/">Picture Hanging</a></li><li><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a></li><li><a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a></li><li><a href="/services/handyman-repairs/mirror-mounting/">Mirror Mounting</a></li><li><a href="/services/handyman-repairs/curtain-rod-installation/">Curtain Rod Installation</a></li><li><a href="/services/handyman-repairs/blind-installation/">Blind Installation</a></li><li><a href="/services/handyman-repairs/baseboard-installation/">Baseboard Installation</a></li><li><a href="/services/tv-entertainment-setup/cable-concealment-soundbar-installation/">Cable Concealment and Soundbar Installation</a></li><li><a href="/services/service-areas/centennial/mantel-floating-shelf-installation/">Mantel &amp; Floating Shelf Installation</a></li><li><a href="/services/renovation-property-improvements/wall-texture-finishing/">Wall Texture &amp; Finishing</a></li></ul>
+<section id="centennial-services" aria-labelledby="gh-topic-3551-4">
+<h2 id="gh-topic-3551-4">Other services by room or task</h2>
+<p>Open a category to find the service guide. You can include related tasks in the same request.</p>
+<div class="gh-centennial-cards">
+<div>
+<details class="gh-centennial-card"><summary><strong>Walls and hanging</strong></summary>
+<ul>
+<li><a href="/services/handyman-repairs/picture-hanging/">Picture Hanging</a></li>
+<li><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a></li>
+<li><a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a></li>
+<li><a href="/services/handyman-repairs/mirror-mounting/">Mirror Mounting</a></li>
+<li><a href="/services/handyman-repairs/curtain-rod-installation/">Curtain Rod Installation</a></li>
+<li><a href="/services/handyman-repairs/blind-installation/">Blind Installation</a></li>
+<li><a href="/services/handyman-repairs/baseboard-installation/">Baseboard Installation</a></li>
+<li><a href="/services/tv-entertainment-setup/cable-concealment-soundbar-installation/">Cable Concealment and Soundbar Installation</a></li>
+<li><a href="/services/renovation-property-improvements/wall-texture-finishing/">Wall Texture &amp; Finishing</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Doors and window screens</strong></summary>
+<ul>
+<li><a href="/services/doors-window-screens/door-hinge-replacement/">Door Hinge Replacement</a></li>
+<li><a href="/services/doors-window-screens/sticking-door-adjustment/">Sticking Door Adjustment</a></li>
+<li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a></li>
+<li><a href="/services/doors-window-screens/door-handle-replacement/">Door Handle Replacement</a></li>
+<li><a href="/services/doors-window-screens/deadbolt-installation/">Deadbolt Installation</a></li>
+<li><a href="/services/doors-window-screens/door-weatherstripping-replacement/">Door Weatherstripping Replacement</a></li>
+<li><a href="/services/doors-window-screens/door-closer-installation/">Door Closer Installation</a></li>
+<li><a href="/services/doors-window-screens/door-stop-installation/">Door Stop Installation</a></li>
+<li><a href="/services/doors-window-screens/window-screen-mesh-replacement/">Window Screen Mesh Replacement</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Kitchen and bath</strong></summary>
+<ul>
+<li><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet Replacement</a></li>
+<li><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage Disposal Installation</a></li>
+<li><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair and Replacement</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/">Over-the-Range Microwave Installation</a></li>
+<li><a href="/services/plumbing-fixtures/showerhead-replacement/">Showerhead Replacement</a></li>
+<li><a href="/services/handyman-repairs/bath-shower-caulking/">Bath and Shower Caulking</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/">Bathroom Accessory Mounting</a></li>
+<li><a href="/services/plumbing-fixtures/bidet-attachment-installation/">Bidet Attachment Installation</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/cabinet-handle-replacement/">Cabinet Handle Replacement</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/">Cabinet Hinge Adjustment</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/dishwasher-installation/">Dishwasher Installation</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/range-hood-installation/">Range Hood Installation</a></li>
+<li><a href="/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/">Shower Curtain Rod Installation</a></li>
+<li><a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">Sink Drains and Minor Clogs</a></li>
+<li><a href="/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/">Under-Sink Reverse Osmosis Installation</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Furniture assembly</strong></summary>
+<ul>
+<li><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a></li>
+<li><a href="/services/assembly-home-safety/sofa-assembly/">Sofa Assembly</a></li>
+<li><a href="/services/assembly-home-safety/bed-frame-assembly/">Bed Frame Assembly</a></li>
+<li><a href="/services/assembly-home-safety/baby-furniture-assembly/">Baby Furniture Assembly</a></li>
+<li><a href="/services/assembly-home-safety/closet-installation/">Closet System Installation</a></li>
+<li><a href="/services/assembly-home-safety/desk-assembly/">Desk Assembly</a></li>
+<li><a href="/services/assembly-home-safety/game-table-assembly/">Game Table Assembly</a></li>
+<li><a href="/services/assembly-home-safety/murphy-bed-assembly-installation/">Murphy Bed Assembly and Installation</a></li>
+<li><a href="/services/assembly-home-safety/wardrobe-assembly/">Wardrobe Assembly</a></li>
+</ul>
+</details>
+</div>
+<div>
+<details class="gh-centennial-card"><summary><strong>Assembly and home safety</strong></summary>
+<ul>
+<li><a href="/services/assembly-home-safety/basketball-hoop-assembly/">Basketball Hoop Assembly</a></li>
+<li><a href="/services/assembly-home-safety/cabinet-child-locks/">Cabinet Child Lock Installation</a></li>
+<li><a href="/services/assembly-home-safety/furniture-anti-tip-anchoring/">Furniture Anti-Tip Anchoring</a></li>
+<li><a href="/services/assembly-home-safety/gym-equipment-assembly/">Gym Equipment Assembly</a></li>
+<li><a href="/services/assembly-home-safety/playset-assembly/">Playset Assembly</a></li>
+<li><a href="/services/assembly-home-safety/smoke-detector-installation/">Smoke Detector Installation</a></li>
+<li><a href="/services/assembly-home-safety/trampoline-assembly/">Trampoline Assembly</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Outdoor and seasonal</strong></summary>
+<ul>
+<li><a href="/services/outdoor-repairs-installations/christmas-light-installation/">Christmas Light Installation</a></li>
+<li><a href="/services/outdoor-repairs-installations/gate-repair/">Gate Repair</a></li>
+<li><a href="/services/assembly-home-safety/grill-assembly/">Grill Assembly</a></li>
+<li><a href="/services/handyman-repairs/house-number-installation/">House Number Installation</a></li>
+<li><a href="/services/handyman-repairs/mailbox-installation/">Mailbox Installation</a></li>
+<li><a href="/services/assembly-home-safety/prefabricated-shed-assembly/">Prefabricated Shed Assembly</a></li>
+<li><a href="/services/outdoor-repairs-installations/small-debris-removal/">Small Debris Removal</a></li>
+<li><a href="/services/outdoor-repairs-installations/fence-repair/">Fence Repair</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Painting</strong></summary>
+<ul>
+<li><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a></li>
+<li><a href="/services/property-maintenance/office-painting/">Office Painting</a></li>
+<li><a href="/services/renovation-property-improvements/fence-painting/">Fence Painting</a></li>
+</ul>
+</details>
+<details class="gh-centennial-card"><summary><strong>Property maintenance</strong></summary>
+<ul>
+<li><a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a></li>
+<li><a href="/services/renovation-property-improvements/office-renovation/">Office Renovation</a></li>
+<li><a href="/services/property-maintenance/office-shelving-signs-boards/">Office Shelving, Signs and Boards</a></li>
+</ul>
+</details>
+</div>
+</div>
 </section>
-<section class="gh-centennial-card"><h3>Doors</h3>
-<ul><li><a href="/services/doors-window-screens/door-hinge-replacement/">Door Hinge Replacement</a></li><li><a href="/services/doors-window-screens/sticking-door-adjustment/">Sticking Door Adjustment</a></li><li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a></li><li><a href="/services/doors-window-screens/door-handle-replacement/">Door Handle Replacement</a></li><li><a href="/services/doors-window-screens/deadbolt-installation/">Deadbolt Installation</a></li><li><a href="/services/doors-window-screens/door-weatherstripping-replacement/">Door Weatherstripping Replacement</a></li><li><a href="/services/doors-window-screens/door-closer-installation/">Door Closer Installation</a></li><li><a href="/services/doors-window-screens/door-stop-installation/">Door Stop Installation</a></li><li><a href="/services/doors-window-screens/window-screen-mesh-replacement/">Window Screen Mesh Replacement</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Kitchen and bath</h3>
-<ul><li><a href="/services/service-areas/centennial/vanity-installation/">Vanity Installation</a></li><li><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet Replacement</a></li><li><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage Disposal Installation</a></li><li><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair and Replacement</a></li><li><a href="/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/">Over-the-Range Microwave Installation</a></li><li><a href="/services/plumbing-fixtures/showerhead-replacement/">Showerhead Replacement</a></li><li><a href="/services/handyman-repairs/bath-shower-caulking/">Bath and Shower Caulking</a></li><li><a href="/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/">Bathroom Accessory Mounting</a></li><li><a href="/services/plumbing-fixtures/bidet-attachment-installation/">Bidet Attachment Installation</a></li><li><a href="/services/kitchen-bathroom-fittings/cabinet-handle-replacement/">Cabinet Handle Replacement</a></li><li><a href="/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/">Cabinet Hinge Adjustment</a></li><li><a href="/services/kitchen-bathroom-fittings/dishwasher-installation/">Dishwasher Installation</a></li><li><a href="/services/kitchen-bathroom-fittings/range-hood-installation/">Range Hood Installation</a></li><li><a href="/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/">Shower Curtain Rod Installation</a></li><li><a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">Sink Drains and Minor Clogs</a></li><li><a href="/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/">Under-Sink Reverse Osmosis Installation</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Furniture assembly</h3>
-<ul><li><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a></li><li><a href="/services/assembly-home-safety/sofa-assembly/">Sofa Assembly</a></li><li><a href="/services/assembly-home-safety/bed-frame-assembly/">Bed Frame Assembly</a></li><li><a href="/services/assembly-home-safety/baby-furniture-assembly/">Baby Furniture Assembly</a></li><li><a href="/services/assembly-home-safety/closet-installation/">Closet System Installation</a></li><li><a href="/services/assembly-home-safety/desk-assembly/">Desk Assembly</a></li><li><a href="/services/assembly-home-safety/game-table-assembly/">Game Table Assembly</a></li><li><a href="/services/assembly-home-safety/murphy-bed-assembly-installation/">Murphy Bed Assembly and Installation</a></li><li><a href="/services/assembly-home-safety/wardrobe-assembly/">Wardrobe Assembly</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Assembly and home safety</h3>
-<ul><li><a href="/services/assembly-home-safety/basketball-hoop-assembly/">Basketball Hoop Assembly</a></li><li><a href="/services/assembly-home-safety/cabinet-child-locks/">Cabinet Child Lock Installation</a></li><li><a href="/services/assembly-home-safety/furniture-anti-tip-anchoring/">Furniture Anti-Tip Anchoring</a></li><li><a href="/services/assembly-home-safety/gym-equipment-assembly/">Gym Equipment Assembly</a></li><li><a href="/services/assembly-home-safety/playset-assembly/">Playset Assembly</a></li><li><a href="/services/assembly-home-safety/smoke-detector-installation/">Smoke Detector Installation</a></li><li><a href="/services/assembly-home-safety/trampoline-assembly/">Trampoline Assembly</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Project preparation</h3>
-<ul><li><a href="/services/service-areas/centennial/selective-demolition/">Selective Demolition</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Outdoor and seasonal</h3>
-<ul><li><a href="/services/outdoor-repairs-installations/christmas-light-installation/">Christmas Light Installation</a></li><li><a href="/services/service-areas/centennial/deck-repair-painting-staining/">Deck Repair &amp; Refinishing</a></li><li><a href="/services/outdoor-repairs-installations/gate-repair/">Gate Repair</a></li><li><a href="/services/service-areas/centennial/gazebo-pergola-assembly/">Gazebo and Pergola Assembly</a></li><li><a href="/services/assembly-home-safety/grill-assembly/">Grill Assembly</a></li><li><a href="/services/handyman-repairs/house-number-installation/">House Number Installation</a></li><li><a href="/services/handyman-repairs/mailbox-installation/">Mailbox Installation</a></li><li><a href="/services/assembly-home-safety/prefabricated-shed-assembly/">Prefabricated Shed Assembly</a></li><li><a href="/services/outdoor-repairs-installations/small-debris-removal/">Small Debris Removal</a></li><li><a href="/services/outdoor-repairs-installations/fence-repair/">Fence Repair</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Flooring</h3>
-<ul><li><a href="/services/service-areas/centennial/laminate-lvp-installation/">Flooring Installation</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Painting</h3>
-<ul><li><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a></li><li><a href="/services/property-maintenance/office-painting/">Office Painting</a></li><li><a href="/services/renovation-property-improvements/fence-painting/">Fence Painting</a></li></ul>
-</section>
-<section class="gh-centennial-card"><h3>Property maintenance</h3>
-<ul><li><a href="/services/service-areas/centennial/recurring-property-maintenance/">Individual Property Maintenance</a></li><li><a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a></li><li><a href="/services/renovation-property-improvements/office-renovation/">Office Renovation</a></li><li><a href="/services/property-maintenance/office-shelving-signs-boards/">Office Shelving, Signs and Boards</a></li><li><a href="/services/service-areas/centennial/rental-turnover-repairs/">Rental Turnover Repairs</a></li></ul>
-</section>
-</div></section>
-<h2 id="gh-topic-3551-5">How to prepare a useful repair list</h2>
-<div class="gh-centennial-step"><h3>Describe the result you need</h3>
-<p>List each task separately: for example, fit a selected vanity, replace damaged door hinges or mount a shelf. Include quantities and tell us which task is the priority. Combining tasks in one request does not assume that every item can be completed in one visit.</p>
-</div><div class="gh-centennial-step"><h3>Share the details that affect the work</h3>
-<p>Include your Centennial ZIP code, product names or links, approximate dimensions and whether old items are still installed. Mention stairs, limited access and known damage. A wide photo and a close-up can help explain each item; avoid including personal details in the frame.</p>
-</div><div class="gh-centennial-step"><h3>Agree on the next step</h3>
-<p>Send your list and ZIP. We’ll let you know what we can estimate from the details and when an on-site assessment is needed. We agree on the work before it starts. Sending a request does not book an appointment.</p>
-</div><h2 id="gh-topic-3551-6">Other work to include in your request</h2>
-<p>Use the existing service guides to describe related tasks: <a href="/services/handyman-repairs/shelf-installation/">shelf installation</a>, <a href="/services/plumbing-fixtures/faucet-replacement/">faucet replacement</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">sticking door adjustment</a> and <a href="/services/handyman-repairs/mirror-mounting/">mirror mounting</a>. Each task needs its own scope; a related repair is not automatically included in an installation.</p>
+<h2 id="gh-topic-3551-5">What to send for an estimate</h2>
+<div class="gh-centennial-step"><h3 id="gh-topic-3551-6">Describe the result you want</h3>
+<p>“The bathroom door rubs at the top and the latch misses the plate” gives us more to work with than “fix door.” For a replacement, include the product link and rough dimensions.</p>
+</div>
+<div class="gh-centennial-step"><h3 id="gh-topic-3551-10">Show the space around the job</h3>
+<p>Take one photo of the full wall, cabinet or deck and one close view of the issue. Mention stairs, side gates, shared parking or restricted work hours. Photos are optional.</p>
+</div>
+<div class="gh-centennial-step"><h3 id="gh-topic-3551-11">Agree on what’s included</h3>
+<p>Let us know who will supply parts and whether you need old materials removed, surfaces patched or paint touched up. We’ll check those items with you before confirming the work.</p>
+</div>
 <h2 id="gh-topic-3551-7">Questions about handyman service in Centennial</h2>
-<h3>Do you travel to Centennial?</h3>
-<p>Yes. Centennial is part of our service area. Include your ZIP code and the work you need so we can confirm the details for your location. See the <a href="/services/service-areas/">full service area list</a> for nearby coverage.</p>
-<h3>Can I send several small jobs in one request?</h3>
-<p>Yes. List the tasks, quantities and priorities in the Contact message. Different materials, preparation or drying time may require separate stages, so the visit plan is agreed after review.</p>
-<h3>Should I buy parts before asking?</h3>
-<p>If you have already chosen a product, send its link and instructions. For a replacement, photos and dimensions of the existing part help check the match. A similar appearance alone does not establish compatibility.</p>
-<h3>Can I send photos with my request?</h3>
-<p>The existing Contact form accepts attachments. In your message, write “Centennial” and the service or repair list, then add relevant photos if you wish. Do not include private documents or information that is unrelated to the work.</p>
-<div class="gh-city-main gh-city-extra"><h2 id="gh-topic-3551-9">Main handyman services in Centennial</h2>
-<p>These service pages explain what to include in a request for each type of job in Centennial.</p>
-<ul class="gh-city-svc"><li><a href="/services/drywall-repair/">Drywall Repair</a><span>patches, holes and damaged corners</span></li><li><a href="/services/doors-window-screens/sticking-door-adjustment/">Sticking Door Adjustment</a><span>doors that rub, catch or will not latch</span></li><li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a><span>replacing interior doors</span></li><li><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet Replacement</a><span>kitchen and bathroom faucets</span></li><li><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair and Replacement</a><span>running, loose or replacement toilets</span></li><li><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage Disposal Installation</a><span>installing or replacing a compatible unit</span></li><li><a href="/services/plumbing-fixtures/vanity-installation/">Vanity Installation</a><span>bathroom vanity replacement</span></li><li><a href="/services/handyman-repairs/bath-shower-caulking/">Bath and Shower Caulking</a><span>removing and renewing tired caulk</span></li><li><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>wall mounting with a customer-supplied or agreed mount</span></li><li><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a><span>flat-pack and boxed furniture</span></li><li><a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a><span>wall shelves matched to the wall and load</span></li><li><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a><span>rooms, walls and trim</span></li><li><a href="/services/handyman-repairs/baseboard-installation/">Baseboard Installation</a><span>new or replacement baseboards</span></li><li><a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">Deck Repair and Refinishing</a><span>repairs, cleaning, staining and sealing</span></li><li><a href="/services/outdoor-repairs-installations/fence-repair/">Fence Repair</a><span>loose boards, leaning sections and gates</span></li><li><a href="/services/assembly-home-safety/gazebo-pergola-assembly/">Gazebo and Pergola Assembly</a><span>gazebo and pergola kits</span></li></ul>
-<p><a href="/services/">See all services</a> · <a href="/services/service-areas/">All service areas</a></p>
-<h2 id="gh-topic-3551-10">How booking works in Centennial</h2>
-<ol><li>Send your list of tasks, your Centennial address or ZIP code and a few photos through the estimate form, or call {{business.phone}}.</li><li>We review the scope, the access and any products involved, and ask for missing details.</li><li>The price is confirmed after reviewing photos or an estimate visit, before any work begins.</li><li>We agree on a time for the visit and complete the agreed work.</li></ol>
-<h2 id="gh-topic-3551-11">Centennial handyman FAQ</h2>
-<details><summary>Do I need HOA approval before exterior work in Centennial?</summary><p>It depends on your HOA. Fence, deck and other exterior changes are often covered by community guidelines, so check them before the visit and tell us about any required colors or materials.</p>
-</details>
-<details><summary>Can you handle several small jobs in one Centennial visit?</summary><p>Yes. List each task with its room and quantity, starting with the most important. We review the whole list and confirm what fits into one visit.</p>
-</details>
-<details><summary>Do you assemble outdoor kits in Centennial backyards?</summary><p>Yes, including gazebos, pergolas and playsets. Send the model, the kit status and photos of the location so we can check access and the surface.</p>
-</details>
-<details><summary>How do I get a price for my Centennial job?</summary><p>Send photos and a short description. The price is confirmed after reviewing photos or an estimate visit, before the work begins.</p>
-</details>
-</div><p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
-</article>
+<details class="local-service-question"><summary>Can I request several repairs at the same address?</summary>
+<p>Yes. List each job by room and put the most urgent one first. We’ll tell you which tasks can share a visit and which need parts, drying time or a separate trip.</p></details>
+<details class="local-service-question"><summary>Can I request an estimate before I buy a fixture or kit?</summary>
+<p>Yes. Share the model you’re considering, the available space and a photo of the existing setup. A model number or product link helps us check what the manufacturer includes.</p></details>
+<details class="local-service-question"><summary>What if my HOA has rules about exterior work?</summary>
+<p>Include any restrictions you know about, such as approved finishes, work hours or access through common areas. Confirm any required approvals with your association before scheduling.</p></details>
+<details class="local-service-question"><summary>How do you price a job in Centennial?</summary>
+<p>We review the work, materials and access. Photos can be enough for some repairs. For a larger job or a condition we can’t see, we may need an estimate visit before agreeing on the price.</p></details>
+<details class="local-service-question"><summary>Do I have to be on site for a rental repair?</summary>
+<p>Tell us who can provide access and who can approve changes. We’ll agree on arrangements before the visit. Leave tenant details and entry codes out of the request.</p></details>
+<details class="local-service-question"><summary>Is there a Tim Golden Hands office in Centennial?</summary>
+<p>Our team is based in Denver and travels to Centennial for service at your property. Include the job location and ZIP code so we can check access and timing.</p></details>
+<details class="local-service-question"><summary>Can you help if I don’t know which service to choose?</summary>
+<p>Describe the symptom and the result you want. For example, say whether a door rubs, won’t latch or has a loose handle. You can send the request without diagnosing the cause.</p></details>
+<details class="local-service-question"><summary>Do you assemble outdoor kits?</summary>
+<p>Yes. For a gazebo, pergola or playset, include the exact model and a photo of the proposed spot. We’ll check the assembly instructions and flag site preparation before setting a date.</p></details>
+<p class="gh-service-coverage"><a href="/services/">All handyman services</a> · <a href="/services/service-areas/">All service areas</a></p></article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>In your message, include Centennial, your ZIP code, the work you need and any product link. You can include up to five photos.</p>
+<p>Send your ZIP code, a short list by room and an optional photo of each repair. Mention anything you’ve already purchased.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/">All service areas</a><a href="/services/">All services</a></div></aside>
-</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
-<p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>
+</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Get an estimate for your Centennial home</h2>
+<p>We’ll review the details with you and confirm the price and timing before work begins.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
 </section>
-</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate</h2> <p>A few quick details help us review your request. Choose “Not sure” wherever you need help.</p>
-<p class="gh-photo-option">Have photos? <a href="/contact/#gh-request-section">Use the Contact form instead</a> and include the job and your ZIP code.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <div class="ghsr-field"><span>Which service do you need?</span><ul><li>Choose a service</li><li>Baby Furniture Assembly</li><li>Baseboard Installation</li><li>Basketball Hoop Assembly</li><li>Bath and Shower Caulking</li><li>Bathroom Accessory Mounting</li><li>Bed Frame Assembly</li><li>Bidet Attachment Installation</li><li>Blind Installation</li><li>Cabinet Child Locks</li><li>Cabinet Handle Replacement</li><li>Cabinet Hinge Adjustment</li><li>Cable Concealment and Soundbar Installation</li><li>Closet System Installation</li><li>Curtain Rod Installation</li><li>Deadbolt Installation</li><li>Deck Repair, Painting and Staining</li><li>Desk Assembly</li><li>Dishwasher Installation</li><li>Door Closer Installation</li><li>Door Handle Replacement</li><li>Door Hinge Replacement</li><li>Door Stop Installation</li><li>Door Weatherstripping Replacement</li><li>Drywall Repair</li><li>Drywall Repair in Centennial</li><li>Faucet Replacement</li><li>Fence Repair</li><li>Furniture Anti-Tip Anchoring</li><li>Furniture Assembly</li><li>Game Table Assembly</li><li>Garbage Disposal Installation</li><li>Gate Repair</li><li>Gazebo and Pergola Assembly</li><li>Grill Assembly</li><li>Gym Equipment Assembly</li><li>Handyman Denver</li><li>House Number Installation</li><li>Individual Property Maintenance</li><li>Interior Door Installation</li><li>Interior Painting</li><li>LG TV Mounting</li><li>Laminate and LVP Installation</li><li>Mailbox Installation</li><li>Mantel &amp; Floating Shelf Installation</li><li>Mantel &amp; Floating Shelf Installation in Centennial</li><li>Mirror Mounting</li><li>Murphy Bed Assembly and Installation</li><li>Office Painting</li><li>Office Renovation</li><li>Office Shelving, Signs and Boards</li><li>Office and Shop Repairs</li><li>Over-the-Range Microwave Installation</li><li>Picture Hanging</li><li>Playset Assembly</li><li>Prefabricated Shed Assembly</li><li>Range Hood Installation</li><li>Rental Turnover Repairs</li><li>SANUS TV Mount Installation</li><li>Samsung TV Mounting</li><li>Selective Demolition in Centennial</li><li>Shelf Installation</li><li>Shower Curtain Rod Installation</li><li>Showerhead Replacement</li><li>Sink Drains and Minor Clogs</li><li>Small Debris Removal</li><li>Smoke Detector Installation</li><li>Sofa Assembly</li><li>Sony BRAVIA TV Mounting</li><li>Sticking Door Adjustment</li><li>TCL TV Mounting</li><li>TV Mounting</li><li>Toilet Repair and Replacement</li><li>Toilet Unclogging</li><li>Trampoline Assembly</li><li>Under-Sink Reverse Osmosis Installation</li><li>Vanity Installation</li><li>Vanity Installation in Centennial</li><li>Wardrobe Assembly</li><li>Window Screen Mesh Replacement</li></ul>
-</div> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
-</div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
+</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate</h2>
+ <div class="slot-estimate"></div>
 </section> </div> </div> </article> </div> </div> </div> </div>

@@ -3,7 +3,7 @@
   "path": "/services/handyman-repairs/laminate-lvp-installation/",
   "kind": "service",
   "title": "Laminate and LVP Flooring Installation in Denver, CO",
-  "description": "Laminate and LVP flooring installation in Denver and nearby. We review the prepared floor and product. Send photos for an estimate.",
+  "description": "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor.",
   "canonical": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Laminate and LVP Flooring Installation in Denver, CO"
     ],
     "og:description": [
-      "Laminate and LVP flooring installation in Denver and nearby. We review the prepared floor and product. Send photos for an estimate."
+      "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor."
     ],
     "og:url": [
       "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/"
@@ -182,7 +182,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:40:49+00:00",
       "dateModified": "2026-12-19T22:23:53+00:00",
-      "description": "Laminate and LVP flooring installation in Denver and nearby. We review the prepared floor and product. Send photos for an estimate.",
+      "description": "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/#breadcrumb"
       },
@@ -284,7 +284,7 @@
       "name": "Laminate and LVP Flooring Installation in Denver, CO",
       "serviceType": "Laminate and LVP Flooring Installation",
       "url": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/",
-      "description": "Laminate and LVP Flooring Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor.",
       "provider": {
         "@type": [
           "Organization",

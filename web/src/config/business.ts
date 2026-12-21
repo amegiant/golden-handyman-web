@@ -8,6 +8,7 @@ export const business = {
   name: "Tim Golden Hands",
   legalName: "Tim Golden Hands LLC",
   origin: "https://golden-handyman.com",
+  googleMaps: "https://www.google.com/maps?cid=8763453059152999722",
   trust: ["10 years of experience", warrantyHeading, "Insured"],
   warranty,
   phone,

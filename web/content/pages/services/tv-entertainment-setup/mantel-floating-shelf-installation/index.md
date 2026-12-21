@@ -2,8 +2,8 @@
 {
   "path": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
   "kind": "service",
-  "title": "Mantel and Floating Shelf Installation in Denver, CO",
-  "description": "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate.",
+  "title": "Mantel & Floating Shelf Installation in Denver, CO",
+  "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
   "canonical": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Mantel and Floating Shelf Installation in Denver, CO"
+      "Mantel & Floating Shelf Installation in Denver, CO"
     ],
     "og:description": [
-      "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate."
+      "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/"
@@ -143,7 +143,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
       "url": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
-      "name": "Mantel and Floating Shelf Installation in Denver, CO",
+      "name": "Mantel & Floating Shelf Installation in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -156,7 +156,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:28:59+00:00",
       "dateModified": "2026-12-19T21:19:17+00:00",
-      "description": "Mantel and floating shelf installation in Denver and nearby. Share your wall type and product details for a scope review and estimate.",
+      "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/#breadcrumb"
       },
@@ -258,7 +258,7 @@
       "name": "Mantel and Floating Shelf Installation in Denver, CO",
       "serviceType": "Mantel and Floating Shelf Installation",
       "url": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
-      "description": "Mantel and Floating Shelf Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
       "provider": {
         "@type": [
           "Organization",
