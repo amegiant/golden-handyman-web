@@ -27,6 +27,20 @@ test("answers all legacy rules without leaving this site", async ({ request, bas
   }
 });
 
+test("returns 410 only for retired service pages, with a link to the directory", async ({ request }) => {
+  for (const path of rules.gone) {
+    for (const method of ["GET", "HEAD"]) {
+      const response = await request.fetch(path, { method, maxRedirects: 0 });
+      expect(response.status(), path).toBe(410);
+      expect(response.headers().location).toBeUndefined();
+      expect(response.headers()["x-robots-tag"]).toBe("noindex");
+      if (method === "HEAD") expect(await response.body()).toHaveLength(0);
+      else expect(await response.text()).toContain('href="/services/"');
+      await response.dispose();
+    }
+  }
+});
+
 test("shows the regular 404 for unavailable WordPress IDs and comment feeds", async ({ page, request }) => {
   for (const path of ["/?p=999999999", "/?cat=999999999", "/index.php?page_id=999999999",
     "/comments/feed/", "/wp-commentsrss2.php", "/?feed=comments-atom"]) {
