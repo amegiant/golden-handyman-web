@@ -30,3 +30,11 @@ pnpm screenshots
 ```
 
 The suite checks every redirect and all schema graphs. In the default build the global HTTP header blocks indexing. Keep the source robots metadata in the HTML. Only an explicit production build should remove the global header. To verify the release behavior without publishing, use `SITE_ENV=production pnpm build` then `pnpm start`. Check the headers on loopback and stop that process before rebuilding with the defaults. Do not make a staging address public without separate access protection.
+
+## Historical service pages
+
+The pre-migration WordPress check on 2026-12-21 found 140 permanent service redirects. There were 63 under Centennial, 72 under Greenwood Village and five for other service paths. The site returned 410 on two former tile installation pages. The table preserves the observed destinations, including the old TV and flooring slugs. The city hubs and current service pages keep their own URLs.
+
+Use exact paths only. Do not generate a city-wide wildcard or infer a redirect from a matching slug. The proxy handles slash variants in one step, ignores obsolete query parameters on these aliases, and leaves unknown paths to the usual 404 handler. Retired URLs have a short 410 page with a link to the service directory. They do not enter the sitemap.
+
+Before changing DNS, repeat the route checks through the actual HTTPS reverse proxy. Confirm each 301 resolves directly to an indexable 200 on the public origin in production mode. Verify both 410 responses and a made-up 404. Keep preview access controls and the staging noindex header in place. The app tests only exercise loopback.

@@ -17,6 +17,21 @@ export function proxy(request: NextRequest) {
     if (canonical.pathname !== pathname) return NextResponse.redirect(canonical, 301);
     return;
   }
+  if (target === 410) {
+    const body = `<!doctype html><html lang="en"><head><meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Page removed | Tim Golden Hands</title></head>
+      <body><main><h1>This page has been removed</h1>
+      <p><a href="/services/">Browse current handyman services</a></p></main></body></html>`;
+    return new NextResponse(request.method === "HEAD" ? null : body, {
+      status: 410,
+      headers: {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Robots-Tag": "noindex",
+        "Cache-Control": "private, no-store",
+      },
+    });
+  }
   // A missing WordPress ID can be a query on the homepage. Letting it
   // through would return 200. Render the normal 404 without redirecting.
   if (target === null) return NextResponse.rewrite(new URL("/404/", request.url), {

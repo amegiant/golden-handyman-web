@@ -38,6 +38,34 @@ it("leaves public pages and non-navigation requests alone", () => {
   expect(match("/?paged=2")?.headers.get("location")).toBe("http://localhost/blog/");
 });
 
+it("keeps only verified service aliases and retired paths out of the normal router", () => {
+  for (const [source, target] of [
+    ["/services/service-areas/centennial/tv-mounting/", "/tv-mounting-in-the-denver-area/"],
+    ["/services/service-areas/greenwood-village/flooring-installation/", "/services/handyman-repairs/laminate-lvp-installation/"],
+    ["/services/doors-window-screens/lock-rekeying/", "/services/doors-window-screens/deadbolt-installation/"],
+  ] as const) {
+    const res = match(source + "?url=https://example.invalid&ref=test");
+    expect(res?.status).toBe(301);
+    expect(res?.headers.get("location")).toBe("http://localhost" + target);
+    expect(match(source, "POST")).toBeUndefined();
+  }
+  expect(match("/services/service-areas/centennial/unknown-repair/")).toBeUndefined();
+  expect(rules.gone).toContain("/services/service-areas/centennial/tile-installation/");
+  for (const path of rules.gone) {
+    expect(paths).not.toContain(path);
+    expect(rules.paths).not.toHaveProperty(path);
+    for (const variant of [path, path.slice(0, -1)]) {
+      for (const method of ["GET", "HEAD"]) {
+        const response = match(variant + "?ref=test", method);
+        expect(response?.status).toBe(410);
+        expect(response?.headers.get("location")).toBeNull();
+        expect(response?.headers.get("x-robots-tag")).toBe("noindex");
+      }
+      expect(match(variant, "POST")).toBeUndefined();
+    }
+  }
+});
+
 it("routes dated post feeds directly to their own article", () => {
   const posts = paths.filter(path => /^\/\d{4}\/\d{2}\/\d{2}\//.test(path));
   expect(posts.length).toBeGreaterThan(0);

@@ -2,9 +2,10 @@ import rules from "../../redirects.json";
 
 type Targets = Record<string, string | null>;
 
-// A string is a permanent same-origin destination, null means not found, and
-// undefined passes through to the site's normal route (including real 404s).
+// A string is a same-origin 301. Only explicit WordPress retirements get 410.
+// null means 404 and undefined passes through to the normal site router.
 export function legacyTarget({ pathname, searchParams }: Pick<URL, "pathname" | "searchParams">) {
+  if (rules.gone.includes(pathname)) return 410 as const;
   if (Object.hasOwn(rules.paths, pathname)) return (rules.paths as Targets)[pathname];
   if (pathname !== "/" && pathname !== "/index.php") return;
 
