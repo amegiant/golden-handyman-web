@@ -226,7 +226,7 @@ html { scroll-padding-top: 110px; }
   .migrated .gh-site .gh-service-request, .migrated .gh-service-request { width: calc(100% - 40px); }
   .migrated .estimate { padding: 18px; }
   .migrated .estimate .button { width: 100%; }
-  .migrated .gh-site .swipe-projects, .migrated[data-template="gallery"] .swipe-projects {
+  .migrated .gh-site .swipe-projects {
     display: flex;
     flex-wrap: nowrap;
     gap: 14px;

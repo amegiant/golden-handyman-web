@@ -45,7 +45,14 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
       items.each((i, item) => { $(item).attr("style", `--position:${i}`); });
     }
   }
-  $(".gh-project-grid, .gh-handyman-work-grid, .elementor-gallery__container").each((_, grid) => {
+  // A service page links directly to the original microwave installation.
+  if (page.kind === "gallery") {
+    $('.e-gallery-item:has(img[src$="8CF6CB97-ADE5-46C0-A1FC-625AD63F1A3E-min.jpg"])').first().attr("id", "gh-project-microwave");
+  }
+  $(".elementor-gallery__container").attr({
+    "data-project-gallery": "", role: "region", "aria-label": "Project photos",
+  });
+  $(".gh-project-grid, .gh-handyman-work-grid").each((_, grid) => {
     $(grid).addClass("swipe-projects").attr({
       tabindex: "0", role: "region", "aria-label": "Project photos",
     });
