@@ -1,21 +1,43 @@
 /* Gallery and service portfolios share one crop and the uncut dialog view. */
+/* The gallery introduction matches the light page heroes used across the site. */
 .migrated .gh-gallery-intro {
-  display: grid;
-  place-items: center;
-  min-height: 200px;
-  padding: clamp(36px, 5vw, 76px) 20px;
-  background: var(--ink);
+  display: block;
+  min-height: 0;
+  padding: clamp(32px, 5vw, 64px) 0 clamp(12px, 2vw, 24px);
+  background: white;
+  color: var(--ink);
+  text-align: left;
 }
-.migrated .gh-gallery-intro > picture img { opacity: .25; }
+.migrated .gh-gallery-intro > picture { display: none; }
+.migrated .gh-gallery-intro > div { width: min(1240px, 100% - 80px); margin-inline: auto; }
+.migrated .gh-gallery-intro > div::before {
+  content: "From our project gallery";
+  display: block;
+  margin-bottom: 14px;
+  font: 700 12px/1.4 Arial, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
 .migrated .gh-gallery-intro h1 {
   margin: 0;
+  color: var(--ink);
   font: 800 clamp(34px, 4vw, 52px)/1.12 var(--accent-font);
+  letter-spacing: -.02em;
+}
+.migrated .gh-gallery-intro h1::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin-top: 16px;
+  border-radius: 3px;
+  background: var(--gold);
 }
 .migrated[data-template="gallery"] .gh-gallery-intro p {
-  color: white;
-  max-width: 560px;
-  margin: 14px auto 0;
-  font: 400 clamp(16px, 1.4vw, 18px)/1.5 var(--accent-font);
+  color: var(--muted);
+  max-width: 620px;
+  margin: 18px 0 0;
+  font: 400 clamp(16px, 1.4vw, 18px)/1.55 var(--accent-font);
 }
 .portfolio { padding-block: clamp(24px, 3vw, 44px); text-align: center; }
 .portfolio > .button { margin-top: 32px; font-size: 16px; }
@@ -131,3 +153,6 @@
 }
 .work-grid[data-count="1"] { grid-template-columns: minmax(0, 1fr); }
 .work-grid[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) {
+  .migrated .gh-gallery-intro > div { width: calc(100% - 40px); }
+}

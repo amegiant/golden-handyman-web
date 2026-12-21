@@ -63,7 +63,7 @@ main .ga-consent-inline button {
   cursor: pointer;
 }
 main .ga-consent-inline button:is(:focus-visible, :hover) { background: #e1efe6; }
-main .gh-gallery-intro .ga-consent-inline { margin: 10px auto 0; }
+main .gh-gallery-intro .ga-consent-inline { margin: 14px 0 0; }
 @media (max-width: 700px) {
   /* Use part of the existing space below the gallery introduction. */
   main .migrated .gh-gallery-intro:has(.ga-consent-inline) { padding-bottom: 14px; }

@@ -185,24 +185,53 @@
 .migrated:is([data-template="about"], [data-template="gallery"]) { padding-bottom: 0; }
 .migrated:is([data-template="about"], [data-template="gallery"]) .page-crumbs { padding-block: 12px; }
 .migrated[data-template="about"] .elementor-hidden-desktop.elementor-hidden-tablet.elementor-hidden-mobile { display: none; }
+/* About follows the site's light style: paper panels, ink text, gold accents. */
 .migrated .gh-about-intro {
   display: grid;
   grid-template-columns: minmax(0, 59.5fr) minmax(0, 40.5fr);
   max-width: 1280px;
-  margin: 85px auto;
-  background: #000;
-  color: white;
-  border-radius: 15px;
+  margin: clamp(32px, 5vw, 64px) auto clamp(48px, 6vw, 85px);
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 16px;
   overflow: hidden;
 }
 .migrated .gh-about-intro > :first-child { padding: min(5vw, 64px); }
-.migrated .gh-about-intro h1 { margin: 0 0 20px; font: 700 30px/1.5 var(--accent-font); letter-spacing: normal; }
-.migrated .gh-about-intro p { margin: 0; color: inherit; font-size: 16px; line-height: 1.5; }
-.migrated .gh-about-intro p + p { margin-top: 32px; }
-/* Keep the original blue treatment, with at least 4.5:1 on black. */
-.migrated .gh-about-intro a { color: #3279c4; text-decoration: none; }
-.migrated .gh-about-intro a:is(:hover, :focus-visible) { text-decoration: underline; }
-.migrated .gh-about-intro a:focus-visible { outline-color: white; }
+.migrated .gh-about-intro > :first-child::before {
+  content: "Tim Golden Hands \00B7  Denver area";
+  display: block;
+  margin-bottom: 14px;
+  font: 700 12px/1.4 Arial, sans-serif;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.migrated .gh-about-intro h1 {
+  margin: 0 0 28px;
+  font: 800 clamp(32px, 3.6vw, 48px)/1.12 var(--accent-font);
+  letter-spacing: -.02em;
+}
+.migrated .gh-about-intro h1::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 5px;
+  margin-top: 16px;
+  border-radius: 3px;
+  background: var(--gold);
+}
+.migrated .gh-about-intro p { margin: 0; color: #3b423f; font-size: 17px; line-height: 1.6; }
+.migrated .gh-about-intro p strong { color: var(--ink); }
+.migrated .gh-about-intro p + p { margin-top: 22px; }
+.migrated .gh-about-intro a {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 4px;
+}
+.migrated .gh-about-intro a:is(:hover, :focus-visible) { background: #fff3c4; }
 .migrated :is(.gh-about-portrait, .gh-about-benefits, .gh-gallery-intro) {
   position: relative;
   isolation: isolate;
@@ -215,57 +244,76 @@
   height: 100%;
   object-fit: cover;
 }
-.migrated .gh-about-portrait > picture img { object-position: center; }
-.migrated .gh-about-benefits, .migrated .gh-gallery-intro {
-  background: #000;
-  color: white;
-  text-align: center;
+/* Crop the rough cut-out edges at the bottom corners of the source photo. */
+.migrated .gh-about-portrait { overflow: hidden; background: #d9dad6; }
+.migrated .gh-about-portrait > picture img {
+  object-position: 50% 0;
+  transform: scale(1.18);
+  transform-origin: 50% 0;
 }
 .migrated .gh-about-benefits {
-  padding-block: 68px;
-  background: #1a202c;
+  padding-block: clamp(48px, 6vw, 80px);
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
   font-family: "About Poppins", var(--accent-font);
 }
-.migrated .gh-about-benefits > picture img { object-position: center top; opacity: .09; }
+.migrated .gh-about-benefits > picture { display: none; }
 .migrated .gh-about-benefits > div {
   display: grid;
   max-width: 1140px;
   margin-inline: auto;
   gap: 20px;
+  padding-inline: 20px;
 }
 .migrated .gh-about-benefits h2 {
-  margin: 10px;
-  font-size: 33px;
-  font-weight: 600;
-  line-height: 1.5;
-  letter-spacing: normal;
+  margin: 0 0 12px;
+  font: 800 clamp(28px, 3.2vw, 40px)/1.15 var(--accent-font);
+  letter-spacing: -.02em;
 }
 /* The source groups three benefits in the first row and two below. */
 .migrated .gh-about-benefits > div > div:has(.info-icon-content) {
   display: grid;
-  grid-template-columns: 31% repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
-  padding: 10px;
 }
 .migrated .gh-about-benefits > div > div:last-child {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: 75%;
+  width: 67%;
   margin-inline: auto;
 }
-.migrated .gh-about-benefits .info-box-content { padding: 25px; }
-.migrated .gh-about-benefits .info-icon-content { width: 59px; margin: 0 auto 8px; }
+.migrated .gh-about-benefits .info-box-content {
+  height: 100%;
+  padding: 28px 24px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+.migrated .gh-about-benefits .info-icon-content {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  padding: 14px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-sizing: border-box;
+}
+/* The source icons are white line art; show them in ink on the gold disc. */
+.migrated .gh-about-benefits .info-icon-content img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0); }
 .migrated .gh-about-benefits h3 {
-  margin: 0 0 7px;
+  margin: 0 0 8px;
   font-size: 18px;
-  font-weight: 500;
-  line-height: 1.1;
+  font-weight: 600;
+  line-height: 1.25;
   letter-spacing: normal;
 }
-.migrated .gh-about-benefits p { margin: 0; color: inherit; font: 300 14px/1.6 "About Poppins", var(--accent-font); }
+.migrated .gh-about-benefits p { margin: 0; color: #4a514d; font: 400 15px/1.6 "About Poppins", var(--accent-font); }
 @media (max-width: 767px) {
-  .migrated .gh-about-intro { grid-template-columns: 1fr; margin-block: 0; }
-  .migrated .gh-about-intro > :first-child { padding: 68px 17px; }
-  .migrated .gh-about-intro h1, .migrated .gh-about-benefits h2 { font-size: 22px; }
+  .migrated .gh-about-intro { grid-template-columns: 1fr; margin: 0; border-radius: 0; border-inline: 0; }
+  .migrated .gh-about-intro > :first-child { padding: 36px 20px; }
+  .migrated .gh-about-intro h1 { font-size: 30px; }
+  .migrated .gh-about-benefits h2 { font-size: 26px; }
   .migrated .gh-about-portrait { height: 330px; }
   .migrated .gh-about-benefits > div > div:has(.info-icon-content) { grid-template-columns: 1fr; width: 100%; }
 }
