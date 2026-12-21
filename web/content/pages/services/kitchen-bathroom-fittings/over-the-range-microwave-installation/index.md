@@ -438,7 +438,7 @@
 <p>New outlets or circuits, wiring or duct alterations, wall or roof penetrations and changes to the cooking appliance are not included. Any necessary changes must be addressed before replacement.</p>
 <p>See our <a href="/gallery/#gh-project-microwave">completed over-the-range microwave installation in Broomfield</a> in the project gallery.</p>
 <h2 id="gh-topic-2681-2">What to send for an installation estimate</h2>
-<p>Choose whether you are replacing a microwave, replacing a range hood or discussing a new opening. Tell us the new model and current appliance, your city or ZIP, the opening dimensions if known, and whether the existing vent recirculates or connects to an outdoor duct. “Not sure” is fine for an initial request.</p>
+<p>Tell us whether you are replacing a microwave, replacing a range hood or discussing a new opening. Tell us the new model and current appliance, your city or ZIP, the opening dimensions if known, and whether the existing vent recirculates or connects to an outdoor duct. “Not sure yet” is fine for an initial request.</p>
 <p>Include any known mounting damage, unusual cabinet depth or access restrictions. Keep the supplied bracket, hardware, template and instructions with the new appliance. We review what can be installed using suitable existing connections before scheduling; a request does not book a visit or confirm a price.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-microwave-brands-title"><div class="gh-eyebrow">MODEL-SPECIFIC FIT AND MOUNTING</div><h2 id="gh-microwave-brands-title">Over-the-range microwave brands</h2>
 <p>Whirlpool, KitchenAid and LG offer over-the-range models in different configurations. The brand name alone does not establish fit: provide the complete model number so mounting points, clearances, power requirements and the vent arrangement can be compared with your kitchen.</p>
@@ -462,7 +462,7 @@
 <h3>Will you take away the old microwave?</h3>
 <p>If we replace your microwave, ask about adding haul-away to the replacement estimate. Removal from the cabinet and taking the old unit away are separate items. Standalone appliance collection is not offered.</p>
 <h3>Can a microwave replace my existing range hood?</h3>
-<p>Only after reviewing the exact model, clearances, upper cabinet and wall support, and existing power and ventilation. Selecting that option in the form requests an assessment; it does not include new wiring, a new outlet, duct alterations or changes to the range or gas connection.</p>
+<p>Only after reviewing the exact model, clearances, upper cabinet and wall support, and existing power and ventilation. The request starts an assessment. It does not include new wiring, a new outlet, duct alterations or changes to the range or gas connection.</p>
 <h3>Do you repair a microwave that has stopped working?</h3>
 <p>This is an installation and replacement service, not internal appliance diagnosis or repair. If you need a replacement fitted, share the new model and current setup. A unit that does not heat or shows an error is a different request from mounting a new appliance.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>

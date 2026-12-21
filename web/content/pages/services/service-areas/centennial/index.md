@@ -362,7 +362,7 @@
 </div><p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>In your message, include Centennial, your ZIP code, the work you need and any product link. Contact accepts optional photos.</p>
+<p>In your message, include Centennial, your ZIP code, the work you need and any product link. You can include up to five photos.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/">All service areas</a><a href="/services/">All services</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
 <p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>

@@ -106,7 +106,7 @@
     },
     {
       "question": "What should I include in my request?",
-      "answer": "Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use the optional details field for the model and location."
+      "answer": "Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use Project details for the model and location."
     },
     {
       "question": "Can you change the battery?",
@@ -388,7 +388,7 @@
           "name": "What should I include in my request?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use the optional details field for the model and location."
+            "text": "Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use Project details for the model and location."
           }
         },
         {
@@ -436,7 +436,7 @@
 <p>The detector model, mounting location and ceiling height help define the job. We follow the product instructions and review the existing setup before replacement. Let us know whether the detector is battery powered or part of a wired or connected system; compatibility and the scope need review before work is agreed.</p>
 <ul><li>We install and replace household smoke detectors.</li><li>Model instructions and accessible placement reviewed before the work.</li><li>Battery replacement where the detector has a replaceable battery.</li></ul>
 <section aria-labelledby="gh-smoke-plan-title"><h2 id="gh-smoke-plan-title">What helps us review your Denver installation</h2>
-<ul><li><strong>Model and quantity:</strong> send the product link or model number and how many detectors need attention. A photo is useful only if you can take it safely.</li><li><strong>Power and existing setup:</strong> tell us whether the units are battery powered, hardwired or connected to other alarms. Choose “Not sure” if you do not know; do not remove a detector or expose wiring for the request.</li><li><strong>Location and access:</strong> describe the room, approximate ceiling height and any stairs or awkward access beneath the detector.</li></ul>
+<ul><li><strong>Model and quantity:</strong> send the product link or model number and how many detectors need attention. A photo is useful only if you can take it safely.</li><li><strong>Power and existing setup:</strong> tell us whether the units are battery powered, hardwired or connected to other alarms. Choose “Not sure yet” if you do not know; do not remove a detector or expose wiring for the request.</li><li><strong>Location and access:</strong> describe the room, approximate ceiling height and any stairs or awkward access beneath the detector.</li></ul>
 <p>The service covers agreed installation or replacement tasks. New wiring, circuit changes and changes to a building alarm system are not included in this request. Any electrical work needed must be assessed separately by an appropriate qualified professional.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-smoke-brands-title"><div class="gh-eyebrow">START WITH THE MODEL</div><h2 id="gh-smoke-brands-title">Smoke alarm brands and compatibility</h2>
@@ -455,7 +455,7 @@
 <h3>How do I get an estimate?</h3>
 <p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
 </div><h3>What should I include in my request?</h3>
-<p>Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use the optional details field for the model and location.</p>
+<p>Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use Project details for the model and location.</p>
 <h3>Can you change the battery?</h3>
 <p>Some detectors accept replacement batteries; others have sealed batteries and require replacement of the detector. The model instructions determine the next step.</p>
 <h3>Can a new detector use the existing mounting base or connection?</h3>
@@ -468,7 +468,7 @@
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/assembly-home-safety/">More assembly home safety services</a> · <a href="/services/service-areas/">All service areas</a>.</p> </article> <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Get an Estimate</h2>
-<p>Include the number of detectors, model or photo if available, and approximate ceiling height. “Not sure” is fine.</p>
+<p>Include the number of detectors, model or photo if available, and approximate ceiling height. “Not sure yet” is fine.</p>
 <p>Use our request form to tell us about this service and your project. A request does not confirm a price or appointment.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/assembly-home-safety/furniture-anti-tip-anchoring/">Furniture Anti-Tip Anchoring</a><a href="/services/assembly-home-safety/cabinet-child-locks/">Cabinet Child Locks</a></div></aside>
 </div> <section class="gh-bottom-cta"><div class="gh-shell"><h2>Tell us about your project</h2>

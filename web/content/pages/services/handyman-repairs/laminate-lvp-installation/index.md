@@ -526,7 +526,7 @@
 <h3>Can the new floor cover uneven areas or moisture damage?</h3>
 <p>New planks do not repair an unsuitable supporting floor or the cause of dampness. Tell us about soft spots, movement, uneven areas or water history before work is agreed. Any necessary investigation, repairs or leveling must be assessed separately and completed before installation.</p>
 <h3>What should I send before the estimate?</h3>
-<p>Choose Laminate or Luxury vinyl plank in the form, then add room sizes, the selected product, existing floor condition and your city or ZIP code. Mention furniture, doorways, adjoining flooring and any rooms that need to remain accessible. Optional photos can be shared through the linked contact form.</p>
+<p>Specify laminate or luxury vinyl plank in Project details. Add room sizes, the selected product, existing floor condition and your city or ZIP code. Mention furniture, doorways, adjoining flooring and any rooms that need to remain accessible. Optional photos can be shared through the linked contact form.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

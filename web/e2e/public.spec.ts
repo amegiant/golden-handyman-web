@@ -28,6 +28,7 @@ for (const [slug, selector, property, value] of [
 ] as const) {
   test(`respects the source brand treatment on ${slug}`, async ({ page }) => {
     await page.goto("/services/" + slug + "/");
+    await page.locator(".service-more > summary").click();
     const entry = page.locator(selector).first();
     await entry.scrollIntoViewIfNeeded();
     await expect(entry).toBeVisible();

@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does Sony BRAVIA TV Mounting cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for Sony BRAVIA TV Mounting?",
@@ -116,7 +116,7 @@
     },
     {
       "question": "Where do I send photos and model numbers?",
-      "answer": "The form below is set to Sony BRAVIA TV Mounting. Add the TV model, bracket and wall details to its optional notes. For photo attachments, use Contact and identify Sony BRAVIA TV Mounting. An estimate request does not confirm an appointment or final price."
+      "answer": "Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware."
     }
   ],
   "schema": [
@@ -336,7 +336,7 @@
           "name": "How much does Sony BRAVIA TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -416,7 +416,7 @@
           "name": "Where do I send photos and model numbers?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The form below is set to Sony BRAVIA TV Mounting. Add the TV model, bracket and wall details to its optional notes. For photo attachments, use Contact and identify Sony BRAVIA TV Mounting. An estimate request does not confirm an appointment or final price."
+            "text": "Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware."
           }
         }
       ]
@@ -428,7 +428,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="tv-preparation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>/</span><span aria-current="page">Sony BRAVIA TV Mounting in Denver</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-tv-prep-logo"><picture><source type="image/webp" srcset="/media/tv-sony-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-sony-logo-commons.png" alt="" width="600" height="106" loading="eager" decoding="async" fetchpriority="high" /></picture></div><h1>Sony BRAVIA TV Mounting in Denver</h1>
 <p class="gh-service-promise">Check the BRAVIA model, mounting dimensions and required hardware together.</p>
 <p class="gh-service-summary">Send the full Sony BRAVIA model number, screen size and bracket model. Tim Golden Hands can review the model instructions, supplied hardware and wall conditions for your Denver-area mounting request.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Use the TV estimate calculator</a></div><p class="gh-brand-request-note">In <strong>Anything else? (optional)</strong> below, include the full BRAVIA model, bracket model or link, wall surface and desired screen position. The form is already set to Sony BRAVIA TV Mounting. To attach photos, use <a href="/contact/">Contact</a> and write <strong>Sony BRAVIA TV Mounting</strong> with your model details.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full BRAVIA model, bracket model or link, wall surface and desired screen position. You can attach up to five photos to your request.</p>
 </div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3208-1">Use the model-specific mounting information</a></li><li><a href="#gh-topic-3208-2">Do not choose screws from the hole pattern alone</a></li><li><a href="#gh-topic-3208-3">Show the wall and intended position</a></li><li><a href="#gh-sony-plan">Plan the BRAVIA position beyond the screen size</a></li><li><a href="#gh-topic-3208-5">Estimate and request a review</a></li><li><a href="#gh-sony-faq">Sony BRAVIA mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3208-1">Use the model-specific mounting information</h2>
 <p>Sony’s mounting information lists compatible brackets, mounting-hole dimensions, screw details and weight for specific BRAVIA models. Find the exact model in the relevant table and keep its instruction manual available. A similar model name or screen size does not establish the same requirements.</p>
@@ -443,11 +443,11 @@
 <p>For a rented or managed property, confirm permission for drilling and tell us about access arrangements. We serve Denver and surrounding communities including Centennial, Aurora, Lakewood, Littleton and Englewood; see the <a href="/services/service-areas/">full service area</a> and include your ZIP code.</p>
 </section>
 <h2 id="gh-topic-3208-5">Estimate and request a review</h2>
-<p>Use the main TV mounting calculator for an initial estimate. Add the exact BRAVIA and bracket model numbers to your request; model-specific requirements and any additional work are reviewed before the final scope and price are agreed.</p>
+<p>Add the exact BRAVIA and bracket model numbers. We review model-specific requirements and any additional work before agreeing on scope and price.</p>
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sony-faq"><h2 id="gh-sony-faq">Sony BRAVIA mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Sony BRAVIA TV Mounting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for Sony BRAVIA TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>
@@ -467,19 +467,18 @@
 <h3>Does the service include removing the old TV or hiding power?</h3>
 <p>Tell us if you want an old screen removed so that work can be included in the agreed scope. New outlets, electrical alterations and concealed wiring are not included in a standard mounting request. Describe your cable goals before booking.</p>
 <h3>Where do I send photos and model numbers?</h3>
-<p>The form below is set to Sony BRAVIA TV Mounting. Add the TV model, bracket and wall details to its optional notes. For photo attachments, use Contact and identify Sony BRAVIA TV Mounting. An estimate request does not confirm an appointment or final price.</p>
+<p>Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware.</p>
 </section>
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 <section class="gh-tv-photo-placeholder"><h2 id="gh-topic-3208-7">Project photographs</h2>
-<p>Model-specific project photographs will be added when available. See our <a href="/tv-mounting-in-the-denver-area/#gh-project-carousel-1925">general TV mounting examples</a> for other completed installations.</p>
+<p>See our <a href="/tv-mounting-in-the-denver-area/#gh-project-carousel-1925">general TV mounting examples</a> for other completed installations.</p>
 </section>
 <p>Tim Golden Hands is an independent mounting service, not affiliated with or endorsed by Sony.</p>
 </div><aside class="gh-service-aside"><h2 id="gh-topic-3208-8">Prepare for your request</h2>
 <ul><li>Full TV model number and screen size</li><li>Bracket model and hardware photos</li><li>Whole-wall photo and mounting surface</li><li>Power, cables and access details</li></ul>
 <h3>Manufacturer resources</h3>
 <a href="https://www.sony.com/electronics/support/articles/00197971" rel="noopener noreferrer">Sony BRAVIA mounting dimensions, screws and weight</a><a href="https://www.sony.com/electronics/support/manuals" rel="noopener noreferrer">Find the manual for your Sony model</a><a href="https://www.sony.com/electronics/support/articles/00268168" rel="noopener noreferrer">Sony TV dimensions and mounting information</a><h3>TV mounting service</h3>
-<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV estimate calculator</a><a href="/gallery/">Project gallery</a></aside>
+<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/gallery/">Project gallery</a></aside>
 </div><div class="gh-shell"></div></section>
-</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Sony BRAVIA TV Mounting</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Sony BRAVIA TV Mounting</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
-</div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
+</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Sony BRAVIA TV Mounting</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p>
 </section> </div> </div> </article> </div> </div> </div> </div>

@@ -454,7 +454,7 @@
 <h3>Identify the support and access needs</h3>
 <p>Tell us whether the vanity is floor-standing or wall-mounted. A wall-mounted model needs its specified support arrangement; installation is not confirmed from a picture of the cabinet alone. Mention stairs, narrow turns and where the delivered pieces will be located so handling can be assessed.</p>
 <h3>Describe the existing condition</h3>
-<p>Use “Anything else?” in the form for the model, dimensions, included pieces and whether the old vanity is still installed. Mention known leaks, loose flooring or damaged walls. Clear toiletries and stored items before the agreed visit, but leave removal and disconnection for the confirmed scope.</p>
+<p>Use Project details for the model, dimensions, included pieces and whether the old vanity is still installed. Mention known leaks, loose flooring or damaged walls. Clear toiletries and stored items before the agreed visit, but leave removal and disconnection for the confirmed scope.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-vanity-brands-title"><div class="gh-eyebrow">MATCH THE COMPLETE UNIT</div><h2 id="gh-vanity-brands-title">Vanity brands and fit details</h2>
 <p>IKEA, KOHLER and Wyndham Collection offer bathroom vanity configurations with different cabinet layouts, sink positions and supplied components. Compare the exact model and instructions with your room and connections. Brand selection alone does not confirm wall support, plumbing compatibility or which installation tasks are included.</p>

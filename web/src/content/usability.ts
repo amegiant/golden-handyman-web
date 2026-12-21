@@ -25,6 +25,18 @@ function consolidateNotices($: CheerioAPI) {
 export function prepareUsability($: CheerioAPI, page: SitePage) {
   const project = isService(page.kind) || page.kind === "city";
   if (project || $(".slot-estimate").length) consolidateNotices($);
+  // The original plugin controls were imported as plain descriptions.
+  // Keep the phone alternative, with one functional form at every target.
+  $(".slot-estimate + .project-fields").each((_, element) => {
+    const old = $(element);
+    old.before(old.find(".ghsr-note"));
+    old.remove();
+  });
+  if (page.kind === "contact") $(".slot-estimate").parent().attr("id", "form-field-name");
+  $('a[href="/contact/#form-field-name"]').attr("href", "/contact/#gh-request-section");
+  // This generic destination opens a blank map, not the company's reviews.
+  $('a[href="https://www.google.com/maps"], a[href="https://www.google.com/maps/"]').remove();
+  $(".gh-google-reviews-link:empty").remove();
   if (readsReviews(page.kind)) {
     const first = $(".gh-actions").first();
     first.after('<div class="slot-trust"></div>');
@@ -35,7 +47,15 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
   }
 
   if (page.kind === "home") {
-    $("#gh-google-reviews .gh-text-link").text("Read reviews on Google");
+    // Retain the linked service name beneath each image. The image itself
+    // opens in the same accessible viewer used on the portfolio pages.
+    $(".gh-project-grid article > a:has(picture)").each((_, element) => {
+      const link = $(element);
+      const src = link.find('source[type="image/webp"]').first().attr("srcset");
+      if (!src || !/^\/media\/[\w.-]+\.webp$/i.test(src)) return;
+      link.closest(".gh-project-grid").attr("data-project-gallery", "");
+      link.replaceWith($("<div>").addClass("inline-project").attr("data-full", src).append(link.children()));
+    });
     const logos = $(".tg-commercial__list").attr({ tabindex: "0", id: "commercial-locations" });
     const items = logos.children(".tg-commercial__item");
     // All marks share one track. Only numeric positions from this list
@@ -45,14 +65,11 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
       items.each((i, item) => { $(item).attr("style", `--position:${i}`); });
     }
   }
-  // A service page links directly to the original microwave installation.
-  if (page.kind === "gallery") {
-    $('.e-gallery-item:has(img[src$="8CF6CB97-ADE5-46C0-A1FC-625AD63F1A3E-min.jpg"])').first().attr("id", "gh-project-microwave");
-  }
-  $(".elementor-gallery__container").attr({
-    "data-project-gallery": "", role: "region", "aria-label": "Project photos",
-  });
   $(".gh-project-grid, .gh-handyman-work-grid").each((_, grid) => {
+    if (page.kind === "city") {
+      $(grid).addClass("city-projects");
+      return;
+    }
     $(grid).addClass("swipe-projects").attr({
       tabindex: "0", role: "region", "aria-label": "Project photos",
     });

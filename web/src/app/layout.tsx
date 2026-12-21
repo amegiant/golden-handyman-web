@@ -16,6 +16,8 @@ import "./content.css";
 import "./usability.css";
 import "./local-work.css";
 import "./consent.css";
+import "./portfolio.css";
+import "./service.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.origin),

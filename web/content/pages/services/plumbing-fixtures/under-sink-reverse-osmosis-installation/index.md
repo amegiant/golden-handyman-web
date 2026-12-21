@@ -454,7 +454,7 @@
 <h3>Faucet, water and drain arrangement</h3>
 <p>Tell us whether a drinking-water faucet opening already exists and identify the countertop material. Describe the accessible cold-water and drain setup, any known leaks and, if the model needs power, whether a suitable existing outlet is available. New plumbing runs, outlet work and countertop drilling are not part of a standard connection to a compatible existing setup.</p>
 <h3>What to put in your request</h3>
-<p>Select the system status in the form, then use “Anything else?” for the model, cabinet details and whether an old unit needs removal. Include your city or ZIP code. Clear stored items from the cabinet before the agreed visit; leave disconnection and modifications for the reviewed scope.</p>
+<p>In Project details, include the system status, model, cabinet details and whether an old unit needs removal. Include your city or ZIP code. Clear stored items from the cabinet before the agreed visit; leave disconnection and modifications for the reviewed scope.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-osmosis-brands-title"><div class="gh-eyebrow">CHECK THE EXACT SYSTEM</div><h2 id="gh-osmosis-brands-title">Under-sink RO brands and model requirements</h2>
 <p>APEC Water, iSpring and Waterdrop offer under-sink reverse osmosis equipment. Use the exact model specifications to review the cabinet footprint, faucet, drain and power requirements. A brand name alone does not confirm compatibility, filtration performance or what is included in installation.</p>

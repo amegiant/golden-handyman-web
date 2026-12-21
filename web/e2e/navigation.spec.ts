@@ -90,6 +90,6 @@ test("keeps the original logo and business information on both pages", async ({ 
     await expect(footer.getByRole("link", { name: business.email })).toHaveAttribute("href", "mailto:" + business.email);
     await expect(footer).toContainText(business.hours.open);
     await expect(footer).toContainText(business.address.street);
-    await expect(page.locator("header")).toHaveCSS("height", info.project.name === "390" ? "79px" : "97px");
+    await expect(page.getByRole("banner")).toHaveCSS("height", info.project.name === "390" ? "79px" : "97px");
   }
 });

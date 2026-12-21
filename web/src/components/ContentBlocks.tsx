@@ -41,11 +41,12 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   );
 }
 
-export function Trust({ reviews }: { reviews?: ReviewSummary }) {
+export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; compact?: boolean }) {
   return (
     <p className="trust">
       {reviews && reviews.count > 0 && <span data-crm="rating">{reviews.rating.toFixed(1)} on Google ({reviews.count} reviews)</span>}
-      {business.trust.map(item => <span key={item}>{item}</span>)}
+      {compact ? <>10 years · Guarantee {business.warranty.maximum} · Insured</> :
+        business.trust.map(item => <span key={item}>{item}</span>)}
     </p>
   );
 }

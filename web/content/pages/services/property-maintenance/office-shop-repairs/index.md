@@ -455,7 +455,7 @@
 <p>Tell us who can authorize the work, whether landlord or building approval is needed, and which access windows are available. Mention staff or customer traffic, occupied desks, stored goods and any furniture that limits access. Timing is confirmed after reviewing the tasks and materials.</p>
 <h3>Separate repairs from other projects</h3>
 <p>Use <a href="/services/property-maintenance/office-painting/">Office Painting</a> for room painting or broader finish work. For a mounting-focused request, see <a href="/services/property-maintenance/office-shelving-signs-boards/">Office Shelving, Signs and Boards</a>. For a home or rental repair list, use <a href="/services/property-maintenance/recurring-property-maintenance/">Individual Property Maintenance</a>.</p>
-<p>Select the main need in the estimate form and put the item list, room locations and access constraints in “Anything else?”. Include the city or ZIP code so the request can be reviewed before the visit is agreed.</p>
+<p>Include the main need, item list, room locations and access constraints in Project details. Include the city or ZIP code so the request can be reviewed before the visit is agreed.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-office-shop-brands-title"><div class="gh-eyebrow">MATCH MATERIALS TO THE TASK</div><h2 id="gh-office-shop-brands-title">Repair materials and workplace products</h2>
 <p>National Hardware, DAP and Quartet relate to different parts of a small repair list: compatible hardware, suitable patching materials and boards to be mounted. Share the exact product and existing surface. These examples do not establish suitability for every commercial application or expand the agreed repair scope.</p>

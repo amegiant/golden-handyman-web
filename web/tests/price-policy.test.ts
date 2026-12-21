@@ -1,7 +1,6 @@
 import { expect, it } from "vitest";
 import { load } from "cheerio";
 import { hasTimeRate, mentionsTimeRate } from "@/lib/price-policy";
-import { estimate } from "@/lib/light-estimate";
 import { getPage, paths } from "@/content/pages";
 import { visibleQuestions } from "@/content/questions";
 import { prepareDocument } from "@/content/document";
@@ -98,16 +97,12 @@ it("keeps the two allowed changes separate from failures and does not waive anot
     .failures).toContain("time-based pricing");
 });
 
-it("retains the original rates and the visible answer on the only affected service", () => {
+it("keeps scope and access advice after retiring the lighting calculator", () => {
   const page = getPage(lightingPath)!;
   expect(hasTimeRate([page.title, page.description, page.body, page.schema, page.faq])).toBe(false);
-  expect(visibleQuestions(prepareDocument(page))).toContainEqual({ question: newHeading, answer: newAnswer });
+  const $ = prepareDocument(page);
+  expect($("#gh-lights-planner, .slot-light-estimate")).toHaveLength(0);
+  expect($.text()).not.toMatch(/calculator|calculate an estimate/i);
+  expect(visibleQuestions($).some(entry => /access/i.test(entry.answer))).toBe(true);
   expect(getPage("/about/")!.body).toContain(aboutAfter);
-  expect(estimate("1", "100").total).toBe("$350.00");
-  expect(estimate("2", "125.5").total).toBe("$564.75");
-  expect(estimate("2", ".01").total).toBe("$0.05");
-  for (const input of ["", "0", "-1", "1e2", "0.0001", "1".repeat(65), "10000000000000000"]) {
-    expect(estimate("2", input).error).toBeTruthy();
-  }
-  expect(estimate("3", "100").error).toBeTruthy();
 });

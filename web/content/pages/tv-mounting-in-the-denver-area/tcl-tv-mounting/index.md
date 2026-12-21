@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does TCL TV Mounting cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for TCL TV Mounting?",
@@ -116,7 +116,7 @@
     },
     {
       "question": "How do I send the model and wall photos?",
-      "answer": "Use the optional notes in the TCL form below for the model, bracket and wall details. If you want to attach photos, use Contact and identify TCL TV Mounting. We review the information before agreeing on the work, price and appointment."
+      "answer": "Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware."
     }
   ],
   "schema": [
@@ -336,7 +336,7 @@
           "name": "How much does TCL TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -416,7 +416,7 @@
           "name": "How do I send the model and wall photos?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use the optional notes in the TCL form below for the model, bracket and wall details. If you want to attach photos, use Contact and identify TCL TV Mounting. We review the information before agreeing on the work, price and appointment."
+            "text": "Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware."
           }
         }
       ]
@@ -428,7 +428,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="tv-preparation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>/</span><span aria-current="page">TCL TV Mounting in Denver</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-tv-prep-logo"><picture><source type="image/webp" srcset="/media/tv-tcl-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-tcl-logo-commons.png" alt="" width="600" height="358" loading="eager" decoding="async" fetchpriority="high" /></picture></div><h1>TCL TV Mounting in Denver</h1>
 <p class="gh-service-promise">Confirm the model, VESA pattern, weight rating and mounting screws.</p>
 <p class="gh-service-summary">Send the exact TCL model number, screen size and the model of your wall mount. Tim Golden Hands can review the TV instructions, bracket specifications and installation area at your Denver-area property.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Use the TV estimate calculator</a></div><p class="gh-brand-request-note">The form below is set to <strong>TCL TV Mounting</strong>. In <strong>Anything else? (optional)</strong>, include the full TV model, bracket model or link, wall surface and desired position. To attach wall or hardware photos, use <a href="/contact/">Contact</a> and write <strong>TCL TV Mounting</strong>.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full TCL model number, bracket model or link, wall surface and desired position. You can attach up to five photos to your request.</p>
 </div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3210-1">Start with the model, not just the screen size</a></li><li><a href="#gh-topic-3210-2">Check the bracket and screw details</a></li><li><a href="#gh-topic-3210-3">Plan the viewing position and cable access</a></li><li><a href="#gh-tcl-plan">Choose the viewing setup before the mounting visit</a></li><li><a href="#gh-topic-3210-5">Review your mounting request</a></li><li><a href="#gh-tcl-faq">TCL mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3210-1">Start with the model, not just the screen size</h2>
 <p>TCL’s mounting guidance explains how to check the VESA mounting-hole pattern, the TV’s weight and the mount’s rating. TVs with different screen sizes or model numbers can have different mounting requirements. Use the instructions for your specific television.</p>
@@ -444,11 +444,11 @@
 <p>We review requests in Denver and surrounding communities, including Centennial, Aurora, Lakewood, Littleton and Englewood. See our <a href="/services/service-areas/">service areas</a>, include your city or ZIP and mention stairs, parking or building access arrangements.</p>
 </section>
 <h2 id="gh-topic-3210-5">Review your mounting request</h2>
-<p>The main TV mounting calculator provides an initial estimate. Include the exact TCL and bracket models with your request so the installation conditions and any additional work can be reviewed before the scope and price are confirmed.</p>
+<p>Include the exact TCL and bracket models so we can review installation conditions and additional work before confirming the scope and price.</p>
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-tcl-faq"><h2 id="gh-tcl-faq">TCL mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does TCL TV Mounting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for TCL TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>
@@ -468,19 +468,18 @@
 <h3>Can an art-display TCL sit as close to the wall as shown in its product photos?</h3>
 <p>Send the exact model, supplied mounting kit and photos of the intended wall and connections. The manufacturer’s mounting arrangement, wall conditions and cable clearance determine what is possible; we do not promise the same finish for every installation.</p>
 <h3>How do I send the model and wall photos?</h3>
-<p>Use the optional notes in the TCL form below for the model, bracket and wall details. If you want to attach photos, use Contact and identify TCL TV Mounting. We review the information before agreeing on the work, price and appointment.</p>
+<p>Add the TV and bracket models, wall material and preferred position in Project details. You can attach up to five photos of the wall, screen and mounting hardware.</p>
 </section>
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 <section class="gh-tv-photo-placeholder"><h2 id="gh-topic-3210-7">Project photographs</h2>
-<p>Model-specific project photographs will be added when available. See our <a href="/tv-mounting-in-the-denver-area/#gh-project-carousel-1925">general TV mounting examples</a> for other completed installations.</p>
+<p>See our <a href="/tv-mounting-in-the-denver-area/#gh-project-carousel-1925">general TV mounting examples</a> for other completed installations.</p>
 </section>
 <p>Tim Golden Hands is an independent mounting service, not affiliated with or endorsed by TCL.</p>
 </div><aside class="gh-service-aside"><h2 id="gh-topic-3210-8">Prepare for your request</h2>
 <ul><li>Full TV model number and screen size</li><li>Bracket model and hardware photos</li><li>Whole-wall photo and mounting surface</li><li>Power, cables and access details</li></ul>
 <h3>Manufacturer resources</h3>
 <a href="https://support.tcl.com/en_US/common-questions-TVs/02-how-to-choose-the-correct-wall-mount" rel="noopener noreferrer">TCL guidance on choosing a compatible wall mount</a><a href="https://support.tcl.com/en_US/nxtframe-televisions/nxtvision-mounting-instructions" rel="noopener noreferrer">TCL NXTVISION mounting instructions</a><h3>TV mounting service</h3>
-<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV estimate calculator</a><a href="/gallery/">Project gallery</a></aside>
+<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/gallery/">Project gallery</a></aside>
 </div><div class="gh-shell"></div></section>
-</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for TCL TV Mounting</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> TCL TV Mounting</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
-</div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
+</div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for TCL TV Mounting</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p>
 </section> </div> </div> </article> </div> </div> </div> </div>

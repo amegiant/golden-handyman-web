@@ -19,10 +19,11 @@ export function furnitureBrand(path: string) {
     (name.endsWith("-furniture-assembly") && name !== "baby-furniture-assembly");
 }
 
-export type Scope = { service?: string; city?: string; gallery?: boolean };
+export type Scope = { service?: string; city?: string; gallery?: boolean; section?: string };
 
 export function photoScope(page: Pick<SitePage, "kind" | "path" | "city">): Scope | undefined {
   if (page.kind === "gallery") return { gallery: true };
+  if (page.kind === "section") return { section: page.path };
   if (page.kind === "city" && isCity(page.city)) return { city: page.city };
   if (!isService(page.kind)) return;
   if (page.kind !== "city-service") return { service: page.path };
@@ -38,7 +39,9 @@ export function destinations(service: string, city: string) {
   });
   const nested = paths.filter(path => path.startsWith("/services/service-areas/") &&
     slug(path) === slug(service) && getPage(path)?.city === city);
-  return [service, ...(cityPath ? [cityPath] : []), ...nested, "/gallery/"];
+  const section = paths.find(path => service !== path && path.startsWith("/services/") &&
+    service.startsWith(path) && getPage(path)?.kind === "section");
+  return [service, ...(section ? [section] : []), ...(cityPath ? [cityPath] : []), ...nested, "/gallery/"];
 }
 
 export function photoAudit(page: SitePage) {

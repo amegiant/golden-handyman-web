@@ -4,30 +4,23 @@ import type { VisiblePicture } from "@/server/photos/image";
 
 export function placePictures($: CheerioAPI, page: SitePage, pictures: VisiblePicture[]) {
   const [current] = pictures;
-  if (!current) return;
+  if (!current || page.kind !== "city") return;
   function figure(item: VisiblePicture, hero = false) {
-    const box = $("<figure>").addClass("approved-work").attr(item.source === "crm" ? "data-crm" : "data-slot", "photo");
+    const box = $("<figure>").addClass("approved-work").attr("data-project-gallery", "")
+      .attr(item.source === "crm" ? "data-crm" : "data-slot", "photo");
     const img = $("<img>").attr({
       src: item.src, alt: item.alt, width: "1040", height: "780", decoding: "async",
       loading: hero ? "eager" : "lazy", fetchpriority: hero ? "high" : "auto",
     });
-    return box.append($("<a>").attr("href", item.src).append(img), $("<figcaption>").text(item.caption));
-  }
-  if (page.kind === "gallery") {
-    const group = $("<div>").addClass("approved-grid").attr({ role: "region", "aria-label": "Recent project photos" });
-    for (const item of pictures) group.append(figure(item));
-    $(".elementor-gallery__container").first().before(group);
-    return;
+    return box.append($("<div>").addClass("work-frame").attr("data-full", item.src).append(img),
+      $("<figcaption>").text(item.caption));
   }
 
   // Historical photos, logos, and their alt text stay intact. A customer's
   // "Before" shot is never featured as a finished result.
-  const drawing = $('figure:has(img[src*="service-illustration"])').first();
-  const poster = $(".desk-animation:has(img.desk-motion-fallback)").first();
-  const city = page.kind === "city" ? $("figure:has(> picture.illustration)").first() : undefined;
-  if (current.kind === "project" && (drawing.length || poster.length || city?.length)) {
-    const existing = drawing.length ? drawing : poster.length ? poster : city!;
-    const frame = figure(current, !drawing.length);
+  const existing = $("figure:has(> picture.illustration)").first();
+  if (current.kind === "project" && existing.length) {
+    const frame = figure(current, true);
     // Retain contextual links without reusing an unrelated caption.
     existing.find("figcaption a").each((_, link) => {
       frame.find("figcaption").append(" · ", $(link).clone());

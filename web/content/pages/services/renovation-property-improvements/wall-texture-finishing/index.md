@@ -466,7 +466,7 @@
 <p>If the wall itself needs repair, see <a href="/services/drywall-repair/">Drywall Repair</a>. For the final coating, review <a href="/services/handyman-repairs/interior-painting/">Interior Painting</a>. A larger workspace finish project may fit <a href="/services/renovation-property-improvements/office-renovation/">Office Renovation</a>. These stages are included only when agreed in the estimate.</p>
 <h3>Allow for access, protection and drying</h3>
 <p>Identify furniture, equipment, occupied rooms and areas that cannot be cleared. Preparation, texture and painting may require separate stages or visits. Product instructions and the actual conditions determine drying time; a same-day completed finish is not promised.</p>
-<p>In the shared request form, use <strong>Project Details</strong> for the service name, rooms, approximate sizes and desired finish. Optional photos can support the review. Sending a request does not confirm a price or appointment.</p>
+<p>Use <strong>Project details</strong> for the service name, rooms, approximate sizes and desired finish. Optional photos can support the review. Sending a request does not confirm a price or appointment.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-wall-texture-brands-title"><div class="gh-eyebrow">MATCH THE PRODUCT TO THE SURFACE</div><h2 id="gh-wall-texture-brands-title">Wall texture and preparation brands</h2>
 <p>USG Sheetrock texture materials, Homax wall texture products and DAP patching products serve different preparation and finishing tasks. The exact product and method depend on the wall and the agreed appearance. A product described as matching texture does not guarantee an invisible repair in your room.</p>
@@ -494,7 +494,7 @@
 <h3>Can you finish a wall with a leak or recurring cracks?</h3>
 <p>Active moisture and unstable surfaces need to be addressed before finishing. Describe the history and visible changes. A cosmetic finish does not resolve the underlying cause, and concealed repairs are not automatically included.</p>
 <h3>What should I include in my request?</h3>
-<p>Write “Wall Texture &amp; Finishing” in Project Details. List the rooms, approximate wall dimensions or patch sizes, current texture and desired result. Include your city or ZIP code and optional photos. Do not scrape an unknown coating to make a sample.</p>
+<p>Write “Wall Texture &amp; Finishing” in Project details. List the rooms, approximate wall dimensions or patch sizes, current texture and desired result. Include your city or ZIP code and optional photos. Do not scrape an unknown coating to make a sample.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
@@ -502,7 +502,7 @@
 <div class="gh-service-resources"><p class="gh-project-guide"><strong>Planning your project:</strong> <a href="/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/">Spackle vs. Joint Compound: What to Use for Small Drywall Repairs</a>.</p>
 </div></article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2 id="gh-topic-2609-7">Start with the work you have in mind</h2>
-<p>In Project Details, write “Wall Texture &amp; Finishing,” your rooms, approximate sizes and desired finish. Add optional photos. <a href="/contact/#form-field-name">Get in touch</a> to discuss the details.</p>
+<p>In Project details, write “Wall Texture &amp; Finishing,” your rooms, approximate sizes and desired finish. Add optional photos. <a href="/contact/#form-field-name">Get in touch</a> to discuss the details.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#form-field-name">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/drywall-repair/">Drywall Repair</a><a href="/services/handyman-repairs/interior-painting/">Interior Painting</a><a href="/services/renovation-property-improvements/office-renovation/">Office Renovation</a><a href="/services/renovation-property-improvements/">All renovation &amp; property improvements</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><div><h2>Tell us about your project</h2>
 <p>We’ll review the work, then agree on scope, price and schedule.</p>

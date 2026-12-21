@@ -48,6 +48,11 @@ export function isService(kind: PageKind) {
   return ["service", "city-service", "tv", "brand"].includes(kind);
 }
 
+// Section overviews use the same reading layout but have no single bookable service.
+export function usesServiceLayout(kind: PageKind) {
+  return isService(kind) || kind === "section";
+}
+
 export function readsReviews(kind: PageKind) {
   return isService(kind) || ["city", "home", "areas", "section", "directory"].includes(kind);
 }

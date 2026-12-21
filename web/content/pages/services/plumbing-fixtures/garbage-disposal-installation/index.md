@@ -466,7 +466,7 @@
 <p>Describe whether the current unit has a plug or fixed wiring, and how it is switched on. Check which cord or connection accessories come with the new model. Wiring, outlet installation and circuit changes remain outside the offered scope.</p>
 </div></div></section>
 <section class="gh-disposal-request" aria-labelledby="gh-disposal-request-title"><h2 id="gh-disposal-request-title">What to send for an installation estimate</h2>
-<p>In the form, choose whether this is a replacement or a new installation request. Use “Anything else?” for the model, existing setup and reason for the change. If the old unit leaks, hums or has stopped working, describe the symptom without assuming which component caused it.</p>
+<p>Tell us if this is a replacement or a new installation. Use Project details for the model, existing setup and reason for the change. If the old unit leaks, hums or has stopped working, describe the symptom without assuming which component caused it.</p>
 <ul><li>Keep a photo of the full under-sink area and the readable model label ready to share when details are clarified.</li><li>Mention slow drainage, visible pipe damage or cabinet damage separately from the disposal itself.</li><li>Confirm any requested removal, drain changes or haul-away in the estimate rather than assuming they are included.</li></ul>
 <h3>Prepare once the scope is agreed</h3>
 <p>Clear loose stored items from the cabinet and the route to the sink. Keep the new unit, instructions and supplied parts together. Leave the existing disposal and connections in place for the agreed work; do not dismantle them to gather information for the request.</p>
@@ -500,7 +500,7 @@
 <h3>Does replacing the disposal also resolve a slow sink drain?</h3>
 <p>Do not assume that it will. Describe the slow drainage when requesting the estimate so the drain concern can be assessed separately from fitting the new unit. Any additional drain work needs its own agreed scope.</p>
 <h3>Can you install a disposal where there has never been one?</h3>
-<p>Choose Discuss a new installation in the form. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service.</p>
+<p>Mention the new installation in Project details. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service.</p>
 <h3>Is this a disposal repair or a drain-clearing service?</h3>
 <p>This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>

@@ -2,6 +2,8 @@ import { test, expect } from "@playwright/test";
 import { getPage } from "../src/content/pages";
 import { templatePaths } from "./template-paths";
 import { business } from "../src/config/business";
+import { usesServiceLayout } from "../src/content/types";
+import { portfolio, team } from "../src/content/portfolio";
 
 test.use({ javaScriptEnabled: false });
 
@@ -13,12 +15,17 @@ for (const path of templatePaths) {
     await expect(page).toHaveTitle(source.title);
     const main = page.locator("main");
     await expect(main.locator("[data-template]")).toHaveAttribute("data-template", source.kind);
-    const heading = ["about", "gallery"].includes(source.kind) ? "h2" : "h1";
-    await expect(main.locator(heading).first()).toHaveText(source.heading);
+    await expect(main.locator("h1")).toHaveText(source.heading);
     const schema = JSON.parse((await main.locator('script[type="application/ld+json"]').textContent())!);
     expect(schema["@context"]).toBe("https://schema.org");
     const pictures = main.locator("img");
-    if (source.images.length) {
+    if (usesServiceLayout(source.kind) || source.kind === "gallery") {
+      const examples = portfolio(source);
+      const work = main.locator(".work-grid img");
+      await expect(work).toHaveCount(examples.length || 1);
+      await expect(work.first()).toHaveAttribute("src", examples[0]?.src ?? team.src);
+      await expect.poll(() => work.first().evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+    } else if (source.images.length) {
       await expect(pictures).toHaveCount(source.images.length);
       await expect.poll(() => pictures.first().evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
     }

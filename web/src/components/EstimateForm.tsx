@@ -3,7 +3,7 @@ import { LeadForm } from "./LeadForm";
 import { ContactFields } from "./ContactFields";
 import { ProjectPhotos } from "./ProjectPhotos";
 
-type Props = { options?: string[]; embedded?: boolean; directory?: boolean };
+type Props = { options?: string[]; embedded?: boolean; directory?: boolean; contact?: boolean };
 export function EstimateForm(props: Props) {
   return (
     <div className="enhance" data-estimate-root={JSON.stringify(props)}>
@@ -12,14 +12,14 @@ export function EstimateForm(props: Props) {
   );
 }
 
-export function EstimateFields({ options, embedded, directory }: Props) {
+export function EstimateFields({ options, embedded, directory, contact }: Props) {
   return (
     <section id={embedded ? "project-form" : "request-estimate"} className="shell estimate">
-      <div>
+      {(!embedded || contact) && <div>
         <div className="eyebrow">Your project</div>
         <div className="estimate-title">Request an estimate</div>
         <p>Describe the work and include a photo if it helps show the space or the problem.</p>
-      </div>
+      </div>}
       <LeadForm>
         {directory && <label className="wide">Which service do you need?
           <select name="service" defaultValue="">

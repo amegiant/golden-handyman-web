@@ -1,0 +1,163 @@
+import Link from "next/link";
+import { business } from "@/config/business";
+import { portfolio, team } from "@/content/portfolio";
+import { serviceBrief } from "@/content/service-briefs";
+import { type serviceLayout, cityLinks } from "@/content/service-layout";
+import { isService, type SitePage, type ReviewSummary } from "@/content/types";
+import { requestOptions } from "@/lib/request-options";
+import type { LocalWork } from "@/server/local-work";
+import type { VisiblePicture } from "@/server/photos/image";
+import googleReviews from "../../content/google-reviews.json";
+import { ReviewRating, Reviews, Trust } from "./ContentBlocks";
+import { EstimateForm } from "./EstimateForm";
+import { BookingLink, BookingPanel } from "./RequestPaths";
+import { WorkGallery } from "./WorkGallery";
+import { LocalProjects } from "./LocalWork";
+
+type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork };
+const byLength = googleReviews.toSorted((a, b) => a.text.length - b.text.length);
+const steps = [
+  ["Send your request", "Describe the work and add photos if they help show the space."],
+  ["Confirm the price", "We review the details with you and agree on scope, price and timing."],
+  ["Get the work done", "We complete the agreed work at your property."],
+];
+
+function Arrow() {
+  return <svg className="service-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+    <path d="M4 16 16 4M5 4h11v11" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>;
+}
+
+function Quotes({ items }: { items: typeof googleReviews }) {
+  return (
+    <div className="service-quotes">
+      {items.map(({ text, rating }) => (
+        <figure key={text}>
+          <ReviewRating rating={rating} />
+          <blockquote>{text}</blockquote>
+          <figcaption>Posted on Google</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
+function Areas({ city }: { city?: string }) {
+  const current = cityLinks.filter(link => link.label === city);
+  const popular = [city, "Denver", "Aurora", "Centennial", "Lakewood", "Boulder"];
+  const first = [...current, ...cityLinks.filter(link => link.label !== city && popular.includes(link.label))];
+  const more = cityLinks.filter(link => !popular.includes(link.label)).sort((a, b) => a.label.localeCompare(b.label));
+  const chip = ({ href, label }: typeof cityLinks[number]) => <a key={href} href={href}>{label}</a>;
+  return (
+    <section className="service-places">
+      <h2>Service areas</h2>
+      <div className="area-chips">
+        {first.map(chip)}
+        <details>
+          <summary>More cities</summary>
+          <div className="area-chips">{more.map(chip)}<Link href="/services/service-areas/" prefetch={false}>All service areas</Link></div>
+        </details>
+      </div>
+    </section>
+  );
+}
+
+export function ServicePage({ page, data, pictures, reviews, work }: Props) {
+  const brief = serviceBrief(page.path);
+  const projects = portfolio(page, pictures);
+  const bookable = isService(page.kind);
+  const name = data.h1.replace(/ in (?:the )?(?:Denver(?: Area)?|Centennial|Greenwood Village)$/i, "");
+  return (
+    <article className="service-page">
+      <div className="shell service-top" data-layout={projects.length <= 2 ? "paired" : "wide"}>
+        <header className="service-intro">
+          <h1>{data.h1}</h1>
+          <p>{brief.intro}</p>
+          <div className="gh-actions service-actions">
+            <a className="button service-call" href={business.tel} aria-label={"Call Now " + business.phone}>
+              <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                strokeWidth="2" strokeLinejoin="round">
+                <path d="M7 3H4a1 1 0 0 0-1 1C3 13.3 10.7 21 20 21a1 1 0 0 0 1-1v-3l-5-2-2 2a15 15 0 0 1-7-7l2-2z" />
+              </svg>
+              Call<span> {business.phone}</span>
+            </a>
+            <a className="button gh-request" href="#request-estimate">Request an estimate</a>
+            {bookable && <div className="enhance" data-price-root><BookingLink /></div>}
+          </div>
+          <Trust compact />
+        </header>
+
+        <section className="service-scope">
+          <h2>What’s included</h2>
+          <ul>{brief.included.map(text => <li key={text}>{text}</li>)}</ul>
+          {!projects.length && data.poster && (
+            <div className="service-mascot" aria-hidden="true" dangerouslySetInnerHTML={{ __html: data.poster }} />
+          )}
+        </section>
+
+        <div className="service-work" id={data.photoAnchor}>
+          {!!projects.length && <div className="service-work-heading">
+            <h2 id={data.photo?.id}>{data.photo?.text ?? "Our work"}</h2>
+            <Link href="/gallery/" prefetch={false}>Gallery <Arrow /></Link>
+          </div>}
+          <WorkGallery photos={projects.length ? projects : [team]} />
+        </div>
+      </div>
+
+      {bookable && <div className="enhance" data-window-root><BookingPanel /></div>}
+      <section className="service-request" id="request-estimate" aria-labelledby="ghsr-heading">
+        <div className="shell service-request-inner">
+          <div className="service-form-title">
+            <h2 id="ghsr-heading">{data.form?.text ?? "Request an estimate"}</h2>
+            <p>Tell us what you need. You can include up to five photos.</p>
+            <a href={business.tel}>Prefer to talk? Call {business.phone}</a>
+          </div>
+          <EstimateForm embedded {...requestOptions(page)} />
+        </div>
+      </section>
+
+      <div className="shell service-body">
+        <section className="service-steps">
+          <h2>How it works</h2>
+          <ol>{steps.map(([title, copy]) => <li key={title}><h3>{title}</h3><p>{copy}</p></li>)}</ol>
+        </section>
+
+        <section className="service-faq" aria-label="Frequently asked questions">
+          <h2 id={data.faq?.id}>{data.faq?.text ?? "Frequently asked questions"}</h2>
+          <div>
+            {data.questions.map(({ question, id, html }) => (
+              <details key={question}>
+                <summary><h3 id={id}>{question}</h3></summary>
+                <p dangerouslySetInnerHTML={{ __html: html }} />
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section className="service-reviews" id="gh-google-reviews">
+          <h2 id={data.review?.id}>{data.review?.text ?? "What our customers say on Google"}</h2>
+          <Quotes items={byLength.slice(0, 3)} />
+          <details>
+            <summary>Show more</summary>
+            <Reviews page={page} reviews={reviews} />
+            <Quotes items={byLength.slice(3)} />
+          </details>
+        </section>
+
+        <details className="service-more">
+          <summary>More about {name}</summary>
+          <div className="gh-site service-notes" dangerouslySetInnerHTML={{ __html: data.notes }} />
+          <LocalProjects page={page} work={work} />
+        </details>
+
+        <section className="service-related">
+          <h2>Related services</h2>
+          <div>{data.links.map(({ label, href }) => (
+            <a href={href} key={href}>{label}<Arrow /></a>
+          ))}</div>
+        </section>
+        <Areas city={page.city} />
+      </div>
+    </article>
+  );
+}

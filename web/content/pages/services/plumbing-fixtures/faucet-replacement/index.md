@@ -458,7 +458,7 @@
 </section>
 <section class="gh-faucet-request-details" aria-labelledby="gh-faucet-request-title"><h2 id="gh-faucet-request-title">Details that help define the replacement</h2>
 <ul><li><strong>Reason for the change:</strong> describe a drip, loose faucet, worn finish or planned update. If there is a leak, say where you see the water and when it appears.</li><li><strong>Access below the sink:</strong> mention a pedestal, tight cabinet, fixed shelf, disposal or other obstruction around the connections.</li><li><strong>Related components:</strong> identify a separate sprayer, drain or other accessory you want considered. These are included only when agreed in the scope.</li><li><strong>Existing concerns:</strong> mention damaged surfaces, corrosion or shut-off valves already known to be difficult to operate. Do not force a valve to test it for the request.</li></ul>
-<p>Choose the faucet location in the form and put the model and other details in “Anything else?” Keep a wider view of the sink and a clear photo of the accessible connections ready to share when details are clarified.</p>
+<p>Include the faucet location, model and any other information in Project details. Keep a wider view of the sink and a clear photo of the accessible connections ready to share when details are clarified.</p>
 <h3>Prepare the area after the work is agreed</h3>
 <p>Clear loose belongings from the sink and cabinet so the existing connections can be reached. Keep the replacement faucet, instructions and supplied parts together. Leave removal and disconnection for the agreed work.</p>
 </section>

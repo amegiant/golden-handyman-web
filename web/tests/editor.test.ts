@@ -77,7 +77,9 @@ it("keeps all 182 originals and can compose a future edit for each public templa
   for (const path of editorialPaths) {
     const base = editorSource(path);
     const page = getPage(path);
-    expect(base.h1, path).toBe(page ? page.h1 : "Our partners");
+    // Two archived Elementor titles were h2. The editor must see their
+    // public heading after the semantic promotion, just like visitors.
+    expect(base.h1, path).toBe(page ? page.h1 ?? page.heading : "Our partners");
     pairs += base.faq.length;
     const patch = edits(base, { ...base, title: "Review sample", description: "Local test copy",
       h1: "New sample heading", faq: [...base.faq, extra] });
@@ -106,7 +108,9 @@ it("keeps all 182 originals and can compose a future edit for each public templa
       expect(article?.datePublished).toBe(page.schema.find(n => n["@type"] === "Article")?.datePublished);
     }
   }
-  expect(pairs).toBe(1345);
+  // Nine section overviews gained three questions each. Four redundant
+  // variants of the same price question are now answered once.
+  expect(pairs).toBe(1345 + 9 * 3 - 4);
 }, 55_000);
 
 it("keeps drafts private, rejects stale tabs and exports only minimal changes", async () => {

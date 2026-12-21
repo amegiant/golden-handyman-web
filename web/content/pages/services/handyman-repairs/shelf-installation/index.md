@@ -479,7 +479,7 @@
 </li><li><h3>Keep the product and wall details together</h3>
 <p>Have the shelf instructions, supplied brackets and fittings ready. Tell us the wall material if known and mention tile, old holes, loose plaster or a previous repair. You do not need to open the wall to identify it; the visible surface alone may not reveal the support behind it.</p>
 </li><li><h3>Prepare access to the mounting area</h3>
-<p>Clear fragile items and loose belongings below the proposed location. In the form, choose the shelf quantity and use “Anything else?” for the layout and intended contents. Photos of the whole wall and the shelf’s mounting hardware are useful when the details are clarified.</p>
+<p>Clear fragile items and loose belongings below the proposed location. In Project details, include the shelf quantity, layout and intended contents. Photos of the whole wall and the shelf’s mounting hardware are useful when the details are clarified.</p>
 </li></ol>
 </section>
 <section class="gh-shelf-brand-reference" aria-labelledby="gh-shelf-brands-title"><h2 id="gh-shelf-brands-title">Shelving brands we work with</h2>

@@ -455,7 +455,7 @@
 <p>Identify the most important items first. Mention occupied rooms, pets, stairs, parking or an access contact, without posting entry codes or other private access information. Materials, preparation and drying time can affect how work is grouped; submitting a list does not promise completion in one visit.</p>
 <h3>Use the right service for the property</h3>
 <p>For a business interior, use <a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a>. For work between tenants, see <a href="/services/property-maintenance/rental-turnover-repairs/">Rental Turnover Repairs</a>. If the main task is a wall patch, the <a href="/services/drywall-repair/">Drywall Repair</a> page helps describe that work.</p>
-<p>Select your main need in the form and enter the task list in “Anything else?”. Include your city or ZIP code. The request is reviewed before a scope, price or appointment is confirmed.</p>
+<p>Describe your main need and list the tasks in Project details. Include your city or ZIP code. The request is reviewed before a scope, price or appointment is confirmed.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-property-brands-title"><div class="gh-eyebrow">IDENTIFY WHAT NEEDS ATTENTION</div><h2 id="gh-property-brands-title">Hardware and storage brands on your repair list</h2>
 <p>Brand and model details help identify an existing component when your list includes cabinet adjustment, ordinary door hardware or shelving. Blum, Schlage and ClosetMaid are examples for those specific tasks. Compatibility and the condition of the item still need review; this is not a blanket offer to repair every product from a brand.</p>
@@ -483,7 +483,7 @@
 <h3>Can several small repairs be included in one request?</h3>
 <p>Yes. List the items, rooms, quantities and priorities so compatible tasks can be considered together. The number of visits depends on the agreed work, materials, preparation and any drying or follow-up needs; one request is not a promise to finish every item in one visit.</p>
 <h3>Does “Inspection of a concern” mean a full property inspection?</h3>
-<p>No. That form option lets you describe a particular concern for review. It is not a certified home inspection, a condition report for the whole building or a guarantee that concealed problems will be found.</p>
+<p>No. You can describe a particular concern for review. It is not a certified home inspection, a condition report for the whole building or a guarantee that concealed problems will be found.</p>
 <h3>Is this an emergency or on-call service?</h3>
 <p>No emergency response or guaranteed arrival time is included. This page is for reviewing and arranging selected handyman work. Availability and access are discussed before a visit is confirmed.</p>
 <h3>Does the maintenance request include regulated building systems?</h3>

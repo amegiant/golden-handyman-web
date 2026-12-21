@@ -363,7 +363,7 @@
 <p>This service addresses a typical clog isolated to one toilet. It is separate from repairing a running tank, replacing a toilet or clearing a sink drain.</p>
 <p>If several drains are backing up at the same time, or you suspect a blockage in the main sewer line, that falls outside this service. Toilet unclogging is not offered here as an emergency or main-line service.</p> <h2 id="gh-topic-4156-2">What to include in your request</h2>
 <ul><li>Your city or ZIP code and which toilet is affected.</li><li>What happens when it is used: a slow flush, rising water or water that will not drain.</li><li>When the problem started and whether it has happened before.</li><li>Whether other toilets, sinks or drains are affected.</li><li>Anything you know about the cause or work already attempted.</li></ul>
-<p>Use the <a href="/contact/">Contact form</a> and write “Toilet Unclogging” in the project details. A request lets us review the issue; it does not confirm an appointment.</p> <section id="toilet-unclogging-questions"><h2 id="gh-topic-4156-3">Toilet unclogging questions</h2>
+<p>Describe the symptoms in Project details on this page or in the <a href="/contact/#gh-request-section">Contact form</a>.</p> <section id="toilet-unclogging-questions"><h2 id="gh-topic-4156-3">Toilet unclogging questions</h2>
 <h3>What does the listed $180 service cover?</h3>
 <p>The listed service is for a typical blockage affecting one toilet. Describe the symptoms and any previous attempts so we can review whether this scope applies. Multiple affected drains and suspected main-line blockages are outside this service.</p>
 <h3>Is a toilet that keeps running the same service?</h3>

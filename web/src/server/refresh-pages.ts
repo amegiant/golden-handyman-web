@@ -18,7 +18,9 @@ export function refreshPages(feed: Feed): readonly string[] {
       if (readsReviews(page.kind)) index.reviews.push(path);
       if (isAreaPage(page)) index.jobs.push(path);
       if (readsPrices(page.kind)) index.prices.push(path);
-      if (photoScope(page)) index.photos.push(path);
+      // Section overviews use approved desk photos only. Their own save
+      // handler invalidates the parent section together with the service.
+      if (page.kind !== "section" && photoScope(page)) index.photos.push(path);
     }
     consumers = index;
   }

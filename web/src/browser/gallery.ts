@@ -1,14 +1,41 @@
-// Source images remain ordinary local links if a browser has no modal
-// support or scripting is unavailable. Only enhance reviewed photo anchors.
+// Without scripting the same grid, captions and photos remain readable.
+// Add zoom controls only when the browser can open a real dialog.
 export function enableGallery(group: HTMLElement) {
-  if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
-  const entries = [...group.querySelectorAll<HTMLAnchorElement>("a[href]")].flatMap(link => {
-    const img = link.querySelector("img");
-    const target = new URL(link.href);
-    return img && target.origin === location.origin && /^\/(?:media|wp-content\/uploads)\/.+\.(?:webp|jpe?g|png)$/i.test(target.pathname)
-      ? [{ link, alt: img.alt, src: target.pathname }] : [];
+  const photos = group.tagName === "FIGURE" ? [group] :
+    [...group.querySelectorAll<HTMLElement>(".work-grid figure[data-service], .gh-project-grid > article")];
+  const filters = [...group.querySelectorAll<HTMLButtonElement>("button[data-category]")];
+  const status = group.querySelector<HTMLElement>('[role="status"]');
+  function filter(category: string) {
+    filters.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.category === category)));
+    photos.forEach(photo => { photo.hidden = !!category && photo.dataset.service !== category; });
+    const count = photos.filter(photo => !photo.hidden).length;
+    if (status) status.textContent = (category || "All") + " · " + count + (count === 1 ? " photo" : " photos");
+  }
+  filters.forEach(button => button.addEventListener("click", () => filter(button.dataset.category ?? "")));
+  // An existing link to a particular example must also work after filtering.
+  if (filters.length) window.addEventListener("hashchange", () => {
+    const photo = photos.find(item => item.id && "#" + item.id === location.hash);
+    if (!photo?.hidden) return;
+    filter("");
+    photo.scrollIntoView();
   });
-  if (!entries.length) return;
+  if (!window.HTMLDialogElement || !HTMLDialogElement.prototype.showModal) return;
+  const all = photos.flatMap(photo => {
+    const frame = photo.querySelector<HTMLElement>("[data-full]");
+    const img = frame?.querySelector("img");
+    if (!frame || !img || !frame.dataset.full) return [];
+    const target = new URL(frame.dataset.full, location.origin);
+    if (target.origin !== location.origin || !(target.pathname === "/api/work-photo" ||
+        /^\/media\/[\w.-]+\.webp$/i.test(target.pathname))) return [];
+    const link = document.createElement("button");
+    link.type = "button";
+    link.setAttribute("aria-label", "View " + img.alt);
+    link.setAttribute("aria-haspopup", "dialog");
+    frame.append(link);
+    return [{ link, photo, alt: img.alt, src: target.pathname + target.search }];
+  });
+  if (!all.length) return;
+  let entries = all;
 
   const dialog = document.createElement("dialog");
   dialog.className = "project-viewer";
@@ -38,7 +65,9 @@ export function enableGallery(group: HTMLElement) {
   const close = button("Close photo", "×", () => dialog.close());
   close.autofocus = true;
   tools.append(counter);
-  if (entries.length > 1) tools.append(button("Previous photo", "‹", previous), button("Next photo", "›", next));
+  const back = button("Previous photo", "‹", previous);
+  const forward = button("Next photo", "›", next);
+  tools.append(back, forward);
   tools.append(close);
   dialog.append(image, tools);
   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
@@ -66,11 +95,12 @@ export function enableGallery(group: HTMLElement) {
     }
     start = undefined;
   }, { passive: true });
-  entries.forEach(({ link }, index) => {
-    link.setAttribute("aria-haspopup", "dialog");
-    link.addEventListener("click", e => {
-      if (e.button || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
-      e.preventDefault();
+  all.forEach(entry => {
+    entry.link.addEventListener("click", () => {
+      entries = all.filter(item => !item.photo.hidden);
+      const index = entries.indexOf(entry);
+      if (index < 0) return;
+      back.hidden = forward.hidden = entries.length < 2;
       if (!dialog.isConnected) document.body.append(dialog);
       display(index);
       dialog.showModal();
