@@ -44,7 +44,7 @@ test("submits a local sample from a second page and keeps attribution and CRM co
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByLabel("Project details").fill("Synthetic test only.");
   await expect(form).toContainText("Local test only");
-  expect(await page.content()).not.toMatch(/CRM_SITE_TOKEN|CRM_BASE_URL|LEAD_ALERT_URL|Bearer /);
+  expect(await page.content()).not.toMatch(/CRM_SITE_TOKEN|CRM_BASE_URL|LEAD_ALERT_URL|LEAD_ALERT_SIGNING_KEY|Bearer /);
   // This real browser interaction respects the minimum completion interval.
   await page.waitForTimeout(1600);
   await form.getByRole("button", { name: "Request an estimate" }).click();

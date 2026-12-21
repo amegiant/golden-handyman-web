@@ -27,7 +27,7 @@ test("keeps complete server HTML and loads only the small entry on the ten publi
   const bundle = await request.get([...scripts][0]!);
   expect(bundle.status()).toBe(200);
   expect(gzipSync(await bundle.body()).length).toBeLessThanOrEqual(budget.scriptGzipBytes);
-  expect(await bundle.text()).not.toMatch(/CRM_SITE_TOKEN|META_CAPI_TOKEN|LEAD_ALERT_URL/);
+  expect(await bundle.text()).not.toMatch(/CRM_SITE_TOKEN|META_CAPI_TOKEN|LEAD_ALERT_URL|LEAD_ALERT_SIGNING_KEY/);
 });
 
 test("mobile menu overlays the page without moving the first content block", async ({ page }, info) => {

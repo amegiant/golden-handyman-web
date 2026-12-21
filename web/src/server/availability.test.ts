@@ -1,3 +1,4 @@
+import { randomBytes } from "node:crypto";
 import { expect, it, vi } from "vitest";
 import { GET as picker } from "@/app/api/booking/route";
 import { availableSlots, approvedPrices } from "./availability";
@@ -64,7 +65,8 @@ it("never reuses a cached calendar in the picker and rechecks both feeds on subm
   const configuration = {
     CRM_PUBLIC_READS: "enabled", CRM_SITE_TOKEN: "offline-test", CRM_BASE_URL: "https://crm.golden-handyman.com",
     LEAD_MODE: "enabled", LEAD_DATA_DIR: "/tmp/unused", LEAD_TRUST_PROXY: "enabled",
-    LEAD_ALERT_URL: "https://example.invalid/test", LEAD_PUBLIC_ORIGIN: "https://example.invalid",
+    LEAD_ALERT_URL: "https://example.invalid/notice", LEAD_PUBLIC_ORIGIN: "https://example.invalid",
+    LEAD_ALERT_SIGNING_KEY: randomBytes(32).toString("base64url"),
   };
   for (const [key, value] of Object.entries(configuration)) vi.stubEnv(key, value);
   const reads: string[] = [];
