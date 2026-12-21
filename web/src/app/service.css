@@ -1,0 +1,437 @@
+/* The opening summary, scope, work photos and form share a single reading order. */
+[data-service-layout] {
+  --section-space: clamp(38px, 5vw, 68px);
+  --service-gap: clamp(20px, 3vw, 44px);
+  --heading: 800 clamp(28px, 2.8vw, 40px)/1.14 var(--accent-font);
+  color: var(--ink);
+}
+[data-service-layout] .shell { max-width: 1160px; }
+[data-service-layout] .page-crumbs { padding-block: 20px 0; font-size: 16px; }
+[data-service-layout] .page-crumbs ol { align-items: baseline; gap: 0 10px; }
+[data-service-layout] .page-crumbs a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #505c56;
+  text-decoration: none;
+  font: 400 16px/1.4 Arial, sans-serif;
+}
+[data-service-layout] .page-crumbs a:hover { text-decoration: underline; }
+[data-service-layout] .page-crumbs li:last-child { color: #505c56; }
+[data-service-layout] .page-crumbs li + li::before { color: #787f78; }
+.service-page h2 { font: var(--heading); letter-spacing: -.04em; text-wrap: pretty; }
+.service-page :is(p, li) { text-wrap: pretty; }
+.service-page .button { font-size: 16px; min-height: 52px; }
+.service-top {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: var(--service-gap);
+  padding-block: clamp(18px, 2.7vw, 38px) var(--section-space);
+}
+.service-top > * { min-width: 0; }
+.service-top[data-layout="wide"] .service-work { grid-column: 1 / -1; }
+.service-intro h1 {
+  font: 800 clamp(38px, 3.8vw, 58px)/1.08 var(--accent-font);
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.service-intro > p:first-of-type {
+  max-width: 48ch;
+  margin-block: 18px 24px;
+  color: #515b56;
+  font-size: 20px;
+  line-height: 1.45;
+}
+.service-actions { display: flex; align-items: stretch; flex-wrap: wrap; gap: 12px; }
+.service-actions .service-call { gap: 6px; color: white; background: var(--ink); }
+.service-actions .service-call:hover { background: #37443e; }
+.service-actions .booking-link { width: max-content; max-width: 100%; }
+.service-actions .booking-link span { font-size: 16px; }
+.service-intro .trust { font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+.service-page .service-scope {
+  position: relative;
+  padding: clamp(22px, 2.2vw, 36px);
+  background: var(--paper);
+  border-radius: 14px;
+}
+.service-scope h2, .service-work-heading h2 { font-size: clamp(24px, 2vw, 30px); }
+.service-scope ul { display: grid; gap: 10px; padding: 0; margin: 18px 0 0; list-style: none; }
+.service-scope li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+.service-scope li::before {
+  content: "✓";
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 22px;
+  height: 22px;
+  background: var(--gold);
+  border-radius: 50%;
+  color: var(--ink);
+  font: 700 16px/1 Arial, sans-serif;
+}
+.service-scope:has(.service-mascot) { padding-right: 25%; }
+.service-mascot { position: absolute; top: 50%; right: 2%; width: 22%; transform: translateY(-50%); }
+.service-mascot img { width: 100%; max-height: 146px; object-fit: contain; mix-blend-mode: multiply; }
+.service-work-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.service-work-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  text-underline-offset: 5px;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 3px;
+  font-size: 16px;
+  font-weight: 700;
+}
+@media (min-width: 940px) {
+  .service-top[data-layout="paired"] {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    gap: 28px clamp(32px, 4.6vw, 76px);
+  }
+  .service-top[data-layout="paired"] .service-work { grid-row: 1 / 3; grid-column: 2; }
+  .service-top[data-layout="paired"] .service-scope { grid-column: 1; }
+  .service-top[data-layout="paired"] .service-scope { background: transparent; padding: 0; }
+  .service-top[data-layout="paired"] .service-scope:has(.service-mascot) { padding-right: 25%; }
+  .service-top[data-layout="paired"] .service-work .work-grid[data-count="2"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .service-top[data-layout="paired"]:has(.work-grid[data-count="2"]) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+@media (max-width: 1150px) {
+  .service-actions .service-call span { display: none; }
+}
+
+/* Keep the existing contact inputs, validation and upload controls. */
+.service-request { padding-block: var(--section-space); background: var(--ink); color: white; }
+.service-request-inner {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+  gap: clamp(24px, 5vw, 78px);
+  align-items: start;
+}
+.service-form-title { padding-top: 20px; }
+.service-form-title::before {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 5px;
+  margin-bottom: 24px;
+  background: var(--gold);
+}
+.service-form-title p { margin-top: 18px; font-size: 18px; line-height: 1.5; color: #dfe4df; }
+.service-form-title a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--gold);
+  margin-top: 12px;
+  text-underline-offset: 4px;
+  font-weight: 700;
+}
+.service-form-title a:focus-visible { outline-color: white; }
+.service-request .estimate {
+  display: block;
+  color: var(--ink);
+  background: white;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(22px, 2.5vw, 40px);
+  margin: 0;
+  border-radius: 14px;
+  border: 0;
+}
+.migrated .service-page .estimate :is(p, small, [role="status"], legend, label, .clear-photos, button),
+.migrated .service-page .estimate input::file-selector-button { font-size: 16px; }
+.migrated .service-page .estimate fieldset label { line-height: 1.3; }
+.migrated .service-page .estimate :is(button, input:not([type=radio]), select),
+.migrated .service-page .estimate input::file-selector-button { min-height: 44px; }
+.service-request .estimate .button { min-height: 52px; }
+.service-request .estimate :is(input, select, textarea) { background: #fff; }
+.service-request .estimate .sample-note { padding: 12px; border-radius: 5px; }
+
+/* Steps, questions and reviews remain complete server-rendered HTML. */
+.service-body { padding-bottom: var(--section-space); }
+.service-body > section { padding-block: var(--section-space); }
+.service-body > section + section { border-top: 1px solid var(--line); }
+.service-body > section > h2 { margin-bottom: 28px; }
+.service-steps ol, .service-quotes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  padding: 0;
+  margin: 0;
+}
+.service-steps ol { list-style: none; counter-reset: step; }
+.service-steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-content: start;
+  gap: 6px 16px;
+}
+.service-steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  display: grid;
+  grid-row: span 2;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gold);
+  font: 800 20px/1 var(--accent-font);
+}
+.service-steps h3 { font: 700 20px/1.3 var(--accent-font); }
+.service-steps p { max-width: 32ch; line-height: 1.5; color: #505c56; }
+.service-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+  gap: var(--service-gap);
+  align-items: start;
+}
+/* Stay with long forms and open answers without covering the next section. */
+@media (min-width: 1025px) and (min-height: 720px) {
+  .service-form-title, .service-faq > h2 { position: sticky; top: 124px; }
+}
+.service-faq details { border-bottom: 1px solid var(--line); }
+.service-page summary {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  list-style: none;
+  font: 700 17px/1.45 var(--accent-font);
+  overflow-wrap: anywhere;
+}
+.service-page summary::-webkit-details-marker { display: none; }
+.service-page summary::after {
+  content: "+";
+  flex: none;
+  font: 400 24px/1 Arial,sans-serif;
+}
+.service-page details[open] > summary::after { content: "−"; }
+.service-faq summary { padding-block: 18px; }
+.service-faq summary h3 { font: inherit; letter-spacing: -.02em; }
+.service-faq details:first-child summary { padding-top: 4px; }
+.service-faq details[open] summary::after { box-shadow: 0 3px var(--gold); }
+.service-faq details p { padding: 0 28px 22px 0; line-height: 1.6; color: #3e4b45; }
+.service-faq details a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
+.service-quotes figure {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: clamp(22px, 2.2vw, 32px);
+  background: var(--paper);
+  border-radius: 12px;
+}
+.service-quotes blockquote { margin: 0; font-size: 18px; line-height: 1.5; }
+.service-quotes figcaption { margin-top: auto; font-size: 16px; color: #505c56; }
+.service-quotes .review-rating { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.service-quotes .review-rating svg { flex: none; width: 116px; height: 20px; color: #f4ac00; }
+.service-reviews summary {
+  width: fit-content;
+  padding: 10px 24px;
+  margin: 24px auto 0;
+  border: 1px solid var(--ink);
+  border-radius: 7px;
+  font-size: 16px;
+}
+.service-reviews details[open] > div { margin-top: 24px; }
+.service-more {
+  background: var(--paper);
+  border-radius: 12px;
+  padding-inline: clamp(18px, 3vw, 40px);
+}
+.service-more > summary {
+  padding-block: 24px;
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+}
+.service-more[open] { padding-bottom: 26px; }
+.service-more .service-notes {
+  padding: clamp(18px, 3vw, 36px);
+  border-radius: 8px;
+  color: #38433d;
+  font-size: 17px;
+}
+.service-notes :is(div, section, ul, li, a, p) { max-width: 100%; min-width: 0; }
+.service-notes :is(article, div, section) { line-height: 1.6; }
+.service-more .service-notes :is(p, ul, ol) { margin: 12px 0; max-width: 72ch; }
+.service-more .service-notes p { font-size: inherit; color: inherit; }
+.service-more .service-notes :is(h2, h3) { margin: 26px 0 12px; color: var(--ink); font-family: var(--accent-font); line-height: 1.25; }
+.service-more .service-notes h2 { font-size: clamp(23px, 2.6vw, 30px); }
+.service-more .service-notes h3 { font-size: 20px; }
+.service-more .service-notes a {
+  color: var(--ink);
+  font: 700 1em/1.45 Arial, sans-serif;
+  text-decoration: underline;
+  text-decoration-color: #a68500;
+  text-underline-offset: 3px;
+}
+.service-notes li + li { margin-top: 8px; }
+.service-notes :is(div, section) > a:not(.product-mark) { display: block; padding-block: 10px; min-height: 44px; }
+.service-notes .product-marks {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(148px, 100%), 1fr));
+  align-items: center;
+  margin-block: 20px;
+}
+.service-more .service-notes ul.product-marks { padding: 0; list-style: none; }
+.service-notes .product-marks > li { margin: 0; }
+.service-more .service-notes .product-mark {
+  min-height: 80px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  text-decoration: none;
+  text-align: center;
+}
+.service-notes [class*="logo"] { padding: 6px; }
+.service-more .service-notes :is(img,svg) {
+  width: auto;
+  height: auto;
+  max-width: min(100%, 152px);
+  max-height: 64px;
+  object-fit: contain;
+}
+.service-notes [class*="brand-label"] { display: block; }
+.service-notes small { font-size: 16px; }
+.service-more .service-notes .gh-service-options { padding-left: 20px; }
+.service-more .service-notes .gh-service-options span { display: block; }
+.service-more .service-notes .note-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+  gap: 20px;
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding-top: 24px;
+}
+.service-more .note-actions > div { display: flex; flex-direction: column; align-items: flex-start; }
+.service-more .service-notes .note-actions h2 { font-size: 21px; margin: 0; }
+.service-more .service-notes .note-actions > div > a { margin-top: auto; }
+.service-page .sentence-break { display: none; }
+.service-related > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  gap: 16px;
+}
+.service-related a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+.service-related a:hover, .area-chips a:hover, .service-reviews summary:hover { border-color: var(--ink); background: var(--paper); }
+.service-arrow { color: #806409; flex: 0 0 auto; }
+.service-work-heading .service-arrow { width: 16px; }
+.service-body .service-places { padding-bottom: 0; }
+.area-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.area-chips :is(a, summary) {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 16px;
+  min-height: 44px;
+  border-radius: 24px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 16px/1.4 Arial,sans-serif;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.area-chips summary { background: white; border-color: #9ca59f; }
+.area-chips details[open] { flex-basis: 100%; }
+.area-chips details .area-chips { margin-top: 10px; }
+@media (max-width: 939px) {
+  .service-top, .service-request-inner, .service-faq { grid-template-columns: minmax(0, 1fr); }
+  .service-top { gap: 24px; }
+  .service-intro h1 { max-width: 23ch; }
+  .service-work:has(.work-grid[data-count="1"]) { width: min(100%, 510px); }
+  .service-form-title { padding-top: 0; }
+  .service-form-title::before { margin-bottom: 14px; }
+  .service-request-inner { gap: 24px; }
+  .service-intro > p:first-of-type { max-width: 54ch; }
+  .service-body > section > h2 { margin-bottom: 20px; }
+  .service-faq { gap: 0; }
+  .service-faq details:first-child summary { padding-top: 10px; }
+  .service-quotes, .service-steps ol { grid-template-columns: minmax(0, 1fr); }
+  .service-steps p { max-width: none; }
+  .service-more .service-notes { font-size: 16px; }
+}
+@media (max-width: 767px) {
+  .service-page :is(h1,h2,h3) { text-wrap: pretty; }
+  [data-service-layout] .page-crumbs { padding-top: 8px; }
+  [data-service-layout] .page-crumbs li:last-child { display: none; }
+  .service-top { padding-top: 14px; padding-bottom: 28px; gap: 20px; }
+  .service-intro h1 { font-size: clamp(29px, 8.3vw, 40px); line-height: 1.12; }
+  .service-intro > p:first-of-type { font-size: 18px; line-height: 1.4; margin-block: 12px 18px; }
+  .service-actions { flex-wrap: wrap; gap: 8px; }
+  .service-actions .button { padding: 10px 12px; min-height: 48px; }
+  .service-actions .service-call { flex: 1; }
+  .service-actions .gh-request { flex: 2.5; white-space: nowrap; }
+  .service-actions .booking-link { width: 100%; }
+  .service-intro .trust { margin-top: 12px; }
+  .service-page .service-scope { padding: 18px; }
+  .service-scope h2, .service-work-heading h2 { font-size: 22px; }
+  .service-scope ul { gap: 9px; margin-top: 14px; }
+  .service-scope li { font-size: 16px; gap: 10px; }
+  .service-scope li::before { width: 20px; height: 20px; }
+  .service-mascot { position: absolute; right: 12px; top: 4px; width: 60px; transform: none; }
+  .service-scope:has(.service-mascot) h2 { padding-right: 54px; }
+  .service-work-heading { margin-bottom: 10px; }
+  .service-work-heading a { flex: none; }
+  .service-form-title p { margin-top: 12px; font-size: 16px; }
+  .service-form-title > a { display: none; }
+  .migrated .service-request .estimate { padding: 18px; }
+  .service-page .sentence-break { display: block; content: ""; margin-bottom: 9px; }
+  .service-page .clause-break { display: none; }
+  .service-faq summary, .service-quotes blockquote { font-size: 16px; }
+  .service-faq details p { padding-right: 0; }
+  .service-related a { font-size: 16px; padding: 18px; }
+  .service-related > div { gap: 10px; }
+  .service-body .service-more { padding-inline: 0; }
+  .service-body .service-more > summary { padding-inline: 18px; font-size: 18px; }
+  .service-more .service-notes { padding-inline: 12px; margin-inline: 1px; }
+  .service-notes .product-marks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .service-more .service-notes :is(ul,ol) { padding-left: 20px; }
+}
+@media (max-width: 430px) {
+  .service-page .clause-break { display: block; margin-bottom: 4px; }
+}
+@media (max-width: 356px) {
+  .service-actions .button { padding-inline: 9px; }
+  .service-actions .service-call svg { display: none; }
+  .service-scope:has(.service-mascot) h2 { font-size: 20px; }
+}

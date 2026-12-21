@@ -6,7 +6,7 @@ import { permitted, submitted } from "@/lib/measurement";
 import type { Offer } from "@/lib/booking";
 import { attributionKeys, firstVisit } from "@/lib/attribution";
 
-type Mode = "waiting" | "off" | "ready" | "demo";
+type Mode = "waiting" | "off" | "ready" | "demo" | "unreachable";
 type Props = { children: ReactNode; label?: string; partner?: boolean; onConflict?: (offer: Offer | null, error: string) => void };
 
 // Chromium can consider a field visible even when the sticky actions cover
@@ -25,6 +25,7 @@ export function LeadForm({ children, label = "Request an estimate", partner, onC
   const started = useRef(0);
   const locked = useRef(false);
   const [mode, setMode] = useState<Mode>("waiting");
+  const [attempt, setAttempt] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -32,19 +33,46 @@ export function LeadForm({ children, label = "Request an estimate", partner, onC
     const node = form.current;
     if (!node) return;
     const controller = new AbortController();
-    const observer = new IntersectionObserver(entries => {
-      if (!entries.some(entry => entry.isIntersecting)) return;
-      observer.disconnect();
+    let loading = false;
+    let timer: number | undefined;
+    let observer: IntersectionObserver | undefined;
+    function loadConfig() {
+      if (loading) return;
+      loading = true;
+      observer?.disconnect();
+      timer = window.setTimeout(() => {
+        controller.abort();
+        setMode("unreachable");
+      }, 10_000);
       fetch("/api/lead", { cache: "no-store", signal: controller.signal, redirect: "error" })
-        .then(response => response.json())
+        .then(response => {
+          if (!response.ok) throw new Error("Request status unavailable");
+          return response.json();
+        })
         .then(config => {
+          if (controller.signal.aborted) return;
+          if (!Number.isSafeInteger(config.startedAt)) throw new Error("Missing request time");
           started.current = config.startedAt;
           setMode(config.mode === "demo" || config.mode === "ready" ? config.mode : "off");
-        }).catch(() => { if (!controller.signal.aborted) setMode("off"); });
-    }, { rootMargin: "320px" });
-    observer.observe(node);
-    return () => { observer.disconnect(); controller.abort(); };
-  }, []);
+        })
+        .catch(() => { if (!controller.signal.aborted) setMode("unreachable"); })
+        .finally(() => window.clearTimeout(timer));
+    }
+    // Focus also covers quick keyboard navigation to an offscreen field.
+    if (!attempt && "IntersectionObserver" in window) {
+      observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) loadConfig();
+      }, { rootMargin: "320px" });
+      observer.observe(node);
+      node.addEventListener("focusin", loadConfig, { once: true });
+    } else loadConfig();
+    return () => {
+      node.removeEventListener("focusin", loadConfig);
+      observer?.disconnect();
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [attempt]);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -111,10 +139,16 @@ export function LeadForm({ children, label = "Request an estimate", partner, onC
       {children}
       <div className="wide">
         {mode === "demo" && <p className="sample-note">Local test only. Use test@example.invalid{onConflict ? " and a fictional address" : ""}. Optional phone 303-555-0101.</p>}
+        {mode === "unreachable" && <div className="request-retry">
+          <p role="alert">We could not connect. Your details are still here.</p>
+          <button type="button" onClick={() => { setMode("waiting"); setAttempt(value => value + 1); }}>
+            Reconnect
+          </button>
+        </div>}
         {mode === "off" && <p className="sample-note">Online requests are unavailable. Please call or text us.</p>}
         <noscript><p>Please call or text us to {partner ? "discuss a partnership" : "request an estimate"}.</p></noscript>
         {error && <p className="form-error" role="alert">{error}</p>}
-        <button className="button" type="submit" disabled={busy || mode === "waiting" || mode === "off"}>
+        <button className="button" type="submit" disabled={busy || (mode !== "ready" && mode !== "demo")}>
           {busy ? "Saving request…" : label}
         </button>
         {!partner && <p className="confirmation-note">A request does not confirm a price or appointment.</p>}

@@ -458,7 +458,7 @@
 <section class="gh-hinge-prep"><h2 id="gh-topic-2027-3">One door or several matching sets</h2>
 <p>For a Denver home, rental or office, list the affected doors and tell us whether you want to solve a movement problem or change the hardware finish. Similar-looking doors may use different hinges, so include a photo of each type.</p>
 <ul><li>Tell us how many doors need attention and where each one rubs, drops or feels loose.</li><li>Include close-ups of the hinge, screw locations and any damaged wood, plus a wider view of the doorway.</li><li>Share the product model, finish and quantity if replacement hinges are already purchased.</li><li>Mention self-closing hardware, heavy doors or building requirements before choosing a replacement.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a door hinge replacement estimate</a>. Select the door count and use the optional details field for the model, symptoms and access information. We agree on the scope before work starts.</p>
+<p><a class="gh-request" href="#request-estimate">Request a door hinge replacement estimate</a>. Give the number of doors and use Project details for the model, symptoms and access information. We agree on the scope before work starts.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-hinge-brands-title"><div class="gh-eyebrow">DOOR HINGE BRANDS</div><h2 id="gh-hinge-brands-title">Match the hardware, not just the finish</h2>
 <p>We work with suitable door hinges from National Hardware, Everbilt and Hager. Share the exact model or product link: each range includes different sizes, corner shapes and fixing patterns, so a brand name alone does not confirm compatibility.</p>

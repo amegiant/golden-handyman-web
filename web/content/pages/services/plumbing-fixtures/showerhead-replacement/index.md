@@ -457,7 +457,7 @@
 </section>
 <section class="gh-showerhead-prep" aria-labelledby="gh-showerhead-prep-title"><h2 id="gh-showerhead-prep-title">What to include in your replacement request</h2>
 <ul><li>The number of showerheads and the new product link or model number.</li><li>A photo showing the full setup, plus a close-up of the existing arm and connection.</li><li>Whether the kit includes a hose, holder, diverter or a separate wall bracket.</li><li>Any visible damage, movement at the arm, leaking, weak flow or access restrictions.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a showerhead replacement estimate</a> with your Denver-area city or ZIP code. Use “Anything else?” to describe the current setup and any mounting work. Keep the supplied fittings and instructions with the new fixture until the scope is agreed.</p>
+<p><a class="gh-request" href="#request-estimate">Request a showerhead replacement estimate</a> with your Denver-area city or ZIP code. Use Project details to describe the current setup and any mounting work. Keep the supplied fittings and instructions with the new fixture until the scope is agreed.</p>
 </section>
 <section class="gh-showerhead-brand-reference" aria-labelledby="gh-showerhead-brands-title"><h2 id="gh-showerhead-brands-title">Showerhead brands we work with</h2>
 <p>We work with suitable replacement showerheads from Delta, Moen, Kohler, hansgrohe, GROHE and American Standard. Send the exact model or product link so the head, hose, holder and existing connection can be reviewed as a complete setup.</p>

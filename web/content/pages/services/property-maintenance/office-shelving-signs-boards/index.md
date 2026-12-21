@@ -469,7 +469,7 @@
 <p>Tell us whether the surface is drywall, masonry or another material, if known, and identify existing damage or old mounting holes. Mention staff traffic, furniture, building rules and the person who approves the layout. Suitability is assessed for the specific product and supporting surface.</p>
 <h3>Keep related tasks clear</h3>
 <p>For a general home shelf request, see <a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a>. Use <a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a> for separate hardware or wall repairs, and <a href="/services/property-maintenance/office-painting/">Office Painting</a> for an agreed finish project. These tasks are not automatically included with mounting.</p>
-<p>Select the item type in the estimate form and put quantities, product details, preferred locations and access constraints in “Anything else?”. Include your city or ZIP code. The request starts a scope review rather than reserving a visit.</p>
+<p>List the item type, quantities, product details, preferred locations and access constraints in Project details. Include your city or ZIP code. The request starts a scope review rather than reserving a visit.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-office-shelving-brands-title"><div class="gh-eyebrow">MATCH THE PRODUCT TO THE WALL</div><h2 id="gh-office-shelving-brands-title">Boards and shelving brands</h2>
 <p>Quartet boards and selected ClosetMaid or IKEA shelving products have different mounting arrangements. Share the exact product and its instructions; the brand alone does not determine suitable anchors, wall support or shelf capacity. Supplied sign and lettering systems are also reviewed individually.</p>

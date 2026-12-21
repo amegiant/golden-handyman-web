@@ -8,6 +8,7 @@ import { getPage, paths } from "@/content/pages";
 import { isService } from "@/content/types";
 import { placePictures } from "@/content/project-pictures";
 import { prepareDocument } from "@/content/document";
+import { portfolio } from "@/content/portfolio";
 import { deliveryOverview, privateDirectory, withStore } from "../admin/storage";
 import { adminForm, owner } from "../admin/access";
 import { reshootList, updateReshoot } from "./reshoots";
@@ -49,7 +50,7 @@ it("maps all service, city, gallery and local-service URLs to matching projects"
   const pages = paths.map(path => getPage(path)!);
   for (const row of pages) {
     const scope = photoScope(row);
-    expect(!!scope, row.path).toBe(isService(row.kind) || ["gallery", "city"].includes(row.kind));
+    expect(!!scope, row.path).toBe(isService(row.kind) || ["gallery", "city", "section"].includes(row.kind));
     if (isService(row.kind)) expect(project(scope?.service, row.city ?? city)).toBe(true);
     if (row.city) expect(destinations(scope?.service ?? service, row.city), row.path).toContain(row.path);
   }
@@ -193,6 +194,19 @@ it("lets the owner track weak images without saving arbitrary notes or removing 
   expect(reshootList()).toEqual([]);
 });
 
+it("groups later TV installations with the original photos and lists each approval once", async () => {
+  setup();
+  const tv = "/tv-mounting-in-the-denver-area/";
+  const raw = { ...sample, service: tv, webp: (await fixture).toString("base64") };
+  const gallery = getPage("/gallery/")!;
+  const photos = await projectPictures(gallery, async () => Response.json({ items: [raw, raw] }));
+  expect(photos).toHaveLength(1);
+  expect(photos[0]?.category).toBe("TV mounting");
+  const items = portfolio(gallery, photos);
+  expect(items.filter(item => item.category === "TV mounting")).toHaveLength(5);
+  expect(items[0]?.source).toBe("crm");
+});
+
 it("uses append-only local slots, denies stale withdrawal and no longer serves old URLs", async () => {
   setup();
   const form = new FormData();
@@ -208,7 +222,7 @@ it("uses append-only local slots, denies stale withdrawal and no longer serves o
   expect(await saveSlot(form)).toBeUndefined();
   form.set("consent", "yes");
   expect(await saveSlot(form)).toContain("/services/service-areas/centennial/drywall-repair/");
-  expect(activeSlots()).toEqual([{ city, service, kind: "before", version: 2 }]);
+  expect(activeSlots()).toEqual([{ city, service, kind: "before", version: 2, slot: 1 }]);
   expect(slotPictures({ service, city: "Denver" })).toEqual([]);
   const fetcher = vi.fn(async () => Response.json({ items: [] }));
   const [item] = await projectPictures(page, fetcher);
@@ -235,8 +249,62 @@ it("leaves every original intact by default and places the verified example on e
     const picture = present({
       city: "Denver", service: scope.service ?? service, bytes: await fixture, kind: "project",
     }, path, "crm");
-    placePictures($, row, [picture]);
-    expect($("[data-crm=photo] img").attr("alt"), path).toBe(picture.alt);
-    expect($("h1").length, path).toBe(row.h1 ? 1 : 0);
+    if (row.kind === "city") {
+      placePictures($, row, [picture]);
+      expect($("[data-crm=photo] img").attr("alt"), path).toBe(picture.alt);
+      expect($("[data-crm=photo] [data-full]").attr("data-full"), path).toBe(picture.src);
+      expect($('a[href^="/api/work-photo"]')).toHaveLength(0);
+    } else {
+      const previous = portfolio(row);
+      const next = portfolio(row, [picture]);
+      expect(next[0], path).toMatchObject(picture);
+      expect(next.slice(1), path).toEqual(row.kind === "gallery" ? previous : previous.slice(0, 5));
+    }
+    expect($("h1").length, path).toBe(1);
   }
 }, 30_000);
+
+it("keeps six independently revocable slots and upgrades single-photo storage without losing history", async () => {
+  setup();
+  const path = "/services/assembly-home-safety/desk-assembly/";
+  const group = "/services/assembly-home-safety/";
+  const one = getPage(path)!;
+  const category = getPage(group)!;
+  withStore(true, db => {
+    db.exec(`CREATE TABLE project_photos (id INTEGER PRIMARY KEY, service TEXT NOT NULL, city TEXT NOT NULL,
+      kind TEXT, enabled INTEGER NOT NULL, photo BLOB, reviewed_at INTEGER NOT NULL)`);
+    db.prepare("INSERT INTO project_photos VALUES (1,?,?, 'project',1,?,0)").run(path, city, Buffer.from("old"));
+  });
+  expect(activeSlots()).toEqual([{ city, service: path, kind: "project", version: 1, slot: 1 }]);
+  const original = (await projectPictures(one))[0]!;
+  const url = new URL(original.src, local);
+  const form = new FormData();
+  for (const [key, value] of Object.entries({ service: path, city, kind: "project", action: "add",
+    approved: "yes", privacyReviewed: "yes", verified: "yes" })) form.set(key, value);
+  for (const slot of ["0", "-1", "2.5", "01", "7", ""]) {
+    form.set("slot", slot);
+    expect(await saveSlot(form)).toBeUndefined();
+  }
+  for (let slot = 2; slot <= 6; slot++) {
+    const bytes = await sharp({ create: { ...create, background: { r: slot * 30, g: 50, b: 0 } } }).webp().toBuffer();
+    form.set("photo", new File([new Uint8Array(bytes)], "sample.webp", { type: "image/webp" }));
+    form.set("slot", String(slot));
+    expect(await saveSlot(form)).toContain(group);
+  }
+  expect(activeSlots().map(item => item.slot)).toEqual([6, 5, 4, 3, 2, 1]);
+  expect(await projectPictures(one)).toHaveLength(6);
+  expect(await projectPictures(category)).toHaveLength(6);
+  expect(await readPicture(url.searchParams)).toEqual(Buffer.from("old"));
+  expect(slotPictures({ section: "/services/doors-window-screens/" })).toHaveLength(0);
+  const revoke = new FormData();
+  for (const [key, value] of Object.entries({ service: path, city, action: "withdraw", version: "6", slot: "1" })) {
+    revoke.set(key, value);
+  }
+  expect(await saveSlot(revoke)).toBeUndefined();
+  revoke.set("slot", "6");
+  expect(await saveSlot(revoke)).toContain(path);
+  expect(await projectPictures(one)).toHaveLength(5);
+  expect(await readPicture(url.searchParams)).toEqual(Buffer.from("old"));
+  expect(await saveSlot(revoke)).toBeUndefined();
+  expect(withStore(false, db => db.prepare("SELECT COUNT(*) AS n FROM project_photos").get()?.n)).toBe(7);
+});

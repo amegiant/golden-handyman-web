@@ -111,8 +111,11 @@ async function read(path: string) {
   assert.ok(!stdout.includes("PRIVATE-SAMPLE") && !stdout.includes(fixture));
   assert.ok(!stdout.includes(localPhoto.webp));
   const $ = load(stdout);
+  // The static mascot is decorative (aria-hidden). Check its presence separately
+  // from the customer-facing project photos and captions.
+  const posters = $("main .desk-motion-fallback").length;
   $("script, style, noscript, template, [hidden], [aria-hidden=true]").remove();
-  return { $, found };
+  return { $, found, posters };
 }
 
 async function layout() {
@@ -216,6 +219,8 @@ async function slotCheck() {
   const before = load(await admin.text());
   assert.equal(before("#reviewed form").length, 0);
   assert.equal(before('select[name="service"] option').length, 105);
+  assert.deepEqual(before('select[name="slot"] option:not([disabled])').toArray().map(el => before(el).text()),
+    ["1", "2", "3", "4", "5", "6"]);
   const opt = { method: "POST", redirect: "manual" } as const;
   const url = origin + "/api/admin/photos";
   const headers = { Origin: origin, "Sec-Fetch-Site": "same-origin" };
@@ -240,7 +245,7 @@ async function slotCheck() {
   assert.equal(original(hero).attr("src"), "/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg");
   assert.equal(original(hero).attr("alt"), "Wall-mounted television above a white fireplace mantel on a light-colored wall");
   const originalFigure = original(".gh-englewood-hero figure").toString();
-  for (const [key, value] of Object.entries({ action: "add", kind: "project", service, city,
+  for (const [key, value] of Object.entries({ action: "add", kind: "project", service, city, slot: "3",
     verified: "yes", privacyReviewed: "yes" })) form.set(key, value);
   form.set("photo", new File([new Uint8Array(sample)], "fixture-only.webp", { type: "image/webp" }));
   const post = async (body: FormData) => (await fetch(url, { ...opt, headers, body })).status;
@@ -263,6 +268,7 @@ async function slotCheck() {
   assert.ok(served.headers.get("cache-control")!.includes("no-store"));
   assert.equal((await sharp(await served.arrayBuffer()).metadata()).exif, undefined);
   const after = load(await (await fetch(origin + "/admin/")).text());
+  assert.equal(after('#reviewed form input[name="slot"]').val(), "3");
   const withdraw = new FormData();
   after("#reviewed form input").each((_, input) => {
     withdraw.set(after(input).attr("name")!, after(input).attr("value")!);
@@ -304,7 +310,8 @@ try {
   assert.ok(!general.found.includes("jobs"));
   const service = await read(pricePage);
   assert.ok(service.found.includes("price") && service.found.includes("photo"));
-  assert.equal(service.$("main .desk-motion-fallback").length, 0);
+  assert.equal(service.posters, 0);
+  assert.equal(service.$(".service-work [data-service=Team]").length, 0);
   const direct = origin + service.$("[data-crm=photo] img").attr("src");
   const bytes = await fetch(direct);
   assert.ok(bytes.ok);
@@ -321,7 +328,8 @@ try {
   assert.equal((await fetch(direct)).status, 404);
   const reverted = await read(pricePage);
   assert.equal(reverted.found.includes("photo"), false);
-  assert.equal(reverted.$("main .desk-motion-fallback").length, 1);
+  assert.equal(reverted.posters, 1);
+  assert.equal(reverted.$(".service-work [data-service=Team] figcaption").text(), "Tim Golden Hands team, Denver");
   await slotCheck();
   await draftCheck();
   offline = true;

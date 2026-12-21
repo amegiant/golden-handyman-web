@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Question, SitePage } from "@/content/types";
+import { usesServiceLayout } from "@/content/types";
 import { auxiliaryGraph, serializeGraph } from "@/content/schema";
 
 export function AuxiliaryNavigation({ path, title, description, faq, modified }: {
@@ -38,7 +39,7 @@ export function SocialTags({ page }: { page: SitePage }) {
 }
 
 export function Breadcrumbs({ page }: { page: SitePage }) {
-  if (page.path === "/" || page.body.includes("gh-breadcrumb")) return null;
+  if (page.path === "/" || (!usesServiceLayout(page.kind) && page.body.includes("gh-breadcrumb"))) return null;
   return (
     <nav className="shell page-crumbs" aria-label="Breadcrumb">
       <ol>

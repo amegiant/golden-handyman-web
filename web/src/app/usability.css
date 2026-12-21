@@ -37,8 +37,7 @@ html { scroll-padding-top: 110px; }
 }
 @media (max-width: 1024px) {
   :root { --actions-space: calc(74px + env(safe-area-inset-bottom, 0px)); }
-  html { scroll-padding: 10px 0 var(--actions-space); }
-  .site-header { position: relative; }
+  html { scroll-padding: 96px 0 var(--actions-space); }
   .desktop-actions { display: none; }
   .mobile-actions {
     display: grid;
@@ -51,11 +50,17 @@ html { scroll-padding-top: 110px; }
     border-top: 1px solid var(--line);
     box-shadow: 0 -4px 15px #19201e0c;
   }
-  .mobile-actions a { min-height: 48px; font-size: 15px; }
+  .mobile-actions a { min-height: 48px; font-size: 16px; }
   .mobile-actions .text-action { background: var(--ink); color: white; }
   .navigation nav { gap: 0; }
+  .navigation .service-menu { max-height: none; overflow: visible; }
   .navigation nav, .search-panel { max-height: calc(100dvh - var(--actions-space) - 110px); overflow-y: auto; }
   .navigation { gap: 8px; }
+  .navigation .menu-toggle > summary { min-height: 44px; font-size: 16px; }
+}
+@media (max-height: 530px) and (max-width: 1024px) {
+  .site-header { position: relative; }
+  html { scroll-padding-top: 10px; }
 }
 @media (max-height: 530px) and (min-width: 1025px) {
   .site-header { max-height: 100dvh; overflow: auto; }
@@ -97,6 +102,7 @@ html { scroll-padding-top: 110px; }
 .migrated .gh-site .tg-commercial__inner { --per-row: 8; }
 .migrated .gh-site .tg-commercial__eyebrow { margin-bottom: 12px; }
 .migrated .gh-site .tg-commercial__list {
+  --logo-height: 84px;
   display: flex;
   flex-wrap: nowrap;
   align-items: center;
@@ -112,7 +118,7 @@ html { scroll-padding-top: 110px; }
 }
 .migrated .gh-site .tg-commercial__list .tg-commercial__item {
   flex: 0 0 calc(100% / var(--per-row));
-  height: 84px;
+  height: var(--logo-height);
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -149,6 +155,9 @@ html { scroll-padding-top: 110px; }
 @media (prefers-reduced-motion: no-preference) {
   .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) {
     --interval: 3.4s;
+    /* Skip offscreen animation work while reserving the row's exact height. */
+    content-visibility: auto;
+    contain-intrinsic-block-size: var(--logo-height);
     display: grid;
     grid-template-columns: calc(100% / var(--per-row));
     overflow: clip;
@@ -168,8 +177,7 @@ html { scroll-padding-top: 110px; }
 @media (max-width: 600px) {
   .migrated .gh-site .tg-commercial__inner { padding: 36px 20px; }
   .migrated .gh-site .tg-commercial__eyebrow { letter-spacing: 1.3px; }
-  .migrated .gh-site .tg-commercial__list { margin-top: 14px; }
-  .migrated .gh-site .tg-commercial__list .tg-commercial__item { height: 72px; }
+  .migrated .gh-site .tg-commercial__list { margin-top: 14px; --logo-height: 72px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .migrated .gh-site .tg-commercial__list .tg-commercial__logo { transition: none; }
@@ -186,6 +194,85 @@ html { scroll-padding-top: 110px; }
 }
 .migrated .source-reviews figure { overflow-wrap: anywhere; }
 .migrated .source-reviews summary { font-weight: 700; }
+
+/* The city landings came with a 100vw breakout and negative margins.
+   Size them against the content box, including when a scrollbar is present. */
+.migrated[data-template="city"] .gh-site {
+  width: 100%;
+  max-width: 100%;
+  margin-inline: 0;
+}
+.migrated[data-template="city"] .gh-site :is(section, article, aside, figure, .gh-shell, .gh-actions) {
+  min-width: 0;
+}
+.migrated[data-template="city"] .gh-site figure picture:not(.illustration) img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  background: transparent;
+  border-radius: 12px;
+}
+.migrated[data-template="city"] .gh-site :is(h1, h2, h3) {
+  font-family: var(--accent-font);
+  text-wrap: pretty;
+  line-height: 1.15;
+}
+.migrated[data-template="city"] .gh-site :is(.gh-actions .gh-btn, .gh-seo-breadcrumb, .gh-breadcrumb, .trust, figcaption) {
+  font-size: 16px;
+}
+.migrated[data-template="city"] .gh-site :is(.gh-breadcrumb, .gh-seo-breadcrumb) {
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.migrated[data-template="city"] .gh-site figcaption a {
+  display: inline-block;
+  max-width: 100%;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline 2px #aa8600;
+  text-underline-offset: 3px;
+}
+.migrated[data-template="city"] .gh-site figcaption a:hover { text-decoration-color: currentColor; }
+.migrated[data-template="city"] .gh-site .gh-actions .gh-btn { text-align: center; min-height: 48px; }
+.migrated[data-template="city"] .gh-site .city-actions .gh-request { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.migrated[data-template="city"] .gh-site .city-actions .gh-call { background: var(--ink); border-color: var(--ink); color: white; }
+.migrated[data-template="city"] .gh-site .city-actions .gh-call span { font-size: inherit; font-weight: inherit; }
+.migrated[data-template="city"] .gh-site .city-actions .gh-btn:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 1100px) {
+  .migrated[data-template="city"] .gh-site .city-actions .gh-call {
+    display: inline-flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+    order: -1;
+  }
+  .migrated[data-template="city"] .gh-site .city-actions .gh-btn { padding-block: 12px; }
+}
+@media (max-width: 760px) {
+  .migrated[data-template="city"] .gh-site .gh-page-contents { display: none; }
+  .migrated[data-template="city"] .gh-site h1 { font-size: clamp(30px, 8.3vw, 40px); margin-bottom: 16px; }
+  .migrated[data-template="city"] .gh-site .gh-lead { font-size: 17px; line-height: 1.5; }
+  .migrated[data-template="city"] .gh-site .city-actions {
+    display: grid;
+    grid-template-columns: 1fr minmax(200px, 2.2fr);
+    gap: 8px;
+    margin-top: 18px;
+  }
+  .migrated[data-template="city"] .gh-site .city-actions .gh-btn { width: 100%; padding: 10px 8px; }
+  .migrated[data-template="city"] .gh-site .city-actions .gh-call span { display: none; }
+  .migrated[data-template="city"] .gh-site .city-actions + .trust { margin-top: 12px; }
+  .migrated[data-template="city"] .gh-site .city-projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+    width: 100%;
+  }
+  .migrated[data-template="city"] .gh-site .city-projects figure { margin: 0; }
+  .migrated[data-template="city"] .gh-site .city-projects figure img { aspect-ratio: 4 / 3; height: auto; }
+  .migrated[data-template="city"] .gh-site .trust { gap: 4px 14px; }
+  .migrated[data-template="city"] .gh-site .trust span { max-width: 100%; }
+}
+
 .migrated .estimate { align-items: start; }
 .migrated .estimate :is(label, legend) { min-width: 0; font: 700 15px/1.5 Arial,sans-serif; }
 .migrated .estimate fieldset input { accent-color: var(--ink); width: 16px; height: 16px; }
@@ -215,7 +302,47 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate small { margin-top: 6px; }
 .migrated .estimate [role="status"].form-error { color: #932914; font-weight: 700; }
 .migrated .estimate .button:disabled { color: #48504a; background: #dce1dc; }
-.migrated :is(.estimate, [data-estimate-root]) + .project-fields { margin-top: 16px; }
+/* Use the page-specific title already above an embedded form. */
+.migrated section#request-estimate.gh-service-request {
+  scroll-margin-top: 8px;
+  width: min(100% - 40px, 1040px);
+  margin: clamp(28px, 5vw, 64px) auto;
+  padding: clamp(18px, 4vw, 48px);
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.migrated section#request-estimate.gh-service-request > h2 { color: inherit; text-wrap: balance; }
+.migrated .gh-service-request #project-form {
+  display: block;
+  margin: 22px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.migrated .gh-service-request .ghsr-note { width: auto; margin: 14px 0 0; font: 400 15px/1.6 Arial, sans-serif; }
+.migrated .gh-service-request .ghsr-note a { color: var(--ink); font-weight: 700; text-decoration: underline; }
+.migrated #gh-request-section #project-form {
+  display: block;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  border: none;
+}
+.migrated #gh-request-section .estimate form { margin-top: 20px; }
+.migrated .estimate fieldset label { max-width: 100%; }
+.migrated .estimate input[type="radio"] { flex: none; }
+.migrated .estimate select { text-overflow: ellipsis; }
+.migrated .estimate .button { font-family: var(--accent-font); }
+.request-retry button {
+  margin: 6px 0 14px;
+  font-weight: bold;
+  text-decoration: underline;
+  color: var(--ink);
+  border: none;
+  background: transparent;
+}
 .migrated .estimate .button { padding-inline: 14px; }
 .migrated :is(button, summary, .gh-btn, .gh-text-link) { min-height: 44px; }
 .migrated .gh-site .gh-text-link { display: inline-flex; align-items: center; }
@@ -257,36 +384,3 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate [role="alert"] { color: #892b13; margin: 8px 0; font-weight: 700; }
 .migrated .estimate form .sample-note { margin: 0 0 14px; }
 .back-home { margin-top: 24px; }
-
-/* Retain the original length planner. One rate table now spans the row. */
-.migrated #gh-lights-planner .gh-lights-rates { display: block; }
-.migrated #gh-lights-planner .gh-lights-fields { min-width: 0; border: 0; padding: 0; margin: 0; }
-.migrated #gh-lights-planner legend { font-size: 20px; font-weight: 700; }
-.migrated #gh-lights-planner label { display: block; margin-block: 16px 6px; font-weight: 600; }
-.migrated #gh-lights-planner :is(select,input,textarea) {
-  display: block;
-  width: 100%;
-  min-height: 48px;
-  padding: 10px 12px;
-  background: white;
-  color: var(--ink);
-  border: 1px solid #67736a;
-  border-radius: 5px;
-  font: inherit;
-  font-size: 16px;
-}
-.migrated #gh-lights-planner button {
-  background: var(--gold);
-  color: var(--ink);
-  border: 1px solid transparent;
-  font: inherit;
-  font-weight: 700;
-  padding: 10px 18px;
-  border-radius: 5px;
-  min-height: 46px;
-  cursor: pointer;
-}
-.migrated #gh-lights-planner button[data-reset] { background: white; border-color: currentColor; }
-.migrated #gh-lights-planner button:disabled { opacity: .65; cursor: default; }
-.migrated #gh-lights-planner summary { margin-top: 10px; }
-.migrated #gh-lights-planner textarea { resize: vertical; }

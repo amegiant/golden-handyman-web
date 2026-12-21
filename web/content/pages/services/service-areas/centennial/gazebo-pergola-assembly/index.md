@@ -324,9 +324,9 @@
 <h3>Can you review a kit someone has started?</h3>
 <p>Yes. Send pictures of the current assembly, remaining components and any problem areas. Incorrect or damaged parts may need resolution first.</p>
 <h3>What goes in my Centennial request?</h3>
-<p>Choose kit type, assembly status and proposed supporting surface. Add your ZIP, product link, dimensions, delivery status and access details. A request does not reserve an installation date.</p>
+<p>Describe the kit type, assembly status and proposed supporting surface. Add your ZIP, product link, dimensions, delivery status and access details. A request does not reserve an installation date.</p>
 <h2 id="gh-topic-3776-6">Request the work for your Centennial property</h2>
-<p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
+<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-gazebo-brands-title"><div class="gh-eyebrow">KIT-SPECIFIC PLANNING</div><h2 id="gh-gazebo-brands-title">Gazebo and pergola kit brands</h2>
 <p>Sunjoy, Yardistry and Backyard Discovery make outdoor structures with different components, dimensions and mounting requirements. Share the exact kit and instructions: the brand alone does not tell us whether the site or anchoring is suitable.</p>
 <div class="gh-hinge-brand-grid"><a href="https://sunjoyshop.com/collections/outdoor-structures" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-e0cc73780c1d4e9d.webp" alt="Sunjoy" width="355" height="178" loading="lazy" decoding="async" /></picture></span><strong>Sunjoy</strong><small>Gazebos and pergolas ↗</small></a><a href="https://yardistrystructures.com/collections/gazebos" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-8f2a28adcff243b4.webp" alt="Yardistry" width="1039" height="267" loading="lazy" decoding="async" /></picture></span><strong>Yardistry</strong><small>Gazebo kits ↗</small></a><a href="https://www.backyarddiscovery.com/collections/gazebos" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-35fbb22ff148f88d.webp" alt="Backyard Discovery" width="622" height="408" loading="lazy" decoding="async" /></picture></span><strong>Backyard Discovery</strong><small>Wood and metal gazebo kits ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
@@ -337,7 +337,7 @@
 <p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos.</p>
+<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="/services/assembly-home-safety/gazebo-pergola-assembly/#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/centennial/">Handyman services in Centennial</a><a href="/services/assembly-home-safety/gazebo-pergola-assembly/">Full service guide</a><a href="/contact/">Contact with photos</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
 <p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>

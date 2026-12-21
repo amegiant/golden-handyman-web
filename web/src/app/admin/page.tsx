@@ -9,7 +9,8 @@ import { owner } from "@/server/admin/access";
 import { deliveryOverview, privateDirectory } from "@/server/admin/storage";
 import { photoChecklist } from "@/server/photos/catalog";
 import { photosEnabled } from "@/server/photos/feed";
-import { activeSlots } from "@/server/photos/slots";
+import { activeSlots, photoSlots } from "@/server/photos/slots";
+import { portfolio } from "@/content/portfolio";
 import "./admin.css";
 
 export const metadata = { title: "Site desk", robots: { index: false, follow: false } };
@@ -30,7 +31,11 @@ export default async function AdminPage() {
   } catch {
     available = false;
   }
-  const missing = services.filter(row => !reviewed.some(p => p.service === row.path && p.kind === "project"));
+  const missing = services.flatMap(row => {
+    const saved = reviewed.filter(p => p.service === row.path && p.kind === "project").length;
+    const count = saved + portfolio({ path: row.path, kind: "service" }).length;
+    return count >= 3 ? [] : [{ ...row, status: count ? count + " of 3 examples" : "Project photo needed" }];
+  });
   return (
     <div className="shell owner" lang="en">
       <p className="eyebrow">Private · Tim Golden Hands</p>
@@ -64,6 +69,14 @@ export default async function AdminPage() {
                   {[...cities].sort().map(city => <option key={city}>{city}</option>)}
                 </select>
               </label>
+              <label>Photo number for this service and city
+                <select name="slot" required defaultValue="">
+                  <option value="" disabled>Choose a number from 1 to 6</option>
+                  {photoSlots.map(slot => <option key={slot}>{slot}</option>)}
+                </select>
+              </label>
+              <p>Use a different number for each photo. Reusing a number replaces that photo.
+                <a href="#reviewed"> Check the current numbers</a> before saving.</p>
               <label>Photo type
                 <select name="kind" required defaultValue="">
                   <option value="" disabled>Choose a type</option>
@@ -106,13 +119,13 @@ export default async function AdminPage() {
               </form>
             ))}
           </details>
-          <p>Start here. The original photo inventory is shown beside each service. For toilet repair, capture a leak repair.</p>
+          <p>Start here. Each service needs at least three examples. For toilet repair, capture a leak repair.</p>
           <ol>{missing.filter(row => row.rank < 100).map(row => <li key={row.path}>
             <a href={row.path}>{row.heading}</a><small>{row.status}</small>
           </li>)}</ol>
           <details>
-            <summary>Other missing examples and drawings</summary>
-            <ul>{missing.filter(row => row.rank === 100 && (!row.image || row.illustration)).map(row => (
+            <summary>More services with fewer than three examples</summary>
+            <ul>{missing.filter(row => row.rank === 100).map(row => (
               <li key={row.path}><a href={row.path}>{row.heading}</a><small>{row.status}</small></li>
             ))}</ul>
           </details>
@@ -125,15 +138,16 @@ export default async function AdminPage() {
       </div>
       <section id="reviewed">
         <h2>Approved here</h2>
-        <p>Saving another photo for the same service and city replaces the current slot. Withdraw to hide it. Manage CRM approvals in the CRM.</p>
+        <p>The six newest photos appear on a service page. Withdraw a photo to hide it. Manage CRM approvals in the CRM.</p>
         {!reviewed.length && <p>No active website slots.</p>}
-        {reviewed.map(({ service, city, kind, version }) => (
+        {reviewed.map(({ service, city, kind, version, slot }) => (
           <form key={version} action="/api/admin/photos" method="post" encType="multipart/form-data">
             <input type="hidden" name="action" value="withdraw" />
             <input type="hidden" name="service" value={service} />
             <input type="hidden" name="city" value={city} />
+            <input type="hidden" name="slot" value={slot} />
             <input type="hidden" name="version" value={version} />
-            <a href={service}>{services.find(row => row.path === service)?.heading}</a> · {city} · {kind}{" "}
+            <a href={service}>{services.find(row => row.path === service)?.heading}</a> · {city} · #{slot} · {kind}{" "}
             <button type="submit">Withdraw</button>
           </form>
         ))}

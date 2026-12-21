@@ -451,7 +451,7 @@
 <section class="gh-hinge-prep"><h2 id="gh-topic-2036-2">Show the door and the available mounting space</h2>
 <p>A new closer needs more than a matching finish. For a home, rental or office in Denver, send a wide photo of the doorway and close-ups of the top of the door, frame and any existing closer. Include both sides if you are unsure where the unit will fit.</p>
 <ul><li>Count the doors and say whether each needs a first installation or a replacement.</li><li>Share the closer model, arm and bracket details, or a product link if you have chosen one.</li><li>Describe slamming, failure to latch, rubbing or loose attachment points.</li><li>Mention restricted overhead space, access arrangements and any building requirements.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a door closer installation estimate</a>. Select the door count and include the model and symptoms in the optional details field. Keep existing hardware in place for the initial review.</p>
+<p><a class="gh-request" href="#request-estimate">Request a door closer installation estimate</a>. Give the number of doors and include the model and symptoms in Project details. Keep existing hardware in place for the initial review.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-closer-brands-title"><div class="gh-eyebrow">MECHANICAL DOOR CLOSER BRANDS</div><h2 id="gh-closer-brands-title">Choose the closer around the opening</h2>
 <p>We work with suitable mechanical closers from LCN, Norton Rixson and Hager. Share the exact model or product link so the arm, bracket, mounting pattern and intended use can be checked against your existing door. Automatic operators and electrical connections are outside this service.</p>

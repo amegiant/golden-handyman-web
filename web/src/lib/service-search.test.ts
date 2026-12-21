@@ -6,7 +6,7 @@ describe("the service catalog", () => {
   it("keeps all sections and their local trailing-slash links", () => {
     expect(groups).toHaveLength(10);
     const links = groups.flatMap(g => g.links);
-    expect(links).toHaveLength(108);
+    expect(links).toHaveLength(118);
     for (const { href } of links) expect(href).toMatch(/^\/[a-z0-9/-]+\/(#[a-z-]+)?$/);
   });
 

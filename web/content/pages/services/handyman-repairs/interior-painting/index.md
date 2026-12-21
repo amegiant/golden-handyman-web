@@ -124,7 +124,7 @@
     },
     {
       "question": "Does the estimate include every wall, ceiling, door and trim?",
-      "answer": "Only the surfaces listed in the agreed scope are included. Choose the closest option under Painting scope and tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling."
+      "answer": "Only the surfaces listed in the agreed scope are included. Tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling."
     },
     {
       "question": "Who supplies the paint, and what details should I send?",
@@ -422,7 +422,7 @@
           "name": "Does the estimate include every wall, ceiling, door and trim?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only the surfaces listed in the agreed scope are included. Choose the closest option under Painting scope and tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling."
+            "text": "Only the surfaces listed in the agreed scope are included. Tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling."
           }
         },
         {
@@ -490,7 +490,7 @@
 <h3>Can wall finishing and painting be estimated together?</h3>
 <p>Yes. Describe the wall repairs or texture work along with the painting. We can review them together and make the preparation and finish steps clear.</p>
 <h3>Does the estimate include every wall, ceiling, door and trim?</h3>
-<p>Only the surfaces listed in the agreed scope are included. Choose the closest option under Painting scope and tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling.</p>
+<p>Only the surfaces listed in the agreed scope are included. Tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling.</p>
 <h3>Who supplies the paint, and what details should I send?</h3>
 <p>We agree on paint supply before work starts. If you already have paint, share the brand, product line, color code, sheen and quantity. A color name alone does not identify the finish. Include room sizes and the condition of the existing paint so preparation and materials can be reviewed.</p>
 <h3>Can you paint over stains, peeling paint or a damaged wall?</h3>

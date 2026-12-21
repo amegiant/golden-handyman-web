@@ -438,7 +438,7 @@
 <ul><li>Caulk replacement at agreed bathtub and shower edges.</li><li>Preparation of the selected joints.</li><li>Sealant color and product discussed for the job.</li></ul>
 <section class="gh-caulking-plan" aria-labelledby="gh-caulking-plan-title"><h2 id="gh-caulking-plan-title">Plan the joints and access</h2>
 <div class="gh-caulking-plan-grid"><div><h3>Show the whole edge</h3>
-<p>Describe the tub or shower in the estimate form. If you have a wide photo and close-ups of the affected joints, mention them so we can arrange how to review them. Mark which edges need attention and give their approximate lengths. Mention previous recaulking, persistent dampness or loose surfaces; a photo of one crack may not show the full preparation needed.</p>
+<p>Describe the tub or shower in the estimate form. You can attach a wide photo and close-ups of the affected joints. Mark which edges need attention and give their approximate lengths. Mention previous recaulking, persistent dampness or loose surfaces; a photo of one crack may not show the full preparation needed.</p>
 </div><div><h3>Make room for preparation</h3>
 <p>Clear bottles, mats and stored items from the work area. The joints need cleaning and drying before new sealant is applied. Tell us if this is your only shower so the work and time before water exposure can be planned around the selected product.</p>
 </div></div></section>
@@ -469,7 +469,7 @@
 <h3>Can caulking fix a leak or damaged tile?</h3>
 <p>Caulking renews the agreed surface joints; it does not diagnose or repair hidden water damage or the cause of a recurring leak. Persistent dampness, loose surfaces or damaged tile need separate assessment. Tile regrouting and individual tile replacement are outside this service.</p>
 <h3>What should I include in the estimate request?</h3>
-<p>Choose Bathtub, Shower or Both in the form. Add the approximate joint lengths, what is failing, any previous recaulking and your city or ZIP code. Mention photos if available, along with whether the area can remain dry during preparation and after application.</p>
+<p>Tell us if you need work on a bathtub, shower or both. Add the approximate joint lengths, what is failing, any previous recaulking and your city or ZIP code. Attach photos if available. Let us know whether the area can remain dry during preparation and after application.</p>
 <h3>Can you match the existing caulk color?</h3>
 <p>We can review the desired color and any product information you have. The available colors depend on a sealant that suits the surfaces and joint; an exact match to aged caulk or grout is not guaranteed. We’ll agree the product and finish before applying it.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>

@@ -463,7 +463,7 @@
 <section class="gh-stop-prep" aria-labelledby="gh-stop-prep-title"><h2 id="gh-stop-prep-title">Plan one door or a set of matching stops</h2>
 <p>For several doors, list the rooms and note which stops are missing, loose or no longer protecting the wall. A matching finish can keep the hardware visually consistent, but each door may need a different length or mounting arrangement.</p>
 <ul><li>Count the affected doors and identify what each handle or door edge currently hits.</li><li>Share photos of the full swing area and the existing stop or proposed fixing point.</li><li>Include the product model, finish and quantity if you have already purchased stops.</li><li>Mention fragile tile, loose trim, damaged fixing holes or any area where you do not want drilling.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a door stop installation estimate</a>. Choose the quantity in the form and include your city or ZIP code; use “Anything else?” to describe the rooms and any separate repair.</p>
+<p><a class="gh-request" href="#request-estimate">Request a door stop installation estimate</a>. Tell us how many you need and include your city or ZIP code; use Project details to describe the rooms and any separate repair.</p>
 </section>
 <section class="gh-stop-brand-reference" aria-labelledby="gh-stop-brands-title"><h2 id="gh-stop-brands-title">Door-stop brands we work with</h2>
 <p>We work with suitable stops and bumpers from National Hardware, Deltana, Ives and Baldwin. Their ranges include different mounting styles, lengths and finishes. Share the exact model or product link so we can check how it meets the door and attaches to the available surface.</p>

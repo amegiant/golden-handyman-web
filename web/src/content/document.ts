@@ -51,6 +51,63 @@ export function prepareDocument(page: SitePage) {
   const $ = load(renderMarkdown(page.body), null, false);
   $("br").before(" ");
   prepareUsability($, page);
+  if (["blog", "category", "article"].includes(page.kind)) {
+    $(".entry-meta .author").before(" ");
+    $(".entry-meta time.published + time.updated").each((_, element) => {
+      const updated = $(element);
+      if (compact(updated.prev().text()) === compact(updated.text())) updated.remove();
+      else updated.before(" · Updated ");
+    });
+    $(".post-navigation").removeClass("navigation");
+    $("ul:has(> .entry-list-item)").addClass("article-cards");
+  }
+  if (page.kind === "city") {
+    const site = $(".gh-site").first();
+    const view = site.children(".gh-view").first();
+    const first = (view.length ? view : site).children().first();
+    const actions = first.find(".gh-actions").first().addClass("city-actions");
+    const call = actions.find('a.gh-call[href^="tel:"]').first();
+    if (call.length) {
+      const label = compact(call.text());
+      call.attr("aria-label", label).text("Call").append($("<span>").text(label.replace(/^Call/, "")));
+      actions.prepend(call);
+    }
+    const form = $(".gh-service-request:has(.slot-estimate)").first();
+    if (first.length && form.length && !first.find(form).length) first.after(form);
+    $(".gh-denver-request-slot:empty").remove();
+  }
+  $(".gh-service-request > p").each((_, el) => {
+    $(el).contents().each((_, text) => {
+      if (text.type === "text") text.data = text.data.replace('Choose “Not sure” wherever you need help.',
+        'Choose “Not sure yet” if you need help picking a service.');
+    });
+  });
+  if (page.kind === "about") $(".elementor-hidden-desktop.elementor-hidden-tablet.elementor-hidden-mobile").remove();
+  // The two Elementor pages shipped with a level-two title and no h1.
+  // Change only the visible heading level. Keep the legacy anchor and copy.
+  if (!($("h1").length) && (page.kind === "about" || page.kind === "gallery")) {
+    const title = $(".gh-about-intro h2, .gh-gallery-intro h2").first().get(0);
+    if (title) title.name = "h1";
+  }
+  if (page.kind === "section" && !questionFields($).length) {
+    const group = $("<section>").append($("<h2>").text("Frequently asked questions"));
+    for (const [question, answer] of [
+      ["What should I include in my request?", "Include your ZIP code and describe the work in Project details. You can attach up to five photos."],
+      ["Can I request several jobs together?", "Yes. List each item and its location so we can review the work and access together."],
+      ["Does a request book a visit?", "We review your request first and agree on the work, price and timing with you before the visit."],
+    ] as const) {
+      group.append($("<h3>").text(question), $("<p>").text(answer));
+    }
+    $.root().append(group);
+  }
+  if (["mailbox-installation", "cabinet-hinge-adjustment", "fence-repair"].includes(page.path.split("/").at(-2)!)) {
+    const [general, specific] = questionFields($).filter(q => /^How much .*cost\?$/i.test(q.question) ||
+      /^How much .*cost in Denver\?$/i.test(q.question));
+    if (general && specific && general.prompt.closest(".gh-added-faq").length) {
+      general.paragraph.remove();
+      general.prompt.remove();
+    }
+  }
   if (page.editorial) renderEdits($, page.editorial);
   return $;
 }

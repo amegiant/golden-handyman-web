@@ -458,7 +458,7 @@
 <p>Standard fiberglass is one common replacement option. If visibility, a particular color or resistance to pet scratches matters, mention it before buying a roll. Different weaves and heavier materials can change the view and the fit in the existing groove.</p>
 </div></div><h3>What to include in your estimate request</h3>
 <ul><li>The number of screens and the approximate width and height of each size.</li><li>A full photo of the screen, plus close views of the damaged mesh, corners and retaining edge.</li><li>Whether the screens are removable, which floor the windows are on, and any access difficulty.</li><li>Whether you already have mesh or spline, including the product name and size if available.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a window screen mesh estimate</a> with your city or ZIP code. Choose the screen count in the form; if several sizes are involved, list them in “Anything else?” so we can discuss the full set.</p>
+<p><a class="gh-request" href="#request-estimate">Request a window screen mesh estimate</a> with your city or ZIP code. Tell us how many screens you have. If several sizes are involved, list them in Project details so we can discuss the full set.</p>
 </section>
 <section class="gh-screen-brand-reference" aria-labelledby="gh-screen-brands-title"><h2 id="gh-screen-brands-title">Screening brands we work with</h2>
 <p>We work with suitable replacement screening from Phifer, Saint-Gobain ADFORS, M-D Building Products and Frost King. These brands offer window-screen materials or replacement components; the existing frame and retaining groove still determine which combination will fit.</p>

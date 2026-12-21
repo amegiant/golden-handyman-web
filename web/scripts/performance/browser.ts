@@ -5,6 +5,14 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, stat, writeFile } from "node:fs/promises";
 import { gzipSync } from "node:zlib";
 import { resolve } from "node:path";
+import { projectOriginals } from "../../src/content/portfolio.ts";
+import { gridCrop } from "./thumbnail.ts";
+
+async function publishImage(output: Buffer) {
+  const name = "/enhance/image-" + createHash("sha256").update(output).digest("hex").slice(0, 20) + ".webp";
+  await writeFile("public" + name, output);
+  return name;
+}
 
 const bundle = await rolldown({
   input: "src/browser/public.tsx",
@@ -49,11 +57,23 @@ try {
     if ((await image.metadata()).width <= 512) continue;
     const output = await image.resize({ width: 512 }).webp({ quality: 78 }).toBuffer();
     if (output.length >= data.length) continue;
-    const name = "/enhance/image-" + createHash("sha256").update(output).digest("hex").slice(0, 20) + ".webp";
-    await writeFile("public" + name, output);
-    mobile["/media/" + file] = name;
+    mobile["/media/" + file] = await publishImage(output);
   }
-  await writeFile(".enhance/assets.json", JSON.stringify({ entry: "/enhance/" + entry.fileName, mobile }));
+  const grid: Record<string, string> = {};
+  for (const { src, position } of projectOriginals) {
+    if (!/^\/media\/[\w.-]+\.webp$/.test(src)) throw new Error("Expected a public portfolio image");
+    const image = sharp("public" + src);
+    const { width, height } = await image.metadata();
+    const crop = gridCrop(width, height, position);
+    const sources = [];
+    for (const size of [384, 512, 640]) {
+      if (size > crop.width) continue;
+      const output = await image.clone().extract(crop).resize(size).webp({ quality: size === 640 ? 77 : 82 }).toBuffer();
+      sources.push(await publishImage(output) + " " + size + "w");
+    }
+    if (sources.length) grid[src] = sources.join(", ");
+  }
+  await writeFile(".enhance/assets.json", JSON.stringify({ entry: "/enhance/" + entry.fileName, mobile, grid }));
 } finally {
   await bundle.close();
 }

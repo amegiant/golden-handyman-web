@@ -309,7 +309,7 @@
 <p>The work can cover fitting a compatible vanity unit and the cabinet, sink and supplied top identified in the scope. Removal of an old unit, faucet or drain work, handling heavy components and surrounding repairs must be discussed explicitly. Countertop fabrication, custom cuts, new holes and relocating supply or drain lines are not assumed to be included.</p>
 <h2 id="gh-topic-3553-3">Details to send for an estimate</h2>
 <ul><li>The vanity product link, model and width, plus the sink and top information.</li><li>Whether it is floor-standing or wall-mounted, and whether all parts have arrived.</li><li>Whether the old vanity is still connected and what removal or disposal you need assessed.</li><li>Photos of the full bathroom area and the visible connections inside the current cabinet.</li><li>Your Centennial ZIP code, stairs or narrow turns, and where the delivered pieces are stored.</li></ul>
-<p>Use the existing vanity estimate form for the request and include Centennial and these details in “Anything else?”. To attach photos, use <a href="/contact/">Contact</a> and identify the request as “Vanity installation in Centennial.” Neither route books a visit automatically.</p>
+<p>Use the estimate form and include Centennial and these details in Project details. To attach photos, use <a href="/contact/">Contact</a> and identify the request as “Vanity installation in Centennial.” Neither route books a visit automatically.</p>
 <h2 id="gh-topic-3553-4">Before the agreed visit</h2>
 <p>Clear toiletries and stored items from the work area. Keep product instructions and supplied hardware with the unit. Leave disconnection and removal for the agreed scope; if there are known leaks, loose flooring or damaged walls, mention them before work is scheduled.</p>
 <h2 id="gh-topic-3553-5">Vanity installation questions</h2>
@@ -341,7 +341,7 @@
 <p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>The estimate button opens the existing form for this service. Include Centennial and your ZIP code. Use Contact if you want to attach photos.</p>
+<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/">All service areas</a><a href="/services/plumbing-fixtures/vanity-installation/">Full vanity installation guide</a><a href="/contact/">Contact with photos</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
 <p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>

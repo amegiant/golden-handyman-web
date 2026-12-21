@@ -1,6 +1,7 @@
 import { createHash } from "node:crypto";
 import sharp from "sharp";
 import { isCity, type City } from "@/content/service-areas";
+import { projectCategory } from "@/content/portfolio";
 import { serviceFor } from "../local-work";
 import { only, record } from "../site-api";
 import { furnitureBrand, type Scope } from "./catalog";
@@ -10,6 +11,7 @@ export const publicLimit = 300 * 1024;
 export type Picture = { service: string; city: City; kind: "project" | "before"; bytes: Buffer };
 export type VisiblePicture = {
   src: string; alt: string; caption: string; kind: Picture["kind"]; source: "crm" | "slot";
+  category?: string;
 };
 
 export function project(service: unknown, city: unknown) {
@@ -75,6 +77,7 @@ export function present(picture: Picture, path: string, source: VisiblePicture["
   const query = new URLSearchParams({ page: path, source, id: identify(picture) });
   return {
     src: "/api/work-photo?" + query, source, kind: picture.kind, caption,
+    category: furnitureBrand(picture.service) ? "Furniture" : projectCategory(picture.service, label),
     alt: (before ? "Before · " : "") + label + " in " + picture.city,
   };
 }

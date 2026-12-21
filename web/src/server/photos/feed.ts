@@ -13,6 +13,7 @@ export function photosEnabled() {
 }
 
 async function fromCrm(scope: Scope, fresh: boolean, transport: typeof fetch): Promise<Picture[]> {
+  if (scope.section) return []; // The CRM accepts exact city/service filters only.
   const connection = siteConnection();
   if (!connection) return [];
   const url = new URL("/api/v1/site/" + (scope.gallery ? "gallery" : "photos"), connection.base);
@@ -55,10 +56,18 @@ export async function projectPictures(page: SitePage, transport = fetch): Promis
   if (!photosEnabled()) return [];
   const scope = photoScope(page);
   if (!scope) return [];
-  const slots = stored(scope).map(p => present(p, page.path, "slot"));
+  const unique = new Map(stored(scope).map(p => [identify(p), p]));
+  const slots = [...unique.values()].map(p => present(p, page.path, "slot"));
   if (slots.length && !scope.gallery) return slots;
   const crm = await fromCrm(scope, false, transport);
-  return [...slots, ...crm.map(p => present(p, page.path, "crm"))];
+  const photos = [...slots];
+  for (const picture of crm) {
+    const id = identify(picture);
+    if (unique.has(id)) continue;
+    unique.set(id, picture);
+    photos.push(present(picture, page.path, "crm"));
+  }
+  return photos;
 }
 
 // Recheck approval at the point of serving bytes. A revoked image in stale

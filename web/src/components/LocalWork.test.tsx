@@ -64,6 +64,11 @@ it("keeps the 46 original documents intact with and without keyless server data"
     expect(html("[data-crm=reviews] h2").text()).toBe(page.city ? "Reviews from " + page.city : "Google reviews");
     expect(html("[data-crm=reviews] blockquote").text()).toBe("Fixture only.");
     expect(html("form[data-intent=estimate]"), page.path).toHaveLength(1);
+    if (page.kind === "city-service") {
+      expect(html(".service-more [data-crm=jobs]")).toHaveLength(1);
+      expect(html(".service-reviews [data-crm=reviews]")).toHaveLength(1);
+      html(".service-more > .local-projects, .service-reviews [data-crm=reviews]").remove();
+    }
     html(".local-story,[data-crm=rating]").remove();
     expect(html("body").html() === empty("body").html(), page.path).toBe(true);
   }

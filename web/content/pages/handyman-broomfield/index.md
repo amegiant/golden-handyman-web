@@ -295,7 +295,7 @@
 </details>
 <details><summary>Can you match the existing wall finish behind the old item?</summary><p>Show the damaged area and any paint or trim you have on hand. We’ll identify what can be included and where an exact match can’t be promised.</p>
 </details>
-<details><summary>Can I ask about outdoor work in the same form?</summary><p>Yes. Pick the closest service and list the other tasks in the notes. We’ll review them individually and confirm the scope before scheduling.</p>
+<details><summary>Can I ask about outdoor work in the same form?</summary><p>Yes. Pick the closest service and list the other tasks in Project details. We’ll review them individually and confirm the scope before scheduling.</p>
 </details>
 </div></section>
 <section class="gh-city-main gh-city-extra"><div class="gh-shell"><h2 id="gh-topic-4330-5">Main handyman services in Broomfield</h2>

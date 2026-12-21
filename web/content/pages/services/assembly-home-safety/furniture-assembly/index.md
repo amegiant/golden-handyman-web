@@ -177,7 +177,7 @@
     },
     {
       "question": "Can one request cover furniture from different stores?",
-      "answer": "Yes. List each product or model link, quantity and assembly condition in the optional details field. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
+      "answer": "Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
     }
   ],
   "schema": [
@@ -475,7 +475,7 @@
           "name": "Can one request cover furniture from different stores?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List each product or model link, quantity and assembly condition in the optional details field. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
+            "text": "Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
           }
         }
       ]
@@ -509,7 +509,7 @@
 <p>Tell us where the furniture will stand and where the boxes are. Include stairs, narrow access or building restrictions. Check the product’s finished dimensions against the available space.</p>
 </div><div><span class="gh-furniture-planning-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="18" height="23" rx="2"></rect><path d="M12 6V3h8v3M11 14l2 2 4-4M11 22h10M20 14h1"></path></svg></span><h3>Explain its current condition</h3>
 <p>Say whether the item is boxed, partly assembled or has been taken apart. Flag missing hardware or damaged panels, and keep the instructions and any part numbers available.</p>
-</div></div><p class="gh-furniture-request-note">Use “Furniture type” in the request form, then add product links, quantities and access details under “Anything else?” For several items, a short item-by-item list is useful.</p>
+</div></div><p class="gh-furniture-request-note">In Project details, list the furniture type, product links, quantities and access details. For several items, a short item-by-item list is useful.</p>
 </section>
 <section class="gh-furniture-preparation" aria-labelledby="gh-furniture-preparation-title"><h2 id="gh-furniture-preparation-title">Before assembly begins</h2>
 <ul><li>Check that all packages for each item have arrived. A single product may come in several numbered boxes.</li><li>Keep the instructions, labeled hardware and loose parts together. If something appears missing, check the packaging and the parts list before contacting the retailer or manufacturer.</li><li>Clear loose belongings from the intended work area and the route to it. Mention any furniture that would need moving when the scope is discussed.</li><li>For tall storage furniture, identify the final wall position and any supplied anti-tip kit. Assembly does not replace the anchoring required by the manufacturer.</li></ul>
@@ -542,7 +542,7 @@
 <h3>Is anti-tip anchoring included in assembly?</h3>
 <p>Anti-tip anchoring is a separate part of the scope to discuss. Tell us which furniture needs securing, its final position and whether the supplied kit is available. Follow the product’s anchoring instructions; a fully assembled item may still need to be secured before use.</p>
 <h3>Can one request cover furniture from different stores?</h3>
-<p>Yes. List each product or model link, quantity and assembly condition in the optional details field. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit.</p>
+<p>Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
