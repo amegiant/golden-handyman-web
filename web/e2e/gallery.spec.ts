@@ -151,3 +151,28 @@ test("a service without a matching project distinguishes the team from the galle
   await page.getByRole("link", { name: "All projects", exact: true }).click();
   await expect(page).toHaveURL("/gallery/");
 });
+
+test("additional service filters lead to the same project views on the matching page", async ({ page }) => {
+  for (const [category, path] of [
+    ["Fences", "/services/outdoor-repairs-installations/fence-repair/"],
+    ["Mirrors", "/services/handyman-repairs/mirror-mounting/"],
+  ] as const) {
+    await page.goto("/gallery/");
+    await page.locator(".work-filters summary").click();
+    await page.getByRole("button", { name: category, exact: true }).click();
+    const views = page.locator(".work-frame:visible");
+    await expect(views).toHaveCount(2);
+    const sources = await views.evaluateAll(items => items.map(el => el.getAttribute("data-full")));
+    await page.locator(".work-grid figcaption a:visible").first().click();
+    await expect(page).toHaveURL(path);
+    const serviceViews = page.locator(".service-work .work-frame");
+    await expect(serviceViews).toHaveCount(2);
+    expect(await serviceViews.evaluateAll(items => items.map(el => el.getAttribute("data-full")))).toEqual(sources);
+    await serviceViews.last().locator("button").click();
+    const viewer = page.getByRole("dialog", { name: "Project photos" });
+    await expect(viewer).toContainText("2 / 2");
+    await expect(viewer.locator("img")).toHaveAttribute("src", sources[1]!);
+    await page.keyboard.press("Escape");
+    await expect(viewer).toBeHidden();
+  }
+});
