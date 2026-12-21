@@ -231,3 +231,22 @@ test("GA4 honors Global Privacy Control even after previous consent", async ({ p
   expect(scripts).toEqual([]);
   expect(await commands(page)).toEqual([]);
 });
+
+test("the Centennial estimate stays reachable before a cookie decision on small phones", async ({ page, baseURL }) => {
+  const { scripts, submissions } = await mock(page, baseURL!, gaOnly);
+  for (const [width, height] of [[360, 740], [375, 667]] as const) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/services/service-areas/centennial/", { waitUntil: "networkidle" });
+    const notice = page.getByRole("complementary", { name: "Optional cookies" });
+    await expect(notice).toBeVisible();
+    const action = page.locator("main .gh-actions").first().getByRole("link", { name: /Request an estimate/i });
+    await expect(action).toBeInViewport();
+    await action.click({ timeout: 3000 });
+    await expect(page).toHaveURL(/#request-estimate$/);
+    await expect(page.locator("#request-estimate")).toBeInViewport();
+    await expect(notice).toBeVisible();
+    expect(await page.evaluate(() => localStorage.getItem("gh-measurement-v1"))).toBeNull();
+  }
+  expect(scripts).toEqual([]);
+  expect(submissions).toEqual([]);
+});

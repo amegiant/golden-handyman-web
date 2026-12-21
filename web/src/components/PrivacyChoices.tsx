@@ -1,12 +1,18 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
 import { choose, permitted, preference, preferenceKey, type AnalyticsConfig, type Permission } from "@/lib/measurement";
+
+function analyticsOnly(config: AnalyticsConfig) {
+  return config.ga && !config.ads && !config.gtm && !config.clarity && !config.pixel && !config.enhanced;
+}
 
 export function PrivacyChoices() {
   const path = usePathname();
   const [config, setConfig] = useState<AnalyticsConfig | null>(null);
+  const [inline, setInline] = useState<HTMLDivElement | null>(null);
   const [visible, setVisible] = useState(false);
   const [enhanced, setEnhanced] = useState(false);
   const active = useRef(false);
@@ -14,6 +20,7 @@ export function PrivacyChoices() {
   useEffect(() => {
     if (location.pathname.startsWith("/admin/")) return;
     const controller = new AbortController();
+    let slot: HTMLDivElement | undefined;
     if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) {
       choose("declined");
       return;
@@ -22,9 +29,21 @@ export function PrivacyChoices() {
       .then(response => response.json())
       .then(({ config }: { config: AnalyticsConfig | null }) => {
         if (!config || controller.signal.aborted) return;
+        const saved = preference();
+        // Leave the estimate and call controls reachable before any cookie decision.
+        if (!saved && analyticsOnly(config)) {
+          const title = document.querySelector("main h1");
+          const anchor = title?.parentElement?.querySelector(":scope > .gh-actions") ?? title;
+          if (anchor) {
+            slot = document.createElement("div");
+            slot.className = "ga-consent-slot";
+            anchor.after(slot);
+            setInline(slot);
+          }
+        }
         setConfig(config);
-        setVisible(!preference());
-        setEnhanced(config.enhanced && preference() === "enhanced");
+        setVisible(!saved);
+        setEnhanced(config.enhanced && saved === "enhanced");
         if (permitted()) {
           return import("@/lib/vendors").then(tags => {
             if (!controller.signal.aborted && permitted()) {
@@ -38,7 +57,7 @@ export function PrivacyChoices() {
       if (event.key === preferenceKey && active.current && !permitted()) location.reload();
     };
     window.addEventListener("storage", sync);
-    return () => { controller.abort(); window.removeEventListener("storage", sync); };
+    return () => { controller.abort(); slot?.remove(); window.removeEventListener("storage", sync); };
   }, []);
 
   useEffect(() => {
@@ -68,11 +87,18 @@ export function PrivacyChoices() {
   return (
     <>
       <button type="button" className="privacy-choices" aria-expanded={visible}
-        onClick={() => { setEnhanced(preference() === "enhanced"); setVisible(true); }}>Cookie settings</button>
-      {visible && (
+        onClick={() => { setInline(null); setEnhanced(preference() === "enhanced"); setVisible(true); }}>Cookie settings</button>
+      {visible && inline && createPortal(
+        <aside className="ga-consent-inline" aria-label="Optional cookies" data-clarity-mask="true">
+          <span>Allow Google Analytics cookies to measure visits and requests?</span>
+          <button type="button" onClick={() => decide("declined")}>Decline</button>
+          <button type="button" onClick={() => decide("allowed")}>Allow</button>
+        </aside>, inline,
+      )}
+      {visible && !inline && (
         <aside className="cookie-notice" aria-label="Optional cookies" data-clarity-mask="true">
           <strong>Optional cookies</strong>
-          <p>{config.ga && !config.ads && !config.gtm && !config.clarity && !config.pixel
+          <p>{analyticsOnly(config)
             ? "Allow Google Analytics to measure visits and service requests?"
             : "Allow analytics, advertising measurement and session recordings to help improve this site."}
             {" "}You can call or request service either way.</p>
