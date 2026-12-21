@@ -13,7 +13,7 @@ export type AssetIndex = Record<string, Asset>;
 export type ImportContext = {
   assets: AssetIndex;
   styles: StyleBank;
-  reviews: string[];
+  reviews: { text: string; rating: number }[];
   remote: Map<string, { alt: string; pages: Set<string> }>;
 };
 
@@ -145,10 +145,20 @@ function prepareForms($: CheerioAPI) {
 
 function replaceReviews($: CheerioAPI, ctx: ImportContext) {
   for (const widget of $(".ti-widget")) {
-    const texts = $(widget).find(".ti-review-text-container").toArray().map(node => norm($(node).text()));
-    if (texts.length !== ctx.reviews.length || texts.some(text => !ctx.reviews.includes(text))) {
-      throw new Error("Review text changed. Inspect it privately before importing.");
+    const remaining = new Map(ctx.reviews.map(review => [review.text, review.rating]));
+    for (const node of $(widget).find(".ti-review-text-container")) {
+      const text = norm($(node).text());
+      if (!remaining.has(text)) throw new Error("Review text changed. Inspect it privately before importing.");
+      const stars = $(node).siblings(".ti-stars").find(".ti-star");
+      const full = stars.filter((_, star) =>
+        $(star).attr("src") === "https://cdn.trustindex.io/assets/platform/Google/star/f.svg").length;
+      // A different provider asset or rating needs a fresh visual review.
+      if (stars.length !== 5 || full !== 5 || remaining.get(text) !== full) {
+        throw new Error("Review rating changed. Inspect it privately before importing.");
+      }
+      remaining.delete(text);
     }
+    if (remaining.size) throw new Error("Review text changed. Inspect it privately before importing.");
     $(widget).replaceWith('<div class="slot-reviews"></div>');
   }
   $(".ti-hidden-markup, .ti-profile-img, .ti-name, .ti-profile-details, .ti-review-header, .ti-stars, .gh-centennial-review-cards").remove();

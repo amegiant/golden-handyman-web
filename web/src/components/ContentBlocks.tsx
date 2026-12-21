@@ -2,13 +2,30 @@ import { business } from "@/config/business";
 import type { ReviewSummary, SitePage } from "@/content/types";
 import publicReviews from "../../content/google-reviews.json";
 
+export function ReviewRating({ rating }: { rating?: number }) {
+  if (!rating || !Number.isInteger(rating) || rating < 1 || rating > 5) return null;
+  return (
+    <div className="review-rating" role="img" aria-label={`${rating} out of 5 stars`}>
+      <svg viewBox="0 0 116 20" width="116" height="20" aria-hidden="true">
+        {[0, 1, 2, 3, 4].map(index => (
+          <path key={index} transform={`translate(${index * 24} 0)`} strokeLinejoin="round"
+            fill={index < rating ? "currentColor" : "none"} stroke="currentColor"
+            d="M10 1 12.9 6.9 19.5 7.8 14.7 12.4 15.9 19 10 15.9 4.1 19 5.3 12.4 .5 7.8 7.1 6.9Z" />
+        ))}
+      </svg>
+      <span>{rating}/5</span>
+    </div>
+  );
+}
+
 export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   return (
     <>
       {reviews && <p className="review-count" data-crm="rating">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
       <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
-        {publicReviews.map((text, i) => (
+        {publicReviews.map(({ text, rating }, i) => (
           <figure key={i}>
+            <ReviewRating rating={rating} />
             <blockquote>{text}</blockquote>
             <figcaption>
               Posted on Google
