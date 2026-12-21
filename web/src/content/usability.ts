@@ -36,8 +36,14 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
 
   if (page.kind === "home") {
     $("#gh-google-reviews .gh-text-link").text("Read reviews on Google");
-    $(".tg-commercial__list").attr({ tabindex: "0", id: "commercial-locations" })
-      .before('<div class="tg-commercial__controls"></div>');
+    const logos = $(".tg-commercial__list").attr({ tabindex: "0", id: "commercial-locations" });
+    const items = logos.children(".tg-commercial__item");
+    // All marks share one track. Only numeric positions from this list
+    // enter the styles, keeping a single image and accessible name per logo.
+    if (items.length > 8) {
+      logos.attr("style", `--marks:${items.length}`);
+      items.each((i, item) => { $(item).attr("style", `--position:${i}`); });
+    }
   }
   $(".gh-project-grid, .gh-handyman-work-grid, .elementor-gallery__container").each((_, grid) => {
     $(grid).addClass("swipe-projects").attr({
