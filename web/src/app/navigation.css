@@ -173,6 +173,8 @@
     transform: translateZ(0);
   }
   .navigation :is(a, summary, button), .mobile-actions a { touch-action: manipulation; }
+  /* Composite the two mobile overlays independently of the page beneath. */
+  .navigation nav, .service-search .search-panel { transform: translateZ(0); }
   .navigation nav {
     min-width: 0;
     display: flex;
