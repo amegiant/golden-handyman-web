@@ -2,6 +2,34 @@ import { test, expect } from "@playwright/test";
 import { business } from "../src/config/business";
 import { pages } from "./pages";
 
+test("mobile city navigation keeps the active panel above the page", async ({ page }, info) => {
+  test.skip(info.project.name !== "390", "Touch navigation");
+  for (const path of ["/handyman-denver/", "/services/service-areas/centennial/"]) {
+    await page.goto(path, { waitUntil: "networkidle" });
+    const menu = page.locator(".menu-toggle > summary");
+    const services = page.locator(".services-toggle > summary");
+    const search = page.locator(".service-search > summary");
+    const input = page.locator("#service-query");
+    const initial = await page.locator("main h1").first().boundingBox();
+    await menu.tap();
+    await services.tap();
+    await expect(page.locator(".service-menu summary").first()).toBeInViewport();
+    await page.keyboard.press("Escape");
+    await expect(services).toBeFocused();
+    await page.keyboard.press("Escape");
+    await expect(menu).toBeFocused();
+    await search.tap();
+    await expect(input).toBeFocused();
+    await input.fill("door");
+    await expect(page.locator(".search-list a").first()).toBeInViewport();
+    await expect(services).toBeHidden();
+    await page.keyboard.press("Escape");
+    await expect(search).toBeFocused();
+    await expect(input).toBeHidden();
+    expect(await page.locator("main h1").first().boundingBox()).toEqual(initial);
+  }
+});
+
 test.describe("native site navigation", () => {
   test.use({ javaScriptEnabled: false });
 
