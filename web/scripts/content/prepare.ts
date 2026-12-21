@@ -168,6 +168,7 @@ export function preparePage(pageUrl: string, source: string, meta: PageContent, 
   $("script, style, template, link, iframe, noscript, pre, object, embed, .screen-reader-text.skip-link").remove();
   $("main, #main").removeAttr("id");
   for (const el of $("main")) $(el).replaceWith($("<div>").append($(el).contents()));
+  if (path === "/") $(".tg-commercial__note").remove();
   replaceReviews($, ctx);
   const graph = publicGraph(applyPricingRule($, path, meta.jsonLd));
   prepareForms($);

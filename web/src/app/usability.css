@@ -94,61 +94,8 @@ html { scroll-padding-top: 110px; }
 .migrated[data-template="home"] .gh-view > .gh-google-reviews { order: -1; }
 .migrated[data-template="home"] .gh-view > * { min-width: 0; }
 /* Commercial locations. One continuous row with variable optical widths. */
-.migrated .gh-site .tg-commercial__inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  --per-row: 8;
-}
-.migrated .gh-site .tg-commercial__inner > * { grid-column: 1 / -1; min-width: 0; }
-.migrated .gh-site .tg-commercial__eyebrow { grid-column: 1; grid-row: 1; margin: 0 8px 0 0; }
-.migrated .gh-site .tg-commercial__title { margin-top: 12px; }
-.migrated .gh-site .tg-commercial__controls {
-  grid-row: 1;
-  grid-column: 2;
-  display: flex;
-  min-height: 44px;
-  gap: 6px;
-}
-.migrated .tg-commercial__controls button {
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  color: var(--ink);
-  border: 1px solid #bac2bc;
-  background: white;
-  cursor: pointer;
-}
-.migrated .tg-commercial__controls button:hover { background: #f5f6f2; border-color: var(--ink); }
-.migrated .tg-commercial__controls button:focus-visible { outline: 3px solid #775d00; outline-offset: 2px; }
-.migrated .tg-commercial__controls button::before {
-  content: "";
-  display: block;
-  width: 10px;
-  height: 10px;
-  border-block-start: 2px solid;
-  border-inline-end: 2px solid;
-  transform: translateX(-2px) rotate(45deg);
-}
-.migrated .tg-commercial__controls [data-action="previous"]::before { transform: translateX(2px) rotate(-135deg); }
-.migrated .tg-commercial__controls [data-action="pause"]::before {
-  width: 11px;
-  height: 14px;
-  border: 0;
-  border-inline: 3px solid;
-  transform: none;
-}
-.migrated .tg-commercial__controls [data-action="play"]::before {
-  width: 0;
-  height: 0;
-  border: 8px solid transparent;
-  border-right: 0;
-  border-left: 12px solid;
-  transform: translateX(2px);
-}
+.migrated .gh-site .tg-commercial__inner { --per-row: 8; }
+.migrated .gh-site .tg-commercial__eyebrow { margin-bottom: 12px; }
 .migrated .gh-site .tg-commercial__list {
   display: flex;
   flex-wrap: nowrap;
@@ -163,10 +110,6 @@ html { scroll-padding-top: 110px; }
   width: 100%;
   overflow-anchor: none;
 }
-.migrated .gh-site .tg-commercial__list[data-enhanced] {
-  scroll-snap-type: none;
-  scrollbar-width: none;
-}
 .migrated .gh-site .tg-commercial__list .tg-commercial__item {
   flex: 0 0 calc(100% / var(--per-row));
   height: 84px;
@@ -176,6 +119,11 @@ html { scroll-padding-top: 110px; }
   background: transparent;
   box-shadow: none;
   scroll-snap-align: start;
+}
+.migrated .gh-site .tg-commercial__list .tg-commercial__item picture {
+  display: grid;
+  place-items: center;
+  width: 100%;
 }
 .migrated .gh-site .tg-commercial__list .tg-commercial__logo {
   width: 72%;
@@ -192,7 +140,27 @@ html { scroll-padding-top: 110px; }
 .migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Best Buy"]) img { width: 48%; }
 .migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Dollar Tree"]) img,
 .migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Pottery Barn Kids"]) img { width: 82%; }
-.migrated .gh-site .tg-commercial__note { margin-top: 16px; font-size: 12px; }
+/* Each logo crosses the visible cells once, then wraps outside the clip.
+   Native scrolling stays available to keyboard users and reduced motion. */
+@keyframes commercial-loop {
+  from { transform: translateX(calc((var(--marks) - 1) * 100%)); }
+  to { transform: translateX(-100%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) {
+    --interval: 3.4s;
+    display: grid;
+    grid-template-columns: calc(100% / var(--per-row));
+    overflow: clip;
+    scroll-snap-type: none;
+  }
+  .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) .tg-commercial__item {
+    grid-area: 1 / 1;
+    scroll-snap-align: none;
+    animation: commercial-loop calc(var(--marks) * var(--interval)) linear infinite;
+    animation-delay: calc((var(--position) + 1 - var(--marks)) * var(--interval));
+  }
+}
 @media (max-width: 999px) { .migrated .gh-site .tg-commercial__inner { --per-row: 7; } }
 @media (max-width: 799px) { .migrated .gh-site .tg-commercial__inner { --per-row: 6; } }
 @media (max-width: 619px) { .migrated .gh-site .tg-commercial__inner { --per-row: 4; } }
