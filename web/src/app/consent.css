@@ -41,20 +41,20 @@ main .ga-consent-inline {
   max-width: 460px;
   grid-template-columns: minmax(0, 1fr) auto auto;
   align-items: center;
-  gap: 8px;
-  margin: 12px 0;
-  padding: 8px 10px;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 2px 6px;
   border: 1px solid #cad6cd;
   border-radius: 12px;
   background: #f7faf8;
   color: #24382b;
-  font: 14px/1.35 Arial, sans-serif;
+  font: 14px/1.25 Arial, sans-serif;
   text-align: left;
   box-sizing: border-box;
 }
 main .ga-consent-inline button {
   min-height: 44px;
-  padding: 6px 9px;
+  padding: 6px 7px;
   border: 1px solid #60786b;
   border-radius: 8px;
   background: white;
@@ -63,7 +63,12 @@ main .ga-consent-inline button {
   cursor: pointer;
 }
 main .ga-consent-inline button:is(:focus-visible, :hover) { background: #e1efe6; }
+main .gh-gallery-intro .ga-consent-inline { margin: 10px auto 0; }
+@media (max-width: 700px) {
+  /* Use part of the existing space below the gallery introduction. */
+  main .migrated .gh-gallery-intro:has(.ga-consent-inline) { padding-bottom: 14px; }
+}
 @media (max-width: 355px) {
-  main .ga-consent-inline { grid-template-columns: 1fr 1fr; }
+  main .ga-consent-inline { grid-template-columns: 1fr 1fr; padding: 8px; }
   main .ga-consent-inline span { grid-column: 1 / -1; }
 }

@@ -33,7 +33,10 @@ export function PrivacyChoices() {
         // Leave the estimate and call controls reachable before any cookie decision.
         if (!saved && analyticsOnly(config)) {
           const title = document.querySelector("main h1");
-          const anchor = title?.parentElement?.querySelector(":scope > .gh-actions") ?? title;
+          const actions = title?.parentElement?.querySelector(":scope > .gh-actions");
+          const next = (actions ?? title)?.nextElementSibling;
+          // Avoid shifting the service guarantees and introductory copy on slow connections.
+          const anchor = next?.matches(actions ? ".trust" : "p, .entry-meta") ? next : actions ?? title;
           if (anchor) {
             slot = document.createElement("div");
             slot.className = "ga-consent-slot";
@@ -90,7 +93,7 @@ export function PrivacyChoices() {
         onClick={() => { setInline(null); setEnhanced(preference() === "enhanced"); setVisible(true); }}>Cookie settings</button>
       {visible && inline && createPortal(
         <aside className="ga-consent-inline" aria-label="Optional cookies" data-clarity-mask="true">
-          <span>Allow Google Analytics cookies to measure visits and requests?</span>
+          <span>Allow Google Analytics cookies for visits and requests?</span>
           <button type="button" onClick={() => decide("declined")}>Decline</button>
           <button type="button" onClick={() => decide("allowed")}>Allow</button>
         </aside>, inline,

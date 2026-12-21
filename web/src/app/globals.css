@@ -8,6 +8,21 @@
   --accent-font: "Poppins", Arial, "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
 }
 
+/* Match the line wrapping of Poppins while it loads on narrow screens.
+   Use only installed fonts for the fallback. */
+@font-face {
+  font-family: "Heading fallback";
+  font-weight: 800;
+  font-display: swap;
+  src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold");
+  size-adjust: 108%;
+}
+@media (max-width: 767px) {
+  .service-intro h1, .migrated[data-template="article"] h1 {
+    --accent-font: "Poppins", "Heading fallback", Arial, "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif;
+  }
+}
+
 * { box-sizing: border-box; }
 .enhance { display: contents; }
 body {
