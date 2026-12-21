@@ -20,6 +20,20 @@ for (const [url, selector, file] of [
   });
 }
 
+test("the gallery starts with breadcrumbs and a light introduction above the filters", async ({ page }) => {
+  await page.goto("/gallery/");
+  const intro = page.locator(".gh-gallery-intro");
+  const crumbs = page.getByRole("navigation", { name: "Breadcrumb" });
+  await expect(crumbs).toBeVisible();
+  await expect(intro.locator("h1")).toHaveText("Our Gallery");
+  await expect(intro.locator("picture")).toHaveCount(0);
+  await expect(intro).toHaveCSS("background-color", "rgb(255, 255, 255)");
+  const trail = (await crumbs.boundingBox())!;
+  const panel = (await intro.boundingBox())!;
+  expect(trail.y + trail.height).toBeLessThanOrEqual(panel.y + 1);
+  expect(panel.y + panel.height).toBeLessThanOrEqual((await page.locator(".work-filters").boundingBox())!.y + 1);
+});
+
 for (const [slug, selector, property, value] of [
   ["handyman-repairs/blind-installation", ".gh-brand-ink", "filter", "brightness(0)"],
   ["tv-entertainment-setup/mantel-floating-shelf-installation", ".gh-brand-backdrop", "background-color", "rgb(38, 55, 46)"],
