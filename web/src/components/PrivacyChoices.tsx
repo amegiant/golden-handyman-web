@@ -72,8 +72,10 @@ export function PrivacyChoices() {
       {visible && (
         <aside className="cookie-notice" aria-label="Optional cookies" data-clarity-mask="true">
           <strong>Optional cookies</strong>
-          <p>Allow analytics, advertising measurement and session recordings to help improve this site.
-            You can call or request service either way.</p>
+          <p>{config.ga && !config.ads && !config.gtm && !config.clarity && !config.pixel
+            ? "Allow Google Analytics to measure visits and service requests?"
+            : "Allow analytics, advertising measurement and session recordings to help improve this site."}
+            {" "}You can call or request service either way.</p>
           {config.enhanced && (
             <label>
               <input type="checkbox" checked={enhanced} onChange={event => setEnhanced(event.target.checked)} />
