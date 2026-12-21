@@ -6,11 +6,14 @@ import { availableSlots, approvedPrices } from "./availability";
 import { mode } from "./leads/runtime";
 import { siteConnection } from "./site-api";
 
-export async function offers(path: string, fresh = false, transport = fetch, now = Date.now): Promise<Offer[]> {
+export async function offers(path: string, purpose: "page" | "picker" | "submit" = "page", transport = fetch, now = Date.now): Promise<Offer[]> {
   const connection = siteConnection();
   if (!connection || (!connection.fixture && mode() !== "ready")) return [];
   const { base, headers: requestHeaders, fixture } = connection;
   async function read(part: string) {
+    // Reuse approved price data for page loads. Read the current calendar
+    // whenever the picker opens, and recheck both feeds at submission.
+    const fresh = purpose === "submit" || (purpose === "picker" && part.startsWith("availability?"));
     const headers = new Headers(requestHeaders);
     if (fresh) headers.set("Cache-Control", "no-cache");
     const response = await transport(base + "/api/v1/site/" + part, {

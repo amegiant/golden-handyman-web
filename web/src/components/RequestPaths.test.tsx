@@ -2,6 +2,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it } from "vitest";
 import { BookingLink, BookingProvider } from "./RequestPaths";
 import { SourceReviews } from "./ContentBlocks";
+import { pricePreview } from "@/lib/booking";
 
 it("shows a booking choice only with an approved price and available time", () => {
   expect(renderToStaticMarkup(<BookingLink />)).toBe("");
@@ -23,7 +24,7 @@ it("renders an approved price and its matching Offer in HTML and hides both toge
   const path = "/services/fixture/";
   const offer = { path, laborCents: 123, slots: [{ start: "sample", end: "sample", label: "Sample" }] };
   const render = (initial?: typeof offer) => renderToStaticMarkup(
-    <BookingProvider path={path} initial={initial} serviceId="https://example.invalid/#fixture">
+    <BookingProvider path={path} initial={pricePreview(initial)} serviceId="https://example.invalid/#fixture">
       <BookingLink />
     </BookingProvider>,
   );

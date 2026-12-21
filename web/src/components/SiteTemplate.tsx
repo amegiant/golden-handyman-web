@@ -1,7 +1,7 @@
 import { projectPictures } from "@/server/photos/feed";
 import { placePictures } from "@/content/project-pictures";
 import { getPage } from "@/content/pages";
-import { laborPrice, type Offer } from "@/lib/booking";
+import { laborPrice, pricePreview, type Offer } from "@/lib/booking";
 import { offers } from "@/server/booking";
 import { Fragment, createElement, type ReactNode } from "react";
 import type { AnyNode } from "domhandler";
@@ -88,6 +88,7 @@ export async function SiteTemplate({ page }: Props) {
   }
   const source = <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
+  const initial = service ? pricePreview(prices[0]) : undefined;
   const content = project ? <ProjectPage page={page}>{source}</ProjectPage> : source;
   return (
     <div className="migrated" data-template={page.kind}>
@@ -96,9 +97,9 @@ export async function SiteTemplate({ page }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page, visibleQuestions($))) }} />
       {page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {service && <div className="enhance" data-booking-root={JSON.stringify({
-        path: page.path, initial: prices[0], serviceId: typeof serviceId === "string" ? serviceId : undefined,
+        path: page.path, initial, serviceId: typeof serviceId === "string" ? serviceId : undefined,
       })} />}
-      {service ? <BookingProvider key={page.path} path={page.path} initial={prices[0]}
+      {service ? <BookingProvider key={page.path} path={page.path} initial={initial}
         serviceId={typeof serviceId === "string" ? serviceId : undefined}>{content}</BookingProvider> : content}
     </div>
   );

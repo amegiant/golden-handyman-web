@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { laborPrice, type Offer } from "@/lib/booking";
+import { laborPrice, pricePreview, type Offer, type Price } from "@/lib/booking";
 import { LeadForm } from "./LeadForm";
 import { ContactFields } from "./ContactFields";
 
@@ -10,22 +10,22 @@ type BookingState = { offer?: Offer; change?: (next: Offer | null, message: stri
 const Availability = createContext<BookingState>({});
 
 export function BookingProvider({ path, initial, serviceId, children }: {
-  path: string; initial?: Offer; serviceId?: string; children: ReactNode;
+  path: string; initial?: Price; serviceId?: string; children: ReactNode;
 }) {
-  const [current, setOffer] = useState(initial);
-  // The public API sends only a project amount. Reject ambiguous offers
-  // before displaying the amount or creating the corresponding Offer.
-  const offer = current?.path === path && Object.keys(current).every(key => ["path", "laborCents", "slots"].includes(key)) &&
-    Array.isArray(current.slots) && current.slots.length &&
-    Number.isSafeInteger(current.laborCents) && current.laborCents > 0 ? current : undefined;
+  // Keep the server price in view while loading. Only a live response can
+  // populate the selector, including after a customer has to choose again.
+  const [offer, setOffer] = useState<Offer | undefined>(() =>
+    initial?.path === path && Object.keys(initial).every(key => key === "path" || key === "laborCents") &&
+    Number.isSafeInteger(initial.laborCents) && initial.laborCents > 0 ? { ...initial, slots: [] } : undefined);
   const [notice, setNotice] = useState("");
   const changed = useRef(false);
   useEffect(() => {
     const controller = new AbortController();
     fetch("/api/booking?path=" + encodeURIComponent(path), {
       signal: controller.signal, cache: "no-store", redirect: "error",
-    }).then(response => response.json()).then(data => {
-      if (!controller.signal.aborted && !changed.current) setOffer(data.offer?.path === path ? data.offer : undefined);
+    }).then(response => response.ok ? response.json() : null).then(data => {
+      if (!controller.signal.aborted && !changed.current)
+        setOffer(data?.offer?.path === path && pricePreview(data.offer) ? data.offer : undefined);
     }).catch(() => {
       if (!controller.signal.aborted && !changed.current) setOffer(undefined);
     });
@@ -35,7 +35,7 @@ export function BookingProvider({ path, initial, serviceId, children }: {
   function change(next: Offer | null, message: string) {
     changed.current = true;
     setNotice(message);
-    setOffer(next ?? undefined);
+    setOffer(next?.path === path && pricePreview(next) ? next : undefined);
   }
 
   const schema = offer && serviceId && {
@@ -55,7 +55,7 @@ export function BookingProvider({ path, initial, serviceId, children }: {
 
 export function BookingLink({ choice }: { choice?: BookingChoice }) {
   const { offer } = useContext(Availability);
-  const price = offer?.slots.length ? offer.laborCents : choice?.available && choice.laborCents;
+  const price = offer?.laborCents ?? (choice?.available && choice.laborCents);
   if (!price || !Number.isSafeInteger(price) || price <= 0) return null;
   return <a href="#pick-a-time" className="button booking-link" data-crm="price">Pick a time <span>from {laborPrice(price)}, labor</span></a>;
 }
@@ -64,7 +64,7 @@ export function BookingPanel() {
   const { offer, notice, change } = useContext(Availability);
   const [start, setStart] = useState("");
   const selector = useRef<HTMLSelectElement>(null);
-  if (!offer?.slots.length) return notice ? <p role="alert">{notice}</p> : null;
+  if (!offer) return notice ? <p role="alert">{notice}</p> : null;
   const selected = offer.slots.find(slot => slot.start === start);
   return (
     <section id="pick-a-time" className="shell estimate booking" aria-label="Pick a time">
