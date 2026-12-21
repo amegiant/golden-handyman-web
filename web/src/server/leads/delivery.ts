@@ -1,5 +1,6 @@
 import type { Lead } from "./input.ts";
 import type { Outbox } from "./queue.ts";
+import { noticeSender } from "./notice.ts";
 
 export class WindowConflict extends Error {}
 
@@ -57,17 +58,15 @@ export async function processDue(queue: Outbox, target: Delivery, now = Date.now
   for (const ref of queue.due(now())) await deliver(queue, target, ref, now);
 }
 
-type Config = { base: string; authorize(headers: Headers): void; alertUrl: string };
+type Config = { base: string; authorize(headers: Headers): void; alertUrl: string; alertSigningKey: string };
 
 export function crmDelivery(config: Config, transport = fetch): Delivery {
   const url = new URL(config.base);
-  const hook = new URL(config.alertUrl);
-  if (url.origin !== config.base || url.origin !== "https://crm.golden-handyman.com" ||
-      hook.protocol !== "https:" || hook.username || hook.password || hook.hash) throw new Error("Invalid delivery configuration");
+  if (url.origin !== config.base || url.origin !== "https://crm.golden-handyman.com") throw new Error("Invalid delivery configuration");
 
-  function post(endpoint: string, body: string | FormData, id: string, crm: boolean) {
+  function post(endpoint: string, body: string | FormData, id: string) {
     const headers = new Headers({ "Idempotency-Key": id });
-    if (crm) config.authorize(headers);
+    config.authorize(headers);
     if (typeof body === "string") headers.set("Content-Type", "application/json");
     return transport(endpoint, {
       method: "POST", body, headers, cache: "no-store", redirect: "error",
@@ -77,7 +76,7 @@ export function crmDelivery(config: Config, transport = fetch): Delivery {
 
   return {
     async intake(lead) {
-      const response = await post(url.origin + "/api/v1/leads/intake", JSON.stringify(lead), lead.externalRef, true);
+      const response = await post(url.origin + "/api/v1/leads/intake", JSON.stringify(lead), lead.externalRef);
       if (lead.booking && [409, 422].includes(response.status)) {
         const details = await response.json();
         if ((details?.error?.code ?? details?.code) === "invalid_window") throw new WindowConflict();
@@ -90,16 +89,10 @@ export function crmDelivery(config: Config, transport = fetch): Delivery {
     async upload(jobId, ref, photos) {
       const form = new FormData();
       photos.forEach((b, i) => form.append("photos", new Blob([new Uint8Array(b)], { type: "image/jpeg" }), "project-" + (i + 1) + ".jpg"));
-      const response = await post(url.origin + "/api/v1/leads/" + encodeURIComponent(jobId) + "/photos", form, ref + "-photos", true);
+      const response = await post(url.origin + "/api/v1/leads/" + encodeURIComponent(jobId) + "/photos", form, ref + "-photos");
       if (!response.ok) throw new Error("Upload unavailable");
       await response.body?.cancel();
     },
-    async alert(ref) {
-      const response = await post(hook.href, JSON.stringify({
-        event: "lead_delivery_delayed", thresholdMinutes: 15,
-      }), ref + "-delay", false);
-      if (!response.ok) throw new Error("Alert unavailable");
-      await response.body?.cancel();
-    },
+    alert: noticeSender(config.alertUrl, config.alertSigningKey, transport),
   };
 }

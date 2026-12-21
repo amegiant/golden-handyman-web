@@ -1,4 +1,4 @@
-import { randomUUID } from "node:crypto";
+import { createHmac, randomBytes, randomUUID } from "node:crypto";
 import { mkdtempSync, statSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -110,11 +110,19 @@ it("alerts once at 15 minutes and retries the alert separately after an outage",
 
 it("sends only the CRM request through authorization and an independent, anonymous delay notice", async () => {
   const requests: Request[] = [];
-  const authorize = vi.fn();
+  const authorize = vi.fn((headers: Headers) => headers.set("Authorization", "Bearer offline-only"));
+  const key = randomBytes(32);
+  const alertUrl = "https://fixture.invalid/notice";
   const target = crmDelivery({
-    base: "https://crm.golden-handyman.com", alertUrl: "https://fixture.invalid/alerts", authorize,
+    base: "https://crm.golden-handyman.com", alertUrl, alertSigningKey: key.toString("base64url"), authorize,
   }, async (url, options) => {
-    requests.push(new Request(url, options));
+    const request = new Request(url, options);
+    requests.push(request);
+    if (request.url === alertUrl) {
+      const signature = request.headers.get("x-notice-signature");
+      const receipt = createHmac("sha256", key).update("v1\naccepted\n" + signature).digest("hex");
+      return new Response(null, { status: 204, headers: { "X-Notice-Receipt": receipt } });
+    }
     return Response.json({ jobId: "fixture-job" });
   });
   const { lead } = sample();
@@ -127,6 +135,33 @@ it("sends only the CRM request through authorization and an independent, anonymo
   expect(requests[0]!.headers.get("idempotency-key")).toBe(lead.externalRef);
   expect(await requests[0]!.json()).toEqual(lead);
   expect((await requests[1]!.formData()).getAll("photos")).toHaveLength(1);
+  for (const request of requests.slice(0, 2)) {
+    expect(request.headers.has("x-notice-signature")).toBe(false);
+    expect(request.headers.get("authorization")).toBe("Bearer offline-only");
+  }
   expect(await requests[2]!.json()).toEqual({ event: "lead_delivery_delayed", thresholdMinutes: 15 });
+  expect(requests[2]!.url).toBe(alertUrl);
   expect(requests[2]!.headers.has("authorization")).toBe(false);
+});
+
+it("keeps an unsigned success retryable without delaying the CRM retry", async () => {
+  const db = queue();
+  const entry = sample();
+  db.enqueue(entry, 0);
+  let notices = 0;
+  const target = crmDelivery({
+    base: "https://crm.golden-handyman.com", alertUrl: "https://fixture.invalid/notice",
+    alertSigningKey: randomBytes(32).toString("base64url"), authorize: () => {},
+  }, async url => {
+    if (String(url).endsWith("/notice")) {
+      notices++;
+      return new Response(null, { status: 204 });
+    }
+    return notices < 2 ? new Response(null, { status: 503 }) : Response.json({ jobId: "fixture-job" });
+  });
+  await processDue(db, target, () => 900_000);
+  expect(db.status(entry.lead.externalRef)).toMatchObject({ alerted: false, delivered: false });
+  await processDue(db, target, () => 960_000);
+  expect(notices).toBe(2);
+  expect(db.status(entry.lead.externalRef)).toMatchObject({ alerted: false, delivered: true });
 });

@@ -60,10 +60,26 @@ Activation requires the C2 photo and C3 attribution contracts in CRM. The curren
 | `LEAD_DATA_DIR` | Absolute, private, owner-only data directory outside the checkout and document root |
 | `CRM_BASE_URL` | Approved HTTPS origin of the CRM |
 | `CRM_SITE_TOKEN` | Server-only credential provided by the operator |
-| `LEAD_ALERT_URL` | Independent private HTTPS receiver for the owner notification |
+| `LEAD_ALERT_URL` | HTTPS origin plus exactly `/notice` (e.g. `https://alerts.example.invalid/notice`). No credentials, parameters or redirects. |
+| `LEAD_ALERT_SIGNING_KEY` | Dedicated server secret shared only with the notification receiver. Use 32 random bytes encoded as unpadded base64url. |
 
 The application and a separate `pnpm leads:process --watch` process need the same local persistent directory and user. A single pass uses `pnpm leads:process`. Avoid shared network filesystems for WAL. Protect the volume and backups at rest. No cleanup or database reset is included. Retention and access must be decided before collecting real submissions.
 
 A worker checks for delayed requests and retries outstanding jobs. The first retry is due after 15 seconds. The delay doubles to a maximum of 15 minutes. Delivery leases expire after a minute if an instance stops. At 15 minutes a pending row is eligible for a separate notification. The receiver gets the event name and delay threshold, with an opaque deduplication reference in the header. The alert contains no client, message or photo. A failed notification becomes eligible again after one minute. Worker interruption, backlogs or a receiver outage can delay notification.
+
+### Signed delayed delivery notices
+
+Deploy a compatible receiver and configure both sides privately before enabling intake. The website and worker require the same server configuration. Keep delivery off during the transition. Use a separate key for each environment and keep it separate from CRM, site refresh and mail credentials. Never put secrets in an address, the browser, a build argument or a log. Disable logging of request and response headers and bodies on this route.
+
+The receiver accepts a POST to `/notice` over HTTPS. Validate the current Unix time in seconds from `X-Notice-Timestamp` within five minutes. Check `X-Notice-Signature` using HMAC-SHA256 with the decoded shared key and a constant-time comparison. Its lowercase hexadecimal value authenticates the following six fields in order, separated by one LF byte, without a trailing newline.
+
+1. `v1`
+2. `POST`
+3. `/notice`
+4. Timestamp header
+5. `Idempotency-Key` header (random v4 UUID followed by `-delay`)
+6. Exact JSON body bytes
+
+Accept only the delayed event with a 15-minute threshold. Store a digest of the idempotency key durably, suppress duplicates across restarts and return HTTP 204 only after the mail service accepts the notice or a previous acceptance is confirmed. Include `X-Notice-Receipt` with a lowercase hexadecimal HMAC-SHA256 over `v1`, `accepted` and the current request signature separated by LF bytes, using the same key. No trailing LF. An incomplete receipt stays eligible for retry while the lead is pending. Mail service acceptance does not guarantee inbox delivery.
 
 Before launch, verify the alert receiver, idempotent intake and photo storage together in an approved test environment. Verify recovery with the CRM temporarily unavailable using a mock. Never copy queue files, raw requests or sensitive logs into this repository.

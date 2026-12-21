@@ -1,4 +1,4 @@
-import { randomUUID } from "node:crypto";
+import { randomBytes, randomUUID } from "node:crypto";
 import { afterEach, expect, it, vi } from "vitest";
 import sharp from "sharp";
 import { receive, type IntakeRuntime } from "./http";
@@ -239,7 +239,8 @@ it("keeps an already accepted request when its preference expires during an outa
 
 it("distinguishes an unavailable window from unrelated upstream failures", async () => {
   const target = crmDelivery({
-    base: "https://crm.golden-handyman.com", alertUrl: "https://fixture.invalid/alerts", authorize: () => {},
+    base: "https://crm.golden-handyman.com", alertUrl: "https://fixture.invalid/notice", authorize: () => {},
+    alertSigningKey: randomBytes(32).toString("base64url"),
   }, async () => Response.json({ error: { code: "invalid_window" } }, { status: 422 }));
   const runtime = { ...setup(), offer: async () => offer };
   runtime.delivery.intake.mockImplementation(target.intake);
