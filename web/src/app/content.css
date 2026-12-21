@@ -283,3 +283,15 @@
 @media (max-width: 760px) {
   .migrated .gh-site .home-guides ul { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
+
+/* Leave room to tap adjacent table-of-contents links, including wrapped titles. */
+.migrated .gh-page-contents a {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 32px;
+  padding-block: 4px;
+}
+@media (max-width: 760px) {
+  .migrated .gh-page-contents a { min-height: 44px; }
+}

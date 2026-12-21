@@ -143,3 +143,26 @@ test("keeps booking and partner fields clear of the contact bar during keyboard 
     }
   }
 });
+
+test("section links have separate tap targets and the TV gallery link clears quick contact", async ({ page }, info) => {
+  const mobile = info.project.name === "390";
+  if (mobile) await page.setViewportSize({ width: 412, height: 823 });
+  for (const path of ["/2026/10/09/loose-towel-bar-check-mount/", "/services/service-areas/centennial/",
+    "/tv-mounting-in-the-denver-area/"]) {
+    await page.goto(path);
+    await page.evaluate(() => document.fonts.ready);
+    const links = page.locator(".gh-page-contents a");
+    expect(await links.count(), path).toBeGreaterThan(1);
+    const sizes = await links.evaluateAll(items => items.map(el => el.getBoundingClientRect().height));
+    expect(Math.min(...sizes), path).toBeGreaterThanOrEqual(mobile ? 44 : 32);
+  }
+  const gallery = page.getByRole("link", { name: "See completed TV installations" });
+  await expect(gallery).toBeVisible();
+  if (mobile) {
+    const bar = page.getByRole("group", { name: "Quick contact" });
+    expect(await gallery.evaluate(el => el.getBoundingClientRect().bottom))
+      .toBeLessThanOrEqual(await bar.evaluate(el => el.getBoundingClientRect().top));
+  }
+  await gallery.click();
+  await expect(page.locator("#gh-project-carousel-1925")).toBeInViewport();
+});
