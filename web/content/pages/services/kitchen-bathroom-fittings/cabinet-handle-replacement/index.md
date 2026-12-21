@@ -460,7 +460,7 @@
 </div></div></section>
 <section class="gh-hinge-prep"><h2 id="gh-topic-2076-3">Plan a cabinet hardware refresh in Denver</h2>
 <p>A kitchen, bathroom vanity or rental refresh can involve several pull sizes even when the finish matches. Group the replacements by room and mounting spacing, and identify any loose hardware, damaged fronts or doors that do not close correctly. Keep the existing hardware until the replacement fit has been checked.</p>
-<p><a class="gh-request" href="#request-estimate">Request a cabinet handle replacement estimate</a>. Choose the closest item count and add the model, quantities and access details. A request does not book an appointment or confirm a price.</p>
+<p><a class="gh-request" href="#request-estimate">Request a cabinet handle replacement estimate</a>. Count the doors and drawers separately. Tell us the handle model and the distance between existing screw holes if known. A photo can show whether the hardware is a knob or a pull.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-cabinet-handle-brands-title"><div class="gh-eyebrow">CABINET HARDWARE BRANDS</div><h2 id="gh-cabinet-handle-brands-title">Choose the fit as carefully as the finish</h2>
 <p>We work with suitable cabinet knobs and pulls from Amerock, Liberty, Top Knobs and Hickory Hardware. Share the exact model and measurements before ordering a full set. Each manufacturer offers different mounting sizes, projections and base shapes; the brand alone does not establish compatibility.</p>

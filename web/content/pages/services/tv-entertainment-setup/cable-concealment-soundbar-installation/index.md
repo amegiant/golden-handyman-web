@@ -456,7 +456,7 @@
 <p>Surface cable covers can tidy the run between equipment while keeping it accessible. Concealment inside a wall needs a separate assessment of the route, wall conditions and suitable media cables. Power wiring and outlet changes are outside this service.</p>
 </div></div><h3>What to include in your request</h3>
 <ul><li>The soundbar, TV and bracket model numbers, and whether the TV is already mounted.</li><li>A wide photo showing the TV, furniture and existing outlet, plus a close view of the cable connections.</li><li>Which cables need tidying, where the other devices sit, and whether you prefer a surface cover.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a cable and soundbar estimate</a>. Choose cable concealment, soundbar mounting or both in the form, and include your city or ZIP code.</p>
+<p><a class="gh-request" href="#request-estimate">Request a cable and soundbar estimate</a>. Describe the cable route, the soundbar position or both. Include the TV and soundbar models, wall surface and location of the existing outlets if known.</p>
 </section>
 <section class="gh-cable-brand-reference" aria-labelledby="gh-cable-brands-title"><h2 id="gh-cable-brands-title">Soundbar and mounting brands we work with</h2>
 <p>We work with suitable soundbars from Samsung, LG, Sony, Sonos and Bose, and compatible mounting hardware such as SANUS. Send the exact soundbar and bracket models: wall brackets, TV-mounted accessories and cable connections vary even within one brand.</p>

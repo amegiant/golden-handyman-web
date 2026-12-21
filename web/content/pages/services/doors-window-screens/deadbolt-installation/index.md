@@ -462,7 +462,7 @@
 <p>A new location needs a review of the door’s construction, available space and the chosen lock’s instructions. The existing handle, frame and door edge must allow a suitable installation. Any new openings or changes to existing ones are agreed before work begins.</p>
 </div></div><h3>What to send with your request</h3>
 <ul><li>Whether you are replacing a deadbolt or adding one where there is no lock opening.</li><li>A full view of the closed door, plus photos of the lock area, door edge and frame strike.</li><li>The new lock’s model and the door material or thickness, if known.</li><li>Whether the door rubs, needs lifting or has to be pushed firmly before the bolt will turn.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a mechanical deadbolt installation estimate</a> with your city or ZIP code. Choose the work needed in the form and describe any existing door or frame damage in “Anything else?”</p>
+<p><a class="gh-request" href="#request-estimate">Request a mechanical deadbolt installation estimate</a>. In Project details, tell us whether the door already has a deadbolt, which lock you have and whether the door or frame is damaged. A photo of the lock area helps us check the fit.</p>
 </section>
 <section class="gh-deadbolt-brand-reference" aria-labelledby="gh-deadbolt-brands-title"><h2 id="gh-deadbolt-brands-title">Mechanical deadbolt brands we work with</h2>
 <p>We work with suitable mechanical deadbolts from Schlage, Kwikset, Baldwin, Emtek, Delaney and Deltana. The exact model, door thickness, opening dimensions and strike arrangement matter more than the brand alone. Send the model or product link before buying if the fit is uncertain.</p>

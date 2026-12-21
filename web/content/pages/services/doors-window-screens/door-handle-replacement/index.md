@@ -462,7 +462,7 @@
 <section class="gh-handle-prep" aria-labelledby="gh-handle-prep-title"><h2 id="gh-handle-prep-title">What to check before ordering replacement handles</h2>
 <p>Start with how the room should work. A bathroom privacy set, a hallway passage handle and an inactive closet pull may share a design while doing different jobs. For an entry door, include both the handle and any separate deadbolt in the photos.</p>
 <ul><li>List the rooms, handle count and required function for each door.</li><li>Share a photo of both sides of the handle and the latch on the door edge.</li><li>Include the replacement product link or model, preferred finish and any supplied parts.</li><li>Mention loose hardware, an oversized opening, damaged wood or a door that needs pushing or lifting to latch.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a door handle replacement estimate</a> with your city or ZIP code. Use “Anything else?” for the room list and product details; we’ll review the fit and agree the work before installation.</p>
+<p><a class="gh-request" href="#request-estimate">Request a door handle replacement estimate</a>. List each room, how the handle should lock and the model or product link. For doors with different hardware, match each product to its location.</p>
 </section>
 <section class="gh-handle-brand-reference" aria-labelledby="gh-handle-brands-title"><h2 id="gh-handle-brands-title">Door hardware brands we work with</h2>
 <p>We work with suitable knobs and levers from Schlage, Kwikset, Baldwin, Emtek, Delaney and Deltana. Share the exact model and function, not just the finish: similar-looking handles can use different latches, door preparation and mounting parts.</p>

@@ -463,7 +463,7 @@
 <p>Tell us where you feel the draft and whether the door already opens and closes normally. For a useful first check, read our <a href="/2026/11/21/drafty-front-door-denver/">guide to finding a front-door draft</a>. It helps distinguish a worn perimeter seal from a bottom-seal or door-fit problem.</p>
 <h3>What to include in your estimate request</h3>
 <ul><li>The number of doors and whether the affected seal is along the top, sides or bottom.</li><li>A full view of the closed door and a close-up of the old seal with the door open.</li><li>The door or seal brand, profile and product label if you know them.</li><li>Any difficulty closing or latching, damage around the attachment area, or recent changes to the door.</li></ul>
-<p><a class="gh-request" href="#request-estimate">Request a door weatherstripping estimate</a> with your city or ZIP code. Use “Anything else?” to describe the gap and whether you already have replacement material. Leave the existing seal in place for identification until the replacement is agreed.</p>
+<p><a class="gh-request" href="#request-estimate">Request a door weatherstripping estimate</a>. Describe where you feel the draft and whether you already have a replacement seal. Leave the existing strip in place so we can identify its profile.</p>
 </section>
 <section class="gh-weather-brand-reference" aria-labelledby="gh-weather-brands-title"><h2 id="gh-weather-brands-title">Door-seal brands we work with</h2>
 <p>We work with suitable door-sealing products from M-D Building Products, Frost King, Therma-Tru and Endura. Some are general replacement profiles; others belong to a particular door system. The existing attachment, gap and seal shape determine which part is suitable.</p>

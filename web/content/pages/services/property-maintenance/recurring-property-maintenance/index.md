@@ -483,8 +483,8 @@
 <p>Cleaning, janitorial work, window washing, appliance maintenance and glass replacement are not offered. <a href="/services/renovation-property-improvements/interior-door-installation/">Interior door installation</a> is scheduled separately; door hardware and window-screen mesh have their own services.</p>
 <h3>Can several small repairs be included in one request?</h3>
 <p>Yes. List the items, rooms, quantities and priorities so compatible tasks can be considered together. The number of visits depends on the agreed work, materials, preparation and any drying or follow-up needs; one request is not a promise to finish every item in one visit.</p>
-<h3>Does “Inspection of a concern” mean a full property inspection?</h3>
-<p>No. That form option lets you describe a particular concern for review. It is not a certified home inspection, a condition report for the whole building or a guarantee that concealed problems will be found.</p>
+<h3>Does a visit for one concern include a full property inspection?</h3>
+<p>No. We can review the specific concern you describe. That visit does not include a certified home inspection, a building-wide condition report or a guarantee that concealed problems will be found.</p>
 <h3>Is this an emergency or on-call service?</h3>
 <p>No emergency response or guaranteed arrival time is included. This page is for reviewing and arranging selected handyman work. Availability and access are discussed before a visit is confirmed.</p>
 <h3>Does the maintenance request include regulated building systems?</h3>

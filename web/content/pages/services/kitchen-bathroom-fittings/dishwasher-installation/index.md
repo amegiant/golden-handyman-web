@@ -436,7 +436,7 @@
 <p>Tim Golden Hands assesses fit, mounting and visible water, drain and power connections before confirming installation. The new unit must already be in the kitchen for the visit.</p>
 <ul><li>Fitting a compatible appliance.</li><li>Review of the existing opening and supplied fittings.</li><li>Removal steps and any extra preparation agreed in the estimate.</li></ul>
 <h2 id="gh-topic-2080-2">What to include in your estimate request</h2>
-<p>Choose replacement or new installation in the form, then add the new model, the current appliance model if known, and your city or ZIP. Tell us whether the new unit is already in the kitchen and whether you want the old one removed. Mention narrow access, stairs, unusual cabinetry or a floor that has been raised since the old appliance was fitted.</p>
+<p>Tell us whether the dishwasher will replace an existing unit or go into a new location. Include the new model, the old model if known and whether you want the old appliance removed. Mention delivery status, stairs, narrow access, unusual cabinets or flooring raised since the last installation.</p>
 <p>Photos of the full opening, the current appliance and visible connections help identify preparation needs. A request does not reserve an appointment or confirm a price; we agree on the work before starting.</p>
 <section class="gh-hinge-brands" aria-labelledby="gh-dishwasher-brands-title"><div class="gh-eyebrow">START WITH THE EXACT MODEL</div><h2 id="gh-dishwasher-brands-title">Dishwasher brands and installation details</h2>
 <p>Bosch, Whirlpool and KitchenAid offer dishwasher models with different dimensions, mounting hardware and connection requirements. Send the complete model number and installation instructions, if available. The model and the kitchen setup determine whether the proposed installation is suitable.</p>
@@ -467,7 +467,7 @@
 <h3>Will a dishwasher of the same advertised width always fit?</h3>
 <p>Not necessarily. We review the opening height, width and depth, the door clearance and the exact model requirements. Finished flooring or nearby cabinets can affect removal and fitting even when the advertised width matches.</p>
 <h3>Can you install a dishwasher where there has never been one?</h3>
-<p>Choose “Discuss a new installation” and describe the opening and existing connections. That option starts a review; it does not include creating new plumbing, wiring, an outlet or a cabinet opening. Any required alterations must be identified before an installation is confirmed.</p>
+<p>A new location needs a review of the opening and existing connections first. Include photos and the model number in your request. New plumbing, wiring, outlets and cabinet openings are outside the installation scope. Any alterations must be identified before we confirm the work.</p>
 <h3>Is this an appliance repair service?</h3>
 <p>This page covers fitting a replacement or compatible new dishwasher, not diagnosing or repairing its internal parts. Tell us if the problem is a leak, error code or failure to run so the request can be distinguished from an installation.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>

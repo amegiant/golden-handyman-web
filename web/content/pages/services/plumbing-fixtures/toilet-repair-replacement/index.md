@@ -470,7 +470,7 @@
 <ul><li><strong>Rough-in:</strong> the existing waste outlet position must suit the model. For a typical floor-mounted toilet, the rough-in is checked from the finished wall, not the baseboard, to the center of the floor fixing bolts. Do not assume every bathroom uses the same dimension.</li><li><strong>Room around the fixture:</strong> compare the manufacturer’s overall length and tank height with the door swing, cabinet and available space. Round-front and elongated models can have different footprints.</li><li><strong>Model-specific parts:</strong> use the product’s installation information to confirm the mounting requirements and what is included. Mention a bidet attachment or other accessory separately.</li></ul>
 <p class="gh-toilet-note">If the mounting arrangement is unfamiliar or the dimensions are uncertain, send the model information and describe the existing setup for review. Do not remove the toilet to gather details for an estimate.</p>
 <h3>What to include in the request</h3>
-<p>Select “Work needed” in the form and use “Anything else?” for the symptoms, model and known access concerns. If several toilets need attention, list the problem or replacement model for each bathroom so the scope is clear.</p>
+<p>For each bathroom, describe the symptom or give the replacement model. Tell us if the same issue affects more than one toilet and mention any tight access around the fixture.</p>
 <h3>Prepare for the agreed work</h3>
 <p>Clear loose belongings around the toilet and the route into the bathroom. For replacement, keep the supplied instructions and parts with the new unit beside the installation location, as required below. Leave disconnection and removal for the agreed work.</p>
 </section>

@@ -469,7 +469,7 @@
 <h3>Can caulking fix a leak or damaged tile?</h3>
 <p>Caulking renews the agreed surface joints; it does not diagnose or repair hidden water damage or the cause of a recurring leak. Persistent dampness, loose surfaces or damaged tile need separate assessment. Tile regrouting and individual tile replacement are outside this service.</p>
 <h3>What should I include in the estimate request?</h3>
-<p>Choose Bathtub, Shower or Both in the form. Add the approximate joint lengths, what is failing, any previous recaulking and your city or ZIP code. Mention photos if available, along with whether the area can remain dry during preparation and after application.</p>
+<p>Tell us whether the joints are around a tub, shower or both. Give the approximate length, describe any gaps or peeling and mention previous caulking. Photos can show the full joint and the damaged section. Let us know if there are limits on how long the area can stay dry.</p>
 <h3>Can you match the existing caulk color?</h3>
 <p>We can review the desired color and any product information you have. The available colors depend on a sealant that suits the surfaces and joint; an exact match to aged caulk or grout is not guaranteed. We’ll agree the product and finish before applying it.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>

@@ -460,7 +460,7 @@
 <p class="gh-drain-note">Never mix drain cleaner with other cleaning products. Keep the original product label available and tell us what was used before any drain work begins.</p>
 </section>
 <section class="gh-drain-preparation" aria-labelledby="gh-drain-preparation-title"><h2 id="gh-drain-preparation-title">Prepare the information and access</h2>
-<p>Choose the closest “Sink issue” in the form and add the details in “Anything else?” A wider view of the cabinet and a clear photo of the visible drain parts can help explain the setup when details are clarified. There is no need to dismantle pipes to take these photos.</p>
+<p>In Project details, explain where the sink drains slowly or leaks and when it happens. You can attach a wider cabinet view and a close photo of the visible drain parts. Leave pipes in place for the photos.</p>
 <p>After work is agreed, clear loose belongings from the cabinet and keep the area accessible. Mention a pedestal sink, fixed shelf, tight opening or stored equipment that limits access. Leave existing connections and any previously removed parts available for assessment.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-drains-brands-title"><div class="gh-eyebrow">IDENTIFY THE PART BEFORE REPLACEMENT</div><h2 id="gh-drains-brands-title">Sink drain component brands</h2>
@@ -484,8 +484,8 @@
 <p>Tell us which product you used before work begins. Earlier repairs or removed parts also help us understand the current problem.</p>
 <h3>Can I buy a replacement bathroom drain before the visit?</h3>
 <p>Share the sink and proposed part information first. Drain assemblies differ in dimensions, stopper design and whether they are made for a sink with an overflow. A matching finish does not confirm compatibility; use the manufacturer’s specifications for the actual sink and part.</p>
-<h3>Should I choose “slow drain” or “leak below the sink” if both happen?</h3>
-<p>Choose the closest option and describe both symptoms in “Anything else?” Include where the water is visible and when each issue occurs. The drainage and visible connection concerns can then be considered together before the work is agreed.</p>
+<h3>What if the sink drains slowly and also leaks below the cabinet?</h3>
+<p>Describe both symptoms in the same request. Include where you see the water and whether the leak appears while the faucet runs or while the basin drains. We can review the drainage and connection concerns together.</p>
 <h3>What if several fixtures back up or the problem keeps returning?</h3>
 <p>Mention every affected fixture and any previous work when you contact us. Those details can indicate that the request needs assessment beyond a minor sink task. Main sewer blockage removal, replacement of main lines and work on concealed drainage are outside this service; we do not promise to resolve a wider system problem as a small sink repair.</p>
 <h3>What happens after the agreed minor drain work?</h3>

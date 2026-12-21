@@ -460,7 +460,7 @@
 </div></div></section>
 <section class="gh-hinge-prep"><h2 id="gh-topic-2072-3">What to include in your Denver mounting request</h2>
 <p>List the item count and bathroom locations, whether the wall is painted or tiled, and whether this is a new position or a replacement. For a rental, confirm that mounting changes are approved before the work is arranged. Mention loose old fittings or damaged surfaces so repair needs can be reviewed separately.</p>
-<p><a class="gh-request" href="#request-estimate">Request an accessory mounting estimate</a>. Choose the closest item type and use the optional details field for models, quantities and access. A request starts the review; it does not reserve a visit or confirm a price.</p>
+<p><a class="gh-request" href="#request-estimate">Request an accessory mounting estimate</a>. List the accessories, quantities, model links and mounting surfaces. Mention tight clearances or old mounting holes next to the proposed locations.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-bath-accessory-brands-title"><div class="gh-eyebrow">BATHROOM ACCESSORY BRANDS</div><h2 id="gh-bath-accessory-brands-title">Bring the matching hardware and model details</h2>
 <p>We mount suitable accessories from Moen, Delta, Kohler and Amerock. A matching finish does not mean matching mounting holes: keep each product’s brackets, template and instructions together. Share the model or product link so the wall surface and intended position can be considered.</p>

@@ -490,7 +490,7 @@
 <h3>Can wall finishing and painting be estimated together?</h3>
 <p>Yes. Describe the wall repairs or texture work along with the painting. We can review them together and make the preparation and finish steps clear.</p>
 <h3>Does the estimate include every wall, ceiling, door and trim?</h3>
-<p>Only the surfaces listed in the agreed scope are included. Choose the closest option under Painting scope and tell us which rooms, walls, ceilings, doors or trim you want painted. Ceilings above 13 feet remain outside this service; mention access and height before scheduling.</p>
+<p>Only the surfaces in the agreed scope are included. List each room and specify walls, ceilings, doors or trim. Include the approximate ceiling height and any access issues. Ceilings over 13 feet are outside this service.</p>
 <h3>Who supplies the paint, and what details should I send?</h3>
 <p>We agree on paint supply before work starts. If you already have paint, share the brand, product line, color code, sheen and quantity. A color name alone does not identify the finish. Include room sizes and the condition of the existing paint so preparation and materials can be reviewed.</p>
 <h3>Can you paint over stains, peeling paint or a damaged wall?</h3>
@@ -502,7 +502,7 @@
 <div class="gh-service-resources"><p class="gh-project-guide"><strong>Planning your project:</strong> <a href="/2026/10/28/paint-touch-up-or-repaint-whole-wall/">Paint Touch-Up or Repaint the Whole Wall? How to Decide</a>.</p>
 </div></article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2 id="gh-topic-2012-7">Start with the work you have in mind</h2>
-<p>Share the area, current condition and preferred timing. Photos are optional on our <a href="/contact/">contact form</a>.</p>
+<p>List the rooms and surfaces, current condition and preferred timing in the <a href="#request-estimate">painting request</a>. You can attach photos of any patching or surface preparation needed.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/renovation-property-improvements/wall-texture-finishing/">Wall Texture &amp; Finishing</a><a href="/services/drywall-repair/">Drywall Repair</a><a href="/services/handyman-repairs/baseboard-installation/">Baseboard Installation</a><a href="/services/renovation-property-improvements/office-renovation/">Office Renovation</a><a href="/services/renovation-property-improvements/">All renovation &amp; property improvements</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><div><h2>Tell us about your project</h2>
 <p>We’ll review the work, then agree on scope, price and schedule.</p>

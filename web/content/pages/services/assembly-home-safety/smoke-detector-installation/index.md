@@ -455,7 +455,7 @@
 <h3>How do I get an estimate?</h3>
 <p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
 </div><h3>What should I include in my request?</h3>
-<p>Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use the optional details field for the model and location.</p>
+<p>Tell us how many detectors need attention, where they are and the approximate ceiling height. Add a model number or photo only if readily accessible. Leave the detector and wiring in place.</p>
 <h3>Can you change the battery?</h3>
 <p>Some detectors accept replacement batteries; others have sealed batteries and require replacement of the detector. The model instructions determine the next step.</p>
 <h3>Can a new detector use the existing mounting base or connection?</h3>
