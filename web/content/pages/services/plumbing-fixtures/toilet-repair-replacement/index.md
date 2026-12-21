@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/toilet-repair-replacement/",
   "kind": "service",
-  "title": "Toilet Repair and Replacement Denver | Tim Golden Hands",
-  "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+  "title": "Toilet Repair and Replacement in Denver, CO",
+  "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Toilet Repair and Replacement Denver | Tim Golden Hands"
+      "Toilet Repair and Replacement in Denver, CO"
     ],
     "og:description": [
-      "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation."
+      "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/"
@@ -144,7 +144,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
-      "name": "Toilet Repair and Replacement Denver | Tim Golden Hands",
+      "name": "Toilet Repair and Replacement in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -157,7 +157,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:08:41+00:00",
       "dateModified": "2026-12-09T13:04:56+00:00",
-      "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+      "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/#breadcrumb"
       },
@@ -259,7 +259,7 @@
       "name": "Toilet Repair and Replacement in Denver, CO",
       "serviceType": "Toilet Repair and Replacement",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
-      "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+      "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
       "provider": {
         "@type": [
           "Organization",
@@ -452,7 +452,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2057"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Toilet Repair and Replacement</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="7" width="25" height="24" rx="3"></rect><path d="M12 31h43v6a18 18 0 0 1-18 17H24v5h27M16 31v11a12 12 0 0 0 10 12M17 15h7M31 54v5"></path></svg></span><h1>Toilet Repair &amp; Replacement in Denver</h1>
-<div class="gh-service-promise">Help your toilet work as it should.</div><p class="gh-service-summary">Get help with an agreed toilet repair or a compatible replacement in your Denver home. Describe the running, refilling or visible problem, or share the new model, so the fixture and existing setup can be reviewed first.</p>
+<div class="gh-service-promise">Describe the symptom or share the replacement model.</div><p class="gh-service-summary">A toilet that refills between flushes calls for a different review from a fixture that moves at the base. Tell us when the issue occurs or show us the model you plan to install.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-toilet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2057-1">Toilet Repair and Replacement options</a></li><li><a href="#gh-toilet-project-pair-title">Toilet Fill Valve Replacement</a></li><li><a href="#gh-toilet-planning-title">Start with the problem or the replacement model</a></li><li><a href="#gh-toilet-fit-title">Check the fit before buying</a></li><li><a href="#gh-toilet-brands-title">Toilet brands and model information</a></li><li><a href="#gh-topic-2057-7">Toilet Repair &amp; Replacement questions</a></li></ul>
 </nav><p>Is the problem a clogged toilet rather than a running tank or a planned replacement? See <a href="/services/plumbing-fixtures/toilet-unclogging/">Toilet Unclogging</a> for a typical clog affecting one toilet.</p>
 <h2 id="gh-topic-2057-1">Toilet Repair and Replacement options</h2>
@@ -485,7 +485,7 @@
 </section>
 <h2 id="gh-topic-2057-7">Toilet Repair &amp; Replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Toilet Repair and Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A tank repair and a full replacement involve different parts and access. Include the symptoms or model number for each toilet. We’ll discuss the scope, products and price with you before work begins.</p>
 <h3>Which areas do you cover for Toilet Repair and Replacement?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>
@@ -513,7 +513,7 @@
 <div class="gh-service-resources"><p class="gh-project-guide"><strong>Planning your project:</strong> <a href="/2026/10/10/toilet-refills-by-itself/">Toilet Keeps Running? What I Recommend Checking First</a>.</p>
 </div></article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
-<p>We’ll discuss the work and pricing with you.</p>
+<p>Include the bathroom location, what has changed and whether parts were recently replaced. Add a photo if it helps show the setup.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/plumbing-fixtures/bidet-attachment-installation/">Bidet Attachment Installation</a><a href="/services/handyman-repairs/bath-shower-caulking/">Bath &amp; Shower Caulking</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Tell us what you have in mind</h2>
 <p>We’ll discuss the work and pricing, then agree on the next step.</p>

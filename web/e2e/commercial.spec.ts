@@ -50,10 +50,18 @@ test.describe("without JavaScript", () => {
     const row = page.locator(".tg-commercial__list");
     await expect(row.locator("img")).toHaveCount(14);
     await expect(page.locator(".tg-commercial__controls button")).toHaveCount(0);
+    await row.hover();
     await row.focus();
     await row.press("ArrowRight");
-    await expect.poll(() => row.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
-    await row.hover();
+    // With JavaScript disabled, observe the native scroll position until the keyboard animation
+    // settles. A wheel event sent mid-animation may be discarded on a touch viewport.
+    let previous = 0;
+    await expect.poll(async () => {
+      const left = await row.evaluate(el => el.scrollLeft);
+      const settled = left > 0 && left === previous;
+      previous = left;
+      return settled;
+    }).toBe(true);
     await page.mouse.wheel(3000, 0);
     await expect.poll(async () => (await visibleNames(page)).at(-1)).toBe(sequence.at(-1));
   });

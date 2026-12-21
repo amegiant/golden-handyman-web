@@ -3,7 +3,7 @@
   "path": "/services/assembly-home-safety/furniture-assembly/",
   "kind": "service",
   "title": "Furniture Assembly in Denver, CO | Tim Golden Hands",
-  "description": "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate.",
+  "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
   "canonical": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Furniture Assembly in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate."
+      "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/"
@@ -198,7 +198,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:18:18+00:00",
       "dateModified": "2026-12-19T21:02:07+00:00",
-      "description": "Furniture assembly in Denver and nearby for beds, desks, storage and seating. Share product links and quantities for an estimate.",
+      "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#breadcrumb"
       },
@@ -300,7 +300,7 @@
       "name": "Furniture Assembly in Denver, CO",
       "serviceType": "Furniture Assembly",
       "url": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/",
-      "description": "Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
+      "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "provider": {
         "@type": [
           "Organization",
@@ -485,7 +485,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1987"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Furniture Assembly</span></div><div class="gh-furniture-hero-grid"><div class="gh-furniture-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="27" width="46" height="22" rx="3"></rect><path d="M16 27V13h32v14M9 35h46M16 49v9m32-9v9"></path></svg></span><h1>Furniture Assembly in Denver</h1>
-<div class="gh-service-promise">From flat-packed boxes to furniture you can use.</div><p class="gh-service-summary">Furniture assembly for one item or a mixed list of beds, desks, storage pieces and seating in Denver. Share your product links and quantities so we can plan the agreed assembly around the room and access.</p>
+<div class="gh-service-promise">From a single flat pack to a room full of boxes.</div><p class="gh-service-summary">Send us the product links and quantities for your bed, desk, storage unit or patio set. Tell us where the boxes are and where each piece will go so we can plan assembly around the space.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Furniture-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-furniture-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-1987-title">Furniture in real spaces</a></li><li><a href="#gh-topic-1987-2">Furniture assembly options</a></li><li><a href="#gh-furniture-picker-title">Choose the assembly service for your furniture</a></li><li><a href="#gh-furniture-planning-title">Plan the assembly around your furniture and room</a></li><li><a href="#gh-furniture-preparation-title">Before assembly begins</a></li><li><a href="#gh-topic-1987-7">Furniture Assembly questions</a></li></ul>
 </nav><figure><picture><source type="image/webp" srcset="/media/bed-assembly-tim-golden-hands-watermark-768x576.webp"></source><img src="/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg" alt="" width="768" height="576" loading="lazy" decoding="async" /></picture></figure>
 <figure><picture><source type="image/webp" srcset="/media/IMG_6783-portfolio-v2-768x576.webp"></source><img src="/wp-content/uploads/2026/11/IMG_6783-portfolio-v2-768x576.jpg" alt="" width="768" height="576" loading="lazy" decoding="async" /></picture><figcaption>Furniture assembly in progress</figcaption></figure>
@@ -524,7 +524,7 @@
 <h3>Does assembly include moving furniture or removing packaging?</h3>
 <p>Tell us whether boxes need moving to another room or floor, whether existing furniture must be moved, and what you want done with the packaging. These tasks are not assumed to be included in assembly; list them before the scope and price are agreed.</p>
 <div class="gh-added-faq"><h3>How much does Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The model, quantity, assembly stage and route from the boxes to the final room all matter. A single packaged desk is different from several storage units that need to be aligned. Share your item list so Tim can confirm the price and what is included.</p>
 <h3>Which areas do you cover for Furniture Assembly?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>
@@ -552,7 +552,7 @@
 </section>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
-<p>We’ll discuss the work and pricing with you.</p>
+<p>For a mixed order, include one product link per line and the room for each item. You can see <a href="/gallery/#gh-project-desks">an office assembly example</a> before you send your list.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/assembly-home-safety/furniture-anti-tip-anchoring/">Furniture Anti-Tip Anchoring</a><a href="/services/assembly-home-safety/murphy-bed-assembly-installation/">Murphy Bed Assembly &amp; Installation</a><a href="/services/assembly-home-safety/gym-equipment-assembly/">Gym Equipment Assembly</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Tell us what you have in mind</h2>
 <p>We’ll discuss the work and pricing, then agree on the next step.</p>

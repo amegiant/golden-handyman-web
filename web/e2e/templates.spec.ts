@@ -13,8 +13,10 @@ for (const path of templatePaths) {
     await expect(page).toHaveTitle(source.title);
     const main = page.locator("main");
     await expect(main.locator("[data-template]")).toHaveAttribute("data-template", source.kind);
-    const heading = ["about", "gallery"].includes(source.kind) ? "h2" : "h1";
-    await expect(main.locator(heading).first()).toHaveText(source.heading);
+    const heading = main.getByRole("heading", { level: 1 });
+    await expect(heading).toHaveCount(1);
+    await expect(heading).toBeVisible();
+    await expect(heading).toHaveText(source.heading);
     const schema = JSON.parse((await main.locator('script[type="application/ld+json"]').textContent())!);
     expect(schema["@context"]).toBe("https://schema.org");
     const pictures = main.locator("img");
