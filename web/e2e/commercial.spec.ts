@@ -17,6 +17,90 @@ test("serves one labeled copy of each logo, without caption or player controls",
 test.describe("automatic logo strip", () => {
   test.use({ reducedMotion: "no-preference" });
 
+  test("drags in both directions and resumes after release or interruption", async ({ page }) => {
+    await page.goto("/");
+    const rail = page.locator("#commercial-locations");
+    await rail.evaluate(node => node.scrollIntoView({ block: "center" }));
+    await expect(rail).toHaveAttribute("data-swipe", "ready");
+    const { x, y, width, height } = (await rail.boundingBox())!;
+    const item = rail.locator("li").nth(3);
+    const left = () => item.evaluate(node => node.getBoundingClientRect().left);
+    const mid = x + width / 2;
+    const top = y + height / 2;
+    for (const direction of [-1, 1]) {
+      await page.mouse.move(mid, top);
+      await page.mouse.down();
+      await page.mouse.move(mid + 10 * direction, top);
+      await expect(rail).toHaveAttribute("data-swipe", "dragging");
+      const before = await left();
+      await page.mouse.move(mid + 110 * direction, top, { steps: 6 });
+      await expect.poll(async () => Math.abs(await left() - before - 100 * direction)).toBeLessThan(3);
+      if (direction > 0) await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
+      await expect(rail).toHaveAttribute("data-swipe", direction > 0 ? "ready" : "dragging");
+      await page.mouse.up();
+      await expect(rail).toHaveAttribute("data-swipe", "ready");
+      const released = await left();
+      await expect.poll(left).toBeLessThan(released - 5);
+    }
+    await expect(rail.locator("img")).toHaveCount(sequence.length);
+  });
+
+  test("allows a horizontal touch swipe without trapping vertical scroll", async ({ page, browserName }, info) => {
+    test.skip(info.project.name !== "390" || browserName !== "chromium", "Chromium touch input");
+    await page.goto("/");
+    const rail = page.locator("#commercial-locations");
+    await rail.evaluate(node => node.scrollIntoView({ block: "center" }));
+    await expect(rail).toHaveAttribute("data-swipe", "ready");
+    const { x, y, width, height } = (await rail.boundingBox())!;
+    const cdp = await page.context().newCDPSession(page);
+    async function swipe(dx: number, dy: number) {
+      const point = (fraction: number) => [{ x: x + width * .75 + dx * fraction, y: y + height / 2 + dy * fraction }];
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: point(0) });
+      for (const fraction of [.12, .33, .6, .85, 1]) {
+        await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: point(fraction) });
+      }
+      await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+    }
+    const item = rail.locator("li").nth(4);
+    const left = () => item.evaluate(node => node.getBoundingClientRect().left);
+    const scroll = () => page.evaluate(() => window.scrollY);
+    const oldY = await scroll();
+    const oldX = await left();
+    await swipe(-139, 2);
+    await expect.poll(left).toBeLessThan(oldX - 110);
+    await expect(rail).toHaveAttribute("data-swipe", "ready");
+    expect(Math.abs(await scroll() - oldY)).toBeLessThan(4);
+    const released = await left();
+    await expect.poll(left).toBeLessThan(released - 5);
+    await swipe(2, -135);
+    await expect.poll(scroll).toBeGreaterThan(oldY + 30);
+    await cdp.detach();
+  });
+
+  test("only consumes horizontal wheel input and leaves keyboard scrolling native", async ({ page }) => {
+    await page.goto("/");
+    const rail = page.locator("#commercial-locations");
+    await rail.evaluate(node => node.scrollIntoView({ block: "center" }));
+    await expect(rail).toHaveAttribute("data-swipe", "ready");
+    const result = await rail.evaluate(node => {
+      const item = node.children[4]!;
+      const x = () => item.getBoundingClientRect().left;
+      const input = (deltaX: number, deltaY: number, ctrlKey = false) =>
+        node.dispatchEvent(new WheelEvent("wheel", { cancelable: true, deltaX, deltaY, ctrlKey }));
+      const start = x();
+      const horizontal = input(96, 1);
+      return { horizontal, vertical: input(1, 96), zoom: input(96, 0, true), moved: start - x() };
+    });
+    expect(result.horizontal).toBe(false);
+    expect(result.vertical && result.zoom).toBe(true);
+    expect(result.moved).toBeCloseTo(96, 0);
+    await rail.focus();
+    await rail.press("ArrowRight");
+    await expect.poll(() => rail.evaluate(node => node.scrollLeft)).toBeGreaterThan(0);
+    await rail.press("Tab");
+    await expect(rail.locator("li").first()).toHaveCSS("animation-play-state", "running");
+  });
+
   test("moves continuously under the pointer, with a seamless wrap and no extra images", async ({ page }) => {
     await page.goto("/");
     const rail = page.locator(".tg-commercial__list");
@@ -84,6 +168,8 @@ test.describe("automatic logo strip", () => {
 test("reduced motion keeps all marks available by keyboard without a play button", async ({ page }) => {
   await page.goto("/");
   const rail = page.locator(".tg-commercial__list");
+  await expect(rail).toHaveCSS("touch-action", "auto");
+  await expect(rail).toHaveCSS("overflow-x", "auto");
   await rail.focus();
   await rail.press("ArrowRight");
   await expect.poll(() => rail.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
