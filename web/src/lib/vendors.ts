@@ -1,3 +1,4 @@
+import { firstReceipt, forgetReceipts, searchOrigin } from "./google-analytics";
 import { firstVisit, pagePath, type Attribution } from "./attribution";
 import { listen, permitted, record, type AnalyticsConfig, type Interaction } from "./measurement";
 
@@ -68,10 +69,16 @@ function initTags(c: AnalyticsConfig) {
   window.dataLayer ??= [];
   if (c.mode === "debug") return;
   if (c.gtm || c.ga || c.ads) {
+    const adPermission = c.ads ? "granted" : "denied";
     google("consent", "default", {
-      analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted", ad_personalization: "denied",
+      analytics_storage: "granted", ad_storage: adPermission,
+      ad_user_data: adPermission, ad_personalization: "denied",
     });
-    google("set", { page_location: location.origin + location.pathname, page_referrer: "" });
+    google("set", {
+      page_location: location.origin + (pagePath(location.pathname) || "/"),
+      page_referrer: c.ga ? searchOrigin(document.referrer) : "",
+      ...(!c.ads ? { allow_google_signals: false, allow_ad_personalization_signals: false } : {}),
+    });
     if (c.gtm) {
       window.dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
       script("https://www.googletagmanager.com/gtm.js?id=" + c.gtm);
@@ -119,9 +126,20 @@ function publish(config: AnalyticsConfig, interaction: Interaction, match?: Reco
   };
   window.dataLayer?.push({ event: name, ...properties });
   if (config.mode === "debug") return;
-  if (config.ga) google("event", name, {
-    ...properties, page_location: location.origin + path, send_to: config.ga,
-  });
+  if (config.ga) {
+    const request = name === "estimate_submit" || name === "booking_submit";
+    // Keep the internal event names for the UI and the legacy GA4 series for
+    // the owner. A request sends just one GA event, never a second alias.
+    if (!request || firstReceipt(eventId)) {
+      const action = request ? "generate_lead" : name === "call_click" ? "phone_click" : name;
+      google("event", action, {
+        page_location: location.origin + path, page_path: path, send_to: config.ga,
+        ...(service ? { service_slug: properties.service_slug } : {}),
+        ...(photoCount ? { photo_count: photoCount } : {}),
+        ...(request ? { event_id: eventId, lead_type: name === "booking_submit" ? "booking" : "estimate" } : {}),
+      });
+    }
+  }
 
   const lead = ["estimate_submit", "booking_submit", "partner_apply"].includes(name);
   const label = name === "call_click" ? config.call : name === "booking_submit" ? config.appointment :
@@ -203,6 +221,7 @@ export function enable(config: AnalyticsConfig) {
 }
 
 export function revoke() {
+  forgetReceipts();
   for (const cancel of pending) cancel();
   pending.clear();
   stop?.();

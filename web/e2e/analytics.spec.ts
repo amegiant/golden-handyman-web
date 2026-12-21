@@ -11,7 +11,7 @@ const debug = { mode: "debug", enhanced: false };
 const configured = { mode: "enabled", ga: "G-FIXTURE", gtm: "GTM-FIXTURE",
   clarity: "fixture", ads: "AW-00000", lead: "fixture", call: "fixture", enhanced: true, pixel: "00000" };
 
-async function mock(page: Page, origin: string, config: object) {
+async function mock(page: Page, origin: string, config: object, eventId = "fixture-event") {
   const scripts: string[] = [];
   const submissions: string[] = [];
   await page.route("**/*", route => {
@@ -25,7 +25,7 @@ async function mock(page: Page, origin: string, config: object) {
     if (url.pathname === "/api/booking") return route.fulfill({ json: { offer: mockPrice } });
     if (url.pathname === "/api/lead" && request.method() === "POST") {
       submissions.push(request.postData() ?? "");
-      return route.fulfill({ status: 201, json: { demo: true, accepted: true, eventId: "fixture-event" } });
+      return route.fulfill({ status: 201, json: { demo: true, accepted: true, eventId } });
     }
     return route.continue();
   });
@@ -154,4 +154,80 @@ test("counts a booking request once and keeps address and phone outside the even
   expect(names).not.toContain("estimate_submit");
   expect(await layer(page)).not.toMatch(/Synthetic street|303-555|00000|booking@example/);
   expect(scripts).toEqual([]);
+});
+
+const gaOnly = { mode: "enabled", ga: "G-FIXTURE", enhanced: false };
+type Command = { 0: string; 1: string; 2?: Record<string, unknown> };
+async function commands(page: Page): Promise<Command[]> {
+  return JSON.parse(await layer(page)).filter((row: Command) => typeof row[0] === "string");
+}
+
+test("GA4 sends one clean page view and measures accepted requests once per receipt", async ({ page, baseURL }) => {
+  test.setTimeout(60_000);
+  const { scripts } = await mock(page, baseURL!, gaOnly, "ab".repeat(16));
+  await page.goto(path + "?private=not-for-tags&utm_source=never-send", {
+    referer: "https://www.google.com/search?q=private-search",
+  });
+  const banner = page.getByRole("complementary", { name: "Optional cookies" });
+  await expect(banner).toContainText("Google Analytics");
+  await expect(banner).not.toContainText("advertising");
+  await expect(banner.getByRole("checkbox")).toHaveCount(0);
+  expect(scripts).toEqual([]);
+  await banner.getByRole("button", { name: "Allow" }).click();
+  await expect.poll(() => scripts.length).toBe(1);
+  expect(scripts).toEqual(["www.googletagmanager.com"]);
+  const loaded = await commands(page);
+  const consent = loaded.find(v => v[0] === "consent")!;
+  expect(consent[2]).toMatchObject({
+    analytics_storage: "granted", ad_personalization: "denied",
+    ad_storage: "denied", ad_user_data: "denied",
+  });
+  expect(loaded.find(v => v[0] === "set")![1]).toMatchObject({
+    page_referrer: "https://www.google.com/", allow_google_signals: false,
+    allow_ad_personalization_signals: false,
+  });
+  expect(loaded.filter(v => v[0] === "config")).toHaveLength(1);
+  expect(loaded.find(v => v[0] === "config")![2]).toMatchObject({ send_page_view: false });
+  const events = loaded.filter(v => v[0] === "event");
+  for (const name of ["page_view", "service_view"]) {
+    expect(events.filter(v => v[1] === name)).toHaveLength(1);
+  }
+  expect(JSON.stringify(loaded)).not.toMatch(/not-for-tags|private-search|never-send/);
+  await page.getByRole("group", { name: "Quick contact" }).getByRole("link", { name: /^Call/ }).click();
+  expect((await commands(page)).filter(v => v[1] === "phone_click")).toHaveLength(1);
+  for (const attempt of [1, 2]) {
+    if (attempt === 2) {
+      await page.goto(path);
+      await expect.poll(() => scripts.length).toBeGreaterThanOrEqual(3);
+    }
+    const form = await estimate(page);
+    await form.getByRole("button", { name: "Request an estimate" }).click();
+    await expect(page).toHaveURL(/thank-you/);
+    await expect.poll(() => (page.evaluate(() => window.dataLayer?.length ?? 0))).toBeGreaterThan(1);
+    const sent = (await commands(page)).filter(v => v[0] === "event");
+    const leads = sent.filter(v => v[1] === "generate_lead");
+    expect(leads).toHaveLength(attempt === 1 ? 1 : 0);
+    if (attempt === 1) expect(leads[0]?.[2]).toMatchObject({ lead_type: "estimate", send_to: "G-FIXTURE" });
+    expect(sent.filter(v => v[1] === "estimate_submit")).toHaveLength(0);
+    expect(JSON.stringify(sent)).not.toMatch(/fixture@example|Never track|00000|private-search/);
+  }
+  const before = scripts.length;
+  await page.getByRole("button", { name: "Cookie settings" }).click();
+  await banner.getByRole("button", { name: "Decline" }).click();
+  await expect.poll(() => page.evaluate(() => localStorage.getItem("gh-measurement-v1"))).toBe("declined");
+  await page.goto(path, { waitUntil: "networkidle" });
+  expect(scripts.length).toBe(before);
+  expect(await page.evaluate(() => sessionStorage.getItem("gh-ga4-receipts-v1"))).toBeNull();
+});
+
+test("GA4 honors Global Privacy Control even after previous consent", async ({ page, baseURL }) => {
+  const { scripts } = await mock(page, baseURL!, gaOnly);
+  await page.addInitScript(() => {
+    localStorage.setItem("gh-measurement-v1", "allowed");
+    Object.defineProperty(navigator, "globalPrivacyControl", { value: true });
+  });
+  await page.goto(path, { waitUntil: "networkidle" });
+  await expect(page.getByRole("complementary", { name: "Optional cookies" })).toHaveCount(0);
+  expect(scripts).toEqual([]);
+  expect(await commands(page)).toEqual([]);
 });

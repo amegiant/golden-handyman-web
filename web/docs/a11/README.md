@@ -29,7 +29,15 @@ Each event includes a path without a query or fragment and a first-visit source 
 
 A saved request is the conversion. Confirmation, payment and work completion are separate business events. The server derives an event ID from a random request reference. Repeated receipts keep the same ID. The thank-you page does not create a second conversion. The Meta browser and server Lead events share the ID. The server callback runs once after the first durable receipt with measurement consent. It uses only the Meta browser identifier when available, the event ID, time and public page URL. There is no upload of contact details to the server conversion API. This optional callback is best effort. A tracking failure cannot reject a receipt or delay CRM retry.
 
-## Configuration for a later authorized review
+## GA4 on the public website
+
+Configure only the existing web stream with `ANALYTICS_MODE=enabled` and `GA4_ID`. Keep advertising and other providers unset. The browser loads the Google tag after consent, with advertising storage, ad user data, personalization and Google signals disabled. A recognized search engine contributes only its HTTPS origin. The site excludes incoming parameters, other referrers and form values from the Google event payload. Direct and unrecognized sources may therefore look alike.
+
+Google receives one explicit `page_view` for the initial page and one `service_view` for an applicable service. The internal call event maps to `phone_click`. An acknowledged estimate or visit request maps to `generate_lead` with a `lead_type` of `estimate` or `booking`. There is no second GA alias for that receipt. Partner applications stay separate. The last 32 accepted receipt digests are checked within the browser tab to suppress repeated acknowledgments. If session storage is blocked this protection is limited to the current document. A click, an analytics event and a confirmed CRM delivery are separate observations.
+
+Verify with a synthetic response, request interception and an isolated test browser. No production form submissions. Confirm navigation, decline, withdrawal, GPC, one stream and one page view per document. Do not place the measurement identifier in the public source.
+
+## Configuration for authorized environments
 
 Keep the values in `.env.example` blank. Production requires both `SITE_ENV=production` and `ANALYTICS_MODE=enabled`. Only validated public identifiers are available from the same-origin configuration endpoint. Leave unused providers unset. Debug mode is disabled on production.
 
