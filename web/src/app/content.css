@@ -94,22 +94,46 @@
   padding-top: 0;
   font-family: var(--accent-font);
 }
+/* The About template uses its own three weights. Do not change the
+   matching of Poppins weights on the service and city templates. */
+@font-face {
+  font-family: "About Poppins";
+  font-weight: 300;
+  font-display: swap;
+  src: url("@fontsource/poppins/files/poppins-latin-300-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "About Poppins";
+  font-weight: 500;
+  font-display: swap;
+  src: url("@fontsource/poppins/files/poppins-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "About Poppins";
+  font-weight: 600;
+  font-display: swap;
+  src: url("@fontsource/poppins/files/poppins-latin-600-normal.woff2") format("woff2");
+}
+.migrated[data-template="about"] { padding-bottom: 0; }
+.migrated[data-template="about"] .page-crumbs { padding-block: 12px; }
 .migrated[data-template="about"] .elementor-hidden-desktop.elementor-hidden-tablet.elementor-hidden-mobile { display: none; }
 .migrated .gh-about-intro {
   display: grid;
   grid-template-columns: minmax(0, 59.5fr) minmax(0, 40.5fr);
   max-width: 1280px;
-  margin: 40px auto 85px;
+  margin: 85px auto;
   background: #000;
   color: white;
   border-radius: 15px;
   overflow: hidden;
 }
 .migrated .gh-about-intro > :first-child { padding: min(5vw, 64px); }
-.migrated .gh-about-intro h2 { margin: 0 0 24px; font-size: 30px; line-height: 1.4; letter-spacing: normal; }
+.migrated .gh-about-intro h2 { margin: 0 0 20px; font: 700 30px/1.5 var(--accent-font); letter-spacing: normal; }
 .migrated .gh-about-intro p { margin: 0; color: inherit; font-size: 16px; line-height: 1.5; }
 .migrated .gh-about-intro p + p { margin-top: 32px; }
-.migrated .gh-about-intro a { color: #55b6fa; }
+/* Keep the original blue treatment, with at least 4.5:1 on black. */
+.migrated .gh-about-intro a { color: #3279c4; text-decoration: none; }
+.migrated .gh-about-intro a:is(:hover, :focus-visible) { text-decoration: underline; }
 .migrated .gh-about-intro a:focus-visible { outline-color: white; }
 .migrated :is(.gh-about-portrait, .gh-about-benefits, .gh-gallery-intro) {
   position: relative;
@@ -123,7 +147,7 @@
   height: 100%;
   object-fit: cover;
 }
-.migrated .gh-about-portrait > picture img { object-position: center top; }
+.migrated .gh-about-portrait > picture img { object-position: center; }
 .migrated .gh-about-benefits, .migrated .gh-gallery-intro {
   background: #000;
   color: white;
@@ -135,22 +159,54 @@
 .migrated .gh-gallery-intro h2 { font-size: 38px; line-height: 1.5; margin: 0 0 24px; letter-spacing: normal; }
 .migrated .gh-gallery-intro h3 { margin: 0; font: 400 16px/1.5 var(--accent-font); letter-spacing: normal; }
 .migrated .gh-gallery-intro + div { width: min(1280px, 100% - 40px); margin: auto; }
-.migrated .gh-about-benefits { padding: 4em 20px; background: #202733; }
-.migrated .gh-about-benefits > picture img { object-position: center top; opacity: .09; }
-.migrated .gh-about-benefits > div { max-width: 1280px; margin: auto; }
-.migrated .gh-about-benefits > div > div:has(.info-icon-content) {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 28px;
-  margin-top: 32px;
+.migrated .gh-about-benefits {
+  padding-block: 68px;
+  background: #1a202c;
+  font-family: "About Poppins", var(--accent-font);
 }
-.migrated .gh-about-benefits > div > div > div:has(.info-icon-content) { flex: 0 1 390px; }
-.migrated .gh-about-benefits p { color: inherit; font-size: 16px; }
-.migrated .gh-about-benefits .info-icon-content { margin: 0 auto 18px; }
-.migrated .gh-about-benefits br { display: none; }
-.migrated[data-template="about"] .info-icon-content { width: 72px; background: var(--ink); padding: 14px; border-radius: 14px; }
-.migrated[data-template="about"] .info-icon-content img { width: 44px; }
+.migrated .gh-about-benefits > picture img { object-position: center top; opacity: .09; }
+.migrated .gh-about-benefits > div {
+  display: grid;
+  max-width: 1140px;
+  margin-inline: auto;
+  gap: 20px;
+}
+.migrated .gh-about-benefits h2 {
+  margin: 10px;
+  font-size: 33px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+/* The source groups three benefits in the first row and two below. */
+.migrated .gh-about-benefits > div > div:has(.info-icon-content) {
+  display: grid;
+  grid-template-columns: 31% repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+.migrated .gh-about-benefits > div > div:last-child {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 75%;
+  margin-inline: auto;
+}
+.migrated .gh-about-benefits .info-box-content { padding: 25px; }
+.migrated .gh-about-benefits .info-icon-content { width: 59px; margin: 0 auto 8px; }
+.migrated .gh-about-benefits h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: normal;
+}
+.migrated .gh-about-benefits p { margin: 0; color: inherit; font: 300 14px/1.6 "About Poppins", var(--accent-font); }
+@media (max-width: 767px) {
+  .migrated .gh-about-intro { grid-template-columns: 1fr; margin-block: 0; }
+  .migrated .gh-about-intro > :first-child { padding: 68px 17px; }
+  .migrated .gh-about-intro h2, .migrated .gh-about-benefits h2 { font-size: 22px; }
+  .migrated .gh-about-portrait { height: 330px; }
+  .migrated .gh-about-benefits > div > div:has(.info-icon-content) { grid-template-columns: 1fr; width: 100%; }
+}
 .migrated[data-template="gallery"] :has(> a.e-gallery-item) {
   display: grid;
   gap: 20px;
@@ -166,10 +222,6 @@
   .migrated .entry-list-item { padding: 18px; }
 }
 @media (max-width: 920px) {
-  .migrated .gh-about-intro { grid-template-columns: 1fr; margin: 0 auto; }
-  .migrated .gh-about-intro > :first-child { padding: 4em 1.05em; }
-  .migrated .gh-about-intro h2 { font-size: 22px; }
-  .migrated .gh-about-portrait { height: clamp(280px, 82vw, 560px); }
   .migrated .gh-gallery-intro { padding-block: 5em; }
   .migrated .gh-gallery-intro h2 { font-size: 25px; }
 }
