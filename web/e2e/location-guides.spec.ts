@@ -32,8 +32,11 @@ test("gallery captions lead to the relevant service and leave zoom controls inta
   await page.goto("/gallery/");
   const captions = page.locator(".work-grid figcaption a");
   const targets = await captions.evaluateAll(links => links.map(a => a.getAttribute("href")));
-  expect(new Set(targets).size).toBe(17);
-  await expect(page.locator('figure[data-service="Pergolas"] figcaption a').first()).toHaveAttribute("href", "/services/assembly-home-safety/gazebo-pergola-assembly/");
+  expect(new Set(targets).size).toBe(19);
+  await expect(page.locator('figure[data-service="Playsets"] figcaption a')).toHaveCount(2);
+  await expect(page.locator('figure[data-service="Playsets"] figcaption a').first()).toHaveAttribute("href", "/services/assembly-home-safety/playset-assembly/");
+  await expect(page.locator('figure[data-service="Projector screens"] figcaption a')).toHaveAttribute("href", "/services/tv-entertainment-setup/");
+  await expect(page.locator('figure[data-service="Gazebos & pergolas"] figcaption a').first()).toHaveAttribute("href", "/services/assembly-home-safety/gazebo-pergola-assembly/");
   await expect(page.locator('figure[data-service="TV mounting"] figcaption a').first()).toHaveAttribute("href", "/tv-mounting-in-the-denver-area/");
   await expect(page.locator(".work-frame a")).toHaveCount(0);
   const first = captions.first();
