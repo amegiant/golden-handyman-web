@@ -7,6 +7,7 @@ import { RelatedLinks } from "@/components/RelatedLinks";
 import { features } from "@/config/features";
 import { auxiliaryGraph, pageGraph } from "@/content/schema";
 import { getPage } from "@/content/pages";
+import { pricePreview } from "@/lib/booking";
 import { visibleQuestions } from "@/content/questions";
 import { faqMatches, offerMatches } from "../scripts/parity/structured";
 
@@ -20,7 +21,7 @@ const sample = { path, laborCents: 12345, slots: [{
 
 function renderOffer(initial = sample) {
   const $ = load(renderToStaticMarkup(
-    <BookingProvider path={path} initial={initial} serviceId={serviceId}>
+    <BookingProvider path={path} initial={pricePreview(initial)} serviceId={serviceId}>
       <BookingLink /><BookingPanel />
     </BookingProvider>
   ));
@@ -35,6 +36,10 @@ it("uses one CRM amount for the visible link, picker and linked Offer in server 
   const { $, graph } = renderOffer();
   expect($("[data-crm=price]").text()).toContain("from $123.45, labor");
   expect($("#pick-a-time strong").text()).toBe("from $123.45, labor");
+  expect($("#pick-a-time select[name=start] option:not([disabled])")).toHaveLength(0);
+  expect($.html()).not.toContain(sample.slots[0]!.start);
+  expect($.html()).not.toContain(sample.slots[0]!.label);
+  expect(pricePreview(sample)).toEqual({ path, laborCents: sample.laborCents });
   expect(graph[1]).toMatchObject({
     itemOffered: { "@id": serviceId },
     priceSpecification: { minPrice: 123.45, priceCurrency: "USD" },

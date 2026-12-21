@@ -16,6 +16,8 @@ A missing flag, duplicate price, malformed interval or calendar for a different 
 
 ## Rechecks and retry
 
+The service page includes the approved starting price and its matching JSON-LD Offer in the HTML. A cached page contains no appointment times. The picker requests current availability from the CRM through `GET /api/booking`. Prices can be reused for this read. The submission handler always checks both feeds again, including when the customer left a tab open.
+
 1. Require email, address, ZIP and both endpoints of the requested window. Check the server-side price and availability again without using the website cache. Never trust the browser price.
 2. A changed price or unavailable window prompts a new choice. Keep contact details in the open form. The browser receives no schedule entries or customer information.
 3. CRM must independently recheck the window during intake. A definitive `invalid_window` rejection on the first attempt is recorded as a conflict. It cannot be delivered by a later worker. Ask the customer to select another window under a new reference.

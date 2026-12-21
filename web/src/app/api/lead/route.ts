@@ -14,7 +14,7 @@ export async function POST(request: Request) {
   try {
     const runtime = runtimeFor(request.url);
     if (runtime) return await receive(request, {
-      ...runtime, offer: async path => (await offers(path, true))[0],
+      ...runtime, offer: async path => (await offers(path, "submit"))[0],
       conversion: event => {
         const cookies = request.headers.get("cookie") ?? "";
         after(async () => { await sendMeta(event, cookies); });

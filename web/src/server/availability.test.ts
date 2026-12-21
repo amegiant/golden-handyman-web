@@ -1,4 +1,5 @@
 import { expect, it, vi } from "vitest";
+import { GET as picker } from "@/app/api/booking/route";
 import { availableSlots, approvedPrices } from "./availability";
 import { offers, readOffers } from "./booking";
 
@@ -54,7 +55,48 @@ it("returns only the selected local service or eligible directory entries and hi
   vi.stubEnv("CRM_PUBLIC_READS", "off");
   try {
     const transport = vi.fn();
-    expect(await offers(path, true, transport)).toEqual([]);
+    expect(await offers(path, "submit", transport)).toEqual([]);
     expect(transport).not.toHaveBeenCalled();
   } finally { vi.unstubAllEnvs(); }
+});
+
+it("never reuses a cached calendar in the picker and rechecks both feeds on submit", async () => {
+  const configuration = {
+    CRM_PUBLIC_READS: "enabled", CRM_SITE_TOKEN: "offline-test", CRM_BASE_URL: "https://crm.golden-handyman.com",
+    LEAD_MODE: "enabled", LEAD_DATA_DIR: "/tmp/unused", LEAD_TRUST_PROXY: "enabled",
+    LEAD_ALERT_URL: "https://example.invalid/test", LEAD_PUBLIC_ORIGIN: "https://example.invalid",
+  };
+  for (const [key, value] of Object.entries(configuration)) vi.stubEnv(key, value);
+  const reads: string[] = [];
+  let blocked = false;
+  const transport: typeof fetch = async (url, init) => {
+    const name = new URL(String(url)).pathname.split("/").pop()!;
+    const fresh = init?.cache === "no-store" && new Headers(init.headers).get("cache-control") === "no-cache";
+    reads.push(name + (fresh ? " live" : " cached"));
+    if (name === "prices") return Response.json({ items: [{ path, laborCents: 123, visible: true }] });
+    const busy = blocked && fresh ? [...schedule.busy, { start: "2026-03-07T21:00:00Z", end: "2026-03-07T23:00:00Z" }] : schedule.busy;
+    return Response.json({ ...schedule, busy });
+  };
+  const clock = vi.spyOn(Date, "now").mockReturnValue(now);
+  vi.stubGlobal("fetch", transport);
+  try {
+    const [initial] = await offers(path);
+    const first = initial!.slots[0]!.start;
+    blocked = true;
+    const result = await picker(new Request("https://example.invalid/api/booking?path=" + encodeURIComponent(path)));
+    expect(result.headers.get("cache-control")).toBe("no-store");
+    const data = await result.json();
+    const [checked] = await offers(path, "submit");
+    expect(checked!.slots.map(slot => slot.start)).not.toContain(first);
+    expect(data).toEqual({ offer: checked });
+    expect(reads).toEqual([
+      "prices cached", "availability cached",
+      "prices cached", "availability live",
+      "prices live", "availability live",
+    ]);
+  } finally {
+    clock.mockRestore();
+    vi.unstubAllGlobals();
+    vi.unstubAllEnvs();
+  }
 });
