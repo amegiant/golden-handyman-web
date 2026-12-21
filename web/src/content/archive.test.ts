@@ -16,7 +16,7 @@ it("has one document per public URL including all city and service templates", (
   expect(pages.filter(p => ["city", "city-service", "areas"].includes(p.kind))).toHaveLength(46);
   expect(pages.filter(p => p.kind === "service")).toHaveLength(98);
   expect(pages.filter(p => p.kind === "article")).toHaveLength(9);
-  expect(pages.filter(p => !p.h1).map(p => p.path).sort()).toEqual(["/about/", "/gallery/"]);
+  expect(pages.filter(p => !p.h1).map(p => p.path)).toEqual([]);
   expect(getPage("/../")).toBeUndefined();
 });
 
@@ -25,7 +25,9 @@ it("keeps all article text server-readable and all media local and labeled", { t
     const page = getPage(path)!;
     const html = renderMarkdown(page.body);
     const $ = load(html, null, false);
-    expect($("h1").length, path).toBe(page.h1 ? 1 : 0);
+    expect($("h1"), path).toHaveLength(1);
+    $("h1 br").before(" ");
+    expect($("h1").text().replace(/\s+/gu, " ").trim(), path).toBe(page.h1);
     expect($("script,style,iframe,input,form,object,embed,video").length, path).toBe(0);
     expect(html, path).not.toMatch(/(?:data:image|\/wp-admin\/|gravatar|googleusercontent|ti-profile|ti-name|ti-review-header|{{business\.)/i);
     expect($("img").length, path).toBe(page.images.length);
