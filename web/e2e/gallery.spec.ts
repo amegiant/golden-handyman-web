@@ -103,7 +103,11 @@ test("filtered keyboard and touch navigation stays inside the selected service",
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
   await expect(tile).toBeFocused();
-  await page.getByRole("button", { name: "Pergolas", exact: true }).click();
+  await page.getByRole("button", { name: "Gazebos & pergolas", exact: true }).click();
+  await expect(tiles).toHaveCount(2);
+  await page.locator(".work-filters summary").click();
+  await page.getByRole("button", { name: "Projector screens", exact: true }).click();
+  await expect(tiles).toHaveCount(1);
   await tile.click();
   await expect(dialog).toContainText("1 / 1");
   await expect(dialog.getByRole("button", { name: "Next photo" })).toBeHidden();
@@ -111,4 +115,39 @@ test("filtered keyboard and touch navigation stays inside the selected service",
   await expect(dialog).toBeHidden();
   await page.getByRole("button", { name: "All", exact: true }).click();
   await expect(tiles).toHaveCount(total);
+});
+
+test("playset photos open at full height and link back to their service", async ({ page }) => {
+  await page.goto("/services/assembly-home-safety/playset-assembly/");
+  const tiles = page.locator(".service-work .work-frame button");
+  await expect(tiles).toHaveCount(2);
+  await tiles.first().click();
+  const viewer = page.getByRole("dialog", { name: "Project photos" });
+  const image = viewer.locator("img");
+  for (const name of ["wooden-swing-set-assembly", "backyard-climbing-wall"]) {
+    await expect(image).toHaveAttribute("src", "/media/" + name + ".webp");
+    expect(await image.evaluate(async el => {
+      const img = el as HTMLImageElement;
+      await img.decode();
+      return img.naturalHeight > img.naturalWidth;
+    })).toBe(true);
+    await viewer.getByRole("button", { name: "Next photo" }).click();
+  }
+  await page.keyboard.press("Escape");
+  await page.locator(".service-work-heading a").click();
+  await expect(page).toHaveURL("/gallery/");
+  await page.locator(".work-filters summary").click();
+  await page.getByRole("button", { name: "Playsets", exact: true }).click();
+  const captions = page.locator(".work-grid figcaption a:visible");
+  await expect(captions).toHaveCount(2);
+  await captions.last().click();
+  await expect(page).toHaveURL("/services/assembly-home-safety/playset-assembly/");
+});
+
+test("a service without a matching project distinguishes the team from the gallery", async ({ page }) => {
+  await page.goto("/services/assembly-home-safety/sunjoy-gazebo-assembly/");
+  await expect(page.locator(".service-work h2")).toHaveText("Our team");
+  await expect(page.locator(".service-work [data-service='Team']")).toHaveCount(1);
+  await page.getByRole("link", { name: "All projects", exact: true }).click();
+  await expect(page).toHaveURL("/gallery/");
 });

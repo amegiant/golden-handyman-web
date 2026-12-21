@@ -74,3 +74,20 @@ it("keeps the approved team image distinct from genuine service and city work", 
   expect(portfolio(getPage("/tv-mounting-in-the-denver-area/lg-tv-mounting/")!)).toHaveLength(0);
   expect(portfolio(getPage("/services/service-areas/greenwood-village/mantel-floating-shelf-installation/")!)).toHaveLength(0);
 }, 15_000);
+
+it("uses reviewed photos for their actual service without implying a brand or city", () => {
+  const assembly = "/services/assembly-home-safety/";
+  const sources = (path: string) => portfolio(getPage(path)!).map(item => item.src);
+  const playsets = ["/media/wooden-swing-set-assembly.webp", "/media/backyard-climbing-wall.webp"];
+  const gazebo = "/media/screened-hardtop-gazebo.webp";
+  const projector = "/media/brick-wall-projector-screen.webp";
+  expect(sources(assembly + "playset-assembly/")).toEqual(playsets);
+  expect(sources(assembly + "gazebo-pergola-assembly/")).toEqual(["/media/white-patio-pergola.webp", gazebo]);
+  expect(sources(assembly)).toEqual(expect.arrayContaining([gazebo, playsets[0]]));
+  expect(sources("/services/tv-entertainment-setup/")).toContain(projector);
+  expect(sources("/gallery/")).toEqual(expect.arrayContaining([projector, gazebo, ...playsets]));
+  expect(sources(assembly + "sunjoy-gazebo-assembly/")).toEqual([]);
+  expect(sources("/services/service-areas/centennial/gazebo-pergola-assembly/")).toEqual([]);
+  expect(sources("/services/property-maintenance/office-shop-repairs/")).toHaveLength(2);
+  expect(sources("/services/outdoor-repairs-installations/")).toHaveLength(3);
+});

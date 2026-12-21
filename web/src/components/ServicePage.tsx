@@ -103,10 +103,10 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         </section>
 
         <div className="service-work" id={data.photoAnchor}>
-          {!!projects.length && <div className="service-work-heading">
-            <h2 id={data.photo?.id}>{data.photo?.text ?? "Our work"}</h2>
-            <Link href="/gallery/" prefetch={false}>Gallery <Arrow /></Link>
-          </div>}
+          <div className="service-work-heading">
+            {projects.length ? <h2 id={data.photo?.id}>{data.photo?.text ?? "Our work"}</h2> : <h2>Our team</h2>}
+            <Link href="/gallery/" prefetch={false}>{projects.length ? "Gallery" : "All projects"} <Arrow /></Link>
+          </div>
           <WorkGallery photos={projects.length ? projects : [team]} />
         </div>
       </div>

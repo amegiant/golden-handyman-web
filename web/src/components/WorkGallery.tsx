@@ -27,7 +27,9 @@ function Filters({ photos }: { photos: ProjectPhoto[] }) {
 }
 
 const serviceByCategory = new Map([
-  ["Pergolas", "/services/assembly-home-safety/gazebo-pergola-assembly/"],
+  ["Gazebos & pergolas", "/services/assembly-home-safety/gazebo-pergola-assembly/"],
+  ["Playsets", "/services/assembly-home-safety/playset-assembly/"],
+  ["Projector screens", "/services/tv-entertainment-setup/"],
   ["TV mounting", "/tv-mounting-in-the-denver-area/"],
   ["Flooring", "/services/handyman-repairs/laminate-lvp-installation/"],
   ["Desks", "/services/assembly-home-safety/desk-assembly/"],
@@ -88,7 +90,7 @@ export function GalleryPage({ page, pictures, $ }: { page: SitePage; pictures: V
         <picture dangerouslySetInnerHTML={{ __html: background.html() ?? "" }} />
         <div>
           <h1>{page.heading}</h1>
-          <p>Explore our portfolio of completed projects around Denver. Choose a service or select a photo for a closer look.</p>
+          <p>Browse our work by service. Select a photo for a closer look or follow the caption to see what’s included.</p>
         </div>
       </section>
       <div className="shell portfolio">
