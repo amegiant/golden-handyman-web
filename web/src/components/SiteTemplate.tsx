@@ -89,11 +89,13 @@ export async function SiteTemplate({ page }: Props) {
   const source = <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
   const initial = service ? pricePreview(prices[0]) : undefined;
+  const crumbs = <Breadcrumbs page={page} />;
+  const about = page.kind === "about";
   const content = project ? <ProjectPage page={page}>{source}</ProjectPage> : source;
   return (
     <div className="migrated" data-template={page.kind}>
       <SocialTags page={page} />
-      <Breadcrumbs page={page} />
+      {!about && crumbs}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page, visibleQuestions($))) }} />
       {page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {service && <div className="enhance" data-booking-root={JSON.stringify({
@@ -101,6 +103,7 @@ export async function SiteTemplate({ page }: Props) {
       })} />}
       {service ? <BookingProvider key={page.path} path={page.path} initial={initial}
         serviceId={typeof serviceId === "string" ? serviceId : undefined}>{content}</BookingProvider> : content}
+      {about && crumbs}
     </div>
   );
 }
