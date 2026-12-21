@@ -2,8 +2,8 @@
 {
   "path": "/services/handyman-repairs/shelf-installation/",
   "kind": "service",
-  "title": "Shelf and Shelving Installation in Denver, CO",
-  "description": "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate.",
+  "title": "Shelf Installation in Denver, CO | Wall & Floating Shelves",
+  "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
   "canonical": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Shelf and Shelving Installation in Denver, CO"
+      "Shelf Installation in Denver, CO | Wall & Floating Shelves"
     ],
     "og:description": [
-      "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate."
+      "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/handyman-repairs/shelf-installation/"
@@ -156,7 +156,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
       "url": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
-      "name": "Shelf and Shelving Installation in Denver, CO",
+      "name": "Shelf Installation in Denver, CO | Wall & Floating Shelves",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -169,7 +169,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:27:55+00:00",
       "dateModified": "2026-12-19T22:25:26+00:00",
-      "description": "Wall shelf installation in Denver and nearby. We plan mounting around the shelves, intended use and wall. Share photos for an estimate.",
+      "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/#breadcrumb"
       },
@@ -271,7 +271,7 @@
       "name": "Shelf Installation in Denver, CO",
       "serviceType": "Shelf Installation",
       "url": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/",
-      "description": "Shelf Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
       "provider": {
         "@type": [
           "Organization",

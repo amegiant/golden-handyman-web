@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
   "kind": "brand",
   "title": "Sony BRAVIA TV Mounting in Denver, CO | Tim Golden Hands",
-  "description": "Sony BRAVIA TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+  "description": "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Sony BRAVIA TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Sony BRAVIA TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate."
+      "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sony-logo-commons.png",
       "datePublished": "2026-11-10T19:29:03+00:00",
       "dateModified": "2026-12-19T21:20:17+00:00",
-      "description": "Sony BRAVIA TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "Sony BRAVIA TV Mounting in Denver, CO",
       "serviceType": "Sony BRAVIA TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
-      "description": "Sony BRAVIA TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate.",
       "provider": {
         "@type": [
           "Organization",

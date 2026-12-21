@@ -2,8 +2,8 @@
 {
   "path": "/services/service-areas/centennial/recurring-property-maintenance/",
   "kind": "city-service",
-  "title": "Property Maintenance in Centennial, CO | Tim Golden Hands",
-  "description": "Property maintenance visits in Centennial for homes and rentals. Send your maintenance list and photos to plan an individual visit.",
+  "title": "One-Time Home Maintenance in Centennial, CO | Tim Golden Hands",
+  "description": "Combine small home repairs in one Centennial maintenance request. List sticking doors, loose hardware, wall patches and priorities for a one-time visit.",
   "canonical": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Property Maintenance in Centennial, CO | Tim Golden Hands"
+      "One-Time Home Maintenance in Centennial, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Property maintenance visits in Centennial for homes and rentals. Send your maintenance list and photos to plan an individual visit."
+      "Combine small home repairs in one Centennial maintenance request. List sticking doors, loose hardware, wall patches and priorities for a one-time visit."
     ],
     "og:url": [
       "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/"
@@ -40,8 +40,8 @@
       "5 minutes"
     ]
   },
-  "h1": "Individual Property Maintenance in Centennial",
-  "heading": "Individual Property Maintenance in Centennial",
+  "h1": "Home Maintenance and Small Repairs in Centennial, CO",
+  "heading": "Home Maintenance and Small Repairs in Centennial, CO",
   "crumbs": [
     {
       "href": "/services/service-areas/",
@@ -106,7 +106,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/",
       "url": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/",
-      "name": "Property Maintenance in Centennial, CO | Tim Golden Hands",
+      "name": "One-Time Home Maintenance in Centennial, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -119,7 +119,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-11-22T10:18:24+00:00",
       "dateModified": "2026-12-19T22:15:37+00:00",
-      "description": "Property maintenance visits in Centennial for homes and rentals. Send your maintenance list and photos to plan an individual visit.",
+      "description": "Combine small home repairs in one Centennial maintenance request. List sticking doors, loose hardware, wall patches and priorities for a one-time visit.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/#breadcrumb"
       },
@@ -281,36 +281,49 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-recurring-property-maintenance"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Individual Property Maintenance in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Individual Property Maintenance in Centennial</h1>
-<div class="gh-service-promise">Turn a scattered repair list into an agreed visit.</div><p class="gh-service-summary">Request selected handyman work for your Centennial home or rental. This is an individual visit arranged around your task list, rather than a monthly maintenance package.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/services/property-maintenance/recurring-property-maintenance/#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3785-1">Property maintenance in Centennial: what to know</a></li><li><a href="#gh-topic-3785-2">Describe each repair, room and priority</a></li><li><a href="#gh-topic-3785-3">Plan materials and access together</a></li><li><a href="#gh-topic-3785-4">Use a specific service when one task leads the list</a></li><li><a href="#gh-topic-3785-5">Property maintenance questions</a></li><li><a href="#gh-topic-3785-6">Request the work for your Centennial property</a></li></ul>
-</nav><div class="gh-combo-local"><h2 id="gh-topic-3785-1">Property maintenance in Centennial: what to know</h2>
-<p>Centennial owners and landlords often keep a running list of small items: loose hardware, worn caulk, sticking doors, touch-up paint and seasonal outdoor checks. Grouping them into a planned visit is usually more practical than separate calls for each item.</p>
-<p>Send the list with photos, put the most important items first and say whether the property is occupied. Centennial addresses can carry a Centennial, Englewood, Littleton or Aurora mailing city, so include the street address and ZIP code with your request.</p>
-</div><h2 id="gh-topic-3785-2">Describe each repair, room and priority</h2>
-<p>A list saying “kitchen, bedroom and hallway” does not explain the work. Describe the actual problem in each area: a cabinet door with uneven gaps, a small wall patch or a shelf that needs attention. Add quantities and separate the most important tasks from items that can wait.</p>
-<p>For parts you already own, include the model, product link and instructions. For existing hardware, a wide photo and a close view can help identify what needs adjustment or replacement. Do not take an item apart simply to prepare the request.</p>
-<h2 id="gh-topic-3785-3">Plan materials and access together</h2>
-<p>Tell us whether rooms are occupied, furniture limits access or stairs affect moving materials. Identify who can provide access, but do not put entry codes in the public request. Include your Centennial ZIP code and useful availability windows.</p>
-<p>We review which tasks can be grouped. A wall repair may need preparation and drying before finishing; missing parts can require another stage. One list does not mean every task can be completed during one visit, and a preferred date is not a booked appointment.</p>
-<h2 id="gh-topic-3785-4">Use a specific service when one task leads the list</h2>
-<p>For a main wall-patching job, use <a href="/services/service-areas/centennial/drywall-repair/">Drywall Repair in Centennial</a>. For doors on kitchen cabinets that need alignment, see <a href="/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/">Cabinet Hinge Adjustment</a>. Work between tenants has a separate <a href="/services/service-areas/centennial/rental-turnover-repairs/">Rental Turnover Repairs guide</a>.</p>
-<p>Describe the main need and list the tasks. Put rooms, quantities, priorities and parts under Project details so we can review the actual work.</p>
-<h2 id="gh-topic-3785-5">Property maintenance questions</h2>
-<div class="gh-added-faq gh-combo-faq"><h3>Can you handle a list of small maintenance items in one Centennial visit?</h3>
-<p>Yes. List each task with its location, and we will confirm what fits into one visit.</p>
-<h3>Do you work on rental properties in Centennial?</h3>
-<p>Yes. Tell us whether the property is occupied and how access will be arranged.</p>
-<h3>How is the price confirmed?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit, before the work begins.</p>
-</div><h3>Is this a recurring subscription?</h3>
-<p>No. Each visit and scope is agreed individually. Later repairs can be requested separately; no monthly package or on-call coverage is included.</p>
-<h3>Does “inspection of a concern” mean a home inspection?</h3>
-<p>No. It lets you describe a specific issue for review. It is not a certified whole-property inspection or a promise to find concealed problems.</p>
-<h3>What work is outside this request?</h3>
-<p>Cleaning, janitorial work, appliance maintenance and glass replacement are not offered. Electrical circuits, gas, HVAC and fire-protection work are outside general handyman maintenance. No emergency arrival or guaranteed completion time is promised.</p>
-<h2 id="gh-topic-3785-6">Request the work for your Centennial property</h2>
-<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos. We review the details before agreeing on the scope and next step; a request does not book a visit.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-recurring-property-maintenance"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Individual Property Maintenance in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Home Maintenance and Small Repairs in Centennial, CO</h1>
+<div class="gh-service-promise">A one-time visit for the jobs on your list.</div><p class="gh-service-summary">Tell us what needs attention in your home or occupied rental. Send each task by room and identify what matters most. There’s no subscription to start.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<ul>
+<li><a href="#gh-topic-3785-1">Which tasks can share a visit?</a></li>
+<li><a href="#gh-topic-3785-2">Write a useful list by room</a></li>
+<li><a href="#gh-topic-3785-3">Plan for an occupied property</a></li>
+<li><a href="#gh-topic-3785-4">Set the limits of the visit</a></li>
+<li><a href="#gh-topic-3785-5">Questions about a maintenance visit</a></li>
+</ul>
+</nav>
+<div class="gh-combo-local">
+<h2 class="local-project-tip" id="gh-topic-3785-1">Which tasks can share a visit?</h2>
+<p>A sticking door, a cabinet that won’t close and a loose towel bar may fit the same visit when the parts and access are ready. A patch that needs drying time or a replacement that must be ordered can change the schedule. We’ll review the list together before booking.</p>
+</div>
+<h2 id="gh-topic-3785-2">Write a useful list by room</h2>
+<p>Here’s an example of the detail that helps us estimate a group of small repairs.</p>
+<ul>
+<li>Kitchen — two cabinet doors rub when they close. The hinges are still in place.</li>
+<li>Hall bathroom — one towel bar moves at the left end. There’s a small hole behind the bracket.</li>
+<li>Bedroom — the door catches the top corner. The latch still works.</li>
+</ul>
+<p>Include a wide photo and a detail for an unusual fitting. If one repair is the main job, start with <a href="/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/">cabinet hinge adjustment</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">a sticking door</a> or <a href="/services/service-areas/centennial/drywall-repair/">drywall repair</a> and add the remaining tasks.</p>
+<h2 id="gh-topic-3785-3">Plan for an occupied property</h2>
+<p>For a Centennial rental, indicate whether the unit is occupied, when access is available and who approves extra work. Keep entry codes, private documents and personal information out of photos and messages.</p>
+<p>If the property is between tenants and you’re working toward a move-in date, use <a href="/services/service-areas/centennial/rental-turnover-repairs/">rental turnover repairs</a> so access, deadlines and finish priorities stay together.</p>
+<h2 id="gh-topic-3785-4">Set the limits of the visit</h2>
+<p>This service covers specific tasks you identify. Cleaning, janitorial work, appliance maintenance and glass replacement are excluded. Electrical circuits, gas, HVAC and fire-protection systems fall outside general handyman maintenance. We don’t offer emergency response through this form.</p>
+<h2 id="gh-topic-3785-5">Questions about a maintenance visit</h2>
+<details class="local-service-question"><summary>Will I be enrolled in a monthly plan?</summary>
+<p>No. We agree on the tasks and price for an individual visit. You can request another visit later without an ongoing commitment.</p></details>
+<details class="local-service-question"><summary>Can you review something if I don’t know what part is broken?</summary>
+<p>Yes. Describe the symptom, where it happens and what has changed. We can review that concern. A certified inspection of the whole property is outside the service.</p></details>
+<details class="local-service-question"><summary>Should I buy replacement hardware first?</summary>
+<p>If you already have the part, send the model or package label. Otherwise, a photo of the existing hardware and the surrounding area may be enough to identify what needs checking.</p></details>
+<details class="local-service-question"><summary>Can I add a job when you arrive?</summary>
+<p>Ask before the extra work begins. We’ll check whether the task, parts and time fit the visit and agree on any price change first.</p></details>
+<details class="local-service-question"><summary>What if a repair needs a part that has to be ordered?</summary>
+<p>We’ll explain what can be completed now and what needs a return visit. We’ll confirm any additional work and price before proceeding.</p></details>
+<details class="local-service-question"><summary>Can I request maintenance for an office?</summary>
+<p>Yes. For business premises, start with <a href="/services/property-maintenance/office-shop-repairs/">office and shop repairs</a> and include building access rules and the hours when work is possible.</p></details>
+<h2 id="gh-topic-3785-6">Start with the most important repair</h2>
+<p>Add your Centennial ZIP code, a short room-by-room list and any access constraints. We’ll confirm what can be grouped together. <a href="#request-estimate">Send a maintenance list</a></p>
 <section class="gh-hinge-brands" aria-labelledby="gh-property-brands-title"><div class="gh-eyebrow">IDENTIFY WHAT NEEDS ATTENTION</div><h2 id="gh-property-brands-title">Hardware and storage brands on your repair list</h2>
 <p>Brand and model details help identify an existing component when your list includes cabinet adjustment, ordinary door hardware or shelving. Blum, Schlage and ClosetMaid are examples for those specific tasks. Compatibility and the condition of the item still need review; this is not a blanket offer to repair every product from a brand.</p>
 <div class="gh-hinge-brand-grid"><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a><a href="https://www.schlage.com/en/home/products/levers/all-levers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-098.webp"></source><img src="/media/brand-098.png" alt="Schlage" width="525" height="128" loading="lazy" decoding="async" /></picture></span><strong>Schlage</strong><small>Door handles and model details ↗</small></a><a href="/services/assembly-home-safety/closetmaid-installation/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="ClosetMaid" width="186" height="38" loading="lazy" decoding="async" /></picture></span><strong>ClosetMaid</strong><small>Related shelving-system service ↗</small></a></div><p class="gh-hinge-brand-note">Blum and Schlage links open official product information; ClosetMaid opens our related service page. Brand names do not imply a manufacturer partnership or certification.</p>
@@ -321,10 +334,10 @@
 <p class="gh-service-coverage">Serving Centennial. <a href="/services/service-areas/">View the full service area list</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Tell us what you need</h2>
-<p>Use the estimate form on this page. Include Centennial and your ZIP code. You can attach up to five photos.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/services/property-maintenance/recurring-property-maintenance/#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/centennial/">Handyman services in Centennial</a><a href="/services/property-maintenance/recurring-property-maintenance/">Full service guide</a><a href="/contact/">Contact with photos</a></div></aside>
-</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Send the details for your Centennial project</h2>
-<p>We’ll review the request and agree on the work before it starts. A request does not book an appointment.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/services/property-maintenance/recurring-property-maintenance/#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
+<p>List the top priority first, followed by the room, what has changed and any replacement parts you have. Attach a photo if the symptom is hard to describe.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">HELPFUL LINKS</div><a href="/services/service-areas/centennial/">Handyman services in Centennial</a><a href="/services/property-maintenance/recurring-property-maintenance/">Individual property maintenance</a><a href="/contact/">Contact Tim Golden Hands</a></div></aside>
+</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Request a maintenance visit in Centennial</h2>
+<p>We’ll review the details with you and confirm the price and timing before work begins.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
 </section>
 </div> </div> </div> </article> </div> </div> </div> </div>

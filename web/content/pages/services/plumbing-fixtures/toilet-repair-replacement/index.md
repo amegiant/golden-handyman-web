@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/toilet-repair-replacement/",
   "kind": "service",
-  "title": "Toilet Repair and Replacement Denver | Tim Golden Hands",
-  "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+  "title": "Toilet Repair and Replacement in Denver, CO",
+  "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Toilet Repair and Replacement Denver | Tim Golden Hands"
+      "Toilet Repair and Replacement in Denver, CO"
     ],
     "og:description": [
-      "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation."
+      "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/"
@@ -144,7 +144,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
-      "name": "Toilet Repair and Replacement Denver | Tim Golden Hands",
+      "name": "Toilet Repair and Replacement in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -157,7 +157,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:08:41+00:00",
       "dateModified": "2026-12-09T13:04:56+00:00",
-      "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+      "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/#breadcrumb"
       },
@@ -259,7 +259,7 @@
       "name": "Toilet Repair and Replacement in Denver, CO",
       "serviceType": "Toilet Repair and Replacement",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/",
-      "description": "Running or loose toilet in Denver? Describe the symptoms or send the replacement model. Get an estimate for a repair or a new toilet installation.",
+      "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
       "provider": {
         "@type": [
           "Organization",

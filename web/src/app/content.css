@@ -332,3 +332,33 @@ html:has(dialog.project-viewer[open]) { overflow: hidden; }
 }
 .project-viewer button:last-child { background: var(--gold); color: var(--ink); border-color: var(--gold); font-size: 26px; }
 .project-viewer button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+
+/* City service lists and customer guides */
+#centennial-services .gh-centennial-cards { align-items: start; gap: 12px; }
+#centennial-services .gh-centennial-cards > div { display: grid; gap: 12px; }
+#centennial-services details.gh-centennial-card { padding: 0; }
+#centennial-services summary { padding: 16px 20px; }
+#centennial-services summary:focus-visible { outline: 3px solid #806409; outline-offset: 2px; border-radius: 16px; }
+#centennial-services details ul { padding-inline: 38px 18px; margin: 0 0 18px; }
+.migrated .gh-city-svc.centennial-priority a { font-weight: 700; }
+.migrated .local-service-question { border-bottom: 1px solid var(--line); }
+.migrated .local-service-question summary { font-weight: 700; padding-block: 16px; }
+.migrated .local-service-question summary:focus-visible { outline: 3px solid #806409; outline-offset: 2px; }
+
+.migrated .gh-site .home-guides { padding-block: clamp(32px, 5vw, 72px); }
+.migrated .gh-site .home-guides h2 { margin: 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.2; }
+.migrated .gh-site .home-guides ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  margin: 24px 0;
+  padding: 0;
+}
+.migrated .gh-site .home-guides li { margin: 0; padding: 16px 0 0; border-top: 1px solid var(--line); }
+.migrated .gh-site .home-guides a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #806409; }
+.migrated .gh-site .home-guides li a { font-size: 18px; font-weight: 650; line-height: 1.45; }
+.migrated .gh-site .home-guides p { font-size: 16px; line-height: 1.55; margin: 10px 0 0; }
+@media (max-width: 760px) {
+  .migrated .gh-site .home-guides ul { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}

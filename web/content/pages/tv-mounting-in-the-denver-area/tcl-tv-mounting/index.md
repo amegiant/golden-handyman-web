@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
   "kind": "brand",
   "title": "TCL TV Mounting in Denver, CO | Tim Golden Hands",
-  "description": "TCL TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+  "description": "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "TCL TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "TCL TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate."
+      "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-tcl-logo-commons.png",
       "datePublished": "2026-11-10T19:29:36+00:00",
       "dateModified": "2026-12-19T22:16:46+00:00",
-      "description": "TCL TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "TCL TV Mounting in Denver, CO",
       "serviceType": "TCL TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
-      "description": "TCL TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate.",
       "provider": {
         "@type": [
           "Organization",

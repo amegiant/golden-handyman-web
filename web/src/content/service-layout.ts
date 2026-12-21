@@ -1,6 +1,7 @@
 import type { CheerioAPI } from "cheerio";
 import type { AnyNode, Element } from "domhandler";
 import { Text } from "domhandler";
+import paths from "../../content/paths.json" with { type: "json" };
 import groups from "../config/service-menu.json" with { type: "json" };
 import { compact, questionFields } from "./questions.ts";
 import type { PageLink, SitePage } from "./types";
@@ -37,6 +38,23 @@ export const cityLinks = cities.map(label => {
     ? "/services/service-areas/" + name + "/" : "/handyman-" + name + "/";
   return { label, href };
 });
+
+// Only published local jobs get a link. Legacy redirect paths never enter the inventory.
+const localJobs = paths.flatMap(href => {
+  if (!/^\/services\/service-areas\/[^/]+\/[^/]+\/$/.test(href)) return [];
+  const city = cityLinks.find(link => href.startsWith(link.href));
+  const metro = serviceLinks.get(jobPaths.get(slug(href)) ?? "");
+  if (!metro || !city) throw new Error("Missing service or city for " + href);
+  return [{ metro, local: { href, label: metro.label + " in " + city.label } }];
+});
+
+export function locationGuides(path: string): PageLink[] {
+  return localJobs.flatMap(({ metro, local }) => {
+    if (path === metro.href) return [local];
+    if (path === local.href) return [{ href: metro.href, label: metro.label + " across metro Denver" }];
+    return [];
+  });
+}
 
 function relatedServices($: CheerioAPI, page: SitePage) {
   const section = groups.find(group => group.links[0]?.href === page.path);
@@ -135,6 +153,19 @@ function heading($: CheerioAPI, node?: Element) {
 // removal of theme columns, duplicate calls to action and inert controls.
 export function serviceLayout($: CheerioAPI, page: SitePage) {
   const links = relatedServices($, page);
+  // Promote only an explicitly marked, plain-text planning tip. Leave rich
+  // content, edited markup and any additional anchor targets in the notes.
+  let tip: { id: string; title: string; text: string } | undefined;
+  if (page.kind === "city-service") {
+    const title = $("h2.local-project-tip[id]").first();
+    const paragraph = title.next("p:not([id])");
+    const id = title.attr("id");
+    if (id && paragraph.length && !title.children().length && !paragraph.children().length) {
+      tip = { id, title: compact(title.text()), text: compact(paragraph.text()) };
+      title.remove();
+      paragraph.remove();
+    }
+  }
   splitLongCopy($);
   const questions = questionFields($).map(({ prompt, paragraph, question }) => {
     const row = { question, id: prompt.attr("id"), html: paragraph.html() ?? "" };
@@ -206,5 +237,5 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
     const node = $(el);
     if (!node.attr("id") && !compact(node.text()) && !node.find("img,svg,[id]").length) node.remove();
   }
-  return { h1, poster, links, review, form, photo, photoAnchor, faq, questions, notes: $.root().html() ?? "" };
+  return { h1, poster, links, review, form, photo, photoAnchor, faq, questions, tip, notes: $.root().html() ?? "" };
 }

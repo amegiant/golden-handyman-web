@@ -2,8 +2,8 @@
 {
   "path": "/services/property-maintenance/recurring-property-maintenance/",
   "kind": "service",
-  "title": "Property Maintenance in Denver, CO | Tim Golden Hands",
-  "description": "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate.",
+  "title": "Home Maintenance & Small Repairs in Denver, CO",
+  "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
   "canonical": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Property Maintenance in Denver, CO | Tim Golden Hands"
+      "Home Maintenance & Small Repairs in Denver, CO"
     ],
     "og:description": [
-      "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate."
+      "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental."
     ],
     "og:url": [
       "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/"
@@ -134,7 +134,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "name": "Property Maintenance in Denver, CO | Tim Golden Hands",
+      "name": "Home Maintenance & Small Repairs in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -147,7 +147,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:42:06+00:00",
       "dateModified": "2026-12-19T21:05:49+00:00",
-      "description": "Property maintenance in Denver, Centennial and Aurora for homes and rentals. Share your repair list and photos for an estimate.",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#breadcrumb"
       },
@@ -249,7 +249,7 @@
       "name": "Property Maintenance in Denver, CO",
       "serviceType": "Property Maintenance",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "description": "Property Maintenance in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "provider": {
         "@type": [
           "Organization",

@@ -1,6 +1,10 @@
 // Short introductions and scope summaries for the existing service pages.
 // Local versions keep their own city-specific heading, body and questions.
-export type ServiceBrief = { intro: string; included: string[] };
+export type ServiceBrief = {
+  intro: string;
+  included: string[];
+  estimate?: { prompt: string; id?: string };
+};
 
 const briefs: Record<string, ServiceBrief> = {
   "assembly-home-safety": {
@@ -80,6 +84,7 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Dresser, cabinet or bookcase review", "Wall and restraint compatibility", "Fitting at approved attachment points"],
   },
   "furniture-assembly": {
+    estimate: { prompt: "Include each product link, quantity and room. If the retailer no longer lists the item, a photo of the model label or instructions helps." },
     intro: "We assemble a single piece or a full list of furniture at your home or office.",
     included: ["Beds, desks and storage furniture", "Seating and outdoor furniture", "Partly assembled items by agreement"],
   },
@@ -192,6 +197,7 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Door movement and latch adjustments", "Locks, handles, hinges and seals", "Window screen mesh replacement"],
   },
   "deadbolt-installation": {
+    estimate: { prompt: "Rekeying an existing lock and installing a new deadbolt are different jobs. Tell us which one you need so we can confirm the scope." },
     intro: "We fit mechanical deadbolts to suitable doors and frames.",
     included: ["Lock dimensions and fit review", "Deadbolt and strike fitting", "Locking and alignment check"],
   },
@@ -316,6 +322,7 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Display layout and access check", "Suitable attachment points", "Hanging your supplied lights"],
   },
   "deck-repair-painting-staining": {
+    estimate: { prompt: "Tell us which boards, railings or stairs need attention and whether you want to refinish the entire deck. A wide view and a close-up of the finish help." },
     intro: "We repair and refinish selected deck areas after checking the wood and existing coating.",
     included: ["Board, step and rail review", "Agreed repairs and surface preparation", "Painting or staining as agreed"],
   },
@@ -432,6 +439,11 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Position, size and load review", "Wall structure and fixing checks", "Mounting and alignment"],
   },
   "tv-mounting-in-the-denver-area": {
+    // Preserve the planning link shared before the template change.
+    estimate: {
+      id: "gh-tv-planner-title",
+      prompt: "Include your TV model, bracket and preferred screen height. A wide photo showing the wall, nearby outlets and any mantel helps us plan the installation.",
+    },
     intro: "We mount one TV or several with your bracket or a compatible mount from us.",
     included: ["Wall and bracket compatibility", "Viewing height and placement", "TV mounting and alignment"],
   },
@@ -457,8 +469,52 @@ const briefs: Record<string, ServiceBrief> = {
   },
 };
 
+// The first screen should answer the local request even with the longer notes closed.
+const localBriefs: Record<string, ServiceBrief> = {
+  "/services/service-areas/centennial/deck-repair-painting-staining/": {
+    intro: "Show us the worn finish and any loose boards so we can plan repairs before staining.",
+    included: ["Damaged board review", "Surface prep and sanding options", "Stain or paint selection"],
+  },
+  "/services/service-areas/centennial/drywall-repair/": {
+    intro: "Tell us the size of the hole and whether you want the patch ready for paint or painted.",
+    included: ["Wall and dry ceiling patches", "Corner and edge repair", "Texture and paint options"],
+  },
+  "/services/service-areas/centennial/gazebo-pergola-assembly/": {
+    intro: "Send the kit model and patio dimensions so we can check the base, access and anchor points.",
+    included: ["Parts and layout review", "Assembly on a prepared base", "Anchoring requirements review"],
+  },
+  "/services/service-areas/centennial/laminate-lvp-installation/": {
+    intro: "Replacing flooring in adjoining rooms? Mark the doorways and show us the floor underneath.",
+    included: ["Room and subfloor review", "Laminate or vinyl plank layout", "Doorways, transitions and trim"],
+  },
+  "/services/service-areas/centennial/mantel-floating-shelf-installation/": {
+    intro: "For a shelf above a fireplace, send the fireplace model, wall finish and mantel depth.",
+    included: ["Fireplace clearance review", "Bracket and wall support checks", "Leveling and mounting"],
+  },
+  "/services/service-areas/centennial/recurring-property-maintenance/": {
+    intro: "Group the small repairs you need most into one visit. Start with your top three priorities.",
+    included: ["Door and hardware adjustments", "Minor wall patches", "A one-time repair list"],
+  },
+  "/services/service-areas/centennial/rental-turnover-repairs/": {
+    intro: "Share your move-out checklist and the date the next tenant needs the keys.",
+    included: ["Access and deadline review", "Wall patches and paint touch-ups", "Door and hardware fixes"],
+  },
+  "/services/service-areas/centennial/selective-demolition/": {
+    intro: "Mark the cabinets or trim to remove and the floors, walls and fixtures you want to keep.",
+    included: ["Small nonstructural removals", "Protection for nearby finishes", "Debris removal options"],
+  },
+  "/services/service-areas/centennial/vanity-installation/": {
+    intro: "Show us the new cabinet and existing pipes so we can check drawer and drain clearance.",
+    included: ["Cabinet, sink and top fit", "Old vanity removal options", "Positioning and fastening"],
+  },
+  "/services/service-areas/greenwood-village/mantel-floating-shelf-installation/": {
+    intro: "Tell us what each shelf will hold and share the wall width and bracket details.",
+    included: ["Home or office shelf layout", "Load and support review", "Shelf or mantel mounting"],
+  },
+};
+
 export function serviceBrief(path: string): ServiceBrief {
-  const brief = briefs[path.split("/").at(-2)!];
+  const brief = localBriefs[path] ?? briefs[path.split("/").at(-2)!];
   if (!brief) throw new Error("Missing service introduction for " + path);
   return brief;
 }

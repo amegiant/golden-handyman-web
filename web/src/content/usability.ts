@@ -1,3 +1,4 @@
+import { business } from "../config/business.ts";
 import type { CheerioAPI } from "cheerio";
 import { isService, readsReviews, type SitePage } from "./types.ts";
 
@@ -35,7 +36,11 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
   if (page.kind === "contact") $(".slot-estimate").parent().attr("id", "form-field-name");
   $('a[href="/contact/#form-field-name"]').attr("href", "/contact/#gh-request-section");
   // This generic destination opens a blank map, not the company's reviews.
-  $('a[href="https://www.google.com/maps"], a[href="https://www.google.com/maps/"]').remove();
+  // Recover the business CID stripped from review links by the import.
+  $('a[href="https://www.google.com/maps"], a[href="https://www.google.com/maps/"]').filter((_, anchor) =>
+    $(anchor).closest("#gh-google-reviews").length > 0 ||
+    $(anchor).text().trim() === "read Tim Golden Hands reviews on Google"
+  ).attr("href", business.googleMaps);
   $(".gh-google-reviews-link:empty").remove();
   if (readsReviews(page.kind)) {
     const first = $(".gh-actions").first();

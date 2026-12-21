@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
   "kind": "service",
-  "title": "Garbage Disposal Installation Denver | Tim Golden Hands",
-  "description": "Garbage disposal installation and replacement in Denver. Review unit compatibility, removal and cost, then request an estimate from Tim Golden Hands.",
+  "title": "Garbage Disposal Installation and Replacement in Denver",
+  "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Garbage Disposal Installation Denver | Tim Golden Hands"
+      "Garbage Disposal Installation and Replacement in Denver"
     ],
     "og:description": [
-      "Garbage Disposal Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate."
+      "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/"
@@ -135,7 +135,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
-      "name": "Garbage Disposal Installation Denver | Tim Golden Hands",
+      "name": "Garbage Disposal Installation and Replacement in Denver",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -148,7 +148,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:11:57+00:00",
       "dateModified": "2026-12-09T13:04:43+00:00",
-      "description": "Garbage Disposal Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/#breadcrumb"
       },
@@ -250,7 +250,7 @@
       "name": "Garbage Disposal Installation in Denver, CO",
       "serviceType": "Garbage Disposal Installation",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
-      "description": "Garbage Disposal Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
       "provider": {
         "@type": [
           "Organization",

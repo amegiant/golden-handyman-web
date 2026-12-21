@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
   "kind": "brand",
   "title": "LG TV Mounting in Denver, CO | Tim Golden Hands",
-  "description": "LG TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+  "description": "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "LG TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "LG TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate."
+      "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-lg-secondary-logo-commons.png",
       "datePublished": "2026-11-10T19:28:06+00:00",
       "dateModified": "2026-12-19T22:16:38+00:00",
-      "description": "LG TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "LG TV Mounting in Denver, CO",
       "serviceType": "LG TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/",
-      "description": "LG TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height.",
       "provider": {
         "@type": [
           "Organization",

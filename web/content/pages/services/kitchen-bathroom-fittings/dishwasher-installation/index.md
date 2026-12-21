@@ -2,8 +2,8 @@
 {
   "path": "/services/kitchen-bathroom-fittings/dishwasher-installation/",
   "kind": "service",
-  "title": "Dishwasher Installation in Denver, CO | Hookup Included",
-  "description": "Dishwasher installation in Denver, Centennial, Aurora and nearby. Share your new model and photos of the existing setup for an estimate.",
+  "title": "Dishwasher Installation and Replacement in Denver, CO",
+  "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
   "canonical": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Dishwasher Installation in Denver, CO | Hookup Included"
+      "Dishwasher Installation and Replacement in Denver, CO"
     ],
     "og:description": [
-      "Dishwasher installation in Denver, Centennial, Aurora and nearby. Share your new model and photos of the existing setup for an estimate."
+      "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation."
     ],
     "og:url": [
       "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/"
@@ -130,7 +130,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/",
       "url": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/",
-      "name": "Dishwasher Installation in Denver, CO | Hookup Included",
+      "name": "Dishwasher Installation and Replacement in Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -143,7 +143,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:28:09+00:00",
       "dateModified": "2026-12-19T20:58:50+00:00",
-      "description": "Dishwasher installation in Denver, Centennial, Aurora and nearby. Share your new model and photos of the existing setup for an estimate.",
+      "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/#breadcrumb"
       },
@@ -245,7 +245,7 @@
       "name": "Dishwasher Installation in Denver, CO",
       "serviceType": "Dishwasher Installation",
       "url": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/",
-      "description": "Dishwasher Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
+      "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
       "provider": {
         "@type": [
           "Organization",

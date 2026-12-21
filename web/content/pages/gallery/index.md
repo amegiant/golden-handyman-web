@@ -2,8 +2,8 @@
 {
   "path": "/gallery/",
   "kind": "gallery",
-  "title": "Handyman Project Gallery | Tim Golden Hands",
-  "description": "Browse our handyman project gallery for assembly, mounting and home improvement examples. Discuss your Denver-area project.",
+  "title": "Denver Handyman Project Photos | Tim Golden Hands",
+  "description": "Browse Denver-area handyman projects, from TV and shelf mounting to office signs, furniture assembly and kitchen installations. Open a photo or see the service.",
   "canonical": "https://golden-handyman.com/gallery/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Handyman Project Gallery | Tim Golden Hands"
+      "Denver Handyman Project Photos | Tim Golden Hands"
     ],
     "og:description": [
-      "Browse our handyman project gallery for assembly, mounting and home improvement examples. Discuss your Denver-area project."
+      "Browse Denver-area handyman projects, from TV and shelf mounting to office signs, furniture assembly and kitchen installations. Open a photo or see the service."
     ],
     "og:url": [
       "https://golden-handyman.com/gallery/"
@@ -116,7 +116,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/gallery/",
       "url": "https://golden-handyman.com/gallery/",
-      "name": "Handyman Project Gallery | Tim Golden Hands",
+      "name": "Denver Handyman Project Photos | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -129,7 +129,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043.jpeg",
       "datePublished": "2024-11-19T09:50:40+00:00",
       "dateModified": "2026-12-01T17:13:57+00:00",
-      "description": "Browse our handyman project gallery for assembly, mounting and home improvement examples. Discuss your Denver-area project.",
+      "description": "Browse Denver-area handyman projects, from TV and shelf mounting to office signs, furniture assembly and kitchen installations. Open a photo or see the service.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/gallery/#breadcrumb"
       },
