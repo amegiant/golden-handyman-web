@@ -33,3 +33,37 @@
 @media (max-width: 1024px) {
   .site-footer .cookie-notice { bottom: calc(82px + env(safe-area-inset-bottom)); }
 }
+
+.ga-consent-slot { display: contents; }
+main .ga-consent-inline {
+  display: grid;
+  width: 100%;
+  max-width: 460px;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  padding: 8px 10px;
+  border: 1px solid #cad6cd;
+  border-radius: 12px;
+  background: #f7faf8;
+  color: #24382b;
+  font: 14px/1.35 Arial, sans-serif;
+  text-align: left;
+  box-sizing: border-box;
+}
+main .ga-consent-inline button {
+  min-height: 44px;
+  padding: 6px 9px;
+  border: 1px solid #60786b;
+  border-radius: 8px;
+  background: white;
+  color: #1d4231;
+  font: 600 14px/1.2 Arial, sans-serif;
+  cursor: pointer;
+}
+main .ga-consent-inline button:is(:focus-visible, :hover) { background: #e1efe6; }
+@media (max-width: 355px) {
+  main .ga-consent-inline { grid-template-columns: 1fr 1fr; }
+  main .ga-consent-inline span { grid-column: 1 / -1; }
+}
