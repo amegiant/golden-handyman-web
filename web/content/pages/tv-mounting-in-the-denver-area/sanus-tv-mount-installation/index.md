@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
   "kind": "brand",
   "title": "SANUS TV Mount Installation in Denver, CO | Tim Golden Hands",
-  "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+  "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "SANUS TV Mount Installation in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate."
+      "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sanus-logo-official.png",
       "datePublished": "2026-11-10T19:30:19+00:00",
       "dateModified": "2026-12-19T22:16:43+00:00",
-      "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "SANUS TV Mount Installation in Denver, CO",
       "serviceType": "SANUS TV Mount Installation",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
-      "description": "SANUS TV Mount Installation in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "provider": {
         "@type": [
           "Organization",
@@ -428,7 +428,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="tv-preparation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>/</span><span aria-current="page">SANUS TV Mount Installation in Denver</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-tv-prep-logo"><span><picture><source type="image/webp" srcset="/media/tv-sanus-logo-official.webp"></source><img src="/wp-content/uploads/2026/11/tv-sanus-logo-official.png" alt="" width="200" height="54" loading="eager" decoding="async" fetchpriority="high" /></picture></span></div><h1>SANUS TV Mount Installation in Denver</h1>
 <p class="gh-service-promise">Review your SANUS mount, TV compatibility and wall requirements before installation.</p>
 <p class="gh-service-summary">If you have a SANUS mount, send its full model number, the television model and photos of the hardware and intended wall. Tim Golden Hands can review the customer-supplied mount for an installation at your Denver-area property.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Use the TV estimate calculator</a></div><p class="gh-brand-request-note">In <strong>Anything else? (optional)</strong> below, include the SANUS mount model, TV model or link, wall surface and desired screen movement. The form is already set to SANUS TV Mount Installation. To attach photos, use <a href="/contact/">Contact</a> and write <strong>SANUS TV Mount Installation</strong> with those details.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Plan your TV setup</a></div><p class="gh-brand-request-note">Include the SANUS mount model and television model. Describe how far you want the screen to move and what is next to it.</p>
 </div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3212-1">Identify the exact SANUS mount</a></li><li><a href="#gh-topic-3212-2">Check TV compatibility</a></li><li><a href="#gh-topic-3212-3">Review the wall and movement clearance</a></li><li><a href="#gh-sanus-plan">Describe how you want the screen to move</a></li><li><a href="#gh-topic-3212-5">Send your installation details</a></li><li><a href="#gh-sanus-faq">SANUS installation questions</a></li></ul>
 </nav><h2 id="gh-topic-3212-1">Identify the exact SANUS mount</h2>
 <p>Provide the model number or product link and indicate whether the mount is fixed, tilting or full-motion. Keep the supplied instructions and hardware together. Tell us whether the mount is new, partly assembled or previously installed, and identify any missing parts.</p>
@@ -443,7 +443,7 @@
 <p>For apartments, mention permission for drilling and building access arrangements. We serve Denver and nearby communities including Centennial, Aurora, Lakewood, Littleton and Englewood. Check our <a href="/services/service-areas/">full service area</a> and include your ZIP code with the request.</p>
 </section>
 <h2 id="gh-topic-3212-5">Send your installation details</h2>
-<p>Use the main TV mounting calculator for an initial estimate, then include the TV and SANUS mount models with your request. This page concerns installation of your mount; it does not promise supply of a particular SANUS product. Any additional preparation or work is assessed separately.</p>
+<p>A fixed bracket and an extending arm need different clearance. Show the furniture or shelving on either side and include a photo of the available rails, spacers and hardware.</p>
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sanus-faq"><h2 id="gh-sanus-faq">SANUS installation questions</h2>
 <div class="gh-added-faq"><h3>How much does SANUS TV Mount Installation cost in Denver?</h3>
@@ -467,7 +467,7 @@
 <h3>Can you install on brick, tile or a wall with unknown framing?</h3>
 <p>Identify the surface if known and send wide and close-up photos. A visible finish does not prove what supports the mount. We review the exact bracket’s requirements and the wall before confirming a suitable installation; additional preparation may need separate assessment.</p>
 <h3>What should I put in the request form?</h3>
-<p>Include the SANUS mount model, TV model, wall surface and desired position in the optional notes. Mention whether the bracket is new or previously installed. Use Contact for optional photos and identify the service as SANUS TV Mount Installation. The request and calculator do not confirm the final price or reserve a visit.</p>
+<p>List the mount and TV models, wall material, desired height and direction of movement in <a href="#request-estimate">Project details</a>. Attach photos of the wall and hardware on this page if available.</p>
 </section>
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 <section class="gh-tv-photo-placeholder"><h2 id="gh-topic-3212-7">Project photographs</h2>
@@ -478,7 +478,7 @@
 <ul><li>Full TV model number and screen size</li><li>Bracket model and hardware photos</li><li>Whole-wall photo and mounting surface</li><li>Power, cables and access details</li></ul>
 <h3>Manufacturer resources</h3>
 <a href="https://shop.sanus.com/en_us/tools/" rel="noopener noreferrer">SANUS MountFinder and compatibility tools</a><a href="https://shop.sanus.com/en_us/support/" rel="noopener noreferrer">SANUS model manuals and product support</a><a href="https://shop.sanus.com/en_us/heightfinder/" rel="noopener noreferrer">SANUS HeightFinder placement tool</a><h3>TV mounting service</h3>
-<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV estimate calculator</a><a href="/gallery/">Project gallery</a></aside>
+<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV installation checklist</a><a href="/gallery/">Project gallery</a></aside>
 </div><div class="gh-shell"></div></section>
 </div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for SANUS TV Mount Installation</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> SANUS TV Mount Installation</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
 </div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>

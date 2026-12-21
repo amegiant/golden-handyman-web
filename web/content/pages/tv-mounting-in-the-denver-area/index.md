@@ -2,8 +2,8 @@
 {
   "path": "/tv-mounting-in-the-denver-area/",
   "kind": "tv",
-  "title": "TV Mounting Service in Denver, CO | Tim Golden Hands",
-  "description": "Estimate TV mounting in Denver online. Choose the screen size, wall type, mount and extras to see itemized pricing before requesting an appointment.",
+  "title": "TV Mounting in Denver, CO | Tim Golden Hands",
+  "description": "TV wall mounting in Denver for one screen or several. See local installations and send your TV model, bracket and wall photos for an estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "TV Mounting Service in Denver, CO | Tim Golden Hands"
+      "TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Estimate TV mounting in Denver online. Choose the screen size, wall type, mount and extras to see itemized pricing before requesting an appointment."
+      "TV wall mounting in Denver for one screen or several. See local installations and send your TV model, bracket and wall photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/"
@@ -107,7 +107,6 @@
     "e65273b15de4ee54",
     "9009e8d50a71784a",
     "448661c1f8a20823",
-    "30074fe42a47f6a5",
     "61e66c089947466a",
     "92d0bd1cd5740b1c",
     "563a30ee030299ca",
@@ -166,7 +165,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
-      "name": "TV Mounting Service in Denver, CO | Tim Golden Hands",
+      "name": "TV Mounting in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -179,7 +178,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
       "datePublished": "2026-10-09T03:48:04+00:00",
       "dateModified": "2026-12-09T13:14:37+00:00",
-      "description": "Estimate TV mounting in Denver online. Choose the screen size, wall type, mount and extras to see itemized pricing before requesting an appointment.",
+      "description": "TV wall mounting in Denver for one screen or several. See local installations and send your TV model, bracket and wall photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/#breadcrumb"
       },
@@ -269,7 +268,7 @@
       "name": "TV Mounting in Denver, CO",
       "serviceType": "TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/",
-      "description": "Estimate TV mounting in Denver online. Choose the screen size, wall type, mount and extras to see itemized pricing before requesting an appointment.",
+      "description": "TV wall mounting in Denver for one screen or several. See local installations and send your TV model, bracket and wall photos for an estimate.",
       "provider": {
         "@type": [
           "Organization",
@@ -462,51 +461,48 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1925"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a><span>/</span><span aria-current="page">TV Mounting</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="54" height="35" rx="3"></rect><path d="M25 53h14m-7-7v7M15 19h18M10 57h44"></path></svg></span><h1>TV Mounting Service in Denver</h1>
-<div class="gh-service-promise">See your TV mounting estimate before you send a request.</div><p class="gh-service-summary">One TV or several. Your own mount or a mount from us. Compare your options and itemized pricing below.</p>
+<div class="gh-service-promise">Plan the screen height, bracket and cable access before mounting.</div><p class="gh-service-summary">Mount a new TV or move one to another room. Share a photo of the wall and tell us where you sit. We’ll review the setup and price with you before the visit.</p>
 <p><strong>Business liability insurance · Workmanship guarantee of {{business.warrantymax}}</strong></p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#gh-tv-planner">Build My Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><a class="gh-text-link" href="#gh-project-carousel-1925">See completed TV installations</a></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <section id="gh-tv-planner" class="tv-prototype" aria-labelledby="gh-tv-planner-title"> <div class="tv-shell"><div> <div class="tv-intro"><p class="tv-eyebrow">Every screen, planned separately</p>
-<h2 id="gh-tv-planner-title">Build your TV setup.</h2>
-<p>Select your TV size, wall material and mount to see an itemized estimate. We confirm the setup and scope before booking.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><a class="gh-text-link" href="#gh-project-carousel-1925">See completed TV installations</a></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <section id="gh-tv-planner" class="gh-shell tv-project-guide" aria-labelledby="gh-tv-planner-title">
+<div class="gh-prose"><h2 id="gh-tv-planner-title">Plan your TV installation</h2>
+<p>A screen above a fireplace needs different clearances from a screen on an open wall. These three details help us review your room.</p><ol>
+<li><strong>TV and bracket.</strong> Include the full model numbers or product links. Tell us if you want to reuse a mount or need help choosing one.</li>
+<li><strong>Wall and position.</strong> Show the surrounding wall, mantel, shelves and the nearest outlet in a wide photo. Mention the wall material if you know it.</li>
+<li><strong>Viewing angle.</strong> Tell us where you sit and whether the screen should stay fixed, tilt or swivel toward a second seating area.</li>
+</ol>
+<p><a href="#request-estimate">Send your TV details and photos</a> or <a href="#gh-project-carousel-1925-title">see completed installations</a>.</p></div>
 <figure><picture><source type="image/webp" srcset="/media/tv-dark-feature-wall-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted TV above a fireplace on a dark feature wall" width="768" height="1024" loading="lazy" decoding="async" /></picture><figcaption>A TV installation by Tim Golden Hands in Denver.</figcaption></figure>
-</div> <div class="tv-count-row">How many TVs?<span class="project-choice">1 TV</span><span id="tv-count-note" class="tv-count-note">One setup card per TV. Add or remove items at any time.</span></div> <div id="tv-announcement" class="tv-sr-only"></div> <div class="tv-layout"><div><div id="tv-cards"></div><span class="project-choice">+ Add another TV</span></div> <aside class="tv-estimate" aria-label="Itemized TV estimate"><div class="tv-estimate-top"><p class="tv-eyebrow">Your itemized setup</p>
-<h3 id="estimate-status">Choose your setup</h3>
-<p>Estimate only. We confirm the scope, wall suitability and mount compatibility before work.</p>
-<div class="tv-reference-sum"><span id="total-label">Known-price total</span><strong id="listed-sum">—</strong></div><p id="unpriced-count"></p>
-</div> <div class="tv-minimum"><strong>$138 minimum per order</strong><p id="minimum-detail">Applied once to the combined selected work, not separately to each TV.</p>
-</div> <div id="tv-estimate-lines"></div> <div class="tv-estimate-bottom"><details id="rules-review"><summary>Items needing a separate review</summary><ul id="review-reasons"></ul>
-</details> <span class="project-choice">Use this setup in my request</span><p>Adds your configuration to the form below. You review and send the request yourself; this does not book or pay for work.</p>
-<p id="transfer-status"></p> <span class="project-choice">Review configuration text</span></div></aside> <section id="draft-panel" class="tv-draft" aria-labelledby="draft-title"><h3 id="draft-title">Your request configuration</h3>
-<p>This text updates as you change your setup. No contact details are included.</p>TV setup summary</section> </div></div></div></section> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-tv-planner-title">Build your TV setup.</a></li><li><a href="#gh-project-carousel-1925-title">Completed TV installations</a></li><li><a href="#tv-model-reference-title">TV model and mount compatibility</a></li><li><a href="#gh-topic-1925-4">Your TV setup</a></li><li><a href="#gh-tv-project-prep-title">Prepare your Denver TV mounting request</a></li><li><a href="#gh-topic-1925-8">TV mounting questions</a></li></ul>
+</section> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-tv-planner-title">Plan your TV installation</a></li><li><a href="#gh-project-carousel-1925-title">Completed TV installations</a></li><li><a href="#tv-model-reference-title">TV model and mount compatibility</a></li><li><a href="#gh-topic-1925-4">Your TV setup</a></li><li><a href="#gh-tv-project-prep-title">Prepare your Denver TV mounting request</a></li><li><a href="#gh-topic-1925-8">TV mounting questions</a></li></ul>
 </nav><section class="gh-project-carousel" id="gh-project-carousel-1925" aria-labelledby="gh-project-carousel-1925-title"><h2 id="gh-project-carousel-1925-title">Completed TV installations</h2>
 <p class="gh-carousel-note">See a Denver feature-wall installation, an Englewood fireplace installation and a TV with shelving. Select a photo to view it full size.</p>
-<div class="gh-carousel-track" id="gh-project-carousel-1925-track" aria-label="Project photos; use left and right arrow keys"><figure class="gh-carousel-slide" aria-label="1 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2.jpg" aria-label="Open photo: TV mounted on a dark feature wall · Denver, October 9, 2026"><picture><source type="image/webp" srcset="/media/tv-dark-feature-wall-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above an electric fireplace on a dark stone-look feature wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounted on a dark feature wall · Denver, October 9, 2026</figcaption></figure>
-<figure class="gh-carousel-slide" aria-label="2 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/gallery-13-web.jpg" aria-label="Open photo: Wall-mounted television with cube shelves"><picture><source type="image/webp" srcset="/media/gallery-13-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-13-web.jpg" alt="Wall-mounted TV with gray and white cube shelves beside and beneath it" width="750" height="1000" loading="lazy" decoding="async" /></picture></a><figcaption>Wall-mounted television with cube shelves</figcaption></figure>
-<figure class="gh-carousel-slide" aria-label="3 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2.jpg" aria-label="Open photo: TV mounted above a white fireplace mantel"><picture><source type="image/webp" srcset="/media/tv-white-mantel-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above a white fireplace mantel on a light-colored wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounting above a white fireplace mantel in Englewood</figcaption></figure>
-<figure class="gh-carousel-slide" aria-label="4 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg" aria-label="Open photo: TV mounted above a mantel with floating shelves in Denver"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Wall-mounted television above a wood mantel, with floating shelves on both sides" width="768" height="1019" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounting above a mantel with floating shelves in Denver</figcaption></figure>
-</div><div class="gh-carousel-controls"><span class="gh-carousel-status">Photo 1 of 4</span><span class="project-choice">←</span><span class="project-choice">→</span></div></section>
+<div class="gh-carousel-track" id="gh-project-carousel-1925-track" aria-label="Project photos; use left and right arrow keys"><figure id="gh-project-carousel-1925-photo-1" class="gh-carousel-slide" aria-label="1 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2.jpg" aria-label="Open photo: TV mounted on a dark feature wall · Denver, October 9, 2026"><picture><source type="image/webp" srcset="/media/tv-dark-feature-wall-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above an electric fireplace on a dark stone-look feature wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounted on a dark feature wall · Denver, October 9, 2026</figcaption></figure>
+<figure id="gh-project-carousel-1925-photo-2" class="gh-carousel-slide" aria-label="2 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/gallery-13-web.jpg" aria-label="Open photo: Wall-mounted television with cube shelves"><picture><source type="image/webp" srcset="/media/gallery-13-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-13-web.jpg" alt="Wall-mounted TV with gray and white cube shelves beside and beneath it" width="750" height="1000" loading="lazy" decoding="async" /></picture></a><figcaption>Wall-mounted television with cube shelves</figcaption></figure>
+<figure id="gh-project-carousel-1925-photo-3" class="gh-carousel-slide" aria-label="3 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2.jpg" aria-label="Open photo: TV mounted above a white fireplace mantel"><picture><source type="image/webp" srcset="/media/tv-white-mantel-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-white-mantel-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above a white fireplace mantel on a light-colored wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounting above a white fireplace mantel in Englewood</figcaption></figure>
+<figure id="gh-project-carousel-1925-photo-4" class="gh-carousel-slide" aria-label="4 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg" aria-label="Open photo: TV mounted above a mantel with floating shelves in Denver"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Wall-mounted television above a wood mantel, with floating shelves on both sides" width="768" height="1019" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounting above a mantel with floating shelves in Denver</figcaption></figure>
+</div><nav class="project-photo-links" aria-label="Select project photo"><span>Photos</span><a href="#gh-project-carousel-1925-photo-1" aria-label="Show photo 1 of 4">1</a><a href="#gh-project-carousel-1925-photo-2" aria-label="Show photo 2 of 4">2</a><a href="#gh-project-carousel-1925-photo-3" aria-label="Show photo 3 of 4">3</a><a href="#gh-project-carousel-1925-photo-4" aria-label="Show photo 4 of 4">4</a></nav></section>
 <section class="tv-brand-reference" aria-labelledby="tv-model-reference-title"> <h2 id="tv-model-reference-title">TV model and mount compatibility</h2> <p>Send the exact TV model and mount model. The brand name alone does not establish fit. Choose a preparation guide for your television or mount.</p> <div class="tv-brand-grid"><a href="/tv-mounting-in-the-denver-area/samsung-tv-mounting/"><span class="tv-brand-logo-cell"><picture><source type="image/webp" srcset="/media/tv-samsung-wordmark-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png" alt="" width="600" height="92" loading="lazy" decoding="async" /></picture></span><span class="tv-brand-label">Samsung</span><small>Model preparation and The Frame</small></a><a href="/tv-mounting-in-the-denver-area/lg-tv-mounting/"><span class="tv-brand-logo-cell"><picture><source type="image/webp" srcset="/media/tv-lg-secondary-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-lg-secondary-logo-commons.png" alt="" width="600" height="600" loading="lazy" decoding="async" /></picture></span><span class="tv-brand-label">LG</span><small>Model preparation and OLED clearance</small></a><a href="/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/"><span class="tv-brand-logo-cell"><picture><source type="image/webp" srcset="/media/tv-sony-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-sony-logo-commons.png" alt="" width="600" height="106" loading="lazy" decoding="async" /></picture></span><span class="tv-brand-label">Sony BRAVIA</span><small>Brackets, measurements and hardware</small></a><a href="/tv-mounting-in-the-denver-area/tcl-tv-mounting/"><span class="tv-brand-logo-cell"><picture><source type="image/webp" srcset="/media/tv-tcl-logo-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-tcl-logo-commons.png" alt="" width="600" height="358" loading="lazy" decoding="async" /></picture></span><span class="tv-brand-label">TCL</span><small>VESA pattern, screws and weight</small></a><a href="/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/"><span class="tv-brand-logo-cell"><picture><source type="image/webp" srcset="/media/tv-sanus-logo-official.webp"></source><img src="/wp-content/uploads/2026/11/tv-sanus-logo-official.png" alt="" width="200" height="54" loading="lazy" decoding="async" /></picture></span><span class="tv-brand-label">SANUS mounts</span><small>Mount compatibility and wall requirements</small></a></div></section>
 <h2 id="gh-topic-1925-4">Your TV setup</h2>
-<p>Mount a new TV or move an existing one. Choose a fixed, tilting or full-motion mount, and plan soundbar mounting, shelves or TV-stand assembly with the installation.</p>
+<p>For a fixed screen, plan the viewing height and the space for cables behind it. For a moving mount, include anything in its path, such as a cabinet door. If you are adding a soundbar, shelves or a TV stand, share their dimensions too.</p>
 <section class="gh-tv-project-prep" aria-labelledby="gh-tv-project-prep-title"><h2 id="gh-tv-project-prep-title">Prepare your Denver TV mounting request</h2>
-<p>Start with the exact TV model and mount model, the wall material and your preferred viewing position. A screen size alone does not establish the weight, mounting-hole pattern, bracket fit or required clearances. If you have several TVs, describe each location separately in the calculator.</p>
+<p>For several TVs, use a separate line for each room. Pair each screen with its mount and describe the wall or fireplace in that room. A screen size alone cannot confirm weight, mounting-hole pattern or clearance.</p>
 <h3>Show the wall and explain access</h3>
 <p>Tell us whether the TV is new, already mounted or being moved to another room. Mention stairs, restricted access and any lifting arrangements. For a fireplace location, include the TV and mount instructions and the proposed position; clearances and suitability need review before the location is accepted.</p>
-<h3>Send model details and photos where they belong</h3>
-<p>Use “Anything else?” in the estimate form for model numbers, product links and access details. “Use this setup in my request” adds your calculator selections to that form for you to review; it does not submit the request. If you want to attach photos, use the <a href="/contact/#form-field-name">Contact form with optional photos</a> and write <strong>TV Mounting</strong> with the relevant models. This page’s estimate form does not accept photo attachments.</p>
-<p>For a related shelf, see <a href="/services/handyman-repairs/shelf-installation/">Shelf Installation</a>. Old mounting holes can be discussed through <a href="/services/drywall-repair/">Drywall Repair</a>. These are separate scope decisions; the TV estimate does not automatically include them.</p>
+<h3>What to put in Project details</h3>
+<p>A short example is “Living room, 65-inch TV, existing tilt mount, drywall above a low cabinet. I’d like the soundbar below the screen.” Add the model numbers and <a href="#request-estimate">attach the photos here</a>. Leave out addresses, serial numbers and faces.</p>
+<p>For separate work, see <a href="/services/handyman-repairs/shelf-installation/">shelf installation</a> and <a href="/services/drywall-repair/">drywall repair</a>. If you are coordinating the screen with a <a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">mantel or floating shelf</a>, include the proposed shelf depth. We’ll agree on any additional work separately.</p>
 </section>
 <h2 id="gh-topic-1925-6">Workmanship guarantee of {{business.warrantymax}}</h2>
 <p>We guarantee our workmanship for {{business.warrantyterm}}. We correct defects in our work at no additional charge. The guarantee does not cover failures of products or materials. Tim Golden Hands carries business liability insurance.</p>
-<section class="gh-gsc-section"><h2 id="gh-topic-1925-7">TV mounting and installation</h2>
-<p>TV mounting starts with the TV size, the wall and the mount. Send the TV model or size, whether the mount is fixed, tilting or full-motion, and a photo of the wall. Mention if the wall is drywall, plaster, brick or tile, and if there is a fireplace or shelving nearby.</p>
-<p>Tell us if you want the cables hidden in the wall or a shelf under the TV, and where the power outlet is. These extras are planned with the mounting so the layout is right.</p>
-<p>Related pages: <a href="/services/tv-entertainment-setup/cable-concealment-soundbar-installation/">cable concealment and soundbar installation</a> and <a href="/services/handyman-repairs/shelf-installation/">shelf installation</a>. We mount TVs in Denver and the surrounding metro area.</p>
+<section class="gh-gsc-section"><h2 id="gh-topic-1925-7">TV mounting projects around Denver</h2>
+<p>The <a href="#gh-project-carousel-1925-title">installation photos</a> show a feature wall in <a href="/handyman-denver/">Denver</a> and an above-fireplace installation in Englewood. Compare the surrounding space and cable access with your own wall.</p>
+<p>For a TV and shelf planned together in <a href="/services/service-areas/centennial/mantel-floating-shelf-installation/">Centennial</a> or <a href="/services/service-areas/greenwood-village/mantel-floating-shelf-installation/">Greenwood Village</a>, send the proposed shelf and screen positions in the same photo. We’ll review each part of the work with you.</p>
+<p>You can also request <a href="/services/tv-entertainment-setup/cable-concealment-soundbar-installation/">cable concealment or soundbar installation</a> and <a href="/services/handyman-repairs/shelf-installation/">shelf installation</a> when planning the layout.</p>
 </section>
 <h2 id="gh-topic-1925-8">TV mounting questions</h2>
 <h3>Which type of TV mount should I choose?</h3>
 <p>A fixed mount keeps the screen in one position. A tilting mount adjusts the screen up or down. A full-motion mount can extend and swivel, depending on the model. Consider the seating position and cable access, then confirm compatibility with the TV, wall, mount and available clearance.</p>
-<div class="gh-added-faq"><h3>How much does TV Mounting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<div class="gh-added-faq"><h3>Can I include several TVs in one request?</h3>
+<p>Yes. List each room with its TV model, bracket and wall material. Mention which screens are already mounted and which still need to be unpacked so we can plan the visit.</p>
 <h3>Which areas do you cover for TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>
@@ -516,11 +512,11 @@
 <h3>How do I get an estimate?</h3>
 <p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
 </div><h3>How much does TV mounting in Denver cost?</h3>
-<p>The calculator gives an itemized estimate based on TV size, wall material, mount and selected extras. The $138 minimum applies once per order, not to each TV. We confirm the final scope and price before work.</p>
+<p>The minimum is $138 per order, applied once for the combined work. The estimate depends on the screen size, wall material, mount, access and any extras. Tim confirms the scope and price before work begins.</p>
 <h3>Can I use my own TV mount?</h3>
-<p>Yes. Use your own mount, or select a flat, tilt or swivel mount to purchase in the calculator. We check compatibility with your TV before installation.</p>
+<p>Yes. Send the model or a product link so we can review it with your TV and wall. If you need a mount, we can discuss a fixed, tilting or swivel option and what it would add to the price.</p>
 <h3>Can you mount a TV on brick, stone or tile?</h3>
-<p>Brick and stone or tile are options in our TV mounting calculator, alongside drywall/studs. We confirm wall suitability and mounting details before work.</p>
+<p>We review these surfaces individually. A wide photo and a closer view of the intended position help us assess the wall, the bracket and any clearances before confirming the location.</p>
 <h3>Can you mount a TV larger than 65 inches?</h3>
 <p>Yes. We’ll confirm the installation details, including the TV’s weight, mount and lifting arrangements, before the visit.</p>
 <h3>What are the options for hiding cables?</h3>
@@ -533,7 +529,7 @@
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Installation for homes and businesses in Denver, <a href="/services/service-areas/centennial/">Centennial</a> and Aurora. Explore our <a href="/services/service-areas/">service-area guide</a> or <a href="/services/">other handyman services</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
-<p>Use the calculator or send a request below. Include your exact TV and mount models in “Anything else?” so we can review the setup.</p>
+<p>Send a wall photo and the model numbers of your TV and bracket. For a move, include both the current and proposed locations.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/tv-entertainment-setup/cable-concealment-soundbar-installation/">Cable Concealment and Soundbar Installation</a></div></aside>
 </div><section class="gh-bottom-cta"><div class="gh-shell"><h2 id="gh-topic-1925-9">Plan your TV mounting project</h2>
 <p>We’ll help you work out the next step and an estimate for the job.</p>

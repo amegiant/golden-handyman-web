@@ -3,7 +3,7 @@
   "path": "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
   "kind": "brand",
   "title": "Samsung TV Mounting in Denver, CO | Tim Golden Hands",
-  "description": "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate.",
+  "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
   "canonical": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Samsung TV Mounting in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate."
+      "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/"
@@ -137,7 +137,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "datePublished": "2026-11-10T19:17:43+00:00",
       "dateModified": "2026-12-19T21:02:29+00:00",
-      "description": "Samsung TV mounting in Denver and nearby. We review the setup. Share your model, screen size, wall type and mount for an estimate.",
+      "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/#breadcrumb"
       },
@@ -233,7 +233,7 @@
       "name": "Samsung TV Mounting in Denver, CO",
       "serviceType": "Samsung TV Mounting",
       "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
-      "description": "Samsung TV Mounting in Denver, Centennial, Aurora and nearby. Send the TV size and wall type for an estimate.",
+      "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "provider": {
         "@type": [
           "Organization",
@@ -428,7 +428,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="tv-preparation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a><span>/</span><span aria-current="page">Samsung TV Mounting in Denver</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-tv-prep-logo"><picture><source type="image/webp" srcset="/media/tv-samsung-wordmark-commons.webp"></source><img src="/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png" alt="" width="600" height="92" loading="eager" decoding="async" fetchpriority="high" /></picture></div><h1>Samsung TV Mounting in Denver</h1>
 <p class="gh-service-promise">Prepare the model, mount and connection details for your Samsung TV.</p>
 <p class="gh-service-summary">Send the full Samsung model number, screen size, product link and a photo of your mounting hardware. Tim Golden Hands can review the television, bracket and wall at your Denver-area property before confirming the mounting scope and price.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Use the TV estimate calculator</a></div><p class="gh-brand-request-note">In <strong>Anything else? (optional)</strong> below, include your full Samsung TV model, bracket model or link, wall surface and any One Connect cable plans. The form is already set to Samsung TV Mounting. To attach photos, use <a href="/contact/">Contact</a> and write <strong>Samsung TV Mounting</strong> with your model details.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a><a class="gh-btn gh-call" href="/tv-mounting-in-the-denver-area/#gh-tv-planner">Plan your TV setup</a></div><p class="gh-brand-request-note">List the Samsung model and bracket. If your TV uses One Connect, tell us where you want the box and how you would like the cable to run.</p>
 </div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3199-1">Identify the TV and mounting hardware</a></li><li><a href="#gh-topic-3199-2">The Frame: check the generation and mounting arrangement</a></li><li><a href="#gh-topic-3199-3">Plan power and connection equipment</a></li><li><a href="#gh-topic-3199-4">Show the whole wall</a></li><li><a href="#gh-samsung-plan">Plan the screen, connection box and room together</a></li><li><a href="#gh-samsung-faq">Samsung mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3199-1">Identify the TV and mounting hardware</h2>
 <p>Samsung televisions vary in mounting dimensions, weight and required hardware. Keep the instructions for your exact TV and bracket available. Send the model numbers and photos of the hardware rather than selecting a mount from the screen size or brand alone.</p>
@@ -445,7 +445,7 @@
 <p>For apartments or managed buildings, mention permission to drill, elevator access and any work-hour restrictions. We serve Denver and nearby communities including Centennial, Aurora, Lakewood, Littleton and Englewood; see our <a href="/services/service-areas/">full service area</a> and send your ZIP code to check the location.</p>
 </section>
 <h2 id="gh-topic-3199-6">Review the mounting request</h2>
-<p>Use the main TV mounting calculator for an initial estimate, then include your exact model and hardware details with your request. Model-specific preparation and any additional work are reviewed before the scope and price are confirmed.</p>
+<p>Show the proposed screen height and the furniture, outlets and equipment nearby. If you plan to use an existing mount, include its model and a photo of the available hardware.</p>
 <section aria-labelledby="gh-samsung-faq"><h2 id="gh-samsung-faq">Samsung mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Samsung TV Mounting cost in Denver?</h3>
 <p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
@@ -468,7 +468,7 @@
 <h3>Does mounting include a new outlet or in-wall power wiring?</h3>
 <p>No. A standard mounting request does not include new electrical work or assume that a power or connection cable can be placed inside the wall. Describe the desired finish so we can clarify the mounting scope and any separate work needed.</p>
 <h3>How do I send model details and wall photos?</h3>
-<p>The request form below is set to Samsung TV Mounting. Put the TV model, bracket and wall details in its optional notes field. For photo attachments, use Contact and write Samsung TV Mounting with the same details. A request or calculator estimate does not reserve a visit; scope and price are agreed before work.</p>
+<p>Add the model numbers and any One Connect plans to <a href="#request-estimate">Project details</a>. Use Photos on this page for a wide view of the wall and a closer view of the proposed cable route.</p>
 </section>
 <p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/">All services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 <section class="gh-tv-photo-placeholder"><h2 id="gh-topic-3199-8">Project photographs</h2>
@@ -479,7 +479,7 @@
 <ul><li>Full TV model number and screen size</li><li>Bracket model and hardware photos</li><li>Whole-wall photo and mounting surface</li><li>Power, cables and access details</li></ul>
 <h3>Manufacturer resources</h3>
 <a href="https://www.samsung.com/us/support/answer/ANS10006945/" rel="noopener noreferrer">Samsung wall-mounting guidance</a><a href="https://www.samsung.com/us/business/custominstall/theframe/" rel="noopener noreferrer">Samsung The Frame installation resources</a><a href="https://www.samsung.com/us/support/answer/ANS10005270/" rel="noopener noreferrer">Samsung One Connect setup guidance</a><h3>TV mounting service</h3>
-<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV estimate calculator</a><a href="/gallery/">Project gallery</a></aside>
+<a href="/tv-mounting-in-the-denver-area/">TV Mounting in Denver</a><a href="/tv-mounting-in-the-denver-area/#gh-tv-planner">TV installation checklist</a><a href="/gallery/">Project gallery</a></aside>
 </div><div class="gh-shell"></div></section>
 </div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Samsung TV Mounting</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Samsung TV Mounting</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
 </div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>

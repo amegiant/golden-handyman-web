@@ -214,3 +214,41 @@
 .page-crumbs li { overflow-wrap: anywhere; }
 .page-crumbs li + li::before { content: "›"; margin-right: 8px; }
 .page-crumbs a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Keep the old TV planning fragment useful without a pricing script. */
+.migrated .gh-site .tv-project-guide {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 5vw, 70px);
+  padding-block: clamp(24px, 4vw, 58px);
+  border-block: 1px solid var(--line);
+}
+.migrated .gh-site .tv-project-guide h2 { margin-top: 0; }
+.migrated .gh-site .tv-project-guide ol { padding-inline-start: 24px; }
+.migrated .gh-site .tv-project-guide li + li { margin-top: 12px; }
+.migrated .gh-site .tv-project-guide figure { width: 100%; max-width: 410px; margin: 0 auto; }
+.migrated .gh-site .tv-project-guide img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.migrated .gh-site .tv-project-guide figcaption { margin-top: 8px; font-size: 14px; }
+.migrated .gh-site .project-photo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+.migrated .gh-site .project-photo-links span { margin-right: auto; font-size: 14px; }
+.migrated .gh-site .project-photo-links a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.migrated .gh-site .gh-carousel-slide:target .gh-carousel-frame { outline: 3px solid #806409; outline-offset: -3px; }
+@media (max-width: 780px) {
+  .migrated .gh-site .tv-project-guide { grid-template-columns: minmax(0, 1fr); }
+}
