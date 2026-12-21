@@ -37,4 +37,15 @@ The pre-migration WordPress check on 2026-12-21 found 140 permanent service redi
 
 Use exact paths only. Do not generate a city-wide wildcard or infer a redirect from a matching slug. The proxy handles slash variants in one step, ignores obsolete query parameters on these aliases, and leaves unknown paths to the usual 404 handler. Retired URLs have a short 410 page with a link to the service directory. They do not enter the sitemap.
 
-Before changing DNS, repeat the route checks through the actual HTTPS reverse proxy. Confirm each 301 resolves directly to an indexable 200 on the public origin in production mode. Verify both 410 responses and a made-up 404. Keep preview access controls and the staging noindex header in place. The app tests only exercise loopback.
+Repeat the route checks through the actual HTTPS reverse proxy when switching serving stacks and after deploying routing changes. Confirm each 301 resolves directly to an indexable 200 on the public origin in production mode. Verify both 410 responses and a made-up 404. Keep preview access controls and the staging noindex header in place. The app tests only exercise loopback.
+
+### Recheck the migration after a release
+
+Run these checks from `web/` at the revision with the service map. They use a production-mode build. A preview with a sitewide `noindex` header will intentionally fail the destination checks.
+
+- For an existing loopback server, use `node scripts/verify-service-migration.ts --local-port=3000` with the matching port.
+- For the public domain, use `node --use-env-proxy scripts/verify-service-migration.ts --public`. The script makes sequential, read-only GET requests. It stops on a 429 or a server error. It never follows a redirect or submits a form.
+
+The initial map contains 140 exact redirects, two retirements, 71 unique destination pages and ten current Centennial pages. Each redirect must name the exact next URL. A response from a different host, a second redirect, indexing restrictions, a missing canonical or a missing main heading on the destination fails the check. A 410 must carry the noindex header. The process reports every mismatch and exits nonzero on failure.
+
+The historical routing change is isolated in `2832496`. It can be reviewed independently of the later content changes. Keep the original migration baseline intact. A clean routing result does not verify the content comparison, the deployed booking flow, CRM delivery or Google's choice of canonical.
