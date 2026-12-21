@@ -51,6 +51,20 @@
   line-height: 1.6;
   color: var(--ink);
 }
+.migrated .source-reviews .review-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  color: var(--ink);
+  font: 700 15px/1.4 Arial, sans-serif;
+}
+.migrated .source-reviews .review-rating svg {
+  color: #f4ac00;
+  flex: none;
+  width: 116px;
+  height: 20px;
+}
 .migrated .source-reviews blockquote { margin: 0; }
 .migrated .source-reviews figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
 .migrated .gh-site a.gh-btn { text-decoration: none; }

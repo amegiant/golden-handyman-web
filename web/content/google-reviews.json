@@ -1,11 +1,38 @@
 [
-  "Showed up quickly, worked fast to stop my leaky toilet. He took care to keep my house clean and was congenial. The price was great for expedited service.",
-  "I was hesitant at first, but Tim golden hands arrived right on time and stayed on schedule for every appointment. Their reliability gave me peace of mind while the handyman took care of a faucet repair and mounted my TV without any hiccups. I’ll definitely call them again for any handyman services I need.",
-  "I had a few small projects - shower drip, bathroom faucet replacement and shelf installation - all work was completed to my satisfaction in an efficient, high quality manner. Pricing was very reasonable! In addition, he clearly explained what the issues were, what repairs were needed and he's super nice/friendly!! The next time I need handyman services I'll be contacting him. He's knowledgeable and professional. It's obvious he has the skills to complete much bigger projects than what I had. I highly recommend him for any home improvement needs.",
-  "Tim did an excellent job. He repaired the walls perfectly, hung the pictures straight and securely using a laser level, and replaced the garbage disposal without any issues. He came fully prepared with his own vacuum and kept everything clean during and after the work. Everything was done professionally and on time. He also provided a 30-day warranty on all the work. Communication was easy and clear. I’d definitely hire him again and recommend him.",
-  "Hung 2 TVs and did a wonderful job! We will be asking him back for many other things!",
-  "I had a great experience working with Tim on setting up a playset. He was extremely professional and had great attention to detail. I’ll definitely be contacting him for our next job!",
-  "Tim responded quickly to our inquiry about our kitchen light box, showed up the same day at no additional charge, and was on time. He was very pleasant, efficient and thorough in his work, and saved us a ton of money. Even had to run out to get a part and did that quickly too. Thrilled with his service, will use again and absolutely recommend!",
-  "Would highly recommend using Tim Golden Hands. Was very patient on a project I had of installing a new undermount sink. Very easy to get a hold of and responsive via text. Hope to use again soon! Reasonable and competitive pricing.",
-  "In a world where it’s impossible to find the combination of responsive, detail oriented, fair pricing and quality work, Tim defies this. We use him at person homes and commercial projects and he’s great. Would (and have) recommended him to everyone I know."
+  {
+    "text": "Showed up quickly, worked fast to stop my leaky toilet. He took care to keep my house clean and was congenial. The price was great for expedited service.",
+    "rating": 5
+  },
+  {
+    "text": "I was hesitant at first, but Tim golden hands arrived right on time and stayed on schedule for every appointment. Their reliability gave me peace of mind while the handyman took care of a faucet repair and mounted my TV without any hiccups. I’ll definitely call them again for any handyman services I need.",
+    "rating": 5
+  },
+  {
+    "text": "I had a few small projects - shower drip, bathroom faucet replacement and shelf installation - all work was completed to my satisfaction in an efficient, high quality manner. Pricing was very reasonable! In addition, he clearly explained what the issues were, what repairs were needed and he's super nice/friendly!! The next time I need handyman services I'll be contacting him. He's knowledgeable and professional. It's obvious he has the skills to complete much bigger projects than what I had. I highly recommend him for any home improvement needs.",
+    "rating": 5
+  },
+  {
+    "text": "Tim did an excellent job. He repaired the walls perfectly, hung the pictures straight and securely using a laser level, and replaced the garbage disposal without any issues. He came fully prepared with his own vacuum and kept everything clean during and after the work. Everything was done professionally and on time. He also provided a 30-day warranty on all the work. Communication was easy and clear. I’d definitely hire him again and recommend him.",
+    "rating": 5
+  },
+  {
+    "text": "Hung 2 TVs and did a wonderful job! We will be asking him back for many other things!",
+    "rating": 5
+  },
+  {
+    "text": "I had a great experience working with Tim on setting up a playset. He was extremely professional and had great attention to detail. I’ll definitely be contacting him for our next job!",
+    "rating": 5
+  },
+  {
+    "text": "Tim responded quickly to our inquiry about our kitchen light box, showed up the same day at no additional charge, and was on time. He was very pleasant, efficient and thorough in his work, and saved us a ton of money. Even had to run out to get a part and did that quickly too. Thrilled with his service, will use again and absolutely recommend!",
+    "rating": 5
+  },
+  {
+    "text": "Would highly recommend using Tim Golden Hands. Was very patient on a project I had of installing a new undermount sink. Very easy to get a hold of and responsive via text. Hope to use again soon! Reasonable and competitive pricing.",
+    "rating": 5
+  },
+  {
+    "text": "In a world where it’s impossible to find the combination of responsive, detail oriented, fair pricing and quality work, Tim defies this. We use him at person homes and commercial projects and he’s great. Would (and have) recommended him to everyone I know.",
+    "rating": 5
+  }
 ]

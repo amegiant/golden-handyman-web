@@ -1,7 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it } from "vitest";
 import { getPage } from "@/content/pages";
-import { Reviews, Trust } from "./ContentBlocks";
+import { ReviewRating, Reviews, SourceReviews, Trust } from "./ContentBlocks";
 
 const city = getPage("/handyman-denver/")!;
 const service = getPage("/services/plumbing-fixtures/garbage-disposal-installation/")!;
@@ -27,4 +27,17 @@ it("only shows local items as local, falls back to general Google reviews, and r
   expect(general).not.toContain("Reviews from");
   const ranked = renderToStaticMarkup(<Reviews page={service} reviews={reviews} />);
   expect(ranked.indexOf("fixture-B")).toBeLessThan(ranked.indexOf("fixture-A"));
+});
+
+it("uses only each approved quote's rating, independent of the business average", () => {
+  const html = renderToStaticMarkup(<SourceReviews reviews={reviews} />);
+  expect(html).toContain("4.0 on Google");
+  expect(html.match(/aria-label="5 out of 5 stars"/g)).toHaveLength(9);
+  expect(html.match(/<span>5\/5<\/span>/g)).toHaveLength(9);
+  expect(html).not.toContain("trustindex.io");
+  expect(renderToStaticMarkup(<Reviews reviews={reviews} page={city} />)).not.toContain("out of 5 stars");
+  expect(renderToStaticMarkup(<ReviewRating rating={3} />)).toContain("3 out of 5 stars");
+  for (const rating of [undefined, 0, -1, 3.5, 6, NaN]) {
+    expect(renderToStaticMarkup(<ReviewRating rating={rating} />)).toBe("");
+  }
 });

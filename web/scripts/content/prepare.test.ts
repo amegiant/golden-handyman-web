@@ -6,8 +6,9 @@ import { cityName, pageKind, publicGraph } from "./metadata";
 import { preparePage, type ImportContext } from "./prepare";
 
 const context = (): ImportContext => ({
-  assets: {}, reviews: ["fixture-A"], remote: new Map(), styles: new Map(),
+  assets: {}, reviews: [{ text: "fixture-A", rating: 5 }], remote: new Map(), styles: new Map(),
 });
+const star = '<img class="ti-star" src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg">';
 const url = business.origin + "/about/";
 
 it("keeps the source page while stripping active and identifying plugin elements", () => {
@@ -17,7 +18,7 @@ it("keeps the source page while stripping active and identifying plugin elements
     <form action="/old"><input type="hidden" value="fixture-private"/><label>Name</label></form>
     <img src="https://example.invalid/brand.png?param=fixture-private" alt="Brand"/>
     <div class="ti-widget"><div class="ti-name">fixture-private</div>
-      <div class="ti-review-text-container">fixture-A</div></div></div>
+      <span class="ti-stars">${star.repeat(5)}</span><div class="ti-review-text-container">fixture-A</div></div></div>
     <script>fixture-private</script></main>`;
   const ctx = context();
   const page = preparePage(url, source, parsePage(source, url), ctx);
@@ -60,4 +61,13 @@ it("treats inline markup as inert text", () => {
   const page = preparePage(url, source, parsePage(source, url), context());
   const html = page.split("---\n").at(-1)!;
   expect(load(html)("p").text()).toBe("<script>");
+});
+
+it("stops the import when a quote loses its verified rating or the star source changes", () => {
+  for (const stars of ["", star.repeat(4), star.repeat(5).replace("f.svg", "e.svg")]) {
+    const html = `<title>About</title><main><div class="ti-widget">
+      <span class="ti-stars">${stars}</span><div class="ti-review-text-container">fixture-A</div>
+    </div></main>`;
+    expect(() => preparePage(url, html, parsePage(html, url), context())).toThrow("Review rating changed");
+  }
 });
