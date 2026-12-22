@@ -9,7 +9,7 @@
 
 @media (min-width: 1025px) {
   .navigation .services-toggle { position: static; }
-  .services-toggle > summary { padding-block: 37px; }
+  .services-toggle > summary { padding-block: 36.5px; }
   .navigation .service-menu {
     display: grid;
     grid-template-columns: 1fr 1fr 1.25fr;
