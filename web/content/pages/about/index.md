@@ -2,8 +2,8 @@
 {
   "path": "/about/",
   "kind": "about",
-  "title": "About Tim Golden Hands | Denver Handyman Company",
-  "description": "Handyman company in Denver for homeowners, landlords and businesses. Residential and commercial work, small and large. 10 years, 600+ reviews, guarantee.",
+  "title": "About Tim Golden Hands | Denver Handyman Services",
+  "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
   "canonical": "https://golden-handyman.com/about/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "About Tim Golden Hands | Denver Handyman Company"
+      "About Tim Golden Hands | Denver Handyman Services"
     ],
     "og:description": [
-      "Handyman company in Denver for homeowners, landlords and businesses. Residential and commercial work, small and large. 10 years, 600+ reviews, guarantee."
+      "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/about/"
@@ -61,7 +61,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/about/",
       "url": "https://golden-handyman.com/about/",
-      "name": "About Tim Golden Hands | Denver Handyman Company",
+      "name": "About Tim Golden Hands | Denver Handyman Services",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -73,8 +73,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:50:15+00:00",
-      "dateModified": "2026-12-22T05:00:00+00:00",
-      "description": "Handyman company in Denver for homeowners, landlords and businesses. Residential and commercial work, small and large. 10 years, 600+ reviews, guarantee.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/about/#breadcrumb"
       },

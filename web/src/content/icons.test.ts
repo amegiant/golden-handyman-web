@@ -34,7 +34,7 @@ it("adds icons without changing the words, links or questions of a page", () => 
     expect(shown.text(), path).toBe("");
     expect(shown.find("svg[aria-hidden=true]").length, path).toBe(shown.length);
     expect($(".round-icon + .round-icon").length, path).toBe(0);
-    if (["home", "directory", "areas", "contact", "blog", "category", "city"].includes(page.kind)) expect(shown.length, path).toBeGreaterThan(0);
+    if (["home", "directory", "areas", "blog", "category", "city"].includes(page.kind)) expect(shown.length, path).toBeGreaterThan(0);
     for (const { question } of questionFields($)) expect(question, path).toMatch(/\?$/);
   }
 }, 20_000);

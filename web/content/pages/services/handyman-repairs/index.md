@@ -2,8 +2,8 @@
 {
   "path": "/services/handyman-repairs/",
   "kind": "section",
-  "title": "Small Home Repairs: Walls, Shelves, Blinds | Denver",
-  "description": "Small home repairs in Denver: drywall patches, painting, shelves, mirrors, pictures, blinds, baseboards and caulking. Send photos for an estimate.",
+  "title": "Denver Handyman Repairs | Tim Golden Hands",
+  "description": "Handyman repairs in Denver cover wall patching, painting, selected flooring and trim, and the mounting work that makes a space more useful.",
   "canonical": "https://golden-handyman.com/services/handyman-repairs/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Small Home Repairs: Walls, Shelves, Blinds | Denver"
+      "Denver Handyman Repairs | Tim Golden Hands"
     ],
     "og:description": [
-      "Small home repairs in Denver: drywall patches, painting, shelves, mirrors, pictures, blinds, baseboards and caulking. Send photos for an estimate."
+      "Handyman repairs in Denver cover wall patching, painting, selected flooring and trim, and the mounting work that makes a space more useful."
     ],
     "og:url": [
       "https://golden-handyman.com/services/handyman-repairs/"
@@ -64,13 +64,13 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/handyman-repairs/",
       "url": "https://golden-handyman.com/services/handyman-repairs/",
-      "name": "Small Home Repairs: Walls, Shelves, Blinds | Denver",
+      "name": "Denver Handyman Repairs | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-09T04:35:58+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Small home repairs in Denver: drywall patches, painting, shelves, mirrors, pictures, blinds, baseboards and caulking. Send photos for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman repairs in Denver cover wall patching, painting, selected flooring and trim, and the mounting work that makes a space more useful.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/#breadcrumb"
       },

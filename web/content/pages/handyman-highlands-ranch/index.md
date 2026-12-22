@@ -3,7 +3,7 @@
   "path": "/handyman-highlands-ranch/",
   "kind": "city",
   "title": "Handyman in Highlands Ranch, CO | Tim Golden Hands",
-  "description": "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email.",
+  "description": "Handyman in Highlands Ranch for repairs, assembly, mounting and fixture replacement. Send your task list, ZIP code and photos to plan the work.",
   "canonical": "https://golden-handyman.com/handyman-highlands-ranch/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Highlands Ranch, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email."
+      "Handyman in Highlands Ranch for repairs, assembly, mounting and fixture replacement. Send your task list, ZIP code and photos to plan the work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-highlands-ranch/"
@@ -80,8 +80,8 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-12-09T11:38:38+00:00",
-      "dateModified": "2026-12-22T04:00:00+00:00",
-      "description": "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Highlands Ranch for repairs, assembly, mounting and fixture replacement. Send your task list, ZIP code and photos to plan the work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-highlands-ranch/#breadcrumb"
       },

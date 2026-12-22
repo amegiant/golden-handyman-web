@@ -3,7 +3,7 @@
   "path": "/services/property-maintenance/recurring-property-maintenance/",
   "kind": "service",
   "title": "Home Maintenance & Small Repairs in Denver, CO",
-  "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
+  "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
   "canonical": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Home Maintenance & Small Repairs in Denver, CO"
     ],
     "og:description": [
-      "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental."
+      "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental."
     ],
     "og:url": [
       "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/"
@@ -146,8 +146,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:42:06+00:00",
-      "dateModified": "2026-12-19T21:05:49+00:00",
-      "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#breadcrumb"
       },
@@ -249,7 +249,7 @@
       "name": "Property Maintenance in Denver, CO",
       "serviceType": "Property Maintenance",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
+      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "provider": {
         "@type": [
           "Organization",

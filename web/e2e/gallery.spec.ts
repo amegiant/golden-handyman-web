@@ -36,7 +36,7 @@ test("project photos, captions, FAQs and additional copy work without JavaScript
     await expect(first.locator("p")).toBeVisible();
     const more = page.locator(".service-more");
     await more.locator("summary").click();
-    await expect(more.getByRole("heading", { name: "Find your TV brand" })).toBeVisible();
+    await expect(more.getByRole("heading", { name: /TV model and mount compatibility/ })).toBeVisible();
     await page.goto("/gallery/");
     await expect(page.locator(".work-grid figcaption:visible")).toHaveCount(total);
     await expect(page.locator(".work-filters")).toBeHidden();
