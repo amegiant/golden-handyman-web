@@ -42,7 +42,7 @@ it("keeps all article text server-readable and all media local and labeled", { t
   }
 });
 
-it("keeps the approved team photo in the hero, WebP source and social preview", () => {
+it("shows the real team photo in the hero, on About and in both social previews", () => {
   const home = getPage("/")!;
   const $ = load(renderMarkdown(home.body));
   const photo = $(".gh-hero-visual picture");
@@ -51,8 +51,16 @@ it("keeps the approved team photo in the hero, WebP source and social preview", 
   const webp = "/media/tim-golden-hands-hero-1672-1024x576.webp";
   expect(photo.find("source").attr("srcset")).toBe(webp);
   expect(photo.find("img").attr("src")).toBe(jpeg);
-  expect(photo.find("img").attr("alt")).toBe("Promotional composition of three people beside a white van");
-  expect(home.openGraph["og:image"]?.map(url => new URL(url).pathname)).toEqual([prefix + ".jpg"]);
+  const alt = "The Tim Golden Hands team: three handymen beside the work van";
+  expect(photo.find("img").attr("alt")).toBe(alt);
+  // Three people do the work, so About never shows Tim alone.
+  const about = getPage("/about/")!;
+  const team = load(renderMarkdown(about.body))(".gh-about-photos > :first-child img");
+  expect(team.attr("src")).toBe(jpeg);
+  expect(team.attr("alt")).toBe(alt);
+  for (const page of [home, about]) {
+    expect(page.openGraph["og:image"]?.map(url => new URL(url).pathname)).toEqual([prefix + ".jpg"]);
+  }
   // Paths alone did not catch the previous substitute served under the same name.
   const digest = (file: string) => createHash("sha256").update(readFileSync(join("public", file))).digest("hex");
   expect(digest(jpeg)).toBe("a4d5ac0838b3e4072ace5a3d92fbccab1063fdd2b5c7951c04db9ad37c7982ee");

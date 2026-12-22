@@ -250,6 +250,9 @@
   height: 100%;
   object-fit: cover;
 }
+/* The three of us on top, Tim below. The gold line is the one under the home photo. */
+.migrated .gh-about-photos { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.migrated .gh-about-team img { display: block; width: 100%; height: auto; border-bottom: 4px solid var(--gold); }
 /* Crop the rough cut-out edges at the bottom corners of the source photo. */
 .migrated .gh-about-portrait { overflow: hidden; background: #d9dad6; }
 .migrated .gh-about-portrait > picture img {

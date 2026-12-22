@@ -12,6 +12,7 @@ function copy(path: string) {
 it("shows ten years on About and keeps the client count, insurance and hours", () => {
   const about = copy("/about/");
   expect(about).toContain("10 years of experience");
+  expect(about).toContain("there are three of us");
   expect(about).not.toMatch(/\b(?:7|seven) years of experience\b/i);
   expect(about).toContain("Over 3,500 satisfied clients");
   expect(about).toContain("We carry business liability insurance.");

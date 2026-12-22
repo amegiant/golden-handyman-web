@@ -40,7 +40,7 @@
   "images": [
     {
       "src": "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg",
-      "alt": "Promotional composition of three people beside a white van"
+      "alt": "The Tim Golden Hands team: three handymen beside the work van"
     },
     {
       "src": "/wp-content/uploads/2026/11/gallery-2-web.jpg",
@@ -140,7 +140,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:49:46+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-22T04:00:00+00:00",
       "description": "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/#breadcrumb"
@@ -226,7 +226,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site"><section class="gh-view" data-page="home"><div class="gh-shell gh-hero gh-home-wide-photo"><div class="gh-hero-copy"><div class="gh-eyebrow">TIM GOLDEN HANDS · DENVER AREA</div><h1>Handyman Services<br /><em>in Denver</em></h1>
 <p class="gh-lead">Need a drywall patch, a TV mounted or furniture assembled? Send photos or list a few jobs together for a Denver-area estimate.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Request Service</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><p class="gh-hero-small">We offer discounts for seniors, military personnel, and people with disabilities.</p>
-</div><div class="gh-hero-visual"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672-1024x576.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg" alt="Promotional composition of three people beside a white van" width="1024" height="576" loading="eager" decoding="async" fetchpriority="high" class="gh-hero-photo" /></picture><div class="gh-photo-label">Tim Golden Hands<span>Your next project starts here.</span></div></div></div> <section class="gh-section gh-tint gh-home-services"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FIND THE HELP YOU NEED</p>
+</div><div class="gh-hero-visual"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672-1024x576.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg" alt="The Tim Golden Hands team: three handymen beside the work van" width="1024" height="576" loading="eager" decoding="async" fetchpriority="high" class="gh-hero-photo" /></picture><div class="gh-photo-label">The Tim Golden Hands team<span>Your next project starts here.</span></div></div></div> <section class="gh-section gh-tint gh-home-services"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FIND THE HELP YOU NEED</p>
 <h2>Small fixes.<br />Meaningful improvements.</h2>
 </div><div><p>Choose a service group to see the work we handle and the details to send.</p>
 <a class="gh-text-link" href="/services/">Explore all services →</a></div></div><div class="gh-category-grid"><article class="gh-category-card gh-home-renovation"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 28 26-20 26 20M13 24v32h38V24M25 56V36h14v20M20 27h24"></path></svg></span><div class="gh-eyebrow">LARGER PROJECTS</div><h3><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a></h3>

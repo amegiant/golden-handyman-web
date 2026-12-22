@@ -3,7 +3,7 @@
   "path": "/handyman-highlands-ranch/",
   "kind": "city",
   "title": "Handyman in Highlands Ranch, CO | Tim Golden Hands",
-  "description": "Handyman in Highlands Ranch for small fixes and bigger projects: drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair.",
+  "description": "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email.",
   "canonical": "https://golden-handyman.com/handyman-highlands-ranch/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Highlands Ranch, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Highlands Ranch for small fixes and bigger projects: drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair."
+      "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-highlands-ranch/"
@@ -80,8 +80,8 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-12-09T11:38:38+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Highlands Ranch for small fixes and bigger projects: drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair.",
+      "dateModified": "2026-12-22T04:00:00+00:00",
+      "description": "Handyman in Highlands Ranch for drywall, doors, faucets, TV mounting, furniture assembly, painting and deck repair. Send photos and get the price by email.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-highlands-ranch/#breadcrumb"
       },
@@ -232,7 +232,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-hr-landing"> <section class="gh-shell gh-hr-hero" aria-labelledby="hr-title"><div><span class="gh-hr-kicker">Repairs · Installation · Assembly</span><h1 id="hr-title">Handyman in Highlands Ranch</h1>
-<p class="gh-lead">We help homeowners and renters in Highlands Ranch with both small fixes and bigger projects: drywall, doors, faucets, TV mounting, furniture, painting and decks.</p>
+<p class="gh-lead">We help homeowners and renters in Highlands Ranch with drywall, doors, faucets, TV mounting, furniture, painting and decks.</p>
 <p>Send the list, your ZIP code and a few photos. We agree on the work and the price before we start.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div><p class="gh-hr-small">A request starts a conversation; it does not confirm a price or appointment.</p>
 </div></section>
