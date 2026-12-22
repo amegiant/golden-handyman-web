@@ -3,7 +3,7 @@
   "path": "/about/",
   "kind": "about",
   "title": "About Tim Golden Hands | Denver Handyman Company",
-  "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
+  "description": "Tim Golden Hands is a Denver handyman team of three with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble.",
   "canonical": "https://golden-handyman.com/about/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "About Tim Golden Hands | Denver Handyman Company"
     ],
     "og:description": [
-      "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee."
+      "Tim Golden Hands is a Denver handyman team of three with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble."
     ],
     "og:url": [
       "https://golden-handyman.com/about/"
@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -47,6 +47,10 @@
     }
   ],
   "images": [
+    {
+      "src": "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg",
+      "alt": "The Tim Golden Hands team: three handymen beside the work van"
+    },
     {
       "src": "/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
       "alt": "Tim Golden Hands team member in uniform"
@@ -71,10 +75,10 @@
       "image": {
         "@id": "https://golden-handyman.com/about/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:50:15+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
+      "dateModified": "2026-12-22T04:00:00+00:00",
+      "description": "Tim Golden Hands is a Denver handyman team of three with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/about/#breadcrumb"
       },
@@ -92,10 +96,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/about/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
-      "width": 1280,
-      "height": 853
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -165,12 +169,12 @@
 <div id="primary"><article class="entry"><div class="entry-content">
 <section class="gh-about-intro" aria-labelledby="gh-topic-16-2"><div>
 <h1 id="gh-topic-16-2">About Tim Golden Hands</h1>
-<p>Tim Golden Hands is a handyman company in Denver. We take care of the things that break, wear out or wait too long: <a href="/services/drywall-repair/">a hole in the wall</a>, <a href="/services/plumbing-fixtures/faucet-replacement/">a dripping faucet</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">a door that sticks</a>, <a href="/tv-mounting-in-the-denver-area/">a TV to mount</a> or <a href="/services/assembly-home-safety/furniture-assembly/">furniture to put together</a>.</p>
-<p>We do bigger jobs too. We <a href="/services/handyman-repairs/interior-painting/">paint rooms</a>, <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">repair decks</a>, <a href="/services/property-maintenance/office-shop-repairs/">fix up offices</a> and look after rental homes with <a href="/services/property-maintenance/">regular property maintenance</a>.</p>
+<p>Tim Golden Hands is a handyman company in Denver, and there are three of us. We take care of the things that break, wear out or wait too long: <a href="/services/drywall-repair/">a hole in the wall</a>, <a href="/services/plumbing-fixtures/faucet-replacement/">a dripping faucet</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">a door that sticks</a>, <a href="/tv-mounting-in-the-denver-area/">a TV to mount</a> or <a href="/services/assembly-home-safety/furniture-assembly/">furniture to put together</a>.</p>
+<p>We also <a href="/services/handyman-repairs/interior-painting/">paint rooms</a>, <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">repair decks</a>, <a href="/services/property-maintenance/office-shop-repairs/">fix up offices</a> and look after rental homes with <a href="/services/property-maintenance/">regular property maintenance</a>.</p>
 <p>We have done this for 10 years. Customers rate us {{business.google}} on Google, {{business.yelp}} on Yelp and {{business.thumbtack}} on Thumbtack.</p>
 <p>Tim looks at every request himself. Send a few photos, and he will reply by email.</p>
 <div class="gh-actions"><a class="button gh-request" href="/contact/#gh-request-section">Request an estimate</a><a class="button about-call" href="{{business.tel}}">Call {{business.phone}}</a></div>
-</div><div class="gh-about-portrait"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim Golden Hands team member in uniform" width="1191" height="1033" loading="eager" decoding="async" fetchpriority="high" /></picture></div></section>
+</div><div class="gh-about-photos"><div class="gh-about-team"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672-1024x576.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg" alt="The Tim Golden Hands team: three handymen beside the work van" width="1024" height="576" loading="eager" decoding="async" fetchpriority="high" /></picture></div><div class="gh-about-portrait"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim Golden Hands team member in uniform" width="1191" height="1033" loading="eager" decoding="async" /></picture></div></div></section>
 <section class="gh-about-benefits" aria-labelledby="gh-topic-16-3"><div>
 <h2 id="gh-topic-16-3">What you can count on</h2>
 <ul>
