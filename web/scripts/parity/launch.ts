@@ -1,5 +1,6 @@
 import { load } from "cheerio";
 import { business } from "../../src/config/business.ts";
+import { listed } from "../../src/lib/indexing.ts";
 import { hasTimeRate, mentionsTimeRate } from "../../src/lib/price-policy.ts";
 import { structuredIssues } from "./structured.ts";
 import { parseSitemap } from "../inventory/parse.ts";
@@ -11,7 +12,7 @@ export const agents = ["*", "GPTBot", "OAI-SearchBot", "PerplexityBot", "ClaudeB
 export const blocks = ["reviews", "jobs", "price", "photo"] as const;
 export type Block = (typeof blocks)[number];
 export const files = ["/robots.txt", "/llms.txt", "/sitemap_index.xml", "/page-sitemap.xml",
-  "/post-sitemap.xml", "/category-sitemap.xml"];
+  "/post-sitemap.xml"];
 
 function containsPage(node: unknown, url: string): boolean {
   if (Array.isArray(node)) return node.some(item => containsPage(item, url));
@@ -44,10 +45,9 @@ export function inspectPage(path: string, html: string) {
   if ([$("title").text(), copy.text(), ...fields].some(mentionsTimeRate)) issues.push("time-based pricing");
   if (temporary.test(html)) issues.push("temporary host");
   if (!$("main#main").length || $("template[data-dgst]").length) issues.push("incomplete HTML");
-  if ($("meta[name]").toArray().some(node =>
-    /bot|robots|google-extended/i.test($(node).attr("name")!) && noIndex.test($(node).attr("content") ?? ""))) {
-    issues.push("meta noindex");
-  }
+  const hidden = $("meta[name]").toArray().some(node =>
+    /bot|robots|google-extended/i.test($(node).attr("name")!) && noIndex.test($(node).attr("content") ?? ""));
+  if (hidden === listed(path)) issues.push(hidden ? "meta noindex" : "missing noindex");
   for (const [selector, attribute, name] of [
     ["link[rel=canonical]", "href", "canonical"], ['meta[property="og:url"]', "content", "Open Graph"],
   ] as const) {
@@ -128,7 +128,7 @@ export function mapsValid(documents: Map<string, string>, paths: string[]) {
       if (map.kind !== "urls") return false;
       locations.push(...map.locations);
     }
-    return exact(locations, paths);
+    return exact(locations, paths.filter(listed));
   } catch { return false; }
 }
 

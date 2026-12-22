@@ -104,7 +104,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg",
       "datePublished": "2026-11-22T04:41:30+00:00",
-      "dateModified": "2026-12-19T22:16:00+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "Need a handyman in Centennial, CO? Tim Golden Hands handles drywall, vanity installation, deck repairs and more. Add photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/#breadcrumb"
@@ -275,7 +275,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-centennial"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><span aria-current="page">Centennial</span></div><div class="gh-centennial-hero-grid"><div class="gh-centennial-hero-copy"><div class="gh-eyebrow">HOME REPAIRS &amp; INSTALLATION</div><h1>Handyman Services in Centennial, CO</h1>
-<div class="gh-service-promise">One repair or a list of jobs around the house.</div><p class="gh-service-summary">Tim Golden Hands serves Centennial from our Denver base. Tell us what needs fixing, where it is and which job comes first. You can attach photos right here.</p>
+<div class="gh-service-promise">One repair or a whole list, we do both in Centennial.</div><p class="gh-service-summary">We repair drywall and decks, install vanities and floors, mount TVs and shelves, and get rentals ready for the next tenant. Tell us what comes first and add photos right here.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><figure class="gh-centennial-hero-photo"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg" alt="Wall-mounted television above a mantel with floating shelves on both sides" width="1089" height="1445" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>TV, mantel and floating shelf mounting — a completed project by Tim Golden Hands.</figcaption></figure>
 </div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
 <ul>

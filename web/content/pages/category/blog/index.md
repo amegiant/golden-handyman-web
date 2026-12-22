@@ -5,7 +5,7 @@
   "title": "blog Archives - Tim Golden Hands",
   "description": "Handyman repair guides from Tim Golden Hands: drywall materials, window screens, bathroom fixtures, painting, rental repair planning and door drafts.",
   "canonical": "https://golden-handyman.com/category/blog/",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "robots": "noindex, follow",
   "openGraph": {
     "og:locale": [
       "en_US"

@@ -54,7 +54,7 @@
   gap: 10px;
   margin: 0 0 14px;
   color: var(--ink);
-  font: 700 15px/1.4 Arial, sans-serif;
+  font: 700 15px/1.4 var(--accent-font);
 }
 .migrated .source-reviews .review-rating svg {
   color: #f4ac00;
@@ -91,7 +91,7 @@
 .migrated[data-template="article"] h2 { font-size: clamp(27px, 3vw, 38px); }
 .migrated :is(.entry-meta, .byline) { color: #505c56; font-size: 16px; line-height: 1.5; }
 .migrated .entry-meta { display: flex; flex-wrap: wrap; gap: 4px 16px; }
-.migrated .entry-meta .author a { font: 700 16px/1.5 Arial, sans-serif; text-underline-offset: 4px; }
+.migrated .entry-meta .author a { font: 700 16px/1.5 var(--accent-font); text-underline-offset: 4px; }
 .migrated .entry-taxonomies { font-weight: bold; margin-bottom: 18px; }
 .migrated .entry-taxonomies a { text-decoration-color: var(--gold); text-underline-offset: 4px; }
 .migrated .article-cards {
@@ -153,7 +153,38 @@
 .migrated[data-template="booking"] .button { min-height: 48px; font-size: 16px; }
 .migrated:is([data-template="privacy"],[data-template="terms"]) .gh-page-intro { padding-block: 34px 26px; }
 .migrated:is([data-template="privacy"],[data-template="terms"]) .gh-section { padding-block: 10px 54px; }
-.migrated[data-template="contact"] .gh-site .gh-contact-layout > div:first-child > a { font-size: 16px; }
+/* Contact shows both quick ways and the form on the first screen. */
+.migrated[data-template="contact"] :is(.page-crumbs, .gh-shell) { max-width: 860px; }
+.migrated .gh-contact .contact-start { padding-block: 14px clamp(36px, 5vw, 64px); }
+.migrated .gh-contact h1 { font: 800 clamp(30px, 4vw, 52px)/1.1 var(--accent-font); }
+.migrated .gh-contact .gh-lead { margin-top: 14px; font-size: clamp(17px, 1.6vw, 20px); }
+.migrated .gh-contact .contact-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block: 24px 20px; }
+.migrated .gh-contact .contact-way {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 2px;
+  min-height: 84px;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  line-height: 1.3;
+}
+.migrated .gh-contact .contact-way strong { font-size: clamp(20px, 2.2vw, 26px); font-weight: 800; }
+.migrated .gh-contact .contact-way span { font-size: 15px; }
+.migrated .gh-contact .contact-way-call { background: var(--gold); color: var(--ink); }
+.migrated .gh-contact .contact-way-text { background: var(--ink); color: white; }
+.migrated .gh-contact .contact-way:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+.migrated .gh-contact .contact-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.migrated .gh-contact .contact-facts h2 { margin-bottom: 12px; font-size: 24px; }
+.migrated .gh-contact .contact-facts p + p { margin-top: 10px; }
+.migrated .gh-contact .contact-facts a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+.migrated .gh-contact .gh-section { padding-block: clamp(36px, 5vw, 64px); }
+.migrated .gh-contact .estimate-title + p { margin-top: 10px; font-size: 16px; }
+@media (max-width: 760px) {
+  .migrated .gh-contact .gh-form-card { padding: 20px 16px; }
+  .migrated .gh-contact .contact-facts { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}
 .migrated .screen-reader-text { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 /* These three photos came from Elementor backgrounds. The local pictures
    keep their original framing without loading a remote stylesheet. */
@@ -162,29 +193,8 @@
   padding-top: 0;
   font-family: var(--accent-font);
 }
-/* The About template uses its own three weights. Do not change the
-   matching of Poppins weights on the service and city templates. */
-@font-face {
-  font-family: "About Poppins";
-  font-weight: 300;
-  font-display: swap;
-  src: url("@fontsource/poppins/files/poppins-latin-300-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "About Poppins";
-  font-weight: 500;
-  font-display: swap;
-  src: url("@fontsource/poppins/files/poppins-latin-500-normal.woff2") format("woff2");
-}
-@font-face {
-  font-family: "About Poppins";
-  font-weight: 600;
-  font-display: swap;
-  src: url("@fontsource/poppins/files/poppins-latin-600-normal.woff2") format("woff2");
-}
 .migrated:is([data-template="about"], [data-template="gallery"]) { padding-bottom: 0; }
 .migrated:is([data-template="about"], [data-template="gallery"]) .page-crumbs { padding-block: 12px; }
-.migrated[data-template="about"] .elementor-hidden-desktop.elementor-hidden-tablet.elementor-hidden-mobile { display: none; }
 /* About follows the site's light style: paper panels, ink text, gold accents. */
 .migrated .gh-about-intro {
   display: grid;
@@ -198,14 +208,6 @@
   overflow: hidden;
 }
 .migrated .gh-about-intro > :first-child { padding: min(5vw, 64px); }
-.migrated .gh-about-intro > :first-child::before {
-  content: "Tim Golden Hands \00B7  Denver area";
-  display: block;
-  margin-bottom: 14px;
-  font: 700 12px/1.4 Arial, sans-serif;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
 .migrated .gh-about-intro h1 {
   margin: 0 0 28px;
   font: 800 clamp(32px, 3.6vw, 48px)/1.12 var(--accent-font);
@@ -223,7 +225,7 @@
 .migrated .gh-about-intro p { margin: 0; color: #3b423f; font-size: 17px; line-height: 1.6; }
 .migrated .gh-about-intro p strong { color: var(--ink); }
 .migrated .gh-about-intro p + p { margin-top: 22px; }
-.migrated .gh-about-intro a {
+.migrated .gh-about-intro p a {
   color: var(--ink);
   font-weight: 600;
   text-decoration: underline;
@@ -231,12 +233,16 @@
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
-.migrated .gh-about-intro a:is(:hover, :focus-visible) { background: #fff3c4; }
-.migrated :is(.gh-about-portrait, .gh-about-benefits, .gh-gallery-intro) {
+.migrated .gh-about-intro p a:is(:hover, :focus-visible) { background: #fff3c4; }
+.migrated .gh-about-intro .gh-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.migrated .gh-about-intro .button { min-height: 52px; font-size: 16px; }
+.migrated .gh-about-intro .about-call { color: var(--ink); background: white; border-color: var(--ink); }
+.migrated .gh-about-intro .about-call:hover { background: var(--paper); }
+.migrated :is(.gh-about-portrait, .gh-gallery-intro) {
   position: relative;
   isolation: isolate;
 }
-.migrated :is(.gh-about-portrait, .gh-about-benefits, .gh-gallery-intro) > picture img {
+.migrated :is(.gh-about-portrait, .gh-gallery-intro) > picture img {
   position: absolute;
   z-index: -1;
   inset: 0;
@@ -256,60 +262,42 @@
   background: var(--paper);
   color: var(--ink);
   text-align: center;
-  font-family: "About Poppins", var(--accent-font);
 }
-.migrated .gh-about-benefits > picture { display: none; }
-.migrated .gh-about-benefits > div {
-  display: grid;
-  max-width: 1140px;
-  margin-inline: auto;
-  gap: 20px;
-  padding-inline: 20px;
-}
+.migrated .gh-about-benefits > div { max-width: 1140px; margin-inline: auto; padding-inline: 20px; }
 .migrated .gh-about-benefits h2 {
-  margin: 0 0 12px;
+  margin: 0 0 32px;
   font: 800 clamp(28px, 3.2vw, 40px)/1.15 var(--accent-font);
   letter-spacing: -.02em;
 }
-/* The source groups three benefits in the first row and two below. */
-.migrated .gh-about-benefits > div > div:has(.info-icon-content) {
+/* Three cards in the first row, two centered below. */
+.migrated .gh-about-benefits ul {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.migrated .gh-about-benefits > div > div:last-child {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  width: calc((200% - 20px) / 3);
-  margin-inline: auto;
-}
-/* Style the stretched grid cells, outside the nested WordPress widgets. */
-.migrated .gh-about-benefits > div > div > div:has(.info-box-content) {
+.migrated .gh-about-benefits li {
+  grid-column: span 2;
   min-width: 0;
   padding: 28px 24px;
   background: white;
   border: 1px solid var(--line);
   border-radius: 16px;
-  box-sizing: border-box;
 }
-.migrated .gh-about-benefits .info-icon-content {
+.migrated .gh-about-benefits li:nth-child(4) { grid-column: 2 / span 2; }
+.migrated .gh-about-benefits .about-icon {
+  display: grid;
+  place-items: center;
   width: 64px;
   height: 64px;
   margin: 0 auto 14px;
-  padding: 14px;
   border-radius: 50%;
   background: var(--gold);
-  box-sizing: border-box;
 }
-/* The source icons are white line art; show them in ink on the gold disc. */
-.migrated .gh-about-benefits .info-icon-content img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0); }
-.migrated .gh-about-benefits h3 {
-  margin: 0 0 8px;
-  font-size: 18px;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: normal;
-}
-.migrated .gh-about-benefits p { margin: 0; color: #4a514d; font: 400 16px/1.6 "About Poppins", var(--accent-font); }
+.migrated .gh-about-benefits h3 { margin: 0 0 8px; font-size: 18px; font-weight: 700; line-height: 1.25; letter-spacing: normal; }
+.migrated .gh-about-benefits p { margin: 0; color: #4a514d; font-size: 16px; line-height: 1.6; }
 /* A tall text column also enlarges the cover photo. Keep the face in frame on tablets. */
 @media (min-width: 768px) and (max-width: 1024px) {
   .migrated .gh-about-intro > :first-child { padding: 24px; }
@@ -321,7 +309,8 @@
   .migrated .gh-about-intro h1 { font-size: 30px; }
   .migrated .gh-about-benefits h2 { font-size: 26px; }
   .migrated .gh-about-portrait { height: max(330px, 64vw); }
-  .migrated .gh-about-benefits > div > div:has(.info-icon-content) { grid-template-columns: 1fr; width: 100%; }
+  .migrated .gh-about-benefits ul { grid-template-columns: 1fr; }
+  .migrated .gh-about-benefits :is(li, li:nth-child(4)) { grid-column: auto; }
 }
 @media (max-width: 760px) {
   .migrated:is([data-template="blog"], [data-template="category"], [data-template="article"], [data-template="booking"]),

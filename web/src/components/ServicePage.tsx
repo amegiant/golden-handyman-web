@@ -15,7 +15,19 @@ import { WorkGallery } from "./WorkGallery";
 import { LocalProjects } from "./LocalWork";
 
 type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork };
-const byLength = googleReviews.toSorted((a, b) => a.text.length - b.text.length);
+type Review = { text: string; rating: number; jobs: string[]; groups: string[] };
+const byLength = (googleReviews as Review[]).toSorted((a, b) => a.text.length - b.text.length);
+
+// A visitor should first read about the job on this page, then about the same
+// kind of work, then general praise. Equal matches keep the shorter one first.
+export function reviewsFor(path: string) {
+  const rank = ({ jobs, groups }: Review) =>
+    jobs.some(job => path.includes(job)) ? 3 :
+      groups.some(group => path.includes(group)) ? 2 :
+        jobs.length || groups.length ? 0 : 1;
+  return byLength.toSorted((a, b) => rank(b) - rank(a));
+}
+
 const steps = [
   ["Send your request", "Describe the work and add photos if they help show the space."],
   ["Confirm the price", "We review the details with you and agree on scope, price and timing."],
@@ -28,7 +40,7 @@ function Arrow() {
   </svg>;
 }
 
-function Quotes({ items }: { items: typeof googleReviews }) {
+function Quotes({ items }: { items: Review[] }) {
   return (
     <div className="service-quotes">
       {items.map(({ text, rating }) => (
@@ -72,6 +84,7 @@ function Areas({ page }: { page: SitePage }) {
 export function ServicePage({ page, data, pictures, reviews, work }: Props) {
   const brief = serviceBrief(page.path);
   const projects = portfolio(page, pictures);
+  const quotes = reviewsFor(page.path);
   const bookable = isService(page.kind);
   const name = data.h1.replace(/ in (?:the )?(?:Denver(?: Area)?|Centennial|Greenwood Village)(?:, CO)?$/i, "");
   return (
@@ -151,12 +164,12 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
 
         <section className="service-reviews" id="gh-google-reviews">
           <h2 id={data.review?.id}>{data.review?.text ?? "What our customers say on Google"}</h2>
-          <Quotes items={byLength.slice(0, 3)} />
-          <a className="review-profile" href={business.googleMaps}>Read reviews on Google</a>
+          <Quotes items={quotes.slice(0, 3)} />
+          <a className="review-profile" href={business.googleMaps} target="_blank" rel="noopener noreferrer">Read reviews on Google</a>
           <details>
             <summary>Show more</summary>
             <Reviews page={page} reviews={reviews} />
-            <Quotes items={byLength.slice(3)} />
+            <Quotes items={quotes.slice(3)} />
           </details>
         </section>
 

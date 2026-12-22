@@ -18,7 +18,7 @@ html { scroll-padding-top: 110px; }
   white-space: nowrap;
 }
 .contact-actions .call-action { background: var(--gold); border-color: var(--gold); }
-.contact-number { display: block; font: 600 11px/1.3 Arial,sans-serif; }
+.contact-number { display: block; font: 600 11px/1.3 var(--accent-font); }
 .contact-actions a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .contact-actions a:focus-visible { outline: 3px solid #705606; outline-offset: 3px; }
 .mobile-actions { display: none; }
@@ -71,11 +71,15 @@ html { scroll-padding-top: 110px; }
   flex-wrap: wrap;
   gap: 5px 13px;
   margin: 17px 0 0;
-  font: 600 13px/1.45 Arial, sans-serif;
+  font: 600 13px/1.45 var(--accent-font);
   color: #3e4944;
 }
-.migrated .gh-site .trust span { display: inline-flex; align-items: baseline; gap: 6px; }
-.trust span::before { content: "✓"; font: 900 14px/1 Arial,sans-serif; color: #705606; }
+.migrated .gh-site .trust .trust-fact { display: inline-flex; align-items: baseline; gap: 6px; }
+.trust-fact::before { content: "✓"; font: 900 14px/1 Arial,sans-serif; color: #705606; }
+/* The three public ratings take the first line, above the plain facts. */
+.trust .trust-ratings { display: block; flex-basis: 100%; }
+.trust-ratings svg { display: inline-block; margin-right: 3px; color: #e39c00; vertical-align: -2px; }
+.trust-ratings b { font-weight: 800; color: var(--ink); }
 .migrated .gh-site .review-count { font-weight: 700; color: var(--ink); }
 .booking-link { flex-direction: column; }
 .migrated .booking { scroll-margin-block: 106px; border-top: 5px solid var(--gold); }
@@ -246,6 +250,7 @@ html { scroll-padding-top: 110px; }
 .migrated[data-template="city"] .gh-site .city-actions .gh-call { background: var(--ink); border-color: var(--ink); color: white; }
 .migrated[data-template="city"] .gh-site .city-actions .gh-call span { font-size: inherit; font-weight: inherit; }
 .migrated[data-template="city"] .gh-site .city-actions .gh-btn:hover { text-decoration: underline; text-underline-offset: 4px; }
+.migrated[data-template="city"] .gh-site .trust + p { margin-top: 16px; }
 @media (min-width: 1100px) {
   .migrated[data-template="city"] .gh-site .city-actions .gh-call {
     display: inline-flex;
@@ -268,7 +273,7 @@ html { scroll-padding-top: 110px; }
   }
   .migrated[data-template="city"] .gh-site .city-actions .gh-btn { width: 100%; padding: 10px 8px; }
   .migrated[data-template="city"] .gh-site .city-actions .gh-call span { display: none; }
-  .migrated[data-template="city"] .gh-site .city-actions + .trust { margin-top: 12px; }
+  .migrated[data-template="city"] .gh-site .city-actions + .trust { margin-top: 12px; font-size: 14px; }
   .migrated[data-template="city"] .gh-site .city-projects {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -278,21 +283,17 @@ html { scroll-padding-top: 110px; }
   .migrated[data-template="city"] .gh-site .city-projects figure { margin: 0; }
   .migrated[data-template="city"] .gh-site .city-projects figure img { aspect-ratio: 4 / 3; height: auto; }
   .migrated[data-template="city"] .gh-site .trust { gap: 4px 14px; }
-  .migrated[data-template="city"] .gh-site .trust span { max-width: 100%; }
+  .migrated[data-template="city"] .gh-site .trust > span { max-width: 100%; }
 }
 
 .migrated .estimate { align-items: start; }
-.migrated .estimate :is(label, legend) { min-width: 0; font: 700 15px/1.5 Arial,sans-serif; }
-.migrated .estimate fieldset input { accent-color: var(--ink); width: 16px; height: 16px; }
-.migrated .estimate fieldset label { cursor: pointer; }
-.migrated .estimate fieldset label:has(:checked) { background: #fff5c7; border-color: #765b00; }
-.migrated .estimate fieldset label:focus-within { outline: 2px solid #765b00; }
-.migrated .estimate :is(input:not([type="radio"]), select, textarea) { min-width: 0; font-size: 16px; }
+.migrated .estimate label { min-width: 0; font: 700 15px/1.5 var(--accent-font); }
+.migrated .estimate :is(input, select, textarea) { min-width: 0; font-size: 16px; font-weight: 400; }
 .migrated .estimate .project-photos { min-width: 0; }
 .migrated .estimate input[type="file"] { padding: 6px; }
 .migrated .estimate input::file-selector-button,
 .migrated .estimate .clear-photos {
-  font: 700 14px/1.35 Arial,sans-serif;
+  font: 700 14px/1.35 var(--accent-font);
   min-height: 44px;
   margin-right: 10px;
   padding: 7px 12px;
@@ -308,6 +309,7 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate small,
 .migrated .estimate [role="status"] { display: block; font-size: 14px; line-height: 1.55; color: #435149; }
 .migrated .estimate small { margin-top: 6px; }
+.migrated .estimate .confirmation-note { margin-top: 10px; }
 .migrated .estimate [role="status"].form-error { color: #932914; font-weight: 700; }
 .migrated .estimate .button:disabled { color: #48504a; background: #dce1dc; }
 /* Use the page-specific title already above an embedded form. */
@@ -329,7 +331,7 @@ html { scroll-padding-top: 110px; }
   border: 0;
   background: transparent;
 }
-.migrated .gh-service-request .ghsr-note { width: auto; margin: 14px 0 0; font: 400 15px/1.6 Arial, sans-serif; }
+.migrated .gh-service-request .ghsr-note { width: auto; margin: 14px 0 0; font: 400 15px/1.6 var(--accent-font); }
 .migrated .gh-service-request .ghsr-note a { color: var(--ink); font-weight: 700; text-decoration: underline; }
 .migrated #gh-request-section #project-form {
   display: block;
@@ -339,10 +341,8 @@ html { scroll-padding-top: 110px; }
   border: none;
 }
 .migrated #gh-request-section .estimate form { margin-top: 20px; }
-.migrated .estimate fieldset label { max-width: 100%; }
-.migrated .estimate input[type="radio"] { flex: none; }
 .migrated .estimate select { text-overflow: ellipsis; }
-.migrated .estimate .button { font-family: var(--accent-font); }
+.migrated .estimate .button { font: 800 16px/1.2 var(--accent-font); }
 .request-retry button {
   margin: 6px 0 14px;
   font-weight: bold;
@@ -392,3 +392,14 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate [role="alert"] { color: #892b13; margin: 8px 0; font-weight: 700; }
 .migrated .estimate form .sample-note { margin: 0 0 14px; }
 .back-home { margin-top: 24px; }
+
+/* Every city on the home page opens its own page. Keep each name easy to tap. */
+.migrated .gh-site .gh-coverage-details ul { gap: 0 20px; font-size: 15px; }
+.migrated .gh-site .gh-coverage-details li a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-decoration-color: #a68500;
+  text-underline-offset: 4px;
+}

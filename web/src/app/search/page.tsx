@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { AuxiliaryNavigation } from "@/components/PageSeo";
 import { business } from "@/config/business";
@@ -24,7 +25,9 @@ export default async function SearchResults({ searchParams }: PageProps<"/search
         <ul className="search-list">
           {results.map(({ href, label }) => <li key={href}><a href={href}>{label}</a></li>)}
         </ul>
-      ) : <p>{query ? "No matching services. Try another keyword." : "Enter a keyword to search."}</p>}
+      ) : query ? (
+        <p>No matching services. Try another word, or <Link href="/contact/#gh-request-section" prefetch={false}>tell us what you need</Link> and we’ll reply by email.</p>
+      ) : <p>Enter a word to search, for example “leaky faucet”.</p>}
     </section>
   );
 }

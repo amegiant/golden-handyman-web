@@ -3,7 +3,7 @@
   "path": "/handyman-parker/",
   "kind": "city",
   "title": "Parker Handyman | Repairs & Assembly | Tim Golden Hands",
-  "description": "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work.",
+  "description": "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos.",
   "canonical": "https://golden-handyman.com/handyman-parker/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Parker Handyman | Repairs & Assembly | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work."
+      "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-parker/"
@@ -100,8 +100,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-4-web-portfolio-v2.jpg",
       "datePublished": "2026-11-27T01:00:17+00:00",
-      "dateModified": "2026-12-19T21:08:43+00:00",
-      "description": "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-parker/#breadcrumb"
       },
@@ -258,9 +258,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-parker-landing"> <section class="gh-shell gh-parker-hero" aria-labelledby="parker-title"><div><span class="gh-parker-kicker">Handyman repairs · Installation · Furniture assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Parker</span></nav><h1 id="parker-title">Handyman in Parker</h1>
-<p class="gh-lead">A small repair list can cover several different jobs. Tim Golden Hands serves Parker with general handyman repairs, garbage disposal installation and replacement, and furniture assembly.</p>
-<p>Tell us which task matters most, then add the other items you want considered. Product details and a clear description of the existing setup help us review the work before arranging a visit.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-parker-landing"> <section class="gh-shell gh-parker-hero" aria-labelledby="parker-title"><div><span class="gh-parker-kicker">Repairs · Installation · Assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Parker</span></nav><h1 id="parker-title">Handyman in Parker</h1>
+<p class="gh-lead">Patio furniture, a new garbage disposal, a door that sticks. In Parker we can put them all on one list, together with drywall, painting and deck repair.</p>
+<p>Tell us what to do first and add the rest below it. If you bought something new, send the link to it.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div><p class="gh-parker-small">Service at your property by arrangement. Share the work location and ZIP so coverage and access can be confirmed.</p>
 </div><figure><picture><source type="image/webp" srcset="/media/gallery-4-web-portfolio-v2-768x576.webp"></source><img src="/wp-content/uploads/2026/11/gallery-4-web-portfolio-v2-768x576.jpg" alt="Assembled outdoor sofa, chairs, table and loungers on a terrace" width="768" height="576" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>Patio furniture assembly in Parker, from <a href="/gallery/">Our Projects</a>.</figcaption></figure>
 </section>

@@ -151,7 +151,7 @@ export function LeadForm({ children, label = "Request an estimate", partner, onC
         <button className="button" type="submit" disabled={busy || (mode !== "ready" && mode !== "demo")}>
           {busy ? "Saving request…" : label}
         </button>
-        {!partner && <p className="confirmation-note">A request does not confirm a price or appointment.</p>}
+        {!partner && <p className="confirmation-note">We’ll reply by email. A request does not confirm a price or appointment.</p>}
       </div>
     </form>
   );

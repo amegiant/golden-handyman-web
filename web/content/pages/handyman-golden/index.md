@@ -100,7 +100,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043.jpeg",
       "datePublished": "2026-11-27T01:08:39+00:00",
-      "dateModified": "2026-12-19T22:10:33+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "Need a handyman in Golden? Get help with drywall patches, shelving, fence and gate repair, deck staining or a list of small jobs. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-golden/#breadcrumb"
@@ -258,9 +258,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-golden-landing"> <section class="gh-shell gh-golden-hero" aria-labelledby="golden-title"><div><span class="gh-golden-kicker">HOME REPAIRS &amp; INSTALLATION</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Golden</span></nav><h1 id="golden-title">Handyman in Golden, CO</h1>
-<p class="gh-lead">Need a wall patched, a shelf mounted or a fence fixed in Golden? We handle indoor repairs, deck maintenance and installation work at your home.</p>
-<p>Send a photo of the problem and one of the surrounding area. For several jobs, list the rooms and tell us which repair you want priced first.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-golden-landing"> <section class="gh-shell gh-golden-hero" aria-labelledby="golden-title"><div><span class="gh-golden-kicker">Indoor and outdoor repairs</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Golden</span></nav><h1 id="golden-title">Handyman in Golden, CO</h1>
+<p class="gh-lead">Need a wall patched, a shelf mounted or a fence fixed in Golden? We work inside and outside: drywall, doors, faucets, decks, gates and fences.</p>
+<p>Send one photo of the problem and one of the area around it. If you have several jobs, tell us which one to price first.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div><p class="gh-golden-small">Based in Denver. We travel to Golden by appointment.</p>
 </div><aside class="gh-golden-note"><span class="gh-golden-kicker">Plan the visit</span><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4313-1">Three details worth including</a></li><li><a href="#gh-topic-4313-2">Planning a visit</a></li><li><a href="#golden-services">Repair and installation work for your property</a></li><li><a href="#gh-topic-4313-4">Fence and deck repairs</a></li><li><a href="#golden-local">Check the address, parking and any property restrictions</a></li><li><a href="#golden-questions">Questions about arranging work in Golden</a></li></ul>
 </nav><h2 id="gh-topic-4313-1">Three details worth including</h2>

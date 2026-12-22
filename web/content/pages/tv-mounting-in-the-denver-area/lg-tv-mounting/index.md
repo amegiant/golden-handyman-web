@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does LG TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for LG TV Mounting?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-lg-secondary-logo-commons.png",
       "datePublished": "2026-11-10T19:28:06+00:00",
-      "dateModified": "2026-12-19T22:16:38+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does LG TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -449,7 +449,7 @@
 <p>Electrical work, new outlets and concealed wiring require a separate review and agreement. They are not included in a standard mounting request.</p>
 <section aria-labelledby="gh-lg-faq"><h2 id="gh-lg-faq">LG mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does LG TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for LG TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>

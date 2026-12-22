@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does Sony BRAVIA TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for Sony BRAVIA TV Mounting?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sony-logo-commons.png",
       "datePublished": "2026-11-10T19:29:03+00:00",
-      "dateModified": "2026-12-19T21:20:17+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does Sony BRAVIA TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -447,7 +447,7 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sony-faq"><h2 id="gh-sony-faq">Sony BRAVIA mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Sony BRAVIA TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for Sony BRAVIA TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>

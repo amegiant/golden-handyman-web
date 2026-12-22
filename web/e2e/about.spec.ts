@@ -4,16 +4,17 @@ test("About keeps the two-column portrait through tablet widths", async ({ page 
   await page.goto("/about/");
   const intro = page.locator(".gh-about-intro");
   const portrait = intro.locator(".gh-about-portrait");
-  const cards = page.locator(".gh-about-benefits .info-icon-content img");
+  const cards = page.locator(".gh-about-benefits .about-icon");
   await expect(cards).toHaveCount(5);
+  await expect(page.locator("main h1")).toHaveText("About Tim Golden Hands");
+  await expect(intro.getByRole("link", { name: "Request an estimate" })).toHaveAttribute("href", "/contact/#gh-request-section");
   const image = portrait.locator("img");
   await expect(image).toHaveCSS("object-position", "50% 0%");
   await expect(image).toHaveCSS("object-fit", "cover");
   const crumbs = page.getByRole("navigation", { name: "Breadcrumb" });
   await expect(crumbs).toBeVisible();
   await expect(intro).toHaveCSS("background-color", "rgb(244, 245, 241)");
-  await expect(page.locator(".gh-about-benefits > picture")).toBeHidden();
-  const panels = page.locator(".gh-about-benefits > div > div > div:has(.info-box-content)");
+  const panels = page.locator(".gh-about-benefits li");
   await expect(panels).toHaveCount(5);
   await expect(panels.first()).toHaveCSS("background-color", "rgb(255, 255, 255)");
   await expect(page.locator(".gh-about-benefits h3").first()).toHaveCSS("font-size", "18px");
@@ -37,7 +38,7 @@ test("About keeps the two-column portrait through tablet widths", async ({ page 
     expect(photo.height / covered.height).toBeLessThan(0.83);
     expect(photo.width / covered.width).toBeGreaterThan(0.26);
     const positions = await cards.evaluateAll(nodes =>
-      nodes.map(img => Math.round(img.getBoundingClientRect().top)));
+      nodes.map(icon => Math.round(icon.getBoundingClientRect().top)));
     if (width < 768) {
       expect(photo.y).toBeCloseTo(copy.y + copy.height, 0);
       expect(photo.width).toBe(width);

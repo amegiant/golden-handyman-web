@@ -2,8 +2,8 @@
 {
   "path": "/services/plumbing-fixtures/garbage-disposal-installation/",
   "kind": "service",
-  "title": "Garbage Disposal Installation and Replacement in Denver",
-  "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
+  "title": "Garbage Disposal Installation & Replacement | Denver, CO",
+  "description": "Disposal humming, leaking or dead? We replace garbage disposals in Denver and install first ones where the sink is ready. Send a photo under the sink.",
   "canonical": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Garbage Disposal Installation and Replacement in Denver"
+      "Garbage Disposal Installation & Replacement | Denver, CO"
     ],
     "og:description": [
-      "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate."
+      "Disposal humming, leaking or dead? We replace garbage disposals in Denver and install first ones where the sink is ready. Send a photo under the sink."
     ],
     "og:url": [
       "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/"
@@ -86,48 +86,48 @@
   ],
   "faq": [
     {
-      "question": "How much does Garbage Disposal Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "question": "How much does garbage disposal installation cost in Denver?",
+      "answer": "The price depends on the unit, the space under the sink, and the drain and power you already have. Send photos, and Tim gives you a price before the work starts."
     },
     {
-      "question": "Which areas do you cover for Garbage Disposal Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "question": "Which areas do you cover for garbage disposal installation?",
+      "answer": "Denver and the metro area: Aurora, Centennial, Littleton, Lakewood, Englewood, Greenwood Village, Parker, Golden and nearby cities. Add your ZIP code to the request, and we’ll confirm."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "It depends on the job. Tell us if you already have the disposal and what came with it. Tim tells you what the price covers before the work starts."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Put them all in one request. Tim can often do several small jobs in one visit."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send your ZIP code, a short description and a photo under the sink through the form on this page, or call {{business.phone}}. We reply by email. Tim gives you the final price before the work starts."
     },
     {
-      "question": "Does this include a new outlet or electrical wiring?",
-      "answer": "No. Wiring, outlet installation and circuit changes are outside the offered scope. The unit needs a suitable existing power arrangement."
+      "question": "Do you add an outlet or wiring?",
+      "answer": "No. The disposal needs working power under the sink. We don’t add outlets, wiring or circuits."
     },
     {
-      "question": "Are removal and drain changes included?",
-      "answer": "Old-unit removal steps and any additional drain or cabinet work need to be agreed in the estimate. If we replace the old unit, ask about adding haul-away to the replacement estimate. Standalone appliance collection is not offered."
+      "question": "Do you take out the old disposal?",
+      "answer": "Tell us in the request, and we’ll put the removal in your estimate. We can also haul the old unit away when we replace it. We don’t pick up old appliances as a separate job."
     },
     {
-      "question": "Will a more powerful disposal fit in the same space?",
-      "answer": "Not automatically. Compare the specific model's body dimensions, mounting system and drain outlet position with the existing setup. The horsepower rating alone does not confirm clearance or connection compatibility."
+      "question": "Will a stronger disposal fit in the same place?",
+      "answer": "Not always. The size, the mount and the drain position can be different. Send us the model, and we’ll compare it with your sink."
     },
     {
-      "question": "Does replacing the disposal also resolve a slow sink drain?",
-      "answer": "Do not assume that it will. Describe the slow drainage when requesting the estimate so the drain concern can be assessed separately from fitting the new unit. Any additional drain work needs its own agreed scope."
+      "question": "Will a new disposal fix a slow drain?",
+      "answer": "Not necessarily. The clog can be further down the pipe. Tell us about the slow drain, and we’ll look at it separately."
     },
     {
       "question": "Can you install a disposal where there has never been one?",
-      "answer": "Choose Discuss a new installation in the form. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service."
+      "answer": "Sometimes. The sink opening, the space, the drain and the power all have to be ready for it. Send photos, and we’ll tell you if it works."
     },
     {
-      "question": "Is this a disposal repair or a drain-clearing service?",
-      "answer": "This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation."
+      "question": "Do you repair disposals or clear drains?",
+      "answer": "This page is about a new disposal or a replacement. For a small clog, see sink drains and minor clogs. We don’t clear main sewer lines."
     }
   ],
   "schema": [
@@ -135,7 +135,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
-      "name": "Garbage Disposal Installation and Replacement in Denver",
+      "name": "Garbage Disposal Installation & Replacement | Denver, CO",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -147,8 +147,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:11:57+00:00",
-      "dateModified": "2026-12-09T13:04:43+00:00",
-      "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Disposal humming, leaking or dead? We replace garbage disposals in Denver and install first ones where the sink is ready. Send a photo under the sink.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/#breadcrumb"
       },
@@ -250,7 +250,7 @@
       "name": "Garbage Disposal Installation in Denver, CO",
       "serviceType": "Garbage Disposal Installation",
       "url": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/",
-      "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
+      "description": "Disposal humming, leaking or dead? We replace garbage disposals in Denver and install first ones where the sink is ready. Send a photo under the sink.",
       "provider": {
         "@type": [
           "Organization",
@@ -350,18 +350,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much does Garbage Disposal Installation cost in Denver?",
+          "name": "How much does garbage disposal installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The price depends on the unit, the space under the sink, and the drain and power you already have. Send photos, and Tim gives you a price before the work starts."
           }
         },
         {
           "@type": "Question",
-          "name": "Which areas do you cover for Garbage Disposal Installation?",
+          "name": "Which areas do you cover for garbage disposal installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver and the metro area: Aurora, Centennial, Littleton, Lakewood, Englewood, Greenwood Village, Parker, Golden and nearby cities. Add your ZIP code to the request, and we’ll confirm."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "It depends on the job. Tell us if you already have the disposal and what came with it. Tim tells you what the price covers before the work starts."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Put them all in one request. Tim can often do several small jobs in one visit."
           }
         },
         {
@@ -385,39 +385,39 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send your ZIP code, a short description and a photo under the sink through the form on this page, or call {{business.phone}}. We reply by email. Tim gives you the final price before the work starts."
           }
         },
         {
           "@type": "Question",
-          "name": "Does this include a new outlet or electrical wiring?",
+          "name": "Do you add an outlet or wiring?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Wiring, outlet installation and circuit changes are outside the offered scope. The unit needs a suitable existing power arrangement."
+            "text": "No. The disposal needs working power under the sink. We don’t add outlets, wiring or circuits."
           }
         },
         {
           "@type": "Question",
-          "name": "Are removal and drain changes included?",
+          "name": "Do you take out the old disposal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Old-unit removal steps and any additional drain or cabinet work need to be agreed in the estimate. If we replace the old unit, ask about adding haul-away to the replacement estimate. Standalone appliance collection is not offered."
+            "text": "Tell us in the request, and we’ll put the removal in your estimate. We can also haul the old unit away when we replace it. We don’t pick up old appliances as a separate job."
           }
         },
         {
           "@type": "Question",
-          "name": "Will a more powerful disposal fit in the same space?",
+          "name": "Will a stronger disposal fit in the same place?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not automatically. Compare the specific model's body dimensions, mounting system and drain outlet position with the existing setup. The horsepower rating alone does not confirm clearance or connection compatibility."
+            "text": "Not always. The size, the mount and the drain position can be different. Send us the model, and we’ll compare it with your sink."
           }
         },
         {
           "@type": "Question",
-          "name": "Does replacing the disposal also resolve a slow sink drain?",
+          "name": "Will a new disposal fix a slow drain?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Do not assume that it will. Describe the slow drainage when requesting the estimate so the drain concern can be assessed separately from fitting the new unit. Any additional drain work needs its own agreed scope."
+            "text": "Not necessarily. The clog can be further down the pipe. Tell us about the slow drain, and we’ll look at it separately."
           }
         },
         {
@@ -425,15 +425,15 @@
           "name": "Can you install a disposal where there has never been one?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Choose Discuss a new installation in the form. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service."
+            "text": "Sometimes. The sink opening, the space, the drain and the power all have to be ready for it. Send photos, and we’ll tell you if it works."
           }
         },
         {
           "@type": "Question",
-          "name": "Is this a disposal repair or a drain-clearing service?",
+          "name": "Do you repair disposals or clear drains?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation."
+            "text": "This page is about a new disposal or a replacement. For a small clog, see sink drains and minor clogs. We don’t clear main sewer lines."
           }
         }
       ]
@@ -443,76 +443,66 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2061"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Garbage Disposal Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11h48v10H8zM23 21v9h25v23H23zM28 53v6M23 43H12V30h-5M48 40h10v17M29 35h13m-13 6h13"></path></svg></span><h1>Garbage Disposal Installation and Replacement in Denver</h1>
-<div class="gh-service-promise">Fit a compatible disposal to your kitchen sink.</div><p class="gh-service-summary">Installing a first disposal or replacing one in Denver? Send the product link and a photo under the sink. We check the sink mount, cabinet clearance, drain and existing power setup before confirming the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-disposal-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2061-1">Replacement or a first-time disposal installation?</a></li><li><a href="#gh-topic-2061-2">What affects a garbage disposal installation estimate?</a></li><li><a href="#gh-topic-2061-3">A disposal replacement from our local work</a></li><li><a href="#gh-disposal-planning-title">Check the existing setup before choosing a disposal</a></li><li><a href="#gh-disposal-request-title">What to send for an installation estimate</a></li><li><a href="#gh-topic-2061-8">Garbage disposal installation and replacement questions</a></li></ul>
-</nav><section id="disposal-installation-scope"><h2 id="gh-topic-2061-1">Replacement or a first-time disposal installation?</h2>
-<p>For a replacement, send the old and new model details so we can review the existing sink, mounting and connections. For a first-time installation, tell us that no disposal is currently fitted: the available space, drainage and existing power need review before the work can be confirmed.</p>
-<p>A humming unit, a leak and a slow drain can have different causes. This service covers installation of an agreed compatible unit. If the main concern is water draining slowly, start with <a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">sink drains and minor clogs</a>; replacing the appliance is not automatically the solution.</p>
-</section> <section id="disposal-estimate"><h2 id="gh-topic-2061-2">What affects a garbage disposal installation estimate?</h2>
-<ul><li><strong>The unit and supplied parts:</strong> include the product link and tell us what you have already purchased. Confirm the unit, mounting kit and connection accessories in the estimate.</li><li><strong>The existing installation:</strong> access below the sink, the old mounting assembly and drain layout affect the work. Identify removal of the existing unit separately from taking it away.</li><li><strong>Related work:</strong> a dishwasher connection, a switch request or a separate drain concern needs to be described. New outlets, wiring and circuit changes remain outside this service.</li></ul>
-<p>Your estimate depends on the existing setup and selected unit. We agree on the work and price before starting. Planning another appliance change? Include <a href="/services/kitchen-bathroom-fittings/dishwasher-installation/">dishwasher installation</a> in the same request so the connected work can be scoped together.</p>
-</section> <section id="disposal-project-example"><h2 id="gh-topic-2061-3">A disposal replacement from our local work</h2>
-<p>In Centennial, we replaced a kitchen garbage disposal and installed a countertop air switch. <a href="/services/service-areas/centennial/#centennial-project-example">Read the Centennial disposal project example</a>. For a similar request, include the new model and whether a switch is already fitted; the setup still needs its own review.</p>
+<p class="gh-service-summary">Replacing a disposal or adding your first one? Send the product link and a photo under the sink. We check the mount, the space, the drain and the power before we agree on the job.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-disposal-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><section id="disposal-installation-scope"><h2 id="gh-topic-2061-1">Replacement or a first disposal?</h2>
+<p>A replacement is simpler when the new disposal uses the same mount as the old one. Send us both models if you can.</p>
+<p>For a first disposal, we look at the sink opening, the space below it, the drain and the power. If your kitchen is not ready for one, we tell you.</p>
+<p>A disposal that hums, leaks or won’t turn can have different causes. Just tell us what you see and hear. If the water only drains slowly, start with <a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">sink drains and minor clogs</a>.</p>
+</section> <section id="disposal-estimate"><h2 id="gh-topic-2061-2">What changes the price</h2>
+<ul><li><strong>The unit:</strong> tell us if you already have it and what came in the box.</li><li><strong>The space:</strong> a second bowl, a shelf or a water filter can make it harder to reach.</li><li><strong>Extra work:</strong> a dishwasher connection, an air switch or a drain problem.</li></ul>
+<p>Changing the dishwasher too? Put <a href="/services/kitchen-bathroom-fittings/dishwasher-installation/">dishwasher installation</a> in the same request.</p>
+</section> <section id="disposal-project-example"><h2 id="gh-topic-2061-3">A disposal we replaced in Centennial</h2>
+<p>In Centennial, we replaced a kitchen garbage disposal and installed a countertop air switch. <a href="/services/service-areas/centennial/#centennial-project-example">Read about this job</a>.</p>
 </section>
-<section class="gh-disposal-planning" aria-labelledby="gh-disposal-planning-title"><h2 id="gh-disposal-planning-title">Check the existing setup before choosing a disposal</h2>
-<p>A product’s horsepower does not establish whether it fits your kitchen. The mounting, space, drain position and power connection need to work together.</p>
-<div class="gh-disposal-checks"><div><h3>Model and mounting</h3>
-<p>Share the current model, if known, and the product link for the replacement. Include the supplied mounting parts and installation sheet. A familiar-looking mounting ring is not enough to confirm that it can be reused.</p>
-</div><div><h3>Cabinet and drain space</h3>
-<p>Compare the new unit’s dimensions and discharge position with the space below the sink. Mention a second bowl, fixed shelf, water filter or other equipment nearby. A wider photo helps show how the existing drain pipes fit around these items.</p>
-</div><div><h3>Dishwasher connection</h3>
-<p>Tell us whether the dishwasher drains through the current disposal. That connection needs to be considered with the selected model and its installation instructions; it should not be left out of the setup review.</p>
-</div><div><h3>Existing power arrangement</h3>
-<p>Describe whether the current unit has a plug or fixed wiring, and how it is switched on. Check which cord or connection accessories come with the new model. Wiring, outlet installation and circuit changes remain outside the offered scope.</p>
-</div></div></section>
-<section class="gh-disposal-request" aria-labelledby="gh-disposal-request-title"><h2 id="gh-disposal-request-title">What to send for an installation estimate</h2>
-<p>Tell us if this is a replacement or a new installation. Use Project details for the model, existing setup and reason for the change. If the old unit leaks, hums or has stopped working, describe the symptom without assuming which component caused it.</p>
-<ul><li>Keep a photo of the full under-sink area and the readable model label ready to share when details are clarified.</li><li>Mention slow drainage, visible pipe damage or cabinet damage separately from the disposal itself.</li><li>Confirm any requested removal, drain changes or haul-away in the estimate rather than assuming they are included.</li></ul>
-<h3>Prepare once the scope is agreed</h3>
-<p>Clear loose stored items from the cabinet and the route to the sink. Keep the new unit, instructions and supplied parts together. Leave the existing disposal and connections in place for the agreed work; do not dismantle them to gather information for the request.</p>
+<section class="gh-disposal-planning" aria-labelledby="gh-disposal-planning-title"><h2 id="gh-disposal-planning-title">What to check before you buy</h2>
+<p>Horsepower does not tell you if a disposal fits. These four things do:</p>
+<ul><li><strong>The mount.</strong> The ring under the sink has to match the new unit. A ring that looks the same may still be different.</li><li><strong>The space.</strong> Compare the height and the width of the unit with the space under your sink.</li><li><strong>The drain and the dishwasher.</strong> The drain outlet should line up with your pipes. If your dishwasher drains through the disposal, the new one needs that connection too.</li><li><strong>The power.</strong> Look if the old unit has a plug or fixed wires, and how you turn it on.</li></ul>
+</section>
+<section class="gh-disposal-request" aria-labelledby="gh-disposal-request-title"><h2 id="gh-disposal-request-title">What to send us</h2>
+<ul><li>A photo of everything under the sink, with the pipes and the cord.</li><li>The label with the model of the old disposal.</li><li>The link to the new one, if you have chosen it.</li><li>What is wrong: a noise, a leak, or it won’t start.</li></ul>
+<p>Please don’t take the old one out yourself. Clear the cabinet, and leave the rest to us.</p>
 </section>
 <section class="gh-hinge-brands" aria-labelledby="gh-disposal-brands-title"><div class="gh-eyebrow">CHECK THE COMPLETE INSTALLATION REQUIREMENTS</div><h2 id="gh-disposal-brands-title">Garbage disposal brands</h2>
-<p>InSinkErator, Moen and Waste King offer disposal models with different dimensions, mounts and connection requirements. Share both the old and proposed model when replacing a unit. We confirm the mounting parts, discharge position, dishwasher connection where present and suitable existing power; a similar horsepower rating or familiar brand is not a fit guarantee.</p>
-<div class="gh-hinge-brand-grid"><a href="https://www.insinkerator.com/en-us/shop/insinkerator/products/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-074.webp"></source><img src="/media/brand-074.png" alt="InSinkErator" width="508" height="318" loading="lazy" decoding="async" /></picture></span><strong>InSinkErator</strong><small>Disposal models and product details ↗</small></a><a href="https://www.moen.com/collections/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-088.webp"></source><img src="/media/brand-088.png" alt="Moen" width="521" height="124" loading="lazy" decoding="async" /></picture></span><strong>Moen</strong><small>Kitchen garbage disposals ↗</small></a><a href="https://www.wasteking.com/residential/disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-106.webp"></source><img src="/media/brand-106.png" alt="Waste King" width="521" height="59" loading="lazy" decoding="async" /></picture></span><strong>Waste King</strong><small>Residential disposal product lines ↗</small></a></div><p class="gh-hinge-brand-note">Links open official product information. Brand names identify equipment options; they do not imply a manufacturer partnership or certification.</p>
+<p>InSinkErator, Moen and Waste King disposals come in different sizes and use different mounts. Send us the model, and we’ll check that it fits.</p>
+<div class="gh-hinge-brand-grid"><a href="https://www.insinkerator.com/en-us/shop/insinkerator/products/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-074.webp"></source><img src="/media/brand-074.png" alt="InSinkErator" width="508" height="318" loading="lazy" decoding="async" /></picture></span><strong>InSinkErator</strong><small>Disposal models and product details ↗</small></a><a href="https://www.moen.com/collections/garbage-disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-088.webp"></source><img src="/media/brand-088.png" alt="Moen" width="521" height="124" loading="lazy" decoding="async" /></picture></span><strong>Moen</strong><small>Kitchen garbage disposals ↗</small></a><a href="https://www.wasteking.com/residential/disposals" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-106.webp"></source><img src="/media/brand-106.png" alt="Waste King" width="521" height="59" loading="lazy" decoding="async" /></picture></span><strong>Waste King</strong><small>Residential disposal product lines ↗</small></a></div><p class="gh-hinge-brand-note">These links open the makers’ own pages. We are not affiliated with these brands.</p>
 </section>
-<section class="gh-gsc-section"><h2 id="gh-topic-2061-7">Garbage disposal replacement and installation</h2>
-<p>Replacing a garbage disposal is usually simpler when the new unit uses the same type of mounting as the old one. Send the model or product link of the replacement and a photo of the space under the sink, including the drain pipes and the power cord or switch. If the old unit leaks, hums or will not turn, describe the symptom without guessing the cause.</p>
-<p>A new installation, where there has never been a disposal, needs a review of the sink opening, the space below, the drainage and the existing power. Wiring, new outlets and circuit changes are outside the offered scope, and we tell you if the location is not ready.</p>
-<p>We install and replace garbage disposals in Denver and nearby cities such as <a href="/handyman-golden/">Golden</a>. Include your ZIP code and we review the setup before confirming the work.</p>
+<section class="gh-gsc-section"><h2 id="gh-topic-2061-7">What is not included</h2>
+<ul><li>New outlets, wiring or circuits.</li><li>Main water and sewer lines.</li><li>Changes to the drain or the cabinet, unless they are in your estimate.</li><li>Pick-up of old appliances as a separate job.</li></ul>
+<p>We install and replace garbage disposals in Denver and nearby cities such as <a href="/handyman-golden/">Golden</a>.</p>
 </section>
-<h2 id="gh-topic-2061-8">Garbage disposal installation and replacement questions</h2>
-<div class="gh-added-faq"><h3>How much does Garbage Disposal Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
-<h3>Which areas do you cover for Garbage Disposal Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<h2 id="gh-topic-2061-8">Garbage disposal questions</h2>
+<h3>How much does garbage disposal installation cost in Denver?</h3>
+<p>The price depends on the unit, the space under the sink, and the drain and power you already have. Send photos, and Tim gives you a price before the work starts.</p>
+<h3>Which areas do you cover for garbage disposal installation?</h3>
+<p>Denver and the metro area: Aurora, Centennial, Littleton, Lakewood, Englewood, Greenwood Village, Parker, Golden and nearby cities. Add your ZIP code to the request, and we’ll confirm.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>It depends on the job. Tell us if you already have the disposal and what came with it. Tim tells you what the price covers before the work starts.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Put them all in one request. Tim can often do several small jobs in one visit.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
-</div><h3>Does this include a new outlet or electrical wiring?</h3>
-<p>No. Wiring, outlet installation and circuit changes are outside the offered scope. The unit needs a suitable existing power arrangement.</p>
-<h3>Are removal and drain changes included?</h3>
-<p>Old-unit removal steps and any additional drain or cabinet work need to be agreed in the estimate. If we replace the old unit, ask about adding haul-away to the replacement estimate. Standalone appliance collection is not offered.</p>
-<h3>Will a more powerful disposal fit in the same space?</h3>
-<p>Not automatically. Compare the specific model’s body dimensions, mounting system and drain outlet position with the existing setup. The horsepower rating alone does not confirm clearance or connection compatibility.</p>
-<h3>Does replacing the disposal also resolve a slow sink drain?</h3>
-<p>Do not assume that it will. Describe the slow drainage when requesting the estimate so the drain concern can be assessed separately from fitting the new unit. Any additional drain work needs its own agreed scope.</p>
+<p>Send your ZIP code, a short description and a photo under the sink through the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}. We reply by email. Tim gives you the final price before the work starts.</p>
+<h3>Do you add an outlet or wiring?</h3>
+<p>No. The disposal needs working power under the sink. We don’t add outlets, wiring or circuits.</p>
+<h3>Do you take out the old disposal?</h3>
+<p>Tell us in the request, and we’ll put the removal in your estimate. We can also haul the old unit away when we replace it. We don’t pick up old appliances as a separate job.</p>
+<h3>Will a stronger disposal fit in the same place?</h3>
+<p>Not always. The size, the mount and the drain position can be different. Send us the model, and we’ll compare it with your sink.</p>
+<h3>Will a new disposal fix a slow drain?</h3>
+<p>Not necessarily. The clog can be further down the pipe. Tell us about the slow drain, and we’ll look at it separately.</p>
 <h3>Can you install a disposal where there has never been one?</h3>
-<p>Mention the new installation in Project details. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service.</p>
-<h3>Is this a disposal repair or a drain-clearing service?</h3>
-<p>This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation.</p>
+<p>Sometimes. The sink opening, the space, the drain and the power all have to be ready for it. Send photos, and we’ll tell you if it works.</p>
+<h3>Do you repair disposals or clear drains?</h3>
+<p>This page is about a new disposal or a replacement. For a small clog, see <a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">sink drains and minor clogs</a>. We don’t clear main sewer lines.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
-<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/plumbing-fixtures/">More plumbing fixtures services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">Serving Denver, <a href="/services/service-areas/centennial/">Centennial</a> and Aurora. <a href="/services/service-areas/">View service areas</a>.</p>
+<p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/plumbing-fixtures/">More plumbing fixtures services</a> · <a href="/services/service-areas/">All service areas</a>.</p> <p class="gh-service-coverage">We work in Denver, <a href="/services/service-areas/centennial/">Centennial</a>, Aurora and nearby cities. <a href="/services/service-areas/">See all service areas</a>.</p>
 </article>
 <aside class="gh-service-aside"><div><div class="gh-eyebrow">YOUR PROJECT</div><h2>Let’s talk about your project</h2>
 <p>We’ll discuss the work and pricing with you.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="gh-eyebrow">RELATED SERVICES</div><a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">Sink Drains &amp; Minor Clogs</a><a href="/services/kitchen-bathroom-fittings/dishwasher-installation/">Dishwasher Installation</a></div></aside>
-</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Tell us what you have in mind</h2>
-<p>We’ll discuss the work and pricing, then agree on the next step.</p>
+</div><section class="gh-bottom-cta"><div class="gh-shell"><h2>Ready to replace that disposal?</h2>
+<p>Send a photo under the sink, and we’ll reply with the next step.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
 </section>
 </div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Garbage Disposal Installation</h2> <p>A few quick details help us review your request. Choose “Not sure” wherever you need help.</p>

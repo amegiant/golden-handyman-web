@@ -68,7 +68,6 @@ test("compresses up to five local samples and rejects unreadable, oversized or e
   await expect(page.locator("main").getByText(/does not confirm a price or appointment/i)).toHaveCount(1);
   await page.locator(".gh-request").first().click();
   await expect(form).toBeVisible();
-  await form.getByLabel("Garbage Disposal Installation", { exact: true }).check();
   const field = form.getByLabel("Photos (up to 5)");
   const status = form.locator("#photo-status");
   const buffer = await sharp({ create: { width: 2000, height: 1200, channels: 3, background: "#eed023" } }).png().toBuffer();
@@ -100,7 +99,7 @@ test("keeps each focused estimate control above the mobile contact bar", async (
   if (info.project.name !== "390") await page.setViewportSize({ width: 360, height: 670 });
   await page.goto(pages[1].url);
   await page.locator(".gh-request").first().click();
-  await page.locator(".estimate input[type=radio]").first().focus();
+  await page.locator('.estimate textarea[name="message"]').focus();
   const visited = [];
   for (let i = 0; i < 12; i++) {
     const state = await page.evaluate(() => {
@@ -111,10 +110,10 @@ test("keeps each focused estimate control above the mobile contact bar", async (
     });
     expect(state.visible, state.name ?? "control").toBe(true);
     visited.push(state.name);
-    if (state.name === "photos") break;
+    if (state.name === "name") break;
     await page.keyboard.press("Tab");
   }
-  expect(visited).toEqual(["work", "email", "phone", "reply", "zip", "name", "message", "photos"]);
+  expect(visited).toEqual(["message", "photos", "email", "phone", "zip", "name"]);
 });
 
 test("keeps booking and partner fields clear of the contact bar during keyboard entry", async ({ page }, info) => {
@@ -124,8 +123,8 @@ test("keeps booking and partner fields clear of the contact bar during keyboard 
     slots: [{ start: "2099-01-05T15:00:00.000Z", end: "2099-01-05T17:00:00.000Z", label: "Jan 5" }],
   } } }));
   for (const [path, kind, expected] of [
-    [pages[1].url, "booking", ["start", "email", "phone", "reply", "address", "zip", "name", "message"]],
-    ["/partners/", "partner", ["company", "email", "phone", "reply", "message", "properties"]],
+    [pages[1].url, "booking", ["start", "email", "phone", "address", "zip", "name", "message"]],
+    ["/partners/", "partner", ["company", "email", "phone", "message", "properties"]],
   ] as const) {
     await page.goto(path);
     const form = page.locator('form[data-intent="' + kind + '"]');

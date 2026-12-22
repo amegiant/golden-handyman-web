@@ -3,7 +3,7 @@
   "path": "/handyman-aurora/",
   "kind": "city",
   "title": "Aurora Handyman | Repairs & Installation | Tim Golden Hands",
-  "description": "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work.",
+  "description": "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-aurora/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Aurora Handyman | Repairs & Installation | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work."
+      "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-aurora/"
@@ -106,8 +106,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2.jpg",
       "datePublished": "2026-11-27T00:10:32+00:00",
-      "dateModified": "2026-12-19T22:10:17+00:00",
-      "description": "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-aurora/#breadcrumb"
       },
@@ -264,7 +264,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-aurora-landing"> <section class="gh-shell gh-aurora-hero" aria-labelledby="aurora-title"> <div><span class="gh-aurora-kicker">Repairs · Installation · Assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Aurora</span></nav><h1 id="aurora-title">Handyman in Aurora</h1> <p class="gh-lead">A sticking door, a damaged wall or a list of items to install: Tim Golden Hands helps Aurora customers plan practical repairs and installation work for their home, rental or office.</p> <p>Send the jobs you have in mind and your ZIP code. We’ll review the scope, access and any products involved before agreeing on the work.</p> <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div> <p class="gh-aurora-small">A request starts a conversation; it does not confirm a price or appointment.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-aurora-landing"> <section class="gh-shell gh-aurora-hero" aria-labelledby="aurora-title"> <div><span class="gh-aurora-kicker">Repairs · Installation · Maintenance</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Aurora</span></nav><h1 id="aurora-title">Handyman in Aurora</h1> <p class="gh-lead">A door that won’t close, a hole in the wall, a mailbox that needs a new post? We fix small things like these in Aurora. We also take on longer lists for homes, rentals and offices.</p>
+<p>Write down everything that needs work, add photos and your ZIP code, and we’ll go through the list with you before we agree on a price.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div> <p class="gh-aurora-small">A request starts a conversation; it does not confirm a price or appointment.</p>
 </div> <figure><picture><source type="image/webp" srcset="/media/gallery-6-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg" alt="Black mailbox mounted on a post beside a residential curb" width="768" height="1024" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>Mailbox installation in Aurora · from our project gallery. <a href="/services/handyman-repairs/mailbox-installation/">View mailbox installation</a></figcaption></figure> </section>
 <section class="gh-city-local gh-city-extra" aria-label="About handyman work in Aurora"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4289-1">Handyman work in Aurora</a></li><li><a href="#aurora-services">Repairs and installations for your Aurora job list</a></li><li><a href="#aurora-project">A mailbox mounted on its post</a></li><li><a href="#aurora-request">Help us understand your repair list</a></li><li><a href="#aurora-questions">Planning handyman work in Aurora</a></li><li><a href="#gh-topic-4289-8">Aurora handyman FAQ</a></li></ul>
 </nav><h2 id="gh-topic-4289-1">Handyman work in Aurora</h2>

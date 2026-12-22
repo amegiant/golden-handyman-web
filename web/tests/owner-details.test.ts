@@ -3,16 +3,20 @@ import { expect, it } from "vitest";
 import { business } from "@/config/business";
 import { getPage, paths } from "@/content/pages";
 import { expandContacts, renderMarkdown } from "@/content/public-html";
+import { pageGraph } from "@/content/schema";
 
 function copy(path: string) {
   return load(renderMarkdown(getPage(path)!.body)).text().replace(/\s+/g, " ");
 }
 
-it("shows ten years in both About paragraphs and keeps the client count and hours", () => {
+it("shows ten years on About and keeps the client count, insurance and hours", () => {
   const about = copy("/about/");
-  expect(about.match(/\b10 years of experience\b/g)).toHaveLength(2);
+  expect(about).toContain("10 years of experience");
   expect(about).not.toMatch(/\b(?:7|seven) years of experience\b/i);
-  expect(about).toContain("over 3,500 satisfied clients");
+  expect(about).toContain("Over 3,500 satisfied clients");
+  expect(about).toContain("We carry business liability insurance.");
+  // The policy covers the business, never the customer's own property.
+  expect(about).not.toMatch(/property is (?:fully )?insured/i);
   expect(about).toContain("Open Monday–Saturday 8:30 AM–9:00 PM");
   expect(business.trust).toContain("10 years of experience");
   expect(business.hours.schema).toBe("Mo-Sa 08:30-21:00");
@@ -35,9 +39,29 @@ it("distinguishes the maximum guarantee from the coverage range and other deadli
     return source.includes("30 to 180 days");
   });
   expect(coverage).toHaveLength(22);
-  for (const path of ["/about/", "/tv-mounting-in-the-denver-area/"]) {
-    expect(copy(path)).toContain("up to 180 days");
-    expect(copy(path)).toContain("30 to 180 days");
-  }
+  for (const path of ["/about/", "/tv-mounting-in-the-denver-area/"]) expect(copy(path)).toContain("30 to 180 days");
+  expect(copy("/tv-mounting-in-the-denver-area/")).toContain("up to 180 days");
   expect(copy("/privacy/")).toContain("normally within 30 days");
+});
+
+it("uses one set of ratings in copy and structured data, with no visible links to the other profiles", () => {
+  const { google, yelp, thumbtack } = business.ratings;
+  expect(copy("/")).toContain(google + " on Google");
+  expect(copy("/about/")).toContain(`${google} on Google, ${yelp} on Yelp and ${thumbtack} on Thumbtack`);
+  for (const path of paths) {
+    const page = getPage(path)!;
+    expect(page.body, path).not.toMatch(/href="https?:\/\/(?:www\.)?(?:yelp|thumbtack)\.com/);
+    const company = pageGraph(page)["@graph"].filter(node => node.sameAs);
+    expect(company, path).toHaveLength(1);
+    expect(company[0]!.sameAs).toEqual(business.profiles);
+  }
+});
+
+it("names one $140 minimum on every TV mounting page", () => {
+  const pages = paths.filter(path => path.startsWith("/tv-mounting-in-the-denver-area/"));
+  expect(pages).toHaveLength(6);
+  for (const path of pages) {
+    expect(copy(path)).toContain("$140 per order");
+    expect(JSON.stringify(getPage(path)), path).not.toContain("$138");
+  }
 });

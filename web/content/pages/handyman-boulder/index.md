@@ -3,7 +3,7 @@
   "path": "/handyman-boulder/",
   "kind": "city",
   "title": "Handyman in Boulder, CO | Tim Golden Hands",
-  "description": "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate.",
+  "description": "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-boulder/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Boulder, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate."
+      "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-boulder/"
@@ -88,8 +88,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2.jpg",
       "datePublished": "2026-12-01T05:08:10+00:00",
-      "dateModified": "2026-12-19T21:21:41+00:00",
-      "description": "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-boulder/#breadcrumb"
       },
@@ -175,9 +175,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-boulder-landing"><section class="gh-shell gh-boulder-hero" aria-labelledby="boulder-title"><div><span class="gh-boulder-kicker">Plan repairs around how the property is used</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Boulder</span></nav><h1 id="boulder-title">Handyman Services in Boulder, CO</h1>
-<p class="gh-lead">Between a home office, rental, and shared building, the same shelf or door repair can have different access requirements. Share which locations need attention and what has to stay usable while work is underway.</p>
-<p>We serve Boulder. Include the ZIP and any loading, parking or quiet-hour instructions so the visit can be planned accurately.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-boulder-landing"><section class="gh-shell gh-boulder-hero" aria-labelledby="boulder-title"><div><span class="gh-boulder-kicker">Homes · Rentals · Offices</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Boulder</span></nav><h1 id="boulder-title">Handyman Services in Boulder, CO</h1>
+<p class="gh-lead">We work in Boulder homes, rentals and offices. We hang shelves and whiteboards, repair doors and drywall, paint rooms and assemble furniture.</p>
+<p>Live or work in a shared building? Tell us about parking, loading and quiet hours, so the visit goes smoothly.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture><source type="image/webp" srcset="/media/gallery-10-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg" alt="Whiteboard mounted on an interior wall" width="768" height="1024" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
 </section>
 <section class="gh-boulder-section" aria-labelledby="boulder-work"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#boulder-work">Plan your Boulder repair or installation</a></li><li><a href="#boulder-faq">Before you request an estimate</a></li></ul>

@@ -53,7 +53,7 @@ test("offers only free windows, keeps form values after a conflict and sends the
   await expect(form.getByLabel("Phone number")).not.toHaveAttribute("required", "");
   await expect(form.getByLabel("Service address and city")).toHaveAttribute("required", "");
   await form.getByLabel("Email address").fill("booking@example.invalid");
-  await expect(form.getByLabel("How should we reply?")).toHaveValue("Email");
+  await expect(form.getByLabel("How should we reply?")).toHaveCount(0);
   await form.getByLabel("Service address and city").fill("Fixture street");
   await form.getByLabel("ZIP code").fill("00000");
   const send = form.getByRole("button", { name: "Request this time" });

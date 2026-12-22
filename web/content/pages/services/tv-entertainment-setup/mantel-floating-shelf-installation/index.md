@@ -465,7 +465,7 @@
 <h3>Floating shelves on a media wall</h3>
 <p>Tell us what the shelves will hold and provide their width, depth and mounting hardware. We review suitable support and the layout around the TV, outlets and nearby fixtures. A product’s advertised capacity is not automatically the capacity of every wall installation.</p>
 <h3>What to include in your estimate request</h3>
-<ul><li>The mantel or shelf model, quantity, dimensions and instruction link.</li><li>A photo of the full wall and any existing brackets, mantel or damaged finish.</li><li>Your preferred position and what you plan to place on each shelf.</li><li>Whether the wall is drywall, masonry or another finish, if known; “Not sure yet” is fine.</li></ul>
+<ul><li>The mantel or shelf model, quantity, dimensions and instruction link.</li><li>A photo of the full wall and any existing brackets, mantel or damaged finish.</li><li>Your preferred position and what you plan to place on each shelf.</li><li>Whether the wall is drywall, masonry or another finish, if you know.</li></ul>
 <p><a class="gh-request" href="#request-estimate">Request a mantel or floating shelf estimate</a> with your city or ZIP code. Use Project details for the model details and any removal or wall repairs that may be needed. Keep the supplied mounting parts and instructions together for the visit.</p>
 </section>
 <section class="gh-mantel-brand-reference" aria-labelledby="gh-mantel-brands-title"><h2 id="gh-mantel-brands-title">Mantel and floating shelf brands we work with</h2>

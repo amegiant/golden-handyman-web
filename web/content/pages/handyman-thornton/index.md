@@ -3,7 +3,7 @@
   "path": "/handyman-thornton/",
   "kind": "city",
   "title": "Handyman in Thornton, CO | Tim Golden Hands",
-  "description": "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate.",
+  "description": "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-thornton/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Thornton, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate."
+      "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-thornton/"
@@ -88,8 +88,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2.jpg",
       "datePublished": "2026-12-01T05:08:09+00:00",
-      "dateModified": "2026-12-19T22:13:07+00:00",
-      "description": "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-thornton/#breadcrumb"
       },
@@ -175,9 +175,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-thornton-landing"><section class="gh-shell gh-thornton-hero" aria-labelledby="thornton-title"><div><span class="gh-thornton-kicker">Plan the setup for your new rooms</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Thornton</span></nav><h1 id="thornton-title">Handyman Services in Thornton, CO</h1>
-<p class="gh-lead">New furniture, blinds and wall-mounted items often arrive at different times. Make a list of what is already delivered and what is still on order, then we can plan work that is ready to go.</p>
-<p>For multiple rooms or floors, include a quick count by room and mention any heavy boxes or stairs.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-thornton-landing"><section class="gh-shell gh-thornton-hero" aria-labelledby="thornton-title"><div><span class="gh-thornton-kicker">Assembly · Mounting · Repairs</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Thornton</span></nav><h1 id="thornton-title">Handyman Services in Thornton, CO</h1>
+<p class="gh-lead">Setting up a new place in Thornton? We assemble furniture and gym equipment, hang blinds, mount TVs and put up shelves, room by room.</p>
+<p>Already settled in? We also repair drywall, doors, faucets and decks. Send a list by room and tell us what has already arrived.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture><source type="image/webp" srcset="/media/gallery-7-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg" alt="Home gym equipment assembled indoors" width="768" height="1024" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
 </section>
 <section class="gh-thornton-section" aria-labelledby="thornton-work"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#thornton-work">Plan your Thornton repair or installation</a></li><li><a href="#thornton-faq">Before you request an estimate</a></li></ul>

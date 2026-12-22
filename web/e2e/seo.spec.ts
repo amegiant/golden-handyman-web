@@ -85,7 +85,7 @@ test("serves XML, the declared index and original social tags in the document he
   const index = await request.get("/sitemap_index.xml");
   expect(index.headers()["content-type"]).toMatch(/^application\/xml/);
   const maps = parseSitemap(await index.text()).locations;
-  expect(maps).toHaveLength(3);
+  expect(maps).toHaveLength(2);
   for (const url of maps) {
     const response = await request.get(new URL(url).pathname);
     expect(response.status()).toBe(200);

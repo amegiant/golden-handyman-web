@@ -30,11 +30,11 @@ export default function Partners() {
                 {partner.logo && <Image src={partner.logo} width={184} height={80} alt="" unoptimized />}
                 <h2>{partner.name}</h2>
                 <p>{partner.description}</p>
-                <a href={partner.href} rel="external noreferrer">Visit {partner.name} <span aria-hidden="true">↗</span></a>
+                <a href={partner.href} target="_blank" rel="external noreferrer">Visit {partner.name} <span aria-hidden="true">↗</span></a>
               </li>
             ))}
           </ul>
-        ) : <p className="lead">No partner profiles are published yet.</p>}
+        ) : <p className="lead">Do you work with homes, rentals or offices around Denver? We’d like to hear from you.</p>}
       </section>
       {faq.length > 0 && <section className="shell">
         <h2>Frequently asked questions</h2>
@@ -45,7 +45,7 @@ export default function Partners() {
           <div className="eyebrow">Partnership inquiries</div>
           <h2 id="partner-heading">Become a partner</h2>
           <p>Are you a real estate agent, property manager, tradesperson or supplier in the Denver area? Tell us about your work and how you’d like to work together.</p>
-          <p>Please leave out client names and property addresses.</p>
+          <p>We’ll reply by email. Please leave out client names and property addresses.</p>
         </div>
         <div className="enhance" data-partner-root><PartnerForm /></div>
       </section>

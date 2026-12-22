@@ -26,6 +26,10 @@ it("rejects staging links, robot directives and early vendor tags in built publi
   expect(inspectPage("/", sample + '<meta property="og:image" content="https://other.invalid/pic">').issues)
     .toContain("Open Graph asset");
   expect(inspectPage("/", sample + '<script src="https://www.clarity.ms/tag/fixture"></script>').immediateTags).toBe(true);
+  const list = "/category/blog/";
+  const page = sample.replaceAll(url, business.origin + list);
+  expect(inspectPage(list, page).issues).toEqual(["missing noindex"]);
+  expect(inspectPage(list, page.replace("</head>", '<meta name="robots" content="noindex, follow"></head>')).issues).toEqual([]);
   expect(protection(null, true)).toBe(true);
   expect(protection("index, googlebot: noIndex", true)).toBe(false);
   expect(protection(null, false)).toBe(false);

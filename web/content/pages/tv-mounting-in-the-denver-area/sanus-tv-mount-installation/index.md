@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does SANUS TV Mount Installation cost in Denver?",
-      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for SANUS TV Mount Installation?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sanus-logo-official.png",
       "datePublished": "2026-11-10T19:30:19+00:00",
-      "dateModified": "2026-12-19T22:16:43+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does SANUS TV Mount Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -447,7 +447,7 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sanus-faq"><h2 id="gh-sanus-faq">SANUS installation questions</h2>
 <div class="gh-added-faq"><h3>How much does SANUS TV Mount Installation cost in Denver?</h3>
-<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for SANUS TV Mount Installation?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>

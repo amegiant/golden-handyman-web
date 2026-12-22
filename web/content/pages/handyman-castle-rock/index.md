@@ -3,7 +3,7 @@
   "path": "/handyman-castle-rock/",
   "kind": "city",
   "title": "Castle Rock Handyman | Repairs & Assembly | Tim Golden Hands",
-  "description": "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work.",
+  "description": "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-castle-rock/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Castle Rock Handyman | Repairs & Assembly | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work."
+      "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-castle-rock/"
@@ -106,8 +106,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web.jpg",
       "datePublished": "2026-12-01T05:08:12+00:00",
-      "dateModified": "2026-12-19T22:07:27+00:00",
-      "description": "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-castle-rock/#breadcrumb"
       },
@@ -264,9 +264,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-castle-rock-landing"><section class="gh-shell gh-castle-rock-hero" aria-labelledby="castle-rock-title"><div><span class="gh-castle-rock-kicker">Plan before hauling a heavy item into position</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Castle Rock</span></nav><h1 id="castle-rock-title">Handyman Services in Castle Rock, CO</h1>
-<p class="gh-lead">A boxed vanity, a large TV and a set of shelving all involve different handling and attachment. Tell us where each item is now and where it will go; we’ll confirm the work and any access considerations before quoting.</p>
-<p>Include the ZIP, the intended installation level, the number of steps and whether another person is needed to lift something safely.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-castle-rock-landing"><section class="gh-shell gh-castle-rock-hero" aria-labelledby="castle-rock-title"><div><span class="gh-castle-rock-kicker">Installation · Mounting · Repairs</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Castle Rock</span></nav><h1 id="castle-rock-title">Handyman Services in Castle Rock, CO</h1>
+<p class="gh-lead">A vanity still in its box, a big TV, shelves nobody has time to hang? We install, mount and assemble in Castle Rock. We also fix doors, drywall and decks.</p>
+<p>Tell us which floor the work is on and how many steps there are. If something is heavy, we plan how to lift it before the visit.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div></div><figure><picture><source type="image/webp" srcset="/media/gallery-5-web-768x576.webp"></source><img src="/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg" alt="Over-range microwave fitted above a stove" width="768" height="576" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>From the Tim Golden Hands Denver-area portfolio. <a href="/gallery/">See more of our work</a>.</figcaption></figure>
 </section>
 <section class="gh-city-local gh-city-extra" aria-label="About handyman work in Castle Rock"><div class="gh-shell"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4366-1">Handyman work in Castle Rock</a></li><li><a href="#castle-rock-work">Plan your Castle Rock repair or installation</a></li><li><a href="#castle-rock-faq">Before you request an estimate</a></li><li><a href="#gh-topic-4366-4">Main handyman services in Castle Rock</a></li><li><a href="#gh-topic-4366-5">How booking works in Castle Rock</a></li><li><a href="#gh-topic-4366-6">Castle Rock handyman FAQ</a></li></ul>

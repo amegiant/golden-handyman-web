@@ -28,7 +28,8 @@ export function parseDocument(value: string, path: string): SitePage {
     if (!rules || /<|@import|url\s*\(|javascript:|https?:|image-set\s*\(/i.test(rules)) {
       throw new Error("Unrecognized style at " + path);
     }
-    return rules;
+    // The migrated rules name the old body font. The site now uses one typeface.
+    return rules.replace(/Arial,(?:Helvetica,)?sans-serif/g, "var(--accent-font)");
   }).join("\n");
   return { ...fields, css, body: body.join("---\n").trim() };
 }

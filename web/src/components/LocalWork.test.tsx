@@ -69,7 +69,8 @@ it("keeps the 46 original documents intact with and without keyless server data"
       expect(html(".service-reviews [data-crm=reviews]")).toHaveLength(1);
       html(".service-more > .local-projects, .service-reviews [data-crm=reviews]").remove();
     }
-    html(".local-story,[data-crm=rating]").remove();
+    html(".local-story,.trust-ratings").remove();
+    empty(".trust-ratings").remove();
     expect(html("body").html() === empty("body").html(), page.path).toBe(true);
   }
   expect(received.sort()).toEqual(pages.map(page => page.city ?? "overview").sort());

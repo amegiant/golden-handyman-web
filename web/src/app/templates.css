@@ -13,12 +13,8 @@
 .estimate p { margin-top: 12px; font-size: 14px; }
 .estimate form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .estimate form .wide { grid-column: 1 / -1; }
-.estimate label, .estimate legend { font-weight: 700; }
-.estimate fieldset { padding: 0; margin: 0; min-width: 0; border: 0; }
-.estimate legend { padding: 0; }
-.estimate fieldset label { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; padding: 6px 12px; margin: 6px 6px 0 0; background: white; border: 1px solid var(--line); border-radius: 6px; }
-.estimate fieldset input { accent-color: var(--ink); }
-.estimate :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
+.estimate label { font-weight: 700; }
+.estimate :is(input, textarea, select) {
   display: block;
   font-weight: 400;
   width: 100%;

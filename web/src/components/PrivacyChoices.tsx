@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
 import { choose, permitted, preference, preferenceKey, type AnalyticsConfig, type Permission } from "@/lib/measurement";
+
+// A plain anchor works in the small browser bundle, where Next's router is not loaded.
+const policy = { href: "/privacy/" };
 
 function analyticsOnly(config: AnalyticsConfig) {
   return config.ga && !config.ads && !config.gtm && !config.clarity && !config.pixel && !config.enhanced;
@@ -12,7 +14,6 @@ function analyticsOnly(config: AnalyticsConfig) {
 export function PrivacyChoices() {
   const path = usePathname();
   const [config, setConfig] = useState<AnalyticsConfig | null>(null);
-  const [inline, setInline] = useState<HTMLDivElement | null>(null);
   const [visible, setVisible] = useState(false);
   const [enhanced, setEnhanced] = useState(false);
   const active = useRef(false);
@@ -20,7 +21,6 @@ export function PrivacyChoices() {
   useEffect(() => {
     if (location.pathname.startsWith("/admin/")) return;
     const controller = new AbortController();
-    let slot: HTMLDivElement | undefined;
     if ((navigator as Navigator & { globalPrivacyControl?: boolean }).globalPrivacyControl) {
       choose("declined");
       return;
@@ -30,20 +30,6 @@ export function PrivacyChoices() {
       .then(({ config }: { config: AnalyticsConfig | null }) => {
         if (!config || controller.signal.aborted) return;
         const saved = preference();
-        // Leave the estimate and call controls reachable before any cookie decision.
-        if (!saved && analyticsOnly(config)) {
-          const title = document.querySelector("main h1");
-          const actions = title?.parentElement?.querySelector(":scope > .gh-actions");
-          const next = (actions ?? title)?.nextElementSibling;
-          // Avoid shifting the service guarantees and introductory copy on slow connections.
-          const anchor = next?.matches(actions ? ".trust" : "p, .entry-meta") ? next : actions ?? title;
-          if (anchor) {
-            slot = document.createElement("div");
-            slot.className = "ga-consent-slot";
-            anchor.after(slot);
-            setInline(slot);
-          }
-        }
         setConfig(config);
         setVisible(!saved);
         setEnhanced(config.enhanced && saved === "enhanced");
@@ -60,7 +46,7 @@ export function PrivacyChoices() {
       if (event.key === preferenceKey && active.current && !permitted()) location.reload();
     };
     window.addEventListener("storage", sync);
-    return () => { controller.abort(); slot?.remove(); window.removeEventListener("storage", sync); };
+    return () => { controller.abort(); window.removeEventListener("storage", sync); };
   }, []);
 
   useEffect(() => {
@@ -90,20 +76,18 @@ export function PrivacyChoices() {
   return (
     <>
       <button type="button" className="privacy-choices" aria-expanded={visible}
-        onClick={() => { setInline(null); setEnhanced(preference() === "enhanced"); setVisible(true); }}>Cookie settings</button>
-      {visible && inline && createPortal(
-        <aside className="ga-consent-inline" aria-label="Optional cookies" data-clarity-mask="true">
-          <span>Allow Google Analytics cookies for visits and requests?</span>
+        onClick={() => { setEnhanced(preference() === "enhanced"); setVisible(true); }}>Cookie settings</button>
+      {visible && (analyticsOnly(config) ? (
+        // One slim line at the bottom. It leaves the page and the call and text buttons in reach.
+        <aside className="cookie-bar" aria-label="Optional cookies" data-clarity-mask="true">
+          <p>Allow Google Analytics cookies? <a {...policy}>Privacy policy</a></p>
           <button type="button" onClick={() => decide("declined")}>Decline</button>
           <button type="button" onClick={() => decide("allowed")}>Allow</button>
-        </aside>, inline,
-      )}
-      {visible && !inline && (
+        </aside>
+      ) : (
         <aside className="cookie-notice" aria-label="Optional cookies" data-clarity-mask="true">
           <strong>Optional cookies</strong>
-          <p>{analyticsOnly(config)
-            ? "Allow Google Analytics to measure visits and service requests?"
-            : "Allow analytics, advertising measurement and session recordings to help improve this site."}
+          <p>Allow analytics, advertising measurement and session recordings to help improve this site.
             {" "}You can call or request service either way.</p>
           {config.enhanced && (
             <label>
@@ -116,7 +100,7 @@ export function PrivacyChoices() {
             <button type="button" className="button" onClick={() => decide(enhanced ? "enhanced" : "allowed")}>Allow</button>
           </div>
         </aside>
-      )}
+      ))}
     </>
   );
 }

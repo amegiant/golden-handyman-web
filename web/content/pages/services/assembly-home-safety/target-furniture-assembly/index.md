@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:31:04+00:00",
-      "dateModified": "2026-12-19T22:15:13+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "Target Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/target-furniture-assembly/#breadcrumb"
@@ -390,9 +390,7 @@
 <p>A room update often arrives as several products rather than one complete kit. Send each product link, its brand or model, quantity and current condition. Include the Target item number if you have it, and keep the matching carton labels and instructions with each piece.</p>
 <ul><li><strong>Bedroom furniture:</strong> identify the bed size, storage drawers or headboard components, plus each dresser and nightstand. Tell us which items need assembly and which are already in place.</li><li><strong>Home-office furniture:</strong> list the desk, shelving and any attached storage separately. Show the final layout and mention a hutch, return or drawers that are part of the model.</li><li><strong>Living-room storage:</strong> send the finished dimensions and intended location of bookcases, cabinets or media furniture. Note doors, baseboards, outlets and any required wall restraint.</li></ul>
 <p>For a Denver-area apartment or home, explain where the delivered boxes are now and where the furniture should stand. Include stairs, elevator reservations and narrow doorways. Moving heavy cartons, removing old furniture and taking away packaging are not assumed to be part of assembly; ask about the actual work needed before booking.</p>
-<h3>Check whether you already bought a separate assembly service</h3>
-<p>Target also lists assembly services powered by Handy. If your order includes one, check its confirmation and booking details before arranging another visit. Tim Golden Hands is a separate independent service and does not manage that booking or its terms.</p>
-<div class="gh-brand-resource-grid"><a class="gh-brand-resource" href="https://www.target.com/help/article/000057413" rel="noopener noreferrer"><strong>Target heavy-item delivery options</strong>Check where the carrier places the product and what delivery excludes.</a><a class="gh-brand-resource" href="https://www.target.com/c/furniture-assembly-powered-by-handy/-/N-xluim" rel="noopener noreferrer"><strong>Target’s separate assembly listing</strong>Review your order if assembly was purchased through Target.</a></div><p>Before the visit, have all cartons available, set aside the correct instruction books and keep small parts labeled. Photograph missing fittings, damaged panels or any step already completed. Product replacement or a return should be addressed with the retailer or manufacturer; our estimate does not promise replacement parts.</p>
+<div class="gh-brand-resource-grid"><a class="gh-brand-resource" href="https://www.target.com/help/article/000057413" rel="noopener noreferrer"><strong>Target heavy-item delivery options</strong>Check where the carrier places the product and what delivery excludes.</a></div><p>Before the visit, have all cartons available, set aside the correct instruction books and keep small parts labeled. Photograph missing fittings, damaged panels or any step already completed. Product replacement or a return should be addressed with the retailer or manufacturer; our estimate does not promise replacement parts.</p>
 </section>
 <h2 id="gh-topic-2829-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Target Furniture Assembly cost in Denver?</h3>

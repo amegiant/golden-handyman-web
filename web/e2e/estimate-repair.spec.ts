@@ -39,28 +39,32 @@ test("a failed configuration lookup can be retried without losing a draft or sen
   expect(posts).toBe(0);
 });
 
-test("the city picker carries the requested service through the isolated demo endpoint", async ({ page }) => {
-  const url = "/handyman-broomfield/";
+test("asks for the work in the visitor's own words and names the service only on its own page", async ({ page }) => {
   const post: string[] = [];
   await page.route("**/api/lead", route => {
     if (route.request().method() === "POST") post.push(route.request().postData() || "");
     return route.continue();
   });
-  await page.goto(url + "#request-estimate");
-  const form = page.locator('form[data-intent="estimate"]');
-  await expect(form).toContainText("Local test only");
-  await expect(page.locator(".project-fields")).toHaveCount(0);
-  await expect(form.locator("select[name=service] option")).toHaveCount(106);
-  await form.locator("select[name=service]").selectOption({ label: "Samsung TV Mounting" });
-  await expect(form.getByLabel("Email address")).toHaveAttribute("required", "");
-  await expect(form.getByLabel("Phone number (optional)")).not.toHaveAttribute("required");
-  await form.getByLabel("Email address").fill("test@example.invalid");
-  await form.getByLabel("ZIP code").fill("00000");
-  await form.getByLabel("Project details").fill("Synthetic check.");
-  await page.waitForTimeout(1600);
-  await form.getByRole("button", { name: "Request an estimate" }).click();
-  await expect(page).toHaveURL(/\/thank-you\/\?demo=1$/);
-  expect(post).toHaveLength(1);
-  expect(post[0]).toContain('name="service"\r\n\r\nSamsung TV Mounting');
-  expect(post[0]).toContain('name="submitPage"\r\n\r\n' + url);
+  const city = "/handyman-broomfield/";
+  const service = tv + "samsung-tv-mounting/";
+  for (const url of [city, service]) {
+    await page.goto(url + "#request-estimate");
+    const form = page.locator('form[data-intent="estimate"]');
+    await expect(form).toContainText("Local test only");
+    await expect(page.locator(".project-fields")).toHaveCount(0);
+    await expect(form.locator('select, input[type="radio"], input[type="checkbox"]')).toHaveCount(0);
+    await expect(form.locator("[name=message], [name=email], [name=zip]").first()).toHaveAttribute("name", "message");
+    await expect(form.getByLabel("Email address")).toHaveAttribute("required", "");
+    await expect(form.getByLabel("Phone number (optional)")).not.toHaveAttribute("required");
+    await form.getByLabel("Project details").fill("Synthetic check.");
+    await form.getByLabel("Email address").fill("test@example.invalid");
+    await form.getByLabel("ZIP code").fill("00000");
+    await page.waitForTimeout(1600);
+    await form.getByRole("button", { name: "Request an estimate" }).click();
+    await expect(page).toHaveURL(/\/thank-you\/\?demo=1$/);
+    expect(post.at(-1)).toContain('name="submitPage"\r\n\r\n' + url);
+  }
+  expect(post).toHaveLength(2);
+  expect(post[0]).not.toMatch(/name="(?:service|work)"/);
+  expect(post[1]).toContain('name="service"\r\n\r\nSamsung TV Mounting');
 });

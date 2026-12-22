@@ -1,6 +1,7 @@
 import { load, type CheerioAPI, type Cheerio } from "cheerio";
 import type { Element, AnyNode } from "domhandler";
 import { Text } from "domhandler";
+import { business } from "../config/business.ts";
 import { renderMarkdown } from "./public-html.ts";
 import type { SitePage } from "./types";
 import { prepareUsability } from "./usability.ts";
@@ -72,21 +73,25 @@ export function prepareDocument(page: SitePage) {
       call.attr("aria-label", label).text("Call").append($("<span>").text(label.replace(/^Call/, "")));
       actions.prepend(call);
     }
+    // The buttons follow the opening line, so a small phone shows them at once.
+    // The next paragraph stays, below the buttons and the ratings.
+    const opening = first.find(".gh-lead, .gh-service-promise").first();
+    actions.next(".slot-trust").after(opening.nextUntil(".gh-actions").filter("p"));
     const form = $(".gh-service-request:has(.slot-estimate)").first();
     if (first.length && form.length && !first.find(form).length) first.after(form);
     $(".gh-denver-request-slot:empty").remove();
   }
   $(".gh-service-request > p").each((_, el) => {
     $(el).contents().each((_, text) => {
-      if (text.type === "text") text.data = text.data.replace('Choose “Not sure” wherever you need help.',
-        'Choose “Not sure yet” if you need help picking a service.');
+      if (text.type === "text") text.data = text.data.replace(
+        /A few quick details help us review your request\.(?: Choose “Not sure” wherever you need help\.)?/,
+        "Tell us what needs to be done, one job or a whole list. Photos help a lot.");
     });
   });
-  if (page.kind === "about") $(".elementor-hidden-desktop.elementor-hidden-tablet.elementor-hidden-mobile").remove();
-  // The two Elementor pages shipped with a level-two title and no h1.
+  // The Elementor gallery shipped with a level-two title and no h1.
   // Change only the visible heading level. Keep the legacy anchor and copy.
-  if (!($("h1").length) && (page.kind === "about" || page.kind === "gallery")) {
-    const title = $(".gh-about-intro h2, .gh-gallery-intro h2").first().get(0);
+  if (!($("h1").length) && page.kind === "gallery") {
+    const title = $(".gh-gallery-intro h2").first().get(0);
     if (title) title.name = "h1";
   }
   if (page.kind === "section" && !questionFields($).length) {
@@ -108,6 +113,10 @@ export function prepareDocument(page: SitePage) {
       general.prompt.remove();
     }
   }
+  // Makers' instructions and reviews open beside this site. The visitor keeps the page and the form.
+  $('a[href^="https://"]').each((_, el) => {
+    if (!el.attribs.href!.startsWith(business.origin + "/")) $(el).attr({ target: "_blank", rel: "noopener noreferrer" });
+  });
   if (page.editorial) renderEdits($, page.editorial);
   return $;
 }

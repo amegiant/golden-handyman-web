@@ -8,7 +8,7 @@ type Node = Record<string, unknown>;
 type SiteGraph = { "@context": "https://schema.org"; "@graph": Node[] };
 
 function provider(area: string) {
-  const { legalName, address, tel, origin, hours } = business;
+  const { legalName, address, tel, origin, hours, profiles } = business;
   return {
     "@type": "HomeAndConstructionBusiness",
     "@id": origin + "/#tgh-localbusiness",
@@ -24,6 +24,7 @@ function provider(area: string) {
       addressCountry: "US",
     },
     openingHours: hours.schema,
+    sameAs: [...profiles],
     areaServed: area,
   } satisfies HomeAndConstructionBusiness;
 }

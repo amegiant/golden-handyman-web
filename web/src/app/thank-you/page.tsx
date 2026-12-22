@@ -21,7 +21,7 @@ export default async function ThankYou({ searchParams }: PageProps<"/thank-you">
         title={title}
         description={demo ? "Your sample stayed in this test. No message or appointment was created." :
           partner ? "Your partnership request is saved for review." :
-          "Your request is saved. Tim will review the details and follow up using your preferred contact method. A price and appointment still need confirmation."}>
+          "Your request is saved. Tim will review the details and reply by email. A price and appointment still need confirmation."}>
         {!demo && <PhoneLink />}
         <p className="back-home"><Link href="/" prefetch={false}>Return to the homepage</Link></p>
       </PageIntro>

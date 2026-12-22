@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { load } from "cheerio";
 import { afterEach, expect, it, vi } from "vitest";
+import updates from "../content/updates.json" with { type: "json" };
 import { features } from "@/config/features";
 import { checkReview, editorSource } from "@/content/editor-source";
 import { editedPage, visibleCopy } from "@/content/edited-page";
@@ -56,7 +57,7 @@ it("keeps all switches off, refuses unapproved ledger changes and protects the C
   expect(features.editor).toBe(false);
   expect(features.automaticRelatedLinks).toBe(false);
   expect(publications).toEqual([]);
-  expect(modifiedTimes.size).toBe(0);
+  expect(Object.fromEntries(modifiedTimes)).toEqual(updates);
   expect(editingAvailable()).toBe(false);
   fixture();
   expect(editingAvailable()).toBe(true);
@@ -68,7 +69,13 @@ it("keeps all switches off, refuses unapproved ledger changes and protects the C
   expect(() => execFileSync(process.execPath, ["scripts/prepare-publication.ts", "--reviewed", "/unused"],
     { stdio: "pipe" })).toThrow(/Disabled until/);
   expect(readFileSync("content/publications.json", "utf8").trim()).toBe("[]");
-  for (const name of [...maps, "sitemap_index.xml" as const]) expect(await sitemap(name).text()).not.toContain("lastmod");
+  for (const name of maps) {
+    const dates = (await sitemap(name).text()).match(/<lastmod>/g) ?? [];
+    expect(dates).toHaveLength(Object.keys(updates).filter(path => mapFor(path) === name).length);
+  }
+  for (const [path, date] of [["/absent/", "2026-12-21T00:00:00.000Z"], ["/", "2026-12-21"]] as const) {
+    expect(() => publicationTimes([], false, { [path]: date })).toThrow(/update date/);
+  }
 }, 15_000);
 
 it("keeps all 182 originals and can compose a future edit for each public template", () => {
@@ -133,7 +140,7 @@ it("keeps drafts private, rejects stale tabs and exports only minimal changes", 
   expect(latestDraft(service)?.version).toBe(2);
   expect(withStore(false, db => db.prepare("SELECT COUNT(*) AS n FROM editor_drafts").get()?.n)).toBe(2);
   expect(getPage(service)?.title).toBe(original.title);
-  expect(await sitemap(mapFor(service)).text()).not.toContain("lastmod");
+  expect(await sitemap(mapFor(service)).text()).not.toContain(next.toISOString());
   const approved = prepareRecord(reviewFile(service, "2")!, next);
   expect(approved.modified).toBe(next.toISOString());
   expect(() => publicationTimes([approved], false)).toThrow(/post-launch/);
@@ -163,7 +170,9 @@ it("updates only the published URL and its map, using the latest publication, ne
   const pages = ["/", "/partners/", blog, "/category/bathroom-repairs/"].map(path => change(editorSource(path), "Demo", now));
   const all = publicationTimes([...pages, second], true);
   for (const name of maps) expect(await sitemap(name, all).text()).toContain("<lastmod>");
-  expect((await sitemap("sitemap_index.xml", all).text()).match(/<lastmod>/g)).toHaveLength(3);
+  // A post list may carry an edit date, but it never enters the maps.
+  expect((await sitemap("sitemap_index.xml", all).text()).match(/<lastmod>/g)).toHaveLength(2);
+  expect(await sitemap("post-sitemap.xml", all).text()).not.toContain("/category/");
   expect(() => publicationTimes([{ ...first, modified: "invalid" }], true)).toThrow();
   expect(() => sitemap("page-sitemap.xml", new Map([[service, "<script/>"]]))).toThrow();
 });
