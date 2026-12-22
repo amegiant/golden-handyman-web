@@ -44,6 +44,8 @@ it("uses only each approved quote's rating, independent of the business average"
   expect(html.match(/aria-label="5 out of 5 stars"/g)).toHaveLength(9);
   expect(html.match(/<span>5\/5<\/span>/g)).toHaveLength(9);
   expect(html).not.toContain("trustindex.io");
+  expect(html).toContain("<b>Eric C.</b> on Google, <time dateTime=\"2026-07\">July 2026</time>");
+  expect(html.match(/<time /g)).toHaveLength(9);
   expect(renderToStaticMarkup(<Reviews reviews={reviews} page={city} />)).not.toContain("out of 5 stars");
   expect(renderToStaticMarkup(<ReviewRating rating={3} />)).toContain("3 out of 5 stars");
   for (const rating of [undefined, 0, -1, 3.5, 6, NaN]) {

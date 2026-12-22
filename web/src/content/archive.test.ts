@@ -51,13 +51,14 @@ it("shows the real team photo in the hero, on About and in both social previews"
   const webp = "/media/tim-golden-hands-hero-1672-1024x576.webp";
   expect(photo.find("source").attr("srcset")).toBe(webp);
   expect(photo.find("img").attr("src")).toBe(jpeg);
-  const alt = "The Tim Golden Hands team: three handymen beside the work van";
+  const alt = "The Tim Golden Hands team beside the work van";
   expect(photo.find("img").attr("alt")).toBe(alt);
-  // Three people do the work, so About never shows Tim alone.
+  // About shows the same people in one photo and nobody alone.
   const about = getPage("/about/")!;
-  const team = load(renderMarkdown(about.body))(".gh-about-photos > :first-child img");
-  expect(team.attr("src")).toBe(jpeg);
-  expect(team.attr("alt")).toBe(alt);
+  const pictures = load(renderMarkdown(about.body))("img");
+  expect(pictures).toHaveLength(1);
+  expect(pictures.attr("src")).toBe(prefix + ".jpg");
+  expect(pictures.attr("alt")).toBe(alt);
   for (const page of [home, about]) {
     expect(page.openGraph["og:image"]?.map(url => new URL(url).pathname)).toEqual([prefix + ".jpg"]);
   }
@@ -68,17 +69,13 @@ it("shows the real team photo in the hero, on About and in both social previews"
   expect(digest(prefix + ".jpg")).toBe("6a53ebfb03941a4ad71fd116e7d72fdd66f4914d1a83589ba1a5cb6fcb071a0d");
 });
 
-it("keeps the original About and Gallery background photos in their own sections", () => {
-  for (const [path, selector, name] of [
-    ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
-    ["/gallery/", ".gh-gallery-intro", "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"],
-  ] as const) {
-    const $ = load(renderMarkdown(getPage(path)!.body));
-    const picture = $(selector + " > picture");
-    expect(picture).toHaveLength(1);
-    expect(picture.find("img").attr("src")).toBe("/wp-content/uploads/2024/12/" + name);
-    expect(picture.find("source").attr("srcset")).toBe("/media/" + name.split(".")[0] + ".webp");
-  }
+it("keeps the original Gallery background photo in its own section", () => {
+  const name = "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png";
+  const $ = load(renderMarkdown(getPage("/gallery/")!.body));
+  const picture = $(".gh-gallery-intro > picture");
+  expect(picture).toHaveLength(1);
+  expect(picture.find("img").attr("src")).toBe("/wp-content/uploads/2024/12/" + name);
+  expect(picture.find("source").attr("srcset")).toBe("/media/" + name.split(".")[0] + ".webp");
 });
 
 it("maps only reviewed external brands to local images without source parameters", () => {

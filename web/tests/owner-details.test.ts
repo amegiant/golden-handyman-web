@@ -12,7 +12,9 @@ function copy(path: string) {
 it("shows ten years on About and keeps the client count, insurance and hours", () => {
   const about = copy("/about/");
   expect(about).toContain("10 years of experience");
-  expect(about).toContain("there are three of us");
+  // The owner speaks about a company and does not name the number of people.
+  expect(about).toContain("Tim Golden Hands is a handyman company in Denver.");
+  expect(about).not.toMatch(/\bthree\b/i);
   expect(about).not.toMatch(/\b(?:7|seven) years of experience\b/i);
   expect(about).toContain("Over 3,500 satisfied clients");
   expect(about).toContain("We carry business liability insurance.");
