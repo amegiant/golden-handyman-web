@@ -2,8 +2,8 @@
 {
   "path": "/services/",
   "kind": "directory",
-  "title": "All Handyman Services in One List | Tim Golden Hands",
-  "description": "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance.",
+  "title": "Denver Handyman Services | Tim Golden Hands",
+  "description": "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate.",
   "canonical": "https://golden-handyman.com/services/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "All Handyman Services in One List | Tim Golden Hands"
+      "Denver Handyman Services | Tim Golden Hands"
     ],
     "og:description": [
-      "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance."
+      "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/services/"
@@ -64,13 +64,13 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/",
       "url": "https://golden-handyman.com/services/",
-      "name": "All Handyman Services in One List | Tim Golden Hands",
+      "name": "Denver Handyman Services | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2024-11-19T09:50:25+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/#breadcrumb"
       },

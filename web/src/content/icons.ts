@@ -127,13 +127,6 @@ const cards: [RegExp, IconName][] = [
   [/exterior|property/i, "house"],
 ];
 
-const facts: [RegExp, IconName][] = [
-  [/hours/i, "clock"],
-  [/email/i, "mail"],
-  [/address|\bZIP\b/i, "map-pin"],
-  [/photo|close-up/i, "camera"],
-  [/model|link|install/i, "package"],
-];
 
 const pick = (rules: [RegExp, IconName][], text: string, other: IconName) =>
   rules.find(([pattern]) => pattern.test(text))?.[1] ?? other;
@@ -157,7 +150,7 @@ export function placeIcons($: CheerioAPI, page: SitePage) {
   };
   if (page.kind === "home") {
     $(".gh-process-grid > article > span").each((i, el) => {
-      $(el).addClass("round-icon").html(iconMarkup((["mail", "badge-dollar-sign", "hammer"] as const)[i] ?? "hammer"));
+      $(el).addClass("round-icon").html(iconMarkup((["mail", "list-checks", "calendar-check"] as const)[i] ?? "calendar-check"));
     });
     lead(".home-guides li", serviceIcon);
   }
@@ -166,12 +159,6 @@ export function placeIcons($: CheerioAPI, page: SitePage) {
     lead(".gh-area-group", () => "map-pin");
     $(".gh-coverage-main > ul").addClass("icon-list").children("li").wrapInner("<div></div>");
     lead(".gh-coverage-main > ul > li", serviceIcon);
-  }
-  if (page.kind === "contact") {
-    lead(".contact-facts > div", (_, text) => pick(facts, text, "mail"));
-    steps(".gh-prose > ol");
-    $(".gh-prose > ul").addClass("icon-list").children("li").wrapInner("<div></div>");
-    lead(".gh-prose > ul > li", (_, text) => pick(facts, text, "house"));
   }
   if (page.kind === "blog" || page.kind === "category") {
     $(".entry-list-item .entry-content-wrap").each((_, el) => {

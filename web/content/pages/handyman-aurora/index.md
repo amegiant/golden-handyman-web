@@ -3,7 +3,7 @@
   "path": "/handyman-aurora/",
   "kind": "city",
   "title": "Aurora Handyman | Repairs & Installation | Tim Golden Hands",
-  "description": "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate.",
+  "description": "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work.",
   "canonical": "https://golden-handyman.com/handyman-aurora/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Aurora Handyman | Repairs & Installation | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate."
+      "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-aurora/"
@@ -106,8 +106,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2.jpg",
       "datePublished": "2026-11-27T00:10:32+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Aurora for doors, drywall, mailboxes, faucets, assembly, painting and repairs in rentals and offices. Send your list and photos for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Aurora for repairs, mounting, assembly and fixture installation. Send your job list, ZIP code and photos to plan the work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-aurora/#breadcrumb"
       },

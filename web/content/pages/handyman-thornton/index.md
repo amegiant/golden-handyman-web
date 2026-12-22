@@ -3,7 +3,7 @@
   "path": "/handyman-thornton/",
   "kind": "city",
   "title": "Handyman in Thornton, CO | Tim Golden Hands",
-  "description": "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate.",
+  "description": "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate.",
   "canonical": "https://golden-handyman.com/handyman-thornton/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Thornton, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate."
+      "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-thornton/"
@@ -88,8 +88,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2.jpg",
       "datePublished": "2026-12-01T05:08:09+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Thornton, CO: furniture and gym assembly, blinds, TV mounting, shelves, drywall and door repair. Send a list by room for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Thornton, CO for room setup, repairs and installations. Share your project details to plan the work and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-thornton/#breadcrumb"
       },

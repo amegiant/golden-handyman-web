@@ -3,7 +3,7 @@
   "path": "/handyman-boulder/",
   "kind": "city",
   "title": "Handyman in Boulder, CO | Tim Golden Hands",
-  "description": "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate.",
+  "description": "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-boulder/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Handyman in Boulder, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate."
+      "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-boulder/"
@@ -88,8 +88,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2.jpg",
       "datePublished": "2026-12-01T05:08:10+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Boulder, CO for homes, rentals and offices: shelves, whiteboards, doors, drywall, painting and furniture assembly. Send photos for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Boulder, CO for repairs and installations. Share project details and property access needs for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-boulder/#breadcrumb"
       },

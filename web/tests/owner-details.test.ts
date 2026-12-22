@@ -47,6 +47,19 @@ it("distinguishes the maximum guarantee from the coverage range and other deadli
   expect(copy("/privacy/")).toContain("normally within 30 days");
 });
 
+it("keeps the search listings and the home, Contact and service wording from before December 21, as the owner asked", () => {
+  for (const [path, title, words] of [
+    ["/", "Handyman Services in Denver, CO | Tim Golden Hands", "Need a drywall patch, a TV mounted or furniture assembled?"],
+    ["/handyman-denver/", "Denver Handyman Services | Home, Rental & Office Repairs", "Handyman"],
+    ["/services/", "Denver Handyman Services | Tim Golden Hands", "Handyman"],
+    ["/contact/", "Contact Tim Golden Hands | Denver Handyman", "Before you contact Tim Golden Hands"],
+    ["/services/drywall-repair/", "Drywall Repair & Patching in Denver, CO | Tim Golden Hands", "Old mounting holes, dents and larger damaged areas"],
+  ] as const) {
+    expect(getPage(path)!.title).toBe(title);
+    expect(copy(path)).toContain(words);
+  }
+});
+
 it("offers a contract for regular maintenance next to individual visits", () => {
   expect(copy("/about/")).toContain("pay for one project, or set up a contract for regular maintenance");
   expect(copy("/services/property-maintenance/"))

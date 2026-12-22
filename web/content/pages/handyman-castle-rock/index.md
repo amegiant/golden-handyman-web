@@ -3,7 +3,7 @@
   "path": "/handyman-castle-rock/",
   "kind": "city",
   "title": "Castle Rock Handyman | Repairs & Assembly | Tim Golden Hands",
-  "description": "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate.",
+  "description": "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work.",
   "canonical": "https://golden-handyman.com/handyman-castle-rock/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Castle Rock Handyman | Repairs & Assembly | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate."
+      "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-castle-rock/"
@@ -106,8 +106,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web.jpg",
       "datePublished": "2026-12-01T05:08:12+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Castle Rock for vanities, TVs, shelves, furniture assembly, doors, drywall and deck repair. Send your list and photos for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Castle Rock for repairs, assembly, mounting and fixture replacement. Send your task list, address and photos to plan the work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-castle-rock/#breadcrumb"
       },

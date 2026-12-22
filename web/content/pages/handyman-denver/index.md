@@ -2,8 +2,8 @@
 {
   "path": "/handyman-denver/",
   "kind": "city",
-  "title": "Handyman in Denver, CO | 10 Years of Experience, Insured",
-  "description": "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate.",
+  "title": "Denver Handyman Services | Home, Rental & Office Repairs",
+  "description": "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work.",
   "canonical": "https://golden-handyman.com/handyman-denver/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Handyman in Denver, CO | 10 Years of Experience, Insured"
+      "Denver Handyman Services | Home, Rental & Office Repairs"
     ],
     "og:description": [
-      "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate."
+      "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-denver/"
@@ -109,7 +109,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/handyman-denver/",
       "url": "https://golden-handyman.com/handyman-denver/",
-      "name": "Handyman in Denver, CO | 10 Years of Experience, Insured",
+      "name": "Denver Handyman Services | Home, Rental & Office Repairs",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -121,8 +121,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg",
       "datePublished": "2026-10-22T17:51:59+00:00",
-      "dateModified": "2026-12-22T04:00:00+00:00",
-      "description": "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-denver/#breadcrumb"
       },

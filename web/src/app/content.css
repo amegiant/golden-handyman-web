@@ -153,38 +153,7 @@
 .migrated[data-template="booking"] .button { min-height: 48px; font-size: 16px; }
 .migrated:is([data-template="privacy"],[data-template="terms"]) .gh-page-intro { padding-block: 34px 26px; }
 .migrated:is([data-template="privacy"],[data-template="terms"]) .gh-section { padding-block: 10px 54px; }
-/* Contact shows both quick ways and the form on the first screen. */
-.migrated[data-template="contact"] :is(.page-crumbs, .gh-shell) { max-width: 860px; }
-.migrated .gh-contact .contact-start { padding-block: 14px clamp(36px, 5vw, 64px); }
-.migrated .gh-contact h1 { font: 800 clamp(30px, 4vw, 52px)/1.1 var(--accent-font); }
-.migrated .gh-contact .gh-lead { margin-top: 14px; font-size: clamp(17px, 1.6vw, 20px); }
-.migrated .gh-contact .contact-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-block: 24px 20px; }
-.migrated .gh-contact .contact-way {
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 2px;
-  min-height: 84px;
-  padding: 12px;
-  border-radius: 12px;
-  text-align: center;
-  line-height: 1.3;
-}
-.migrated .gh-contact .contact-way strong { font-size: clamp(20px, 2.2vw, 26px); font-weight: 800; }
-.migrated .gh-contact .contact-way span { font-size: 15px; }
-.migrated .gh-contact .contact-way-call { background: var(--gold); color: var(--ink); }
-.migrated .gh-contact .contact-way-text { background: var(--ink); color: white; }
-.migrated .gh-contact .contact-way:hover strong { text-decoration: underline; text-underline-offset: 4px; }
-.migrated .gh-contact .contact-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 32px; }
-.migrated .gh-contact .contact-facts h2 { margin-bottom: 12px; font-size: 24px; }
-.migrated .gh-contact .contact-facts p + p { margin-top: 10px; }
-.migrated .gh-contact .contact-facts a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
-.migrated .gh-contact .gh-section { padding-block: clamp(36px, 5vw, 64px); }
-.migrated .gh-contact .estimate-title + p { margin-top: 10px; font-size: 16px; }
-@media (max-width: 760px) {
-  .migrated .gh-contact .gh-form-card { padding: 20px 16px; }
-  .migrated .gh-contact .contact-facts { grid-template-columns: minmax(0, 1fr); gap: 26px; }
-}
+.migrated[data-template="contact"] .gh-site .gh-contact-layout > div:first-child > a { font-size: 16px; }
 .migrated .screen-reader-text { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
 /* These three photos came from Elementor backgrounds. The local pictures
    keep their original framing without loading a remote stylesheet. */
@@ -357,7 +326,7 @@
 .migrated :is(.icon-list, .gh-hub-group) .round-icon { width: 40px; height: 40px; background: #fff0ae; }
 .migrated :is(.icon-list, .gh-hub-group) .round-icon svg { width: 22px; height: 22px; }
 .migrated .gh-site .gh-hub-group > ul a { display: flex; align-items: center; gap: 14px; padding-block: 9px; }
-.migrated :is(.gh-area-group, .contact-facts > div, .entry-content-wrap) > .round-icon { margin-bottom: 14px; }
+.migrated :is(.gh-area-group, .entry-content-wrap) > .round-icon { margin-bottom: 14px; }
 .migrated[data-template="city"] .gh-site details > summary { display: flex; align-items: center; gap: 16px; list-style: none; }
 .migrated[data-template="city"] .gh-site details > summary::-webkit-details-marker { display: none; }
 .migrated[data-template="city"] .gh-site details > summary::after { content: "+"; flex: none; margin-left: auto; font: 400 24px/1 Arial, sans-serif; }

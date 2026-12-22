@@ -3,7 +3,7 @@
   "path": "/handyman-arvada/",
   "kind": "city",
   "title": "Arvada Handyman | Repairs & Installation | Tim Golden Hands",
-  "description": "Need a handyman in Arvada? Drywall, doors, faucets, toilets, TV mounting, furniture assembly and painting. Send photos and your ZIP code for an estimate.",
+  "description": "Handyman in Arvada for repairs, mounting, assembly and fixture replacement. Send your job list, ZIP code and photos to plan the work.",
   "canonical": "https://golden-handyman.com/handyman-arvada/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Arvada Handyman | Repairs & Installation | Tim Golden Hands"
     ],
     "og:description": [
-      "Need a handyman in Arvada? Drywall, doors, faucets, toilets, TV mounting, furniture assembly and painting. Send photos and your ZIP code for an estimate."
+      "Handyman in Arvada for repairs, mounting, assembly and fixture replacement. Send your job list, ZIP code and photos to plan the work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-arvada/"
@@ -106,8 +106,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-2-web-portfolio-v2.jpg",
       "datePublished": "2026-12-01T04:13:16+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Need a handyman in Arvada? Drywall, doors, faucets, toilets, TV mounting, furniture assembly and painting. Send photos and your ZIP code for an estimate.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Arvada for repairs, mounting, assembly and fixture replacement. Send your job list, ZIP code and photos to plan the work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-arvada/#breadcrumb"
       },

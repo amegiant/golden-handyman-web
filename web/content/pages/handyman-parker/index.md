@@ -3,7 +3,7 @@
   "path": "/handyman-parker/",
   "kind": "city",
   "title": "Parker Handyman | Repairs & Assembly | Tim Golden Hands",
-  "description": "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos.",
+  "description": "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work.",
   "canonical": "https://golden-handyman.com/handyman-parker/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Parker Handyman | Repairs & Assembly | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos."
+      "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-parker/"
@@ -100,8 +100,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-4-web-portfolio-v2.jpg",
       "datePublished": "2026-11-27T01:00:17+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in Parker for patio furniture, garbage disposals, doors, drywall, painting and deck repair. Put it all on one list and send photos.",
+      "dateModified": "2026-12-22T20:00:00+00:00",
+      "description": "Handyman in Parker for repairs, furniture and outdoor assembly, fixtures and mounting. Send your task list and photos to plan the work.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-parker/#breadcrumb"
       },

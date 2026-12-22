@@ -230,10 +230,8 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Frame and mesh compatibility check", "Worn mesh removal", "Fitting and securing the new screen"],
   },
   "drywall-repair": {
-    estimate: { prompt: "One photo up close and one of the whole wall is enough to start." },
-    intro: "Hole in the wall, a crack or ceiling damage? We patch it, match the texture and touch up the paint.",
-    included: ["Holes from anchors, door handles and old TV mounts", "Dents, cracks and damaged ceiling spots",
-      "Taping, sanding and a smooth finish", "Texture and paint, if you want them"],
+    intro: "We patch holes, dents and damaged sections of drywall.",
+    included: ["Damage and edge assessment", "Patch and joint finishing", "Texture and paint scope review"],
   },
   "handyman-repairs": {
     intro: "We tackle wall repairs, interior finishes and mounting jobs around your home.",
@@ -324,9 +322,9 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Display layout and access check", "Suitable attachment points", "Hanging your supplied lights"],
   },
   "deck-repair-painting-staining": {
-    estimate: { prompt: "Tell us which boards, stairs or railings are bad and whether you want the whole deck finished. One wide photo and one close-up help." },
-    intro: "Loose boards, worn stairs or peeling stain? We fix the deck first, then stain or paint it.",
-    included: ["Loose, cracked and worn boards", "Steps and railings", "Surface prep before the new finish", "Staining or painting"],
+    estimate: { prompt: "Tell us which boards, railings or stairs need attention and whether you want to refinish the entire deck. A wide view and a close-up of the finish help." },
+    intro: "We repair and refinish selected deck areas after checking the wood and existing coating.",
+    included: ["Board, step and rail review", "Agreed repairs and surface preparation", "Painting or staining as agreed"],
   },
   "fence-repair": {
     intro: "We assess and repair loose, damaged or leaning fence sections.",
@@ -349,16 +347,12 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Seat and bowl fit check", "Water supply and access review", "Attachment or seat installation"],
   },
   "faucet-replacement": {
-    estimate: { prompt: "Send a photo of the faucet, one of the pipes under the sink and a link to the new faucet if you have it." },
-    intro: "Old faucet dripping, loose or just worn out? We take it out and put in the new one.",
-    included: ["Kitchen and bathroom sink faucets", "Removal of the old faucet", "New faucet connected and checked for leaks",
-      "Sprayer, soap dispenser or drain, if you order them"],
+    intro: "We replace kitchen and bathroom sink faucets that fit the existing setup.",
+    included: ["Faucet and sink fit review", "Existing supply connection check", "Removal and replacement"],
   },
   "garbage-disposal-installation": {
-    estimate: { prompt: "Send one photo of everything under the sink and the model of the new disposal if you have it." },
-    intro: "Disposal humming, leaking or dead? We take out the old one and install a new one under your sink.",
-    included: ["Replacement of an old disposal", "A first disposal, if your sink, drain and power are ready",
-      "Drain and dishwasher connections", "Old unit hauled away, if you order it"],
+    intro: "We install or replace an under-sink disposal where the connections are suitable.",
+    included: ["Sink mount and space checks", "Drain and existing power review", "Installation of a compatible unit"],
   },
   "showerhead-replacement": {
     intro: "We fit fixed, handheld and combination showerheads.",
@@ -369,10 +363,8 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Drainage and symptom review", "Visible connection checks", "Agreed minor clog or leak work"],
   },
   "toilet-repair-replacement": {
-    estimate: { prompt: "Tell us what the toilet does, and send a photo of it and of the floor around it." },
-    intro: "Toilet running, leaking or loose? We fix it, or take it out and install a new one.",
-    included: ["Tanks that keep running or refilling", "Loose toilets and leaks at the base",
-      "Replacement with your new toilet", "Several bathrooms in one visit"],
+    intro: "We repair running or refilling toilets and fit compatible replacements.",
+    included: ["Tank and visible fixture checks", "Agreed component repairs", "Replacement when suitable"],
   },
   "toilet-unclogging": {
     intro: "We clear typical blockages affecting a single toilet.",
@@ -450,11 +442,10 @@ const briefs: Record<string, ServiceBrief> = {
     // Preserve the planning link shared before the template change.
     estimate: {
       id: "gh-tv-planner-title",
-      prompt: "Tell us the TV size or model and what the wall is made of. A photo of the whole wall helps a lot.",
+      prompt: "Include your TV model, bracket and preferred screen height. A wide photo showing the wall, nearby outlets and any mantel helps us plan the installation.",
     },
-    intro: "We mount your TV on drywall, brick, stone or tile. Use your own mount or ask us for one.",
-    included: ["Fixed, tilting and full-motion mounts", "One TV or several in the same visit",
-      "The right height for your sofa or bed", "Soundbar, shelf and cable options"],
+    intro: "We mount one TV or several with your bracket or a compatible mount from us.",
+    included: ["Wall and bracket compatibility", "Viewing height and placement", "TV mounting and alignment"],
   },
   "lg-tv-mounting": {
     intro: "We mount LG TVs with clearance for the screen, ports and cables.",
