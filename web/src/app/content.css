@@ -198,7 +198,7 @@
 /* About follows the site's light style: paper panels, ink text, gold accents. */
 .migrated .gh-about-intro {
   display: grid;
-  grid-template-columns: minmax(0, 59.5fr) minmax(0, 40.5fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   max-width: 1280px;
   margin: clamp(32px, 5vw, 64px) auto clamp(48px, 6vw, 85px);
   background: var(--paper);
@@ -238,11 +238,11 @@
 .migrated .gh-about-intro .button { min-height: 52px; font-size: 16px; }
 .migrated .gh-about-intro .about-call { color: var(--ink); background: white; border-color: var(--ink); }
 .migrated .gh-about-intro .about-call:hover { background: var(--paper); }
-.migrated :is(.gh-about-portrait, .gh-gallery-intro) {
+.migrated :is(.gh-about-team, .gh-gallery-intro) {
   position: relative;
   isolation: isolate;
 }
-.migrated :is(.gh-about-portrait, .gh-gallery-intro) > picture img {
+.migrated :is(.gh-about-team, .gh-gallery-intro) > picture img {
   position: absolute;
   z-index: -1;
   inset: 0;
@@ -250,15 +250,11 @@
   height: 100%;
   object-fit: cover;
 }
-/* The three of us on top, Tim below. The gold line is the one under the home photo. */
-.migrated .gh-about-photos { display: grid; grid-template-rows: auto minmax(0, 1fr); }
-.migrated .gh-about-team img { display: block; width: 100%; height: auto; border-bottom: 4px solid var(--gold); }
-/* Crop the rough cut-out edges at the bottom corners of the source photo. */
-.migrated .gh-about-portrait { overflow: hidden; background: #d9dad6; }
-.migrated .gh-about-portrait > picture img {
-  object-position: 50% 0%;
-  transform: scale(1.22);
-  transform-origin: 50% 0;
+/* The photo fills the height of the text. All three faces stay in the frame. */
+.migrated .gh-about-team > picture img { object-position: 42% 30%; }
+@media (max-width: 1239px) {
+  .migrated .gh-about-intro { grid-template-columns: minmax(0, 1fr); }
+  .migrated .gh-about-team { aspect-ratio: 2 / 1; }
 }
 .migrated .gh-about-benefits {
   padding-block: clamp(48px, 6vw, 80px);
@@ -311,7 +307,7 @@
   .migrated .gh-about-intro > :first-child { padding: 36px 20px; }
   .migrated .gh-about-intro h1 { font-size: 30px; }
   .migrated .gh-about-benefits h2 { font-size: 26px; }
-  .migrated .gh-about-portrait { height: max(330px, 64vw); }
+  .migrated .gh-about-team { aspect-ratio: 16 / 9; }
   .migrated .gh-about-benefits ul { grid-template-columns: 1fr; }
   .migrated .gh-about-benefits :is(li, li:nth-child(4)) { grid-column: auto; }
 }

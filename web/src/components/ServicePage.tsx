@@ -8,14 +8,14 @@ import { requestOptions } from "@/lib/request-options";
 import type { LocalWork } from "@/server/local-work";
 import type { VisiblePicture } from "@/server/photos/image";
 import googleReviews from "../../content/google-reviews.json";
-import { ReviewRating, Reviews, Trust } from "./ContentBlocks";
+import { ReviewAuthor, ReviewRating, Reviews, Trust } from "./ContentBlocks";
 import { EstimateForm } from "./EstimateForm";
 import { BookingLink, BookingPanel } from "./RequestPaths";
 import { WorkGallery } from "./WorkGallery";
 import { LocalProjects } from "./LocalWork";
 
 type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork };
-type Review = { text: string; rating: number; jobs: string[]; groups: string[] };
+type Review = { text: string; rating: number; name: string; date: string; jobs: string[]; groups: string[] };
 const byLength = (googleReviews as Review[]).toSorted((a, b) => a.text.length - b.text.length);
 
 // A visitor should first read about the job on this page, then about the same
@@ -43,11 +43,11 @@ function Arrow() {
 function Quotes({ items }: { items: Review[] }) {
   return (
     <div className="service-quotes">
-      {items.map(({ text, rating }) => (
+      {items.map(({ text, rating, name, date }) => (
         <figure key={text}>
           <ReviewRating rating={rating} />
           <blockquote>{text}</blockquote>
-          <figcaption>Posted on Google</figcaption>
+          <figcaption><ReviewAuthor name={name} date={date} /></figcaption>
         </figure>
       ))}
     </div>

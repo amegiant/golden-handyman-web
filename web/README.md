@@ -56,7 +56,8 @@ move when the font arrives.
 - After changing the text, title or description of a page, set its date in
   `content/updates.json`. The sitemap publishes it as `lastmod`.
 - `src/lib/indexing.ts` names the pages kept out of search results and sitemaps.
-- `content/google-reviews.json` keeps real Google reviews word for word. The
+- `content/google-reviews.json` keeps real Google reviews word for word, with
+  the first name, the first letter of the last name and the month. The
   `jobs` and `groups` fields match a review to service addresses, so a page
   shows the closest one first.
 

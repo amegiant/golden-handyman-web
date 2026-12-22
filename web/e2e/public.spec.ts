@@ -4,7 +4,7 @@ import { business } from "../src/config/business";
 
 for (const [url, selector, file] of [
   ["/", ".gh-hero-visual", "tim-golden-hands-hero-1672-1024x576.jpg"],
-  ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
+  ["/about/", ".gh-about-team", "tim-golden-hands-hero-1672.jpg"],
 ] as const) {
   test(`renders the original local photo on ${url}`, async ({ page, baseURL }) => {
     await page.goto(url);

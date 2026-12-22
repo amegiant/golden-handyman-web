@@ -18,17 +18,23 @@ export function ReviewRating({ rating }: { rating?: number }) {
   );
 }
 
+// Google shows who wrote each review and when. The site shows the same, with the last name shortened.
+export function ReviewAuthor({ name, date }: { name: string; date: string }) {
+  const month = new Date(date + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+  return <><b>{name}</b> on Google, <time dateTime={date}>{month}</time></>;
+}
+
 export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   return (
     <>
       {reviews && <p className="review-count" data-crm="rating">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
       <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
-        {publicReviews.map(({ text, rating }, i) => (
+        {publicReviews.map(({ text, rating, name, date }, i) => (
           <figure key={i}>
             <ReviewRating rating={rating} />
             <blockquote>{text}</blockquote>
             <figcaption>
-              Posted on Google
+              <ReviewAuthor name={name} date={date} />
               <details className={text.length > 190 ? "review-expand" : undefined}>
                 <summary>{text.length > 190 ? "Read full review and source" : "Review source"}</summary>
                 <p>Trustindex verifies that the original source of the review is Google.</p>

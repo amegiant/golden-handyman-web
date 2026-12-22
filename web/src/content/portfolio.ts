@@ -198,7 +198,6 @@ const examples: Record<string, ProjectPhoto[]> = {
   "tv-mounting-in-the-denver-area": [work.mantelTV, work.darkTV, work.whiteTV, work.shelvesTV],
 };
 
-// The About background is a different, two-person photograph.
 export const team = shot("tim-golden-hands-hero-1672-1024x576", "Team", "Tim Golden Hands team, Denver",
   "Three members of the Tim Golden Hands team beside the work van", "39% 50%");
 
