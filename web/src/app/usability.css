@@ -102,9 +102,20 @@ html { scroll-padding-top: 110px; }
 .migrated[data-template="home"] .gh-view > :is(.gh-hero, .gh-home-services, .gh-service-shortcuts) { order: -2; }
 .migrated[data-template="home"] .gh-view > .gh-google-reviews { order: -1; }
 .migrated[data-template="home"] .gh-view > * { min-width: 0; }
-/* Commercial locations. One continuous row with variable optical widths. */
-.migrated .gh-site .tg-commercial__inner { --per-row: 8; }
-.migrated .gh-site .tg-commercial__eyebrow { margin-bottom: 12px; }
+/* Commercial locations. The title and one continuous row of logos share a card,
+   so the row reads as the answer to the title. */
+.migrated .gh-site .tg-commercial { padding: 8px 20px 72px; }
+.migrated .gh-site .tg-commercial__inner {
+  --per-row: 8;
+  max-width: 1240px;
+  padding: 40px 32px 28px;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  border-radius: 12px;
+  text-align: center;
+}
+.migrated .gh-site .tg-commercial__title { max-width: none; font-size: clamp(26px, 3vw, 36px); }
+.migrated .gh-site .tg-commercial__intro { margin: 12px auto 0; font-size: 16px; }
 .migrated .gh-site .tg-commercial__list {
   --logo-height: 84px;
   display: flex;
@@ -116,9 +127,10 @@ html { scroll-padding-top: 110px; }
   scrollbar-width: thin;
   scroll-snap-type: x proximity;
   padding: 6px 0;
-  margin: 25px auto 0;
+  margin: 22px auto 0;
   width: 100%;
   overflow-anchor: none;
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
 }
 .migrated .gh-site .tg-commercial__list .tg-commercial__item {
   flex: 0 0 calc(100% / var(--per-row));
@@ -187,8 +199,8 @@ html { scroll-padding-top: 110px; }
 @media (max-width: 619px) { .migrated .gh-site .tg-commercial__inner { --per-row: 4; } }
 @media (max-width: 399px) { .migrated .gh-site .tg-commercial__inner { --per-row: 3; } }
 @media (max-width: 600px) {
-  .migrated .gh-site .tg-commercial__inner { padding: 36px 20px; }
-  .migrated .gh-site .tg-commercial__eyebrow { letter-spacing: 1.3px; }
+  .migrated .gh-site .tg-commercial { padding-bottom: 44px; }
+  .migrated .gh-site .tg-commercial__inner { padding: 28px 14px 18px; }
   .migrated .gh-site .tg-commercial__list { margin-top: 14px; --logo-height: 72px; }
 }
 @media (prefers-reduced-motion: reduce) {

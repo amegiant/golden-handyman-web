@@ -175,7 +175,7 @@
 .migrated .gh-contact .contact-way-call { background: var(--gold); color: var(--ink); }
 .migrated .gh-contact .contact-way-text { background: var(--ink); color: white; }
 .migrated .gh-contact .contact-way:hover strong { text-decoration: underline; text-underline-offset: 4px; }
-.migrated .gh-contact .contact-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.migrated .gh-contact .contact-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 32px; }
 .migrated .gh-contact .contact-facts h2 { margin-bottom: 12px; font-size: 24px; }
 .migrated .gh-contact .contact-facts p + p { margin-top: 10px; }
 .migrated .gh-contact .contact-facts a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
@@ -256,6 +256,118 @@
   .migrated .gh-about-intro { grid-template-columns: minmax(0, 1fr); }
   .migrated .gh-about-team { aspect-ratio: 2 / 1; }
 }
+/* Nine service groups in three even rows, and one short list on a phone. */
+.migrated .gh-home-services .gh-section-heading { margin-bottom: 32px; }
+.migrated .gh-home-services .gh-category-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.migrated .gh-home-services .gh-category-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  align-content: center;
+  gap: 4px 16px;
+  min-height: 0;
+  padding: 18px 20px;
+  border-radius: 12px;
+}
+.migrated .gh-home-services .gh-service-icon { grid-row: span 2; width: 56px; height: 56px; margin: 0; }
+.migrated .gh-home-services .gh-service-icon svg { width: 36px; height: 36px; }
+.migrated .gh-home-services .gh-category-card h3 { align-self: end; min-height: 0; margin: 0; font-size: 18px; line-height: 1.25; }
+.migrated .gh-home-services .gh-category-card p { grid-column: 2; align-self: start; margin: 0; font-size: 14px; line-height: 1.45; }
+.migrated .gh-home-services .gh-category-card::after {
+  content: "";
+  grid-area: 1 / 3 / span 2;
+  width: 8px;
+  height: 8px;
+  border: solid #806409;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+@media (max-width: 1023px) {
+  .migrated .gh-home-services .gh-category-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    overflow: hidden;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .migrated .gh-home-services .gh-category-card { gap: 2px 14px; padding: 10px 16px; border-width: 0 0 1px; border-radius: 0; }
+  .migrated .gh-home-services .gh-category-card:last-child { border-bottom: 0; }
+  .migrated .gh-home-services .gh-service-icon { width: 44px; height: 44px; }
+  .migrated .gh-home-services .gh-service-icon svg { width: 28px; height: 28px; }
+  .migrated .gh-home-services .gh-category-card h3 { font-size: 16px; }
+}
+@media (max-width: 767px) {
+  .migrated .gh-home-services .gh-category-card h3 { align-self: center; grid-row: span 2; }
+  .migrated .gh-home-services .gh-category-card p { display: none; }
+}
+/* Lists, cards, steps and questions outside the service pages carry the same yellow icons. */
+.migrated .gh-site .gh-process-grid article > .round-icon { display: grid; width: 56px; height: 56px; border: 0; color: var(--ink); }
+.migrated .gh-site .gh-process-grid article > .round-icon svg { width: 30px; height: 30px; }
+.migrated .gh-site .gh-process-grid { counter-reset: step; }
+.migrated .gh-site .gh-process-grid h3::before { counter-increment: step; content: counter(step) ". "; }
+@media (max-width: 680px) { .migrated .gh-site .gh-process-grid article { grid-template-columns: 56px minmax(0, 1fr); } }
+.migrated .gh-site .home-guides li { display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: start; gap: 0 16px; }
+.migrated .gh-site .home-guides .round-icon { grid-row: span 2; }
+.migrated[data-template="city"] .gh-site article > .round-icon { margin-bottom: 14px; }
+.migrated[data-template="city"] .gh-site .gh-city-svc {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 12px;
+  margin: 24px 0 28px;
+  padding: 0;
+  list-style: none;
+}
+.migrated[data-template="city"] .gh-site .gh-city-svc li {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: center;
+  gap: 2px 14px;
+  margin: 0;
+  padding: 14px 16px;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  line-height: 1.35;
+}
+.migrated[data-template="city"] .gh-site .gh-city-svc li:hover { border-color: var(--ink); }
+.migrated[data-template="city"] .gh-site .gh-city-svc .round-icon { display: grid; grid-row: span 2; align-self: center; color: var(--ink); }
+.migrated[data-template="city"] .gh-site .gh-city-svc a { align-self: end; color: var(--ink); font-weight: 700; text-decoration: none; }
+.migrated[data-template="city"] .gh-site .gh-city-svc a::after { content: ""; position: absolute; inset: 0; }
+.migrated[data-template="city"] .gh-site .gh-city-main h2:not(:first-child) { margin-top: 44px; }
+@media (max-width: 767px) {
+  .migrated[data-template="city"] .gh-site .gh-city-svc { gap: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; }
+  .migrated[data-template="city"] .gh-site .gh-city-svc li { padding: 10px 14px; border-width: 0 0 1px; border-radius: 0; }
+  .migrated[data-template="city"] .gh-site .gh-city-svc li:last-child { border-bottom: 0; }
+}
+.migrated .icon-steps.icon-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 20px 24px;
+  margin: 24px 0 40px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.migrated .icon-steps.icon-steps li { display: flex; align-items: start; gap: 14px; margin: 0; line-height: 1.5; }
+.migrated .icon-steps li > div::before { counter-increment: step; content: counter(step) ". "; font-weight: 700; }
+.migrated .icon-list.icon-list { margin: 20px 0 28px; padding: 0; list-style: none; }
+.migrated .icon-list.icon-list li { display: flex; align-items: center; gap: 14px; margin: 0 0 12px; line-height: 1.5; }
+.migrated :is(.icon-list, .gh-hub-group) .round-icon { width: 40px; height: 40px; background: #fff0ae; }
+.migrated :is(.icon-list, .gh-hub-group) .round-icon svg { width: 22px; height: 22px; }
+.migrated .gh-site .gh-hub-group > ul a { display: flex; align-items: center; gap: 14px; padding-block: 9px; }
+.migrated :is(.gh-area-group, .contact-facts > div, .entry-content-wrap) > .round-icon { margin-bottom: 14px; }
+.migrated[data-template="city"] .gh-site details > summary { display: flex; align-items: center; gap: 16px; list-style: none; }
+.migrated[data-template="city"] .gh-site details > summary::-webkit-details-marker { display: none; }
+.migrated[data-template="city"] .gh-site details > summary::after { content: "+"; flex: none; margin-left: auto; font: 400 24px/1 Arial, sans-serif; }
+.migrated[data-template="city"] .gh-site details[open] > summary::after { content: "−"; }
+.migrated[data-template="city"] .gh-site summary .round-icon { width: 40px; height: 40px; background: #fff0ae; }
+.migrated[data-template="city"] .gh-site summary .round-icon svg { width: 22px; height: 22px; }
+.migrated[data-template="city"] .gh-site details > summary + p { padding-left: 56px; }
+/* Keep the shelves, the pergola and the playset in frame. */
+.migrated .gh-home-projects .gh-project-grid article:nth-child(1) img { object-position: 50% 40%; }
+.migrated .gh-home-projects .gh-project-grid article:nth-child(3) img { object-position: 50% 45%; }
 .migrated .gh-about-benefits {
   padding-block: clamp(48px, 6vw, 80px);
   background: var(--paper);
@@ -376,6 +488,7 @@ html:has(dialog.project-viewer[open]) { overflow: hidden; }
 .project-viewer button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
 
 /* City service lists and customer guides */
+@media (max-width: 899px) { .migrated .gh-centennial-cards.gh-centennial-cards { grid-template-columns: minmax(0, 1fr); } }
 #centennial-services .gh-centennial-cards { align-items: start; gap: 12px; }
 #centennial-services .gh-centennial-cards > div { display: grid; gap: 12px; }
 #centennial-services details.gh-centennial-card { padding: 0; }

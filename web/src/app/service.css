@@ -89,6 +89,7 @@
 }
 .service-work-heading a {
   display: inline-flex;
+  flex: none;
   align-items: center;
   gap: 6px;
   min-height: 44px;
@@ -167,6 +168,17 @@
 .service-request .estimate :is(input, select, textarea) { background: #fff; }
 .service-request .estimate .sample-note { padding: 12px; border-radius: 5px; }
 
+.round-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ink);
+}
+
 /* Steps, questions and reviews remain complete server-rendered HTML. */
 .service-body { padding-bottom: var(--section-space); }
 .service-body > section { padding-block: var(--section-space); }
@@ -186,20 +198,12 @@
   align-content: start;
   gap: 6px 16px;
 }
-.service-steps li::before {
-  counter-increment: step;
-  content: counter(step);
-  display: grid;
-  grid-row: span 2;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: var(--gold);
-  font: 800 20px/1 var(--accent-font);
-}
+.service-steps .round-icon { grid-row: span 2; width: 56px; height: 56px; }
+.service-steps .round-icon svg { width: 30px; height: 30px; }
 .service-steps h3 { font: 700 20px/1.3 var(--accent-font); }
+.service-steps h3::before { counter-increment: step; content: counter(step) ". "; }
 .service-steps p { max-width: 32ch; line-height: 1.5; color: #505c56; }
+.service-tip .round-icon { margin-bottom: 14px; }
 .service-tip p { line-height: 1.65; max-width: 68ch; }
 .service-tip, .service-faq {
   display: grid;
@@ -216,7 +220,6 @@
   display: flex;
   min-height: 48px;
   align-items: center;
-  justify-content: space-between;
   gap: 16px;
   list-style: none;
   font: 700 17px/1.45 var(--accent-font);
@@ -226,14 +229,17 @@
 .service-page summary::after {
   content: "+";
   flex: none;
+  margin-left: auto;
   font: 400 24px/1 Arial,sans-serif;
 }
 .service-page details[open] > summary::after { content: "−"; }
-.service-faq summary { padding-block: 18px; }
+.service-faq summary { padding-block: 12px; }
+.service-faq summary .round-icon { width: 40px; height: 40px; background: #fff0ae; }
+.service-faq summary .round-icon svg { width: 22px; height: 22px; }
 .service-faq summary h3 { font: inherit; letter-spacing: -.02em; }
 .service-faq details:first-child summary { padding-top: 4px; }
 .service-faq details[open] summary::after { box-shadow: 0 3px var(--gold); }
-.service-faq details p { padding: 0 28px 22px 0; line-height: 1.6; color: #3e4b45; }
+.service-faq details p { padding: 0 28px 22px 56px; line-height: 1.6; color: #3e4b45; }
 .service-faq details a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
 .service-quotes figure {
   height: 100%;
@@ -338,25 +344,30 @@
 .service-page .sentence-break { display: none; }
 .service-related > div {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 .service-related a {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 14px;
-  padding: 24px;
+  gap: 12px;
+  padding: 16px;
   border: 1px solid var(--line);
   border-radius: 10px;
   text-decoration: none;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.35;
   letter-spacing: -.03em;
 }
 .service-related a:hover, .area-chips a:hover, .service-reviews summary:hover { border-color: var(--ink); background: var(--paper); }
 .service-arrow { color: #806409; flex: 0 0 auto; }
+.service-related .service-arrow { margin-left: auto; }
+.service-related .round-icon { width: 40px; height: 40px; }
+.service-related .round-icon svg { width: 22px; height: 22px; }
+@media (max-width: 1199px) { .service-related > div { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) { .service-related > div { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 359px) { .service-more > summary .round-icon { display: none; } }
 .service-work-heading .service-arrow { width: 16px; }
 .service-body .service-places { padding-bottom: 0; }
 .service-location-guides { padding: 0; margin: 0 0 16px; list-style: none; }
@@ -376,6 +387,7 @@
 .area-chips :is(a, summary) {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
   padding: 9px 16px;
   min-height: 44px;
   border-radius: 24px;
@@ -385,6 +397,7 @@
   border: 1px solid transparent;
   text-decoration: none;
 }
+.area-chips .icon { flex: none; color: #806409; margin-left: -4px; }
 .area-chips summary { background: white; border-color: #9ca59f; }
 .area-chips details[open] { flex-basis: 100%; }
 .area-chips details .area-chips { margin-top: 10px; }
@@ -425,7 +438,6 @@
   .service-mascot { position: absolute; right: 12px; top: 4px; width: 60px; transform: none; }
   .service-scope:has(.service-mascot) h2 { padding-right: 54px; }
   .service-work-heading { margin-bottom: 10px; }
-  .service-work-heading a { flex: none; }
   .service-form-title p { margin-top: 12px; font-size: 16px; }
   .service-form-title > a { display: none; }
   .migrated .service-request .estimate { padding: 18px; }

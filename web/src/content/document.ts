@@ -5,6 +5,7 @@ import { business } from "../config/business.ts";
 import { renderMarkdown } from "./public-html.ts";
 import type { SitePage } from "./types";
 import { prepareUsability } from "./usability.ts";
+import { placeIcons } from "./icons.ts";
 import { compact, questionFields, visibleQuestions } from "./questions.ts";
 import { EditorialError } from "./revisions.ts";
 
@@ -118,5 +119,6 @@ export function prepareDocument(page: SitePage) {
     if (!el.attribs.href!.startsWith(business.origin + "/")) $(el).attr({ target: "_blank", rel: "noopener noreferrer" });
   });
   if (page.editorial) renderEdits($, page.editorial);
+  placeIcons($, page);
   return $;
 }
