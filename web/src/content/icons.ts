@@ -95,7 +95,7 @@ const topics: [RegExp, IconName][] = [
   [/\b(?:damp|leak\w*|water|moisture|drip\w*|drains?|sealant)\b/i, "droplets"],
   [/\b(?:cables?|wiring|cords?|outlet|electrical|power\w*|battery)\b/i, "plug"],
   [/\b(?:how long|how often|how soon|time|hours?|one day|one visit|again)\b/i, "clock"],
-  [/^when\b|\b(?:book(?:ed|ing)?|appointments?|scheduled?|monthly|emergency|visit)\b/i, "calendar-check"],
+  [/^when\b|\b(?:book(?:ed|ing)?|appointments?|scheduled?|monthly|contract|emergency|visit)\b/i, "calendar-check"],
   [/\b(?:heavy|weight|hold|support|safe|tip|restraint|anchor(?:ed|ing))\b/i, "weight"],
   [/\b(?:brick|stone|concrete|plaster|tiled?|studs?|drill\w*|holes?|anchors?)\b/i, "drill"],
   [/\b(?:homes?|house|condos?|apartments?|townhomes?|buildings?|property|rentals?|offices?|business\w*)\b/i, "house"],

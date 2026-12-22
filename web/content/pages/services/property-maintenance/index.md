@@ -166,7 +166,7 @@
 </li><li><a href="/services/property-maintenance/office-painting/">Office Painting</a><p>Freshen the walls your team works around.</p>
 </li></ul>
 <h2 id="gh-topic-1949-2">Planning your property maintenance</h2>
-<p>We offer individual visits for agreed tasks, rather than a subscription or monthly maintenance package. Cleaning, janitorial work, window washing and appliance maintenance are not offered. Eligible appliance haul-away can be added when we replace the appliance; it is not a standalone collection service.</p>
+<p>You can book an individual visit for agreed tasks, or set up a contract for regular maintenance. Cleaning, janitorial work, window washing and appliance maintenance are not offered. Eligible appliance haul-away can be added when we replace the appliance; it is not a standalone collection service.</p>
 <h2 id="gh-topic-1949-3">Organize the list by property and priority</h2>
 <p>For a <a href="/services/property-maintenance/rental-turnover-repairs/">rental turnover</a>, identify each room, the repair and the finish you want. For an occupied office or shop, include access hours and areas that need to remain usable. Mark essential repairs separately from optional improvements, and name the person who can approve the scope.</p>
 <p>Our <a href="/2026/10/28/rental-turnover-repair-scope-checklist/">rental repair scope checklist</a> shows how to turn a short task list into a clearer estimate request.</p>

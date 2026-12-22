@@ -47,6 +47,19 @@ it("distinguishes the maximum guarantee from the coverage range and other deadli
   expect(copy("/privacy/")).toContain("normally within 30 days");
 });
 
+it("offers a contract for regular maintenance next to individual visits", () => {
+  expect(copy("/about/")).toContain("pay for one project, or set up a contract for regular maintenance");
+  expect(copy("/services/property-maintenance/"))
+    .toContain("book an individual visit for agreed tasks, or set up a contract for regular maintenance");
+  const service = getPage("/services/property-maintenance/recurring-property-maintenance/")!;
+  expect(copy(service.path)).toContain("Do you offer a contract for regular maintenance? Yes.");
+  expect(JSON.stringify(pageGraph(service))).toContain("Do you offer a contract for regular maintenance?");
+  for (const path of paths) {
+    expect(copy(path), path).not.toMatch(
+      /(?:rather than|not|no) an? (?:subscription|monthly|general building-maintenance contract)|no subscription|without an ongoing commitment/i);
+  }
+});
+
 it("uses one set of ratings in copy and structured data, with no visible links to the other profiles", () => {
   const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   expect(copy("/")).toContain(google + " on Google");

@@ -3,7 +3,7 @@
   "path": "/services/property-maintenance/recurring-property-maintenance/",
   "kind": "service",
   "title": "Home Maintenance & Small Repairs in Denver, CO",
-  "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
+  "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
   "canonical": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Home Maintenance & Small Repairs in Denver, CO"
     ],
     "og:description": [
-      "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental."
+      "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental."
     ],
     "og:url": [
       "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/"
@@ -105,8 +105,8 @@
       "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
     },
     {
-      "question": "Do you offer a monthly maintenance plan?",
-      "answer": "No. This is an individual service request, not a subscription or monthly package. Later work is reviewed as a new request."
+      "question": "Do you offer a contract for regular maintenance?",
+      "answer": "Yes. You can book an individual visit or set up a contract for regular maintenance. Tell us about the property and what it needs, and we will agree on the work and the price before we start."
     },
     {
       "question": "Does maintenance include cleaning or appliances?",
@@ -147,7 +147,7 @@
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:42:06+00:00",
       "dateModified": "2026-12-19T21:05:49+00:00",
-      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
+      "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#breadcrumb"
       },
@@ -249,7 +249,7 @@
       "name": "Property Maintenance in Denver, CO",
       "serviceType": "Property Maintenance",
       "url": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/",
-      "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
+      "description": "Book one maintenance visit in Denver or set up a contract for regular maintenance. Door adjustments, hardware fixes and wall patches for your home or rental.",
       "provider": {
         "@type": [
           "Organization",
@@ -389,10 +389,10 @@
         },
         {
           "@type": "Question",
-          "name": "Do you offer a monthly maintenance plan?",
+          "name": "Do you offer a contract for regular maintenance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This is an individual service request, not a subscription or monthly package. Later work is reviewed as a new request."
+            "text": "Yes. You can book an individual visit or set up a contract for regular maintenance. Tell us about the property and what it needs, and we will agree on the work and the price before we start."
           }
         },
         {
@@ -446,7 +446,7 @@
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-property-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2100-1">Individual Property Maintenance options</a></li><li><a href="#gh-property-prep">Turn your home repair list into a clear request</a></li><li><a href="#gh-property-brands-title">Hardware and storage brands on your repair list</a></li><li><a href="#gh-topic-2100-4">Individual property maintenance</a></li><li><a href="#gh-topic-2100-5">Individual Property Maintenance questions</a></li></ul>
 </nav><h2 id="gh-topic-2100-1">Individual Property Maintenance options</h2>
 <p>Tim Golden Hands helps define a visit around the work your property actually needs. Cabinet adjustments, small wall repairs and mounting tasks can be considered together, with materials and access arranged for the agreed job.</p>
-<ul><li>Individual visits for agreed handyman tasks.</li><li>Several compatible repairs considered in one estimate.</li><li>Home and rental requests, with a separate page for office and shop repairs.</li></ul>
+<ul><li>Individual visits for agreed handyman tasks, or a contract for regular maintenance.</li><li>Several compatible repairs considered in one estimate.</li><li>Home and rental requests, with a separate page for office and shop repairs.</li></ul>
 <section class="gh-hinge-prep" aria-labelledby="gh-property-prep"><h2 id="gh-property-prep">Turn your home repair list into a clear request</h2>
 <p>For a home or rental in Denver, list each item separately and say which room it is in. A cabinet door that no longer lines up, a small wall patch and a shelf that needs attention may be considered together, but the work is agreed from the actual condition and access.</p>
 <h3>Describe the task and the existing item</h3>
@@ -462,7 +462,7 @@
 <div class="gh-hinge-brand-grid"><a href="https://www.blum.com/us/en/products/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><img src="/media/inline-6f611964307afcf4.webp" alt="Blum" width="208" height="104" loading="lazy" decoding="async" /></picture></span><strong>Blum</strong><small>Cabinet hinges and fittings ↗</small></a><a href="https://www.schlage.com/en/home/products/levers/all-levers.html" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/brand-098.webp"></source><img src="/media/brand-098.png" alt="Schlage" width="525" height="128" loading="lazy" decoding="async" /></picture></span><strong>Schlage</strong><small>Door handles and model details ↗</small></a><a href="/services/assembly-home-safety/closetmaid-installation/" rel="noopener noreferrer"><span class="gh-hinge-logo"><picture><source type="image/webp" srcset="/media/asm-b09-official-brand-logo.webp"></source><img src="/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png" alt="ClosetMaid" width="186" height="38" loading="lazy" decoding="async" /></picture></span><strong>ClosetMaid</strong><small>Related shelving-system service ↗</small></a></div><p class="gh-hinge-brand-note">Blum and Schlage links open official product information; ClosetMaid opens our related service page. Brand names do not imply a manufacturer partnership or certification.</p>
 </section>
 <section class="gh-gsc-section"><h2 id="gh-topic-2100-4">Individual property maintenance</h2>
-<p>Individual property maintenance is for owners and managers who want small repairs handled as they come up. Send a list of the tasks with photos, the type of property and access details.</p>
+<p>Individual property maintenance is for owners and managers who want small repairs handled as they come up. Send a list of the tasks with photos, the type of property and access details. If your home or rental needs regular maintenance, we can set up a contract.</p>
 <p>Related pages: <a href="/services/property-maintenance/rental-turnover-repairs/">rental turnover repairs</a> and <a href="/services/property-maintenance/office-shop-repairs/">office and shop repairs</a>. We help with property maintenance in Denver and nearby cities, including <a href="/handyman-golden/">Golden</a>.</p>
 </section>
 <h2 id="gh-topic-2100-5">Individual Property Maintenance questions</h2>
@@ -476,8 +476,8 @@
 <p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
 <h3>How do I get an estimate?</h3>
 <p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
-</div><h3>Do you offer a monthly maintenance plan?</h3>
-<p>No. This is an individual service request, not a subscription or monthly package. Later work is reviewed as a new request.</p>
+</div><h3>Do you offer a contract for regular maintenance?</h3>
+<p>Yes. You can book an individual visit or set up a contract for regular maintenance. Tell us about the property and what it needs, and we will agree on the work and the price before we start.</p>
 <h3>Does maintenance include cleaning or appliances?</h3>
 <p>Cleaning, janitorial work, window washing, appliance maintenance and glass replacement are not offered. <a href="/services/renovation-property-improvements/interior-door-installation/">Interior door installation</a> is scheduled separately; door hardware and window-screen mesh have their own services.</p>
 <h3>Can several small repairs be included in one request?</h3>

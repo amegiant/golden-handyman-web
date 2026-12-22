@@ -403,8 +403,8 @@ const briefs: Record<string, ServiceBrief> = {
     included: ["Selected wall repairs", "Hardware adjustments", "Mounting and fixing repairs"],
   },
   "recurring-property-maintenance": {
-    intro: "We group your home or rental repair list into an individual maintenance visit.",
-    included: ["Task list and priority review", "Room-by-room access planning", "Repairs agreed for this visit"],
+    intro: "We take care of your home or rental repair list in one visit, or regularly under a contract.",
+    included: ["Task list and priority review", "Room-by-room access planning", "Work agreed before we start"],
   },
   "rental-turnover-repairs": {
     intro: "We handle selected repairs between tenants, room by room.",
