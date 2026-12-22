@@ -18,6 +18,8 @@ import "./local-work.css";
 import "./consent.css";
 import "./portfolio.css";
 import "./service.css";
+import "./home.css";
+import "./menu.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(business.origin),

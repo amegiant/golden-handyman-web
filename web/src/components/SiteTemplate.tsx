@@ -10,6 +10,7 @@ import { pageGraph, serializeGraph } from "@/content/schema";
 import { prepareDocument } from "@/content/document";
 import { isService, readsPrices, readsReviews, usesServiceLayout, type SitePage, type ReviewSummary } from "@/content/types";
 import { serviceLayout } from "@/content/service-layout";
+import { HomePage } from "./HomePage";
 import { ServicePage } from "./ServicePage";
 import { ProjectPage } from "./ProjectPage";
 import { Breadcrumbs, SocialTags } from "./PageSeo";
@@ -88,7 +89,8 @@ export async function SiteTemplate({ page }: Props) {
   }
   const source = unified
     ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work} />
-    : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} /> :
+    : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} />
+    : page.kind === "home" ? <HomePage page={page} reviews={reviews} logos={$.html(".tg-commercial__list")} /> :
       <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
   const initial = service ? pricePreview(prices[0]) : undefined;
@@ -99,7 +101,7 @@ export async function SiteTemplate({ page }: Props) {
       <SocialTags page={page} />
       {crumbs}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page, questions)) }} />
-      {!unified && page.kind !== "gallery" && page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
+      {!unified && !["gallery", "home"].includes(page.kind) && page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {service && <div className="enhance" data-booking-root={JSON.stringify({
         path: page.path, initial, serviceId: typeof serviceId === "string" ? serviceId : undefined,
       })} />}

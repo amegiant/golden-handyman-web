@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { business } from "@/config/business";
 
-export function Brand() {
+export function Brand({ eager = false }: { eager?: boolean }) {
   return (
     <Link href="/" prefetch={false} className="brand" aria-label={`${business.name} home`}>
       <Image
@@ -10,6 +10,7 @@ export function Brand() {
         width={52}
         height={52}
         alt=""
+        loading={eager ? "eager" : "lazy"}
         unoptimized
       />
       <span>TIM GOLDEN<br /><b>HANDS</b></span>
