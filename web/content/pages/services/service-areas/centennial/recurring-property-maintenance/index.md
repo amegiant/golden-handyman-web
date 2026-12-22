@@ -282,7 +282,7 @@
 ---
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-recurring-property-maintenance"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Individual Property Maintenance in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Home Maintenance and Small Repairs in Centennial, CO</h1>
-<div class="gh-service-promise">A one-time visit for the jobs on your list.</div><p class="gh-service-summary">Tell us what needs attention in your home or occupied rental. Send each task by room and identify what matters most. There’s no subscription to start.</p>
+<div class="gh-service-promise">A one-time visit for the jobs on your list.</div><p class="gh-service-summary">Tell us what needs attention in your home or occupied rental. Send each task by room and identify what matters most. You can start with one visit, without a contract.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
 <ul>
 <li><a href="#gh-topic-3785-1">Which tasks can share a visit?</a></li>
@@ -311,7 +311,7 @@
 <p>This service covers specific tasks you identify. Cleaning, janitorial work, appliance maintenance and glass replacement are excluded. Electrical circuits, gas, HVAC and fire-protection systems fall outside general handyman maintenance. We don’t offer emergency response through this form.</p>
 <h2 id="gh-topic-3785-5">Questions about a maintenance visit</h2>
 <details class="local-service-question"><summary>Will I be enrolled in a monthly plan?</summary>
-<p>No. We agree on the tasks and price for an individual visit. You can request another visit later without an ongoing commitment.</p></details>
+<p>No. We agree on the tasks and price for an individual visit. If you need regular maintenance, we can also set up a contract.</p></details>
 <details class="local-service-question"><summary>Can you review something if I don’t know what part is broken?</summary>
 <p>Yes. Describe the symptom, where it happens and what has changed. We can review that concern. A certified inspection of the whole property is outside the service.</p></details>
 <details class="local-service-question"><summary>Should I buy replacement hardware first?</summary>

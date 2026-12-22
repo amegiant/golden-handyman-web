@@ -448,7 +448,7 @@
 <p>We can consider wall damage, cabinet hardware and mounting tasks together. Tim Golden Hands helps define the priorities and materials so the repair work fits the area being used.</p>
 <ul><li>Selected repairs already covered by our handyman services.</li><li>Wall repairs, hardware adjustments and mounting requests.</li><li>Several areas considered in one agreed project.</li></ul>
 <section class="gh-hinge-prep" aria-labelledby="gh-shop-prep"><h2 id="gh-shop-prep">Organize a small repair list for your workplace</h2>
-<p>For a Denver office or shop, group requests by room or work area. Describe wall damage, a loose cabinet fitting or an item that needs mounting, and note the quantity and approximate size. This page covers selected handyman repairs, rather than a general building-maintenance contract.</p>
+<p>For a Denver office or shop, group requests by room or work area. Describe wall damage, a loose cabinet fitting or an item that needs mounting, and note the quantity and approximate size. This page covers selected handyman repairs.</p>
 <h3>Identify the item and the work area</h3>
 <p>Include the existing hardware brand or the model and dimensions of a board or shelf. For a wall repair, describe the visible damage and whether painting is also requested. The surface, mounting arrangement and condition determine which work can be agreed.</p>
 <h3>Coordinate materials and access</h3>
