@@ -61,6 +61,10 @@ move when the font arrives.
   `jobs` and `groups` fields match a review to service addresses, so a page
   shows the closest one first.
 
+- Line icons live in `src/config/icons.ts`. Rules in `src/content/icons.ts` match
+  an icon to a service address or to the words of a question, so new pages and
+  questions get one without extra fields. Licenses are in `public/licenses/`.
+
 ## A1 public inventory
 
 Run one process at a time. The live command starts at the public Yoast sitemap

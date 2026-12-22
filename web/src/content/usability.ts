@@ -56,8 +56,10 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
     // opens in the same accessible viewer used on the portfolio pages.
     $(".gh-project-grid article > a:has(picture)").each((_, element) => {
       const link = $(element);
-      const src = link.find('source[type="image/webp"]').first().attr("srcset");
-      if (!src || !/^\/media\/[\w.-]+\.webp$/i.test(src)) return;
+      // The link may name a larger copy than the one on the page.
+      const src = [link.attr("href"), link.find('source[type="image/webp"]').first().attr("srcset")]
+        .find(file => file && /^\/media\/[\w.-]+\.webp$/i.test(file));
+      if (!src) return;
       link.closest(".gh-project-grid").attr("data-project-gallery", "");
       link.replaceWith($("<div>").addClass("inline-project").attr("data-full", src).append(link.children()));
     });

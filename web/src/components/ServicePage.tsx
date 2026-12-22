@@ -3,6 +3,7 @@ import { business } from "@/config/business";
 import { portfolio, team } from "@/content/portfolio";
 import { serviceBrief } from "@/content/service-briefs";
 import { type serviceLayout, cityLinks, locationGuides } from "@/content/service-layout";
+import { questionIcon, serviceIcon } from "@/content/icons";
 import { isService, type SitePage, type ReviewSummary } from "@/content/types";
 import { requestOptions } from "@/lib/request-options";
 import type { LocalWork } from "@/server/local-work";
@@ -10,6 +11,7 @@ import type { VisiblePicture } from "@/server/photos/image";
 import googleReviews from "../../content/google-reviews.json";
 import { ReviewAuthor, ReviewRating, Reviews, Trust } from "./ContentBlocks";
 import { EstimateForm } from "./EstimateForm";
+import { Icon, RoundIcon } from "./Icon";
 import { BookingLink, BookingPanel } from "./RequestPaths";
 import { WorkGallery } from "./WorkGallery";
 import { LocalProjects } from "./LocalWork";
@@ -29,10 +31,10 @@ export function reviewsFor(path: string) {
 }
 
 const steps = [
-  ["Send your request", "Describe the work and add photos if they help show the space."],
-  ["Confirm the price", "We review the details with you and agree on scope, price and timing."],
-  ["Get the work done", "We complete the agreed work at your property."],
-];
+  ["mail", "Send your request", "Describe the work and add photos if they help show the space."],
+  ["badge-dollar-sign", "Confirm the price", "We review the details with you and agree on scope, price and timing."],
+  ["hammer", "Get the work done", "We complete the agreed work at your property."],
+] as const;
 
 function Arrow() {
   return <svg className="service-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -61,7 +63,7 @@ function Areas({ page }: { page: SitePage }) {
   const popular = [city, "Denver", "Aurora", "Centennial", "Lakewood", "Boulder"];
   const first = [...current, ...cityLinks.filter(link => link.label !== city && popular.includes(link.label))];
   const more = cityLinks.filter(link => !popular.includes(link.label)).sort((a, b) => a.label.localeCompare(b.label));
-  const chip = ({ href, label }: typeof cityLinks[number]) => <a key={href} href={href}>{label}</a>;
+  const chip = ({ href, label }: typeof cityLinks[number]) => <a key={href} href={href}><Icon name="map-pin" size={18} />{label}</a>;
   return (
     <section className="service-places">
       <h2>Service areas</h2>
@@ -141,13 +143,13 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
       <div className="shell service-body">
         {data.tip && (
           <section className="service-tip" aria-labelledby={data.tip.id}>
-            <h2 id={data.tip.id}>{data.tip.title}</h2>
+            <h2 id={data.tip.id}><RoundIcon name="lightbulb" />{data.tip.title}</h2>
             <p>{data.tip.text}</p>
           </section>
         )}
         <section className="service-steps">
           <h2>How it works</h2>
-          <ol>{steps.map(([title, copy]) => <li key={title}><h3>{title}</h3><p>{copy}</p></li>)}</ol>
+          <ol>{steps.map(([icon, title, copy]) => <li key={title}><RoundIcon name={icon} /><h3>{title}</h3><p>{copy}</p></li>)}</ol>
         </section>
 
         <section className="service-faq" aria-label="Frequently asked questions">
@@ -155,7 +157,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
           <div>
             {data.questions.map(({ question, id, html }) => (
               <details key={question}>
-                <summary><h3 id={id}>{question}</h3></summary>
+                <summary><RoundIcon name={questionIcon(question)} /><h3 id={id}>{question}</h3></summary>
                 <p dangerouslySetInnerHTML={{ __html: html }} />
               </details>
             ))}
@@ -174,7 +176,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         </section>
 
         <details className="service-more">
-          <summary>More about {name}</summary>
+          <summary><RoundIcon name="book-open-text" />More about {name}</summary>
           <div className="gh-site service-notes" dangerouslySetInnerHTML={{ __html: data.notes }} />
           <LocalProjects page={page} work={work} />
         </details>
@@ -182,7 +184,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         <section className="service-related">
           <h2>Related services</h2>
           <div>{data.links.map(({ label, href }) => (
-            <a href={href} key={href}>{label}<Arrow /></a>
+            <a href={href} key={href}><RoundIcon name={serviceIcon(href)} />{label}<Arrow /></a>
           ))}</div>
         </section>
         <Areas page={page} />
