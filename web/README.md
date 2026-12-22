@@ -53,6 +53,10 @@ move when the font arrives.
 - The request form has no list of services and no question about how to reply.
   It takes the project details, photos, an email address and a ZIP code. A
   request from a service page carries that service in a hidden field.
+- The home page speaks about experience and an easy request. Its text, questions
+  and list of cities are in `content/pages/index.md`, its look in
+  `src/app/home.css`. Job sizes appear only in the Services menu, half and half,
+  from `src/config/popular-services.ts`.
 - After changing the text, title or description of a page, set its date in
   `content/updates.json`. The sitemap publishes it as `lastmod`.
 - `src/lib/indexing.ts` names the pages kept out of search results and sitemaps.

@@ -52,14 +52,10 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
   }
 
   if (page.kind === "home") {
-    // Retain the linked service name beneath each image. The image itself
-    // opens in the same accessible viewer used on the portfolio pages.
-    $(".gh-project-grid article > a:has(picture)").each((_, element) => {
-      const link = $(element);
-      const src = link.find('source[type="image/webp"]').first().attr("srcset");
-      if (!src || !/^\/media\/[\w.-]+\.webp$/i.test(src)) return;
-      link.closest(".gh-project-grid").attr("data-project-gallery", "");
-      link.replaceWith($("<div>").addClass("inline-project").attr("data-full", src).append(link.children()));
+    // Photos in one row share its height. Each takes width by its own shape.
+    $(".home-photos a").each((_, link) => {
+      const image = $(link).find("img");
+      $(link).attr("style", "flex-grow:" + (Number(image.attr("width")) / Number(image.attr("height"))).toFixed(3));
     });
     const logos = $(".tg-commercial__list").attr({ tabindex: "0", id: "commercial-locations" });
     const items = logos.children(".tg-commercial__item");
@@ -70,13 +66,5 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
       items.each((i, item) => { $(item).attr("style", `--position:${i}`); });
     }
   }
-  $(".gh-project-grid, .gh-handyman-work-grid").each((_, grid) => {
-    if (page.kind === "city") {
-      $(grid).addClass("city-projects");
-      return;
-    }
-    $(grid).addClass("swipe-projects").attr({
-      tabindex: "0", role: "region", "aria-label": "Project photos",
-    });
-  });
+  if (page.kind === "city") $(".gh-handyman-work-grid").addClass("city-projects");
 }

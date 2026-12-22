@@ -93,119 +93,7 @@ html { scroll-padding-top: 110px; }
 }
 .booking-link span { font-weight: 500; font-size: 13px; }
 
-/* Preserve the original H2 and H3 sequence in the static document. */
-.migrated[data-template="home"] .gh-site > .gh-view {
-  display: flex;
-  flex-direction: column;
-  reading-flow: flex-visual;
-}
-.migrated[data-template="home"] .gh-view > :is(.gh-hero, .gh-home-services, .gh-service-shortcuts) { order: -2; }
-.migrated[data-template="home"] .gh-view > .gh-google-reviews { order: -1; }
-.migrated[data-template="home"] .gh-view > * { min-width: 0; }
-/* Commercial locations. One continuous row with variable optical widths. */
-.migrated .gh-site .tg-commercial__inner { --per-row: 8; }
-.migrated .gh-site .tg-commercial__eyebrow { margin-bottom: 12px; }
-.migrated .gh-site .tg-commercial__list {
-  --logo-height: 84px;
-  display: flex;
-  flex-wrap: nowrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0;
-  overflow-x: auto;
-  scrollbar-width: thin;
-  scroll-snap-type: x proximity;
-  padding: 6px 0;
-  margin: 25px auto 0;
-  width: 100%;
-  overflow-anchor: none;
-}
-.migrated .gh-site .tg-commercial__list .tg-commercial__item {
-  flex: 0 0 calc(100% / var(--per-row));
-  height: var(--logo-height);
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  scroll-snap-align: start;
-}
-.migrated .gh-site .tg-commercial__list .tg-commercial__item picture {
-  display: grid;
-  place-items: center;
-  width: 100%;
-}
-.migrated .gh-site .tg-commercial__list .tg-commercial__logo {
-  width: 72%;
-  height: auto;
-  max-height: 52px;
-  object-fit: contain;
-  filter: grayscale(100%);
-  transition: filter .3s ease;
-}
-.migrated .gh-site .tg-commercial__list .tg-commercial__item:hover .tg-commercial__logo {
-  filter: grayscale(0%);
-}
-.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="The Home Depot"]) img,
-.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Best Buy"]) img { width: 48%; }
-.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Dollar Tree"]) img,
-.migrated .gh-site .tg-commercial__list .tg-commercial__item:has(img[alt="Pottery Barn Kids"]) img { width: 82%; }
-/* Each logo crosses the visible cells once, then wraps outside the clip.
-   Native scrolling stays available to keyboard users and reduced motion. */
-@keyframes commercial-loop {
-  from { transform: translate3d(calc((var(--marks) - 1) * 100%), 0, 0); }
-  to { transform: translate3d(-100%, 0, 0); }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) {
-    --interval: 3.4s;
-    /* Keep the animation timeline alive as the row enters the viewport in WebKit. */
-    display: grid;
-    grid-template-columns: calc(100% / var(--per-row));
-    overflow: clip;
-    scroll-snap-type: none;
-  }
-  .migrated .gh-site .tg-commercial__list[data-swipe]:not(:focus-visible) {
-    touch-action: pan-y pinch-zoom;
-    user-select: none;
-    cursor: grab;
-  }
-  .migrated .gh-site .tg-commercial__list[data-swipe="dragging"]:not(:focus-visible) {
-    --logo-play: paused;
-    cursor: grabbing;
-  }
-  .migrated .gh-site .tg-commercial__list[style]:not(:focus-visible) .tg-commercial__item {
-    grid-area: 1 / 1;
-    scroll-snap-align: none;
-    animation: commercial-loop calc(var(--marks) * var(--interval)) linear infinite;
-    animation-delay: calc((var(--position) + 1 - var(--marks) - var(--logo-shift, 0)) * var(--interval));
-    animation-play-state: var(--logo-play, running);
-  }
-}
-@media (max-width: 999px) { .migrated .gh-site .tg-commercial__inner { --per-row: 7; } }
-@media (max-width: 799px) { .migrated .gh-site .tg-commercial__inner { --per-row: 6; } }
-@media (max-width: 619px) { .migrated .gh-site .tg-commercial__inner { --per-row: 4; } }
-@media (max-width: 399px) { .migrated .gh-site .tg-commercial__inner { --per-row: 3; } }
-@media (max-width: 600px) {
-  .migrated .gh-site .tg-commercial__inner { padding: 36px 20px; }
-  .migrated .gh-site .tg-commercial__eyebrow { letter-spacing: 1.3px; }
-  .migrated .gh-site .tg-commercial__list { margin-top: 14px; --logo-height: 72px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .migrated .gh-site .tg-commercial__list .tg-commercial__logo { transition: none; }
-}
-
-.migrated .gh-site .gh-handyman-work-grid img,
-.migrated .swipe-projects picture:not(.illustration) img { object-fit: cover; }
-.migrated .gh-site .gh-project-grid img { display: block; }
-.migrated .source-reviews,
-.migrated .swipe-projects,
-.migrated .tg-commercial__list {
-  scrollbar-color: #727b75 #e9ede8;
-  overscroll-behavior-x: contain;
-}
-.migrated .source-reviews figure { overflow-wrap: anywhere; }
-.migrated .source-reviews summary { font-weight: 700; }
+.migrated .gh-site .gh-handyman-work-grid img { object-fit: cover; }
 
 /* The city landings came with a 100vw breakout and negative margins.
    Size them against the content box, including when a scrollbar is present. */
@@ -354,52 +242,18 @@ html { scroll-padding-top: 110px; }
 .migrated .estimate .button { padding-inline: 14px; }
 .migrated :is(button, summary, .gh-btn, .gh-text-link) { min-height: 44px; }
 .migrated .gh-site .gh-text-link { display: inline-flex; align-items: center; }
-.migrated :is(.gh-dark, .gh-bottom-cta) :focus-visible { outline-color: white; }
+.migrated .gh-bottom-cta :focus-visible { outline-color: white; }
 @media (max-width: 760px) {
   .migrated .gh-site .gh-actions .gh-btn { padding-inline: 10px; font-size: 13px; }
   .migrated .gh-site .trust { font-size: 12px; gap: 4px 11px; }
   .migrated .gh-site .gh-service-request, .migrated .gh-service-request { width: calc(100% - 40px); }
   .migrated .estimate { padding: 18px; }
   .migrated .estimate .button { width: 100%; }
-  .migrated .gh-site .swipe-projects {
-    display: flex;
-    flex-wrap: nowrap;
-    gap: 14px;
-    width: 100%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding: 3px 0 12px;
-  }
-  .migrated .swipe-projects > :is(article,figure,a) {
-    margin-inline: 0;
-    min-width: 0;
-    flex: 0 0 86%;
-    scroll-snap-align: start;
-  }
-  .migrated .gh-site .swipe-projects :is(article,figure) img { width: 100%; aspect-ratio: 4/5; height: auto; }
 }
 
-/* A disclosure lets readers expand long quotes without requiring JavaScript. */
-.migrated .source-reviews figure:has(.review-expand:not([open])) blockquote {
-  display: -webkit-box;
-  -webkit-line-clamp: 7;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
 .migrated .estimate :is(input, textarea, select, button) { scroll-margin-block: 14px; }
 
 .bot-check { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
 .migrated .estimate [role="alert"] { color: #892b13; margin: 8px 0; font-weight: 700; }
 .migrated .estimate form .sample-note { margin: 0 0 14px; }
 .back-home { margin-top: 24px; }
-
-/* Every city on the home page opens its own page. Keep each name easy to tap. */
-.migrated .gh-site .gh-coverage-details ul { gap: 0 20px; font-size: 15px; }
-.migrated .gh-site .gh-coverage-details li a {
-  display: flex;
-  align-items: center;
-  min-height: 44px;
-  text-decoration: underline;
-  text-decoration-color: #a68500;
-  text-underline-offset: 4px;
-}

@@ -3,18 +3,23 @@ import { portfolio } from "../src/content/portfolio";
 
 const total = portfolio({ path: "/gallery/", kind: "gallery" }).length;
 
-test("home examples open in place and city project grids fit the mobile viewport", async ({ page }) => {
+test("home photos keep their shape and lead to the service, and city project grids fit the viewport", async ({ page }, info) => {
   await page.goto("/");
-  const examples = page.locator(".gh-project-grid .inline-project button");
-  await expect(examples).toHaveCount(3);
-  await examples.first().click();
-  const viewer = page.getByRole("dialog", { name: "Project photos" });
-  await expect(viewer).toContainText("1 / 3");
-  await viewer.getByRole("button", { name: "Next photo" }).click();
-  await expect(viewer).toContainText("2 / 3");
-  await page.keyboard.press("Escape");
-  await expect(examples.first()).toBeFocused();
-  await expect(page).toHaveURL("/");
+  const photos = page.locator(".home-photos a");
+  await expect(photos).toHaveCount(6);
+  const shapes = await photos.locator("img").evaluateAll(items => items.map(el => {
+    const { width, height, y } = el.getBoundingClientRect();
+    return { y, height, error: Math.abs(width / height - Number(el.getAttribute("width")) / Number(el.getAttribute("height"))) };
+  }));
+  for (const { error } of shapes) expect(error).toBeLessThan(0.02);
+  const rows = info.project.name === "390" ? [shapes] : [shapes.slice(0, 3), shapes.slice(3)];
+  for (const row of rows) for (const photo of row) {
+    expect(photo.y).toBeCloseTo(row[0]!.y, 0);
+    expect(Math.abs(photo.height - row[0]!.height)).toBeLessThan(2);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await photos.first().click();
+  await expect(page).toHaveURL("/services/handyman-repairs/laminate-lvp-installation/");
 
   await page.goto("/handyman-denver/");
   const grid = page.locator(".city-projects").first();

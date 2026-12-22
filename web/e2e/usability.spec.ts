@@ -27,22 +27,21 @@ test("contact actions stay reachable while scrolling and clear the footer", asyn
       expect(footer!.y + footer!.height).toBeLessThanOrEqual(bar!.y + 1);
     }
     await expect(page.getByRole("main").getByText("Pick a time", { exact: true })).toHaveCount(0);
-    if (path !== "/blog/") await expect(page.locator(".gh-actions + .trust")).toHaveCount(1);
+    if (path === "/") await expect(page.locator(".home-hero .trust")).toHaveCount(1);
+    else if (path !== "/blog/") await expect(page.locator(".gh-actions + .trust")).toHaveCount(1);
   }
 });
 
-test("puts reviews above projects, with a keyboard-accessible monochrome logo row", async ({ page }, info) => {
+test("puts the request first and reviews above projects, with a keyboard-accessible monochrome logo row", async ({ page }) => {
   await page.goto("/");
   const y = async (selector: string) => (await page.locator(selector).boundingBox())!.y;
-  const reviews = await y("#gh-google-reviews");
-  expect(reviews).toBeGreaterThan(await y(".gh-home-services"));
-  expect(reviews).toBeLessThan(await y(".gh-home-projects"));
-  await expect(page.locator(".source-reviews blockquote")).toHaveCount(9);
+  const order = await Promise.all([".home-form", ".home-steps", ".home-lessons", ".home-reviews", ".home-work", ".home-faq"].map(y));
+  expect(order).toEqual(order.toSorted((a, b) => a - b));
+  await expect(page.locator(".home-quotes blockquote")).toHaveCount(9);
+  await expect(page.locator(".home-quotes blockquote:visible")).toHaveCount(3);
   await expect(page.locator(".review-count")).toHaveCount(0);
-  const disclosure = page.locator(".source-reviews .review-expand").first();
-  await disclosure.locator("summary").press("Enter");
-  await expect(disclosure).toHaveAttribute("open", "");
-  await expect(disclosure.locator("p")).toBeVisible();
+  await page.locator(".home-quotes summary").press("Enter");
+  await expect(page.locator(".home-quotes blockquote:visible")).toHaveCount(9);
   const brands = page.locator(".tg-commercial__list");
   await expect(brands.locator("img")).toHaveCount(14);
   await expect(brands.locator("img").first()).toHaveCSS("filter", "grayscale(1)");
@@ -51,11 +50,45 @@ test("puts reviews above projects, with a keyboard-accessible monochrome logo ro
   await brands.focus();
   await brands.press("ArrowRight");
   await expect.poll(() => brands.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
-  if (info.project.name === "390") {
-    const gallery = page.locator(".swipe-projects").first();
-    expect(await gallery.evaluate(grid => grid.scrollWidth > grid.clientWidth)).toBe(true);
-    await expect(gallery.locator("img").first()).toHaveCSS("object-fit", "cover");
+});
+
+test("opens the home request as one box and keeps it open once the visitor starts", async ({ page }, info) => {
+  await page.goto("/", { waitUntil: "networkidle" });
+  const form = page.getByRole("form", { name: "Request an estimate" });
+  const box = form.getByLabel("Project details");
+  const send = form.getByRole("button", { name: "Request an estimate" });
+  const others = ["Email address", "ZIP code", "Photos (up to 5)", "Phone number (optional)", "Name (optional)"].map(name => form.getByLabel(name));
+  await expect(send).toBeEnabled();
+  await expect(send).toBeInViewport({ ratio: 1 });
+  for (const field of others) await expect(field).toBeHidden();
+  // An empty request brings the visitor to the box instead of sending.
+  await send.click();
+  await expect(box).toBeFocused();
+  for (const field of others) await expect(field).toBeVisible();
+  await box.fill("Patch a wall");
+  const visited = [];
+  for (let i = 0; i < 8; i++) {
+    visited.push(await page.evaluate(() => document.activeElement?.getAttribute("name")));
+    if (visited.at(-1) === "name") break;
+    await page.keyboard.press("Tab");
   }
+  expect(visited).toEqual(["message", "email", "zip", "photos", "phone", "name"]);
+  await box.fill("");
+  await box.blur();
+  for (const field of others) await expect(field).toBeVisible();
+  if (info.project.name !== "390") await expect(send).toBeInViewport();
+});
+
+test.describe("home request without JavaScript", () => {
+  test.use({ javaScriptEnabled: false });
+  test("still opens from one box", async ({ page }) => {
+    await page.goto("/");
+    const form = page.getByRole("form", { name: "Request an estimate" });
+    await expect(form.getByLabel("Email address")).toBeHidden();
+    await form.getByLabel("Project details").fill("Patch a wall");
+    await expect(form.getByLabel("Email address")).toBeVisible();
+    await expect(form.getByLabel("ZIP code")).toBeVisible();
+  });
 });
 
 test("compresses up to five local samples and rejects unreadable, oversized or excessive selections", async ({ page }) => {

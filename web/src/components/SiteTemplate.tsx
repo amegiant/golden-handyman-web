@@ -10,7 +10,6 @@ import { pageGraph, serializeGraph } from "@/content/schema";
 import { prepareDocument } from "@/content/document";
 import { isService, readsPrices, readsReviews, usesServiceLayout, type SitePage, type ReviewSummary } from "@/content/types";
 import { serviceLayout } from "@/content/service-layout";
-import { HomePage } from "./HomePage";
 import { ServicePage } from "./ServicePage";
 import { ProjectPage } from "./ProjectPage";
 import { Breadcrumbs, SocialTags } from "./PageSeo";
@@ -55,7 +54,9 @@ function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI
       </Fragment>
     );
     if (el.hasClass("slot-reviews")) return <SourceReviews key={key} reviews={reviews} />;
-    if (el.hasClass("slot-trust")) return <Trust key={key} reviews={reviews} compact={page.kind === "city"} />;
+    if (el.hasClass("slot-trust")) return (
+      <Trust key={key} reviews={reviews} compact={["city", "home"].includes(page.kind)} years={page.kind !== "home"} />
+    );
     const { class: className, ...attrs } = node.attribs;
     const props = { ...attrs, className, key };
     if (parents.has(node)) return createElement(node.name, props, node.children.map(render));
@@ -90,8 +91,7 @@ export async function SiteTemplate({ page }: Props) {
   const source = unified
     ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work} />
     : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} />
-    : page.kind === "home" ? <HomePage page={page} reviews={reviews} logos={$.html(".tg-commercial__list")} /> :
-      <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
+    : <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
   const initial = service ? pricePreview(prices[0]) : undefined;
   const crumbs = <Breadcrumbs page={page} />;
@@ -101,7 +101,7 @@ export async function SiteTemplate({ page }: Props) {
       <SocialTags page={page} />
       {crumbs}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeGraph(pageGraph(page, questions)) }} />
-      {!unified && !["gallery", "home"].includes(page.kind) && page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
+      {!unified && page.kind !== "gallery" && page.css && <style dangerouslySetInnerHTML={{ __html: page.css }} />}
       {service && <div className="enhance" data-booking-root={JSON.stringify({
         path: page.path, initial, serviceId: typeof serviceId === "string" ? serviceId : undefined,
       })} />}

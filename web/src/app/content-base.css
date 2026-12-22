@@ -39,11 +39,6 @@
 :where(.migrated) .gh-site .gh-service-menu a:hover,:where(.migrated) .gh-site .gh-service-menu summary:hover{background:#fff3be}
 :where(.migrated) .gh-site .gh-eyebrow{font-size:12px;letter-spacing:.14em;font-weight:800;color:var(--ink);margin-bottom:22px}
 :where(.migrated) .gh-site .gh-lead{font-size:20px;line-height:1.55;max-width:670px}
-:where(.migrated) .gh-site .gh-hero{display:grid;grid-template-columns:1.04fr 1fr;gap:50px;align-items:center;min-height:680px;padding-block:70px 90px}
-:where(.migrated) .gh-site .gh-hero h1{font-size:clamp(46px,5.5vw,78px);line-height:1.04;font-weight:800}
-:where(.migrated) .gh-site .gh-hero h1 em{font-style:normal;position:relative;display:inline-block;z-index:0}
-:where(.migrated) .gh-site .gh-hero h1 em:before{content:'';position:absolute;height:17px;bottom:2px;left:-3px;right:-8px;background:var(--gold);z-index:-1}
-:where(.migrated) .gh-site .gh-hero .gh-lead{margin-top:30px;max-width:480px;font-size:19px}
 :where(.migrated) .gh-site .gh-actions{display:flex;gap:12px;align-items:stretch;margin-top:30px;flex-wrap:wrap}
 :where(.migrated) .gh-site .gh-btn{display:inline-flex;min-height:54px;padding:14px 22px;border-radius:5px;align-items:center;justify-content:center;font-size:15px;font-weight:750;line-height:1.3;text-align:center;transition:background-color .15s ease,color .15s ease}
 :where(.migrated) .gh-site .gh-request{background:var(--gold);color:var(--ink);border:1px solid var(--gold);order:1}
@@ -51,24 +46,10 @@
 :where(.migrated) .gh-site .gh-call span{font-size:11px;line-height:1.2;font-weight:400}
 :where(.migrated) .gh-site .gh-btn:hover{background:#19201e;color:#fff;border-color:#19201e}
 :where(.migrated) .gh-site .gh-outline{border:1px solid var(--ink);margin-top:25px}
-:where(.migrated) .gh-site .gh-hero-small{margin-top:22px;font-size:13px}
-:where(.migrated) .gh-site .gh-hero-visual{position:relative;padding:20px 24px 24px 0;align-self:stretch;min-height:480px;display:flex;align-items:center}
 :where(.migrated) .gh-site .gh-yellow-panel{position:absolute;background:var(--gold);top:0;right:0;bottom:0;width:82%;border-radius:7px}
-:where(.migrated) .gh-site .gh-hero-photo{position:relative;width:100%;height:470px;object-fit:cover;object-position:center 28%;border-radius:6px;filter:saturate(.85)}
-:where(.migrated) .gh-site .gh-photo-label{position:absolute;bottom:48px;left:-20px;padding:18px 28px;background:#fff;border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 25px #0000000c;font-size:16px;font-weight:800}
-:where(.migrated) .gh-site .gh-photo-label span{display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:3px}
 :where(.migrated) .gh-site .gh-section{padding-block:94px}
 :where(.migrated) .gh-site .gh-tint{background:var(--paper)}
-:where(.migrated) .gh-site .gh-section-heading{display:flex;justify-content:space-between;gap:50px;align-items:flex-end;margin-bottom:45px}
-:where(.migrated) .gh-site .gh-section-heading>p{max-width:300px;font-size:17px}
-:where(.migrated) .gh-site .gh-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
-:where(.migrated) .gh-site .gh-category-card{position:relative;background:#fff;min-height:270px;border:1px solid var(--line);border-radius:6px;padding:27px 25px;transition:border-color .15s ease}
-:where(.migrated) .gh-site .gh-category-card:hover{border-color:#242b23}
 :where(.migrated) .gh-site .gh-number{display:block;font-size:14px;color:#777d76;font-weight:700;letter-spacing:.08em;margin-bottom:35px}
-:where(.migrated) .gh-site .gh-category-card h3{font-size:23px;line-height:1.12;margin-bottom:16px}
-:where(.migrated) .gh-site .gh-category-card h3 a:after{content:'';position:absolute;inset:0}
-:where(.migrated) .gh-site .gh-category-card p{font-size:14px;line-height:1.5}
-:where(.migrated) .gh-site .gh-count{display:block;margin-top:22px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
 :where(.migrated) .gh-site .gh-editorial{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
 :where(.migrated) .gh-site .gh-prose{font-size:17px;line-height:1.8;color:#3c453e}
 :where(.migrated) .gh-site .gh-prose p{margin:0 0 22px;color:inherit}
@@ -84,14 +65,11 @@
 :where(.migrated) .gh-site .gh-copy-card h3{margin-bottom:20px}
 :where(.migrated) .gh-site .gh-copy-card ul{padding-left:20px;font-size:15px;color:var(--muted)}
 :where(.migrated) .gh-site .gh-copy-card li{margin:7px 0}
-:where(.migrated) .gh-site .gh-dark{background:#19201e;color:#fff}
-:where(.migrated) .gh-site .gh-dark .gh-eyebrow{color:var(--gold)}
 :where(.migrated) .gh-site .gh-benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:42px;margin-top:50px}
 :where(.migrated) .gh-site .gh-benefit-grid article{border-top:1px solid #7e89774a;padding-top:25px}
 :where(.migrated) .gh-site .gh-benefit-grid article>span{display:block;font-size:13px;font-weight:700;color:#b4bbae;margin-bottom:25px}
 :where(.migrated) .gh-site .gh-benefit-grid h3{font-size:24px;margin-bottom:20px}
 :where(.migrated) .gh-site .gh-benefit-grid p{font-size:16px;line-height:1.7}
-:where(.migrated) .gh-site .gh-dark p{color:#c7cdc5}
 :where(.migrated) .gh-site .gh-gallery-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:42px}
 :where(.migrated) .gh-site .gh-gallery-strip img{width:100%;height:380px;object-fit:cover;border-radius:6px;background:var(--paper)}
 :where(.migrated) .gh-site .gh-home-benefits{max-width:1040px}
@@ -160,12 +138,7 @@
 @media(hover:hover) and (min-width:1025px){:where(.migrated) .gh-site .gh-services-nav:hover>.gh-service-menu{display:block}
 }
 @media(max-width:1150px){:where(.migrated) .gh-site #gh-nav{gap:18px}
-:where(.migrated) .gh-site .gh-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-:where(.migrated) .gh-site .gh-category-card{min-height:250px}
 :where(.migrated) .gh-site .gh-service-layout{gap:45px;grid-template-columns:minmax(0,1fr) 280px}
-:where(.migrated) .gh-site .gh-hero{gap:35px}
-:where(.migrated) .gh-site .gh-hero-photo{height:420px}
-:where(.migrated) .gh-site .gh-hero-visual{min-height:445px}
 :where(.migrated) .gh-site .gh-editorial{gap:50px}
 :where(.migrated) .gh-site .gh-hub-group{gap:65px}
 }
@@ -176,12 +149,6 @@
 :where(.migrated) .gh-site .gh-services-button{font-size:16px;padding:14px 0;width:100%;text-align:left;border-top:1px solid var(--line)}
 :where(.migrated) .gh-site .gh-services-button span{float:right}
 :where(.migrated) .gh-site .gh-service-menu{position:static;width:100%;max-width:none;max-height:60vh;box-shadow:none;background:var(--paper);border:0;border-left:3px solid var(--gold);margin-bottom:10px}
-:where(.migrated) .gh-site .gh-hero{min-height:0;padding-block:55px 65px;gap:35px}
-:where(.migrated) .gh-site .gh-hero h1{font-size:50px}
-:where(.migrated) .gh-site .gh-hero .gh-lead{font-size:17px}
-:where(.migrated) .gh-site .gh-hero-photo{height:370px}
-:where(.migrated) .gh-site .gh-hero-visual{min-height:395px}
-:where(.migrated) .gh-site .gh-photo-label{left:-10px;padding:15px 18px;font-size:14px;bottom:42px}
 :where(.migrated) .gh-site .gh-actions{gap:10px}
 :where(.migrated) .gh-site .gh-btn{font-size:14px;padding-inline:18px}
 :where(.migrated) .gh-site .gh-section{padding-block:70px}
@@ -205,30 +172,14 @@
 :where(.migrated) .gh-site .gh-brand span{font-size:13px}
 :where(.migrated) .gh-site .gh-brand b{font-size:21px}
 :where(.migrated) .gh-site .gh-eyebrow{font-size:10px;margin-bottom:18px;letter-spacing:.12em}
-:where(.migrated) .gh-site .gh-hero{display:flex;flex-direction:column;gap:40px;padding-block:38px 50px}
-:where(.migrated) .gh-site .gh-hero-copy{width:100%}
-:where(.migrated) .gh-site .gh-hero h1{font-size:clamp(43px,11.6vw,66px);line-height:1.06}
-:where(.migrated) .gh-site .gh-hero h1 em:before{height:12px}
-:where(.migrated) .gh-site .gh-hero .gh-lead{margin-top:24px;font-size:17px}
 :where(.migrated) .gh-site .gh-actions{display:grid;grid-template-columns:1fr 1fr;margin-top:25px;gap:10px;width:100%}
 :where(.migrated) .gh-site .gh-call{order:1;background:var(--gold);border-color:var(--gold);color:var(--ink)}
 :where(.migrated) .gh-site .gh-request{order:2;background:transparent;border-color:var(--ink)}
 :where(.migrated) .gh-site .gh-btn{font-size:14px;min-height:55px;padding-inline:11px}
-:where(.migrated) .gh-site .gh-hero-small{font-size:12px;margin-top:18px}
-:where(.migrated) .gh-site .gh-hero-visual{width:100%;padding:12px 14px 18px 0;min-height:320px}
-:where(.migrated) .gh-site .gh-hero-photo{height:310px;object-position:center 30%}
-:where(.migrated) .gh-site .gh-photo-label{left:12px;bottom:36px;padding:12px 17px}
 :where(.migrated) .gh-site .gh-yellow-panel{width:83%}
 :where(.migrated) .gh-site .gh-section{padding-block:54px}
-:where(.migrated) .gh-site .gh-section-heading{display:block;margin-bottom:30px}
 :where(.migrated) .gh-site h2{font-size:32px}
-:where(.migrated) .gh-site .gh-section-heading>p{margin-top:20px;font-size:16px}
-:where(.migrated) .gh-site .gh-category-grid{gap:12px}
-:where(.migrated) .gh-site .gh-category-card{min-height:245px;padding:22px 17px}
-:where(.migrated) .gh-site .gh-category-card h3{font-size:20px;line-height:1.13}
-:where(.migrated) .gh-site .gh-category-card p{font-size:13px}
 :where(.migrated) .gh-site .gh-number{font-size:12px;margin-bottom:25px}
-:where(.migrated) .gh-site .gh-count{font-size:10px;margin-top:18px}
 :where(.migrated) .gh-site .gh-editorial{display:block}
 :where(.migrated) .gh-site .gh-editorial>div+div,:where(.migrated) .gh-site .gh-editorial>p{margin-top:30px}
 :where(.migrated) .gh-site .gh-prose{font-size:16px;line-height:1.75}
@@ -280,36 +231,8 @@
 @media(prefers-reduced-motion:reduce){:where(.migrated) .gh-site *{scroll-behavior:auto!important;transition:none!important}
 }
 :where(.migrated) .gh-site .gh-form-card .elementor-widget-form>.elementor-widget-container{box-shadow:none!important;border:0!important;padding:0!important;background:none!important}
-:where(.migrated) .gh-site .gh-hero h1{font-size:clamp(38px,3.75vw,54px);line-height:1.12;letter-spacing:-.045em}
-:where(.migrated) .gh-site .gh-hero{gap:42px;padding-block:65px 80px;min-height:630px;grid-template-columns:1.12fr 1fr}
-:where(.migrated) .gh-site .gh-hero .gh-lead{font-size:18px;max-width:530px;margin-top:25px}
-:where(.migrated) .gh-site .gh-hero-photo{height:450px}
-:where(.migrated) .gh-site .gh-hero-visual{min-height:470px}
 :where(.migrated) .gh-site .gh-service-icon{display:flex;width:60px;height:60px;align-items:center;justify-content:center;background:#fff0ae;border-radius:16px;color:var(--ink);margin-bottom:25px}
 :where(.migrated) .gh-site .gh-service-icon svg{width:40px;height:40px}
-:where(.migrated) .gh-site .gh-category-card{display:flex;flex-direction:column;min-height:285px;padding:26px}
-:where(.migrated) .gh-site .gh-category-card h3{min-height:55px;margin-bottom:14px;font-size:22px}
-:where(.migrated) .gh-site .gh-category-card p{margin-bottom:22px}
-:where(.migrated) .gh-site .gh-count{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);display:flex;justify-content:space-between}
-:where(.migrated) .gh-site .gh-section-heading>div:last-child{max-width:360px}
-:where(.migrated) .gh-site .gh-section-heading>div:first-child{max-width:none}
-:where(.migrated) .gh-site .gh-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-:where(.migrated) .gh-site .gh-project-grid img{width:100%;height:340px;object-fit:cover;border-radius:7px;background:var(--paper)}
-:where(.migrated) .gh-site .gh-project-grid h3{font-size:21px;margin-top:19px}
-:where(.migrated) .gh-site .gh-project-grid h3 a:after{content:' ↗';color:#806200;font-size:20px}
-:where(.migrated) .gh-site .gh-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:50px}
-:where(.migrated) .gh-site .gh-process-grid article{border-top:1px solid #ffffff35;padding-top:25px}
-:where(.migrated) .gh-site .gh-process-grid article>span{display:inline-flex;width:46px;height:46px;align-items:center;justify-content:center;border:1px solid #ffffff50;border-radius:50%;font-size:14px;color:var(--gold);margin-bottom:28px}
-:where(.migrated) .gh-site .gh-process-grid h3{font-size:25px;line-height:1.2;margin-bottom:17px}
-:where(.migrated) .gh-site .gh-process-grid p{font-size:16px;line-height:1.65}
-:where(.migrated) .gh-site .gh-coverage-layout{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:80px}
-:where(.migrated) .gh-site .gh-area-art{background:var(--paper);padding:45px 25px;border-radius:10px}
-:where(.migrated) .gh-site .gh-area-art svg{display:block;width:100%;height:auto}
-:where(.migrated) .gh-site .gh-home-coverage .gh-lead{font-size:18px;margin-top:25px}
-:where(.migrated) .gh-site .gh-coverage-details{margin-top:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-:where(.migrated) .gh-site .gh-coverage-details summary{padding:17px 0;cursor:pointer;font-weight:700;font-size:15px}
-:where(.migrated) .gh-site .gh-coverage-details ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 20px;padding:0 0 20px;margin:0;list-style:none;font-size:13px}
-:where(.migrated) .gh-site .gh-area-note{font-size:14px;margin-top:20px}
 :where(.migrated) .gh-site .gh-bottom-cta p:not(.gh-eyebrow){color:#3d402d;margin-top:17px;max-width:420px}
 :where(.migrated) .gh-site .gh-gallery-grid{display:block;columns:3;column-gap:24px}
 :where(.migrated) .gh-site .gh-gallery-grid>a{display:block;break-inside:avoid;margin-bottom:24px}
@@ -319,41 +242,12 @@
 :where(.migrated) .gh-site .gh-form-card .elementor-field-type-textarea{order:-2}
 :where(.migrated) .gh-site .gh-form-card .elementor-field-type-upload{order:3}
 :where(.migrated) .gh-site .gh-form-card .elementor-field-type-submit{order:4}
-@media(max-width:1024px){:where(.migrated) .gh-site .gh-hero h1{font-size:38px}
-:where(.migrated) .gh-site .gh-hero{gap:28px;padding-block:45px 55px}
-:where(.migrated) .gh-site .gh-hero-photo{height:390px}
-:where(.migrated) .gh-site .gh-hero-visual{min-height:415px}
-:where(.migrated) .gh-site .gh-category-card{min-height:250px}
-:where(.migrated) .gh-site .gh-process-grid{gap:28px}
-:where(.migrated) .gh-site .gh-process-grid h3{font-size:22px}
-:where(.migrated) .gh-site .gh-coverage-layout{gap:35px}
-:where(.migrated) .gh-site .gh-project-grid img{height:290px}
+@media(max-width:1024px){
 :where(.migrated) .gh-site .gh-gallery-grid{columns:2}
 }
-@media(max-width:680px){:where(.migrated) .gh-site .gh-hero h1{font-size:36px;line-height:1.12}
-:where(.migrated) .gh-site .gh-hero{gap:35px;padding-block:35px 45px}
-:where(.migrated) .gh-site .gh-hero .gh-lead{font-size:17px;margin-top:23px}
-:where(.migrated) .gh-site .gh-hero-visual{min-height:320px}
-:where(.migrated) .gh-site .gh-hero-photo{height:310px}
-:where(.migrated) .gh-site .gh-category-card{padding:20px 16px;min-height:265px}
+@media(max-width:680px){
 :where(.migrated) .gh-site .gh-service-icon{width:48px;height:48px;border-radius:12px;margin-bottom:21px}
 :where(.migrated) .gh-site .gh-service-icon svg{width:34px;height:34px}
-:where(.migrated) .gh-site .gh-category-card h3{font-size:20px;min-height:67px}
-:where(.migrated) .gh-site .gh-category-card p{font-size:13px;margin-bottom:18px}
-:where(.migrated) .gh-site .gh-section-heading>div:last-child{margin-top:23px;max-width:none}
-:where(.migrated) .gh-site .gh-section-heading>div:first-child{margin-top:0}
-:where(.migrated) .gh-site .gh-project-grid{grid-template-columns:1fr;gap:30px}
-:where(.migrated) .gh-site .gh-project-grid img{height:310px}
-:where(.migrated) .gh-site .gh-project-grid h3{font-size:22px;margin-top:15px}
-:where(.migrated) .gh-site .gh-process-grid{grid-template-columns:1fr;gap:30px}
-:where(.migrated) .gh-site .gh-process-grid article{display:grid;grid-template-columns:46px 1fr;gap:0 20px}
-:where(.migrated) .gh-site .gh-process-grid article>span{grid-row:span 2;margin:0}
-:where(.migrated) .gh-site .gh-process-grid h3{margin-bottom:12px}
-:where(.migrated) .gh-site .gh-process-grid p{font-size:15px}
-:where(.migrated) .gh-site .gh-coverage-layout{display:flex;flex-direction:column-reverse;gap:32px}
-:where(.migrated) .gh-site .gh-area-art{padding:20px;width:100%}
-:where(.migrated) .gh-site .gh-coverage-details ul{grid-template-columns:repeat(2,minmax(0,1fr))}
-:where(.migrated) .gh-site .gh-home-coverage .gh-lead{font-size:17px}
 :where(.migrated) .gh-site .gh-gallery-grid{column-gap:12px}
 :where(.migrated) .gh-site .gh-gallery-grid>a{margin-bottom:12px}
 }
@@ -384,10 +278,4 @@
 :where(.migrated) .gh-site .gh-blog-tools input:focus-visible{outline:3px solid #867015;outline-offset:3px}
 @media(max-width:600px){:where(.migrated) .gh-blog-search-row{gap:9px}
 :where(.migrated) .gh-site .gh-blog-tools button{padding-inline:15px}
-}
-@media(max-width:600px){:where(.migrated) .gh-site .gh-category-grid{grid-template-columns:minmax(0,1fr)}
-:where(.migrated) .gh-site .gh-category-card{min-height:0;padding:24px}
-:where(.migrated) .gh-site .gh-category-card h3{min-height:0;font-size:23px;overflow-wrap:normal;word-break:normal;hyphens:none}
-:where(.migrated) .gh-site .gh-category-card h3 a{overflow-wrap:normal;word-break:normal;hyphens:none}
-:where(.migrated) .gh-site .gh-category-card p{font-size:14px;margin-bottom:0}
 }

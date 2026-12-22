@@ -27,3 +27,8 @@ it("asks for no category on general forms and keeps the city on local job pages"
     if (page.kind === "city-service") expect(service).toBe(page.heading);
   }
 });
+
+it("opens as one box on the home page only", () => {
+  const short = paths.map(path => getPage(path)!).filter(page => requestOptions(page).short);
+  expect(short.map(page => page.path)).toEqual(["/"]);
+});

@@ -2,7 +2,7 @@
 // Add zoom controls only when the browser can open a real dialog.
 export function enableGallery(group: HTMLElement) {
   const photos = group.tagName === "FIGURE" ? [group] :
-    [...group.querySelectorAll<HTMLElement>(".work-grid figure[data-service], .gh-project-grid > article")];
+    [...group.querySelectorAll<HTMLElement>(".work-grid figure[data-service]")];
   const filters = [...group.querySelectorAll<HTMLButtonElement>("button[data-category]")];
   const status = group.querySelector<HTMLElement>('[role="status"]');
   function filter(category: string) {

@@ -1,5 +1,5 @@
 export const pages = [
-  { name: "home", url: "/", heading: "Handyman Services in Denver" },
+  { name: "home", url: "/", heading: "Local handyman services in Denver" },
   {
     name: "service",
     url: "/services/plumbing-fixtures/garbage-disposal-installation/",

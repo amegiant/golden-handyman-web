@@ -14,7 +14,8 @@ it("places a single trust line near primary actions and removes duplicate notice
     const before = headings();
     prepareUsability($, page);
     const project = isService(page.kind) || page.kind === "city";
-    if (project || path === "/") expect($(".gh-actions + .slot-trust"), path).toHaveLength(1);
+    if (project) expect($(".gh-actions + .slot-trust"), path).toHaveLength(1);
+    if (path === "/") expect($(".home-title + .slot-trust + .home-form .slot-estimate")).toHaveLength(1);
     if (project || $(".slot-estimate").length) {
       if (/use the contact form instead|does not confirm a price or (?:an )?appointment/i.test($.text())) problems.push(path);
     }

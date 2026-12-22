@@ -2,8 +2,8 @@
 {
   "path": "/",
   "kind": "home",
-  "title": "Tim Golden Hands | Handyman for Denver Metro Homes",
-  "description": "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance.",
+  "title": "Local Handyman Services in Denver, CO | Tim Golden Hands",
+  "description": "Local handyman with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
   "canonical": "https://golden-handyman.com/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "website"
     ],
     "og:title": [
-      "Tim Golden Hands | Handyman for Denver Metro Homes"
+      "Local Handyman Services in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance."
+      "Local handyman with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email."
     ],
     "og:url": [
       "https://golden-handyman.com/"
@@ -34,25 +34,37 @@
       "summary_large_image"
     ]
   },
-  "h1": "Handyman Services in Denver",
-  "heading": "Handyman Services in Denver",
+  "h1": "Local handyman services in Denver",
+  "heading": "Local handyman services in Denver",
   "crumbs": [],
   "images": [
     {
-      "src": "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg",
-      "alt": "Promotional composition of three people beside a white van"
+      "src": "/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
+      "alt": "Tim Golden Hands team member in uniform"
     },
     {
-      "src": "/wp-content/uploads/2026/11/gallery-2-web.jpg",
-      "alt": "Picture Hanging project from the Tim Golden Hands gallery"
+      "src": "/media/herringbone-hall-floor.webp",
+      "alt": "New herringbone floor in a hallway"
     },
     {
-      "src": "/wp-content/uploads/2026/11/gallery-4-web.jpg",
-      "alt": "Black wicker patio chairs, sofa, table and loungers on a terrace"
+      "src": "/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg",
+      "alt": "TV above a mantel between floating shelves"
     },
     {
-      "src": "/wp-content/uploads/2026/11/gallery-13-web.jpg",
-      "alt": "Wall-mounted TV with gray and white cube shelves beside and beneath it"
+      "src": "/media/floating-shelves-laser-level.webp",
+      "alt": "Floating shelves with the line of a laser level on the wall"
+    },
+    {
+      "src": "/wp-content/uploads/2026/11/IMG_7043.jpeg",
+      "alt": "Sixteen framed posters hung in two straight rows"
+    },
+    {
+      "src": "/media/pull-down-faucet-black-sink.webp",
+      "alt": "Pull-down faucet over a black kitchen sink"
+    },
+    {
+      "src": "/media/white-patio-pergola.webp",
+      "alt": "White pergola built on a stone patio"
     },
     {
       "src": "/wp-content/uploads/2026/10/gh-commercial-fedex.png",
@@ -112,12 +124,7 @@
     }
   ],
   "styles": [
-    "1e7d9e2f73c72056",
-    "e65273b15de4ee54",
-    "9009e8d50a71784a",
-    "16212f32909b9080",
-    "cef614f992d8e2ab",
-    "b36a9095444dd090"
+    "9009e8d50a71784a"
   ],
   "faq": [],
   "schema": [
@@ -125,7 +132,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/",
       "url": "https://golden-handyman.com/",
-      "name": "Tim Golden Hands | Handyman for Denver Metro Homes",
+      "name": "Local Handyman Services in Denver, CO | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -138,10 +145,10 @@
       "image": {
         "@id": "https://golden-handyman.com/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
       "datePublished": "2024-11-19T09:49:46+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance.",
+      "dateModified": "2026-12-22T04:00:00+00:00",
+      "description": "Local handyman with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/#breadcrumb"
       },
@@ -159,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
-      "width": 1672,
-      "height": 941
+      "url": "https://golden-handyman.com/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
+      "width": 1191,
+      "height": 1033
     },
     {
       "@type": "BreadcrumbList",
@@ -217,87 +224,338 @@
       },
       "image": {
         "@id": "https://golden-handyman.com/#/schema/logo/image/"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Arvada, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Aurora, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Boulder, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Bow Mar, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Brighton, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Broomfield, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Castle Pines, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Castle Rock, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Centennial, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Cherry Hills Village, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Columbine Valley, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Commerce City, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Denver, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Edgewater, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Elizabeth, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Englewood, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Federal Heights, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Foxfield, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Glendale, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Golden, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Greenwood Village, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Highlands Ranch, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Lakeside, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Lakewood, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Littleton, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Lone Tree, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Morrison, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Mountain View, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Northglenn, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Parker, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Sheridan, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Superior, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Thornton, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Westminster, CO"
+        },
+        {
+          "@type": "Place",
+          "name": "Wheat Ridge, CO"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Handyman services in Denver",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Drywall repair",
+              "url": "https://golden-handyman.com/services/drywall-repair/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "TV mounting",
+              "url": "https://golden-handyman.com/tv-mounting-in-the-denver-area/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Toilet repair and replacement",
+              "url": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Garbage disposal installation",
+              "url": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Interior painting",
+              "url": "https://golden-handyman.com/services/handyman-repairs/interior-painting/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Deck repair and staining",
+              "url": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Doors that stick",
+              "url": "https://golden-handyman.com/services/doors-window-screens/sticking-door-adjustment/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Laminate and vinyl plank flooring",
+              "url": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Faucet replacement",
+              "url": "https://golden-handyman.com/services/plumbing-fixtures/faucet-replacement/"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Furniture assembly",
+              "url": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/"
+            }
+          }
+        ]
       }
     }
   ]
 }
 ---
-
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site"><section class="gh-view" data-page="home"><div class="gh-shell gh-hero gh-home-wide-photo"><div class="gh-hero-copy"><div class="gh-eyebrow">TIM GOLDEN HANDS · DENVER AREA</div><h1>Handyman Services<br /><em>in Denver</em></h1>
-<p class="gh-lead">Need a drywall patch, a TV mounted or furniture assembled? Send photos or list a few jobs together for a Denver-area estimate.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Request Service</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><p class="gh-hero-small">We offer discounts for seniors, military personnel, and people with disabilities.</p>
-</div><div class="gh-hero-visual"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672-1024x576.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672-1024x576.jpg" alt="Promotional composition of three people beside a white van" width="1024" height="576" loading="eager" decoding="async" fetchpriority="high" class="gh-hero-photo" /></picture><div class="gh-photo-label">Tim Golden Hands<span>Your next project starts here.</span></div></div></div> <section class="gh-section gh-tint gh-home-services"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FIND THE HELP YOU NEED</p>
-<h2>Small fixes.<br />Meaningful improvements.</h2>
-</div><div><p>Choose a service group to see the work we handle and the details to send.</p>
-<a class="gh-text-link" href="/services/">Explore all services →</a></div></div><div class="gh-category-grid"><article class="gh-category-card gh-home-renovation"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 28 26-20 26 20M13 24v32h38V24M25 56V36h14v20M20 27h24"></path></svg></span><div class="gh-eyebrow">LARGER PROJECTS</div><h3><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a></h3>
-<p>Office renovation, interior painting, wall finishes, flooring, interior doors, decks and fence painting — with an agreed scope, price and schedule.</p>
-<span class="gh-count">8 project directions <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 31h40v17H12zM16 31V19h32v12M17 48v8m30-8v8M12 26H6v22h6m40-22h6v22h-6"></path></svg></span><h3><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a></h3>
-<p>Furniture, Murphy beds, gym equipment, outdoor products, anti-tip anchoring and child locks.</p>
-<span class="gh-count">22 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="12" width="50" height="34" rx="3"></rect><path d="M25 55h14m-7-9v9M15 21h22"></path></svg></span><h3><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a></h3>
-<p>TV mounting, cable concealment, soundbar setup, mantels and floating shelves.</p>
-<span class="gh-count">3 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m14 49 25-25m-1-12a14 14 0 0 0-15 19L8 46a6 6 0 0 0 9 9l15-15a14 14 0 0 0 20-16L41 35l-11-11 11-11Z"></path></svg></span><h3><a href="/services/handyman-repairs/">Handyman Repairs</a></h3>
-<p>Practical fixes, wall repairs, mounting, painting and finishing work.</p>
-<span class="gh-count">10 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 57V7h38v50M21 57V14h23v43M39 34h1M8 57h49"></path></svg></span><h3><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a></h3>
-<p>Door adjustments, hardware and screen mesh replacement.</p>
-<span class="gh-count">8 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 39h46v8H9zM17 47v9m30-9v9M29 39V22a10 10 0 0 1 20 0v5h-8M24 12h10m-5-5v10M46 33v3"></path></svg></span><h3><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a></h3>
-<p>Faucets, toilets, bidet attachments, under-sink RO systems and other fixture requests.</p>
-<span class="gh-count">8 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="10" width="46" height="46" rx="2"></rect><path d="M9 31h46M32 10v46M22 19v5m20-5v5M22 40v7m20-7v7"></path></svg></span><h3><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a></h3>
-<p>Bathroom accessories, cabinet hardware and appliance connections.</p>
-<span class="gh-count">7 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 17 7-8 7 8v39H8Zm21 0 7-8 7 8v39H29Zm21 0 7-8 7 8v39H50ZM22 27h7m14 0h7M22 43h7m14 0h7"></path></svg></span><h3><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a></h3>
-<p>Fences, gates, decks, mailboxes and small debris removal.</p>
-<span class="gh-count">7 services <span aria-hidden="true">↗</span></span></article>
-<article class="gh-category-card"><span class="gh-service-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 57V15h28v42M39 29h14v28M6 57h52M19 23h5m7 0h1m-13 10h5m7 0h1m-13 10h5m7 0h1m14-5h2m-2 10h2M23 57v-8h8v8"></path></svg></span><h3><a href="/services/property-maintenance/">Property Maintenance</a></h3>
-<p>Rental turnover, individual maintenance tasks and office repairs.</p>
-<span class="gh-count">5 services <span aria-hidden="true">↗</span></span></article>
-</div></div></section> <nav class="gh-shell gh-service-shortcuts" aria-label="Common repair projects"><p>Planning a specific job? Explore <a href="/services/drywall-repair/">drywall repair</a>, <a href="/services/plumbing-fixtures/garbage-disposal-installation/">garbage disposal installation and replacement</a>, <a href="/services/outdoor-repairs-installations/fence-repair/">fence repair</a> or <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">deck repair, painting and staining</a> for the work covered and details to send.</p>
-</nav><section class="gh-section gh-home-projects"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FROM OUR PROJECT GALLERY</p>
-<h2>Real work.<br />Real spaces.</h2>
-</div><a class="gh-text-link" href="/gallery/">View the project gallery →</a></div><div class="gh-project-grid"><article><a href="/wp-content/uploads/2026/11/gallery-2-web.jpg" rel="noopener" aria-label="Open picture hanging project photo"><picture><source type="image/webp" srcset="/media/gallery-2-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-2-web.jpg" alt="Picture Hanging project from the Tim Golden Hands gallery" width="750" height="1000" loading="lazy" decoding="async" /></picture></a><h3><a href="/services/handyman-repairs/picture-hanging/">Picture Hanging</a></h3>
+<article class="home">
+<header class="home-hero" id="request-estimate"><div class="shell"><div class="home-title"><h1>Local handyman services in Denver</h1>
+<p>10 years of experience and over 3,500 clients. Write what needs to be done and get the price by email.</p></div>
+<div class="slot-trust"></div>
+<div class="home-form"><h2>What needs to be done?</h2><div class="slot-estimate"></div></div></div></header>
+<section class="shell home-steps" aria-labelledby="home-steps-title"><h2 id="home-steps-title">How it works</h2>
+<ol><li><h3>Write to us</h3><p>Use your own words. You don’t need to know what is broken, just tell us what you see.</p></li>
+<li><h3>Get the price by email</h3><p>We look at your photos, ask if something is unclear, and tell you the price before the work starts.</p></li>
+<li><h3>We come and do it</h3><p>We agree on a day and come to you. You can send a whole list for one visit.</p></li></ol>
+<p>We offer discounts for seniors, military personnel and people with disabilities.</p></section>
+<section class="home-who" aria-labelledby="home-who-title"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim Golden Hands team member in uniform" width="1191" height="1033" loading="lazy" decoding="async" /></picture>
+<div><h2 id="home-who-title">Tim looks at every request himself</h2>
+<p>He reads your message, looks at your photos, and agrees on the work and the price with you before we start.</p>
+<p>Tim Golden Hands is a handyman company in Denver. We carry business liability insurance and guarantee our workmanship for {{business.warrantyterm}}, depending on the job.</p>
+<a href="/about/">About Tim Golden Hands</a></div></section>
+<section class="shell home-lessons" aria-labelledby="home-lessons-title"><div class="home-heading"><h2 id="home-lessons-title">What 10 years of handyman work taught us</h2>
+<p>Common handyman jobs in Denver homes, and what we check on each one.</p></div>
+<ul><li><h3><a href="/services/drywall-repair/">Drywall repair</a></h3><p><strong>The right paint color can still look new next to an old wall.</strong> We patch, tape and sand, match the texture, and tell you when it is better to paint the whole wall.</p><p class="home-guide">Guide: <a href="/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/">Spackle or joint compound?</a></p></li>
+<li><h3><a href="/tv-mounting-in-the-denver-area/">TV mounting</a></h3><p><strong>The brand of a TV does not tell us which mount fits.</strong> We check the bolt pattern, the weight and the wall first: drywall, brick, stone or tile.</p></li>
+<li><h3><a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet repair and replacement</a></h3><p><strong>A running toilet is no reason to buy a new one.</strong> Often one part in the tank is worn out. We look there first. If you do need a new toilet, we install it.</p><p class="home-guide">Guide: <a href="/2026/10/10/toilet-refills-by-itself/">Why a toilet refills by itself</a></p></li>
+<li><h3><a href="/services/plumbing-fixtures/garbage-disposal-installation/">Garbage disposal installation</a></h3><p><strong>Horsepower does not tell you if a disposal fits.</strong> The mount, the space, the drain and the power do. We check all four.</p></li>
+<li><h3><a href="/services/handyman-repairs/interior-painting/">Interior painting</a></h3><p><strong>Paint does not fix a bad wall.</strong> We clean, patch and sand what needs it before the first coat.</p><p class="home-guide">Guide: <a href="/2026/10/28/paint-touch-up-or-repaint-whole-wall/">Touch up or repaint the whole wall?</a></p></li>
+<li><h3><a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">Deck repair and staining</a></h3><p><strong>Stain does not fix bad wood.</strong> Loose and cracked boards come first. Then we prep the surface and stain or paint it.</p><p class="home-guide">Guide: <a href="/2026/12/09/deck-restoration-denver-clean-sand-restain/">When to clean, sand or re-stain a deck</a></p></li>
+<li><h3><a href="/services/doors-window-screens/sticking-door-adjustment/">Doors that stick</a></h3><p><strong>A door that won’t latch may not need a new handle.</strong> We find where it rubs and check the hinges, the gaps and the latch.</p><p class="home-guide">Guide: <a href="/2026/11/21/drafty-front-door-denver/">How to find a draft at the front door</a></p></li>
+<li><h3><a href="/services/handyman-repairs/laminate-lvp-installation/">Laminate and vinyl plank flooring</a></h3><p><strong>New planks do not level an old floor.</strong> We look at what is under them before we lay the first one.</p><p class="home-guide">Guide: <a href="/2026/12/09/laminate-vs-lvp-flooring-denver/">Laminate or vinyl plank in a Denver home?</a></p></li>
+<li><h3><a href="/services/plumbing-fixtures/faucet-replacement/">Faucet replacement</a></h3><p><strong>A new faucet has to match the holes in your sink.</strong> Send us the model before you buy it, and we’ll check. Once it is in, we look for leaks.</p></li>
+<li><h3><a href="/services/assembly-home-safety/furniture-assembly/">Furniture assembly</a></h3><p><strong>A big wardrobe goes together where it will stand.</strong> We plan the spot first, then follow the maker’s instructions. Beds, desks, storage and patio furniture.</p></li></ul>
+<nav aria-label="All services"><a href="/services/">All handyman services</a>
+<a href="/services/handyman-repairs/">Handyman repairs</a>
+<a href="/services/plumbing-fixtures/">Plumbing fixtures</a>
+<a href="/services/kitchen-bathroom-fittings/">Kitchen and bathroom</a>
+<a href="/services/doors-window-screens/">Doors and window screens</a>
+<a href="/services/assembly-home-safety/">Assembly</a>
+<a href="/services/tv-entertainment-setup/">TV and sound</a>
+<a href="/services/outdoor-repairs-installations/">Outdoor repairs</a>
+<a href="/services/renovation-property-improvements/">Renovation</a>
+<a href="/services/property-maintenance/">Property maintenance</a></nav></section>
+<section class="shell home-reviews" id="gh-google-reviews" aria-labelledby="home-reviews-title"><div><h2 id="home-reviews-title">What our customers say</h2>
+<p class="home-score"><b>{{business.google}}</b> on Google</p>
+<p>{{business.yelp}} on Yelp and {{business.thumbtack}} on Thumbtack</p>
+<a href="https://www.google.com/maps">Read reviews on Google</a></div>
+<div class="slot-reviews"></div></section>
+<section class="shell home-work" aria-labelledby="home-work-title"><div class="home-heading"><h2 id="home-work-title">Our work</h2>
+<a href="/gallery/">See all projects</a></div>
+<div class="home-photos"><div><a href="/services/handyman-repairs/laminate-lvp-installation/"><picture><source type="image/webp" srcset="/media/herringbone-hall-floor.webp"></source><img src="/media/herringbone-hall-floor.webp" alt="New herringbone floor in a hallway" width="1440" height="1170" loading="lazy" decoding="async" /></picture><span>Herringbone floor in a hallway</span></a>
+<a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/"><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg" alt="TV above a mantel between floating shelves" width="1089" height="1445" loading="lazy" decoding="async" /></picture><span>TV, mantel and shelves</span></a>
+<a href="/services/handyman-repairs/shelf-installation/"><picture><source type="image/webp" srcset="/media/floating-shelves-laser-level.webp"></source><img src="/media/floating-shelves-laser-level.webp" alt="Floating shelves with the line of a laser level on the wall" width="1000" height="750" loading="lazy" decoding="async" /></picture><span>Shelves set with a laser level</span></a></div>
+<div><a href="/services/handyman-repairs/picture-hanging/"><picture><source type="image/webp" srcset="/media/IMG_7043.webp"></source><img src="/wp-content/uploads/2026/11/IMG_7043.jpeg" alt="Sixteen framed posters hung in two straight rows" width="1536" height="1152" loading="lazy" decoding="async" /></picture><span>Sixteen posters in two straight rows</span></a>
+<a href="/services/plumbing-fixtures/faucet-replacement/"><picture><source type="image/webp" srcset="/media/pull-down-faucet-black-sink.webp"></source><img src="/media/pull-down-faucet-black-sink.webp" alt="Pull-down faucet over a black kitchen sink" width="1000" height="750" loading="lazy" decoding="async" /></picture><span>New faucet and sink</span></a>
+<a href="/services/assembly-home-safety/gazebo-pergola-assembly/"><picture><source type="image/webp" srcset="/media/white-patio-pergola.webp"></source><img src="/media/white-patio-pergola.webp" alt="White pergola built on a stone patio" width="1180" height="975" loading="lazy" decoding="async" /></picture><span>Pergola on a patio</span></a></div></div></section>
+<section class="home-faq" aria-labelledby="home-faq-title"><div class="shell"><div><h2 id="home-faq-title">Questions about hiring a handyman</h2>
+<p>Is yours not here? <a href="#request-estimate">Ask it in the request form</a>.</p></div>
+<div><details><summary>How much does a handyman cost in Denver?</summary><p>It depends on the work, the materials and how easy it is to reach. We look at your photos and tell you the price before the work starts. Our minimum order is $140. We offer discounts for seniors, military personnel and people with disabilities.</p></details>
+<details><summary>What are the red flags when hiring a handyman?</summary><p>No price before the work starts, no reviews you can check and no clear answer about insurance. Ask what is not included, too. A good handyman will tell you.</p></details>
+<details><summary>Do I need a handyman or a contractor?</summary><p>A handyman is right for repairs, installation, painting and a list of different jobs. Structural work, additions and new wiring need a contractor or a licensed trade. Not sure? Send photos, and we’ll tell you if it is not our job.</p></details>
+<details><summary>Can I send a list of different jobs?</summary><p>Yes. Put everything in one request. We can often do several jobs in one visit.</p></details>
+<details><summary>Do I have to buy the materials?</summary><p>It depends on the job. Tell us what you already have. We tell you what the price covers before the work starts.</p></details>
+<details><summary>Do you guarantee your work?</summary><p>Yes. We guarantee our workmanship for {{business.warrantyterm}}, depending on the job. If something we did is wrong, we fix it at no extra charge.</p></details>
+<details><summary>Are you insured?</summary><p>Yes. We carry business liability insurance.</p></details>
+<details><summary>What do you not do?</summary><p>New wiring and outlets, gas, heating and cooling, main water and sewer lines, and structural work. If your job needs one of these, we’ll say so right away.</p></details></div></div></section>
+<section class="shell home-business" aria-labelledby="home-business-title"><div><h2 id="home-business-title">Rentals, offices and shops</h2>
+<p>Tenant moved out? Send us the whole list. We also repair, paint and set up offices and shops.</p>
+<p class="home-links"><a href="/services/property-maintenance/rental-turnover-repairs/">Rental turnover</a> <a href="/services/property-maintenance/office-shop-repairs/">Office and shop repairs</a> <a href="/services/renovation-property-improvements/office-renovation/">Office renovation</a></p></div>
+<div class="tg-commercial"><h3>Places we’ve worked at</h3><ul class="tg-commercial__list" aria-label="Companies whose locations we have worked at"> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-fedex.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-fedex.png" alt="FedEx Express" width="511" height="218" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-burlington-768x176.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-burlington-768x176.png" alt="Burlington" width="768" height="176" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-forever21-300x51.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-forever21-300x51.png" alt="Forever 21" width="300" height="51" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-familydollar-300x49.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-familydollar-300x49.png" alt="Family Dollar" width="300" height="49" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-potterybarnkids.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-potterybarnkids.png" alt="Pottery Barn Kids" width="433" height="63" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-savealot-300x129.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-savealot-300x129.png" alt="Save A Lot" width="300" height="129" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-homedepot-300x300.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-homedepot-300x300.png" alt="The Home Depot" width="300" height="300" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-walmart-300x73.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-walmart-300x73.png" alt="Walmart" width="300" height="73" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-westelm-300x49.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-westelm-300x49.png" alt="West Elm" width="300" height="49" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-christianlouboutin.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-christianlouboutin.png" alt="Christian Louboutin" width="597" height="465" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-bestbuy-768x448.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-bestbuy-768x448.png" alt="Best Buy" width="768" height="448" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-att-768x251.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-att-768x251.png" alt="AT&amp;T" width="768" height="251" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-pandora.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-pandora.png" alt="Pandora" width="671" height="137" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-dollar-tree-768x78.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-dollar-tree-768x78.png" alt="Dollar Tree" width="768" height="78" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> </ul></div></section>
+<section class="shell home-cities" aria-labelledby="home-cities-title"><h2 id="home-cities-title">Handyman service across Denver Metro</h2>
+<p>We come to you. Pick your city to see what we do there.</p>
+<div class="area-chips"><a href="/handyman-denver/">Denver</a>
+<a href="/handyman-aurora/">Aurora</a>
+<a href="/handyman-lakewood/">Lakewood</a>
+<a href="/services/service-areas/centennial/">Centennial</a>
+<a href="/handyman-littleton/">Littleton</a>
+<a href="/handyman-englewood/">Englewood</a>
+<a href="/handyman-arvada/">Arvada</a>
+<a href="/handyman-highlands-ranch/">Highlands Ranch</a>
+<a href="/handyman-parker/">Parker</a>
+<details><summary>More cities</summary><div class="area-chips"><a href="/handyman-boulder/">Boulder</a>
+<a href="/handyman-bow-mar/">Bow Mar</a>
+<a href="/handyman-brighton/">Brighton</a>
+<a href="/handyman-broomfield/">Broomfield</a>
+<a href="/handyman-castle-pines/">Castle Pines</a>
+<a href="/handyman-castle-rock/">Castle Rock</a>
+<a href="/handyman-cherry-hills-village/">Cherry Hills Village</a>
+<a href="/handyman-columbine-valley/">Columbine Valley</a>
+<a href="/handyman-commerce-city/">Commerce City</a>
+<a href="/handyman-edgewater/">Edgewater</a>
+<a href="/handyman-elizabeth/">Elizabeth</a>
+<a href="/handyman-federal-heights/">Federal Heights</a>
+<a href="/handyman-foxfield/">Foxfield</a>
+<a href="/handyman-glendale/">Glendale</a>
+<a href="/handyman-golden/">Golden</a>
+<a href="/services/service-areas/greenwood-village/">Greenwood Village</a>
+<a href="/handyman-lakeside/">Lakeside</a>
+<a href="/handyman-lone-tree/">Lone Tree</a>
+<a href="/handyman-morrison/">Morrison</a>
+<a href="/handyman-mountain-view/">Mountain View</a>
+<a href="/handyman-northglenn/">Northglenn</a>
+<a href="/handyman-sheridan/">Sheridan</a>
+<a href="/handyman-superior/">Superior</a>
+<a href="/handyman-thornton/">Thornton</a>
+<a href="/handyman-westminster/">Westminster</a>
+<a href="/handyman-wheat-ridge/">Wheat Ridge</a></div></details></div></section>
 </article>
-<article><a href="/wp-content/uploads/2026/11/gallery-4-web.jpg" rel="noopener" aria-label="Open furniture assembly project photo"><picture><source type="image/webp" srcset="/media/gallery-4-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-4-web.jpg" alt="Black wicker patio chairs, sofa, table and loungers on a terrace" width="1000" height="750" loading="lazy" decoding="async" /></picture></a><h3><a href="/services/assembly-home-safety/furniture-assembly/">Furniture Assembly</a></h3>
-</article>
-<article><a href="/wp-content/uploads/2026/11/gallery-13-web.jpg" rel="noopener" aria-label="Open tv mounting project photo"><picture><source type="image/webp" srcset="/media/gallery-13-web.webp"></source><img src="/wp-content/uploads/2026/11/gallery-13-web.jpg" alt="Wall-mounted TV with gray and white cube shelves beside and beneath it" width="750" height="1000" loading="lazy" decoding="async" /></picture></a><h3><a href="/tv-mounting-in-the-denver-area/">TV Mounting</a></h3>
-</article>
-</div></div></section> <section class="tg-commercial" aria-labelledby="tg-commercial-title"><div class="tg-commercial__inner"> <p class="tg-commercial__eyebrow">Commercial experience</p> <h2 class="tg-commercial__title" id="tg-commercial-title">Commercial locations<br />we’ve worked at</h2> <p class="tg-commercial__intro">A selection of retail and commercial locations where we’ve completed work.</p> <ul class="tg-commercial__list" aria-label="Companies whose locations we have worked at"> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-fedex.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-fedex.png" alt="FedEx Express" width="511" height="218" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-burlington-768x176.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-burlington-768x176.png" alt="Burlington" width="768" height="176" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-forever21-300x51.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-forever21-300x51.png" alt="Forever 21" width="300" height="51" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-familydollar-300x49.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-familydollar-300x49.png" alt="Family Dollar" width="300" height="49" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-potterybarnkids.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-potterybarnkids.png" alt="Pottery Barn Kids" width="433" height="63" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-savealot-300x129.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-savealot-300x129.png" alt="Save A Lot" width="300" height="129" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-homedepot-300x300.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-homedepot-300x300.png" alt="The Home Depot" width="300" height="300" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-walmart-300x73.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-walmart-300x73.png" alt="Walmart" width="300" height="73" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-westelm-300x49.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-westelm-300x49.png" alt="West Elm" width="300" height="49" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-christianlouboutin.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-christianlouboutin.png" alt="Christian Louboutin" width="597" height="465" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-bestbuy-768x448.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-bestbuy-768x448.png" alt="Best Buy" width="768" height="448" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-att-768x251.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-att-768x251.png" alt="AT&amp;T" width="768" height="251" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-pandora.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-pandora.png" alt="Pandora" width="671" height="137" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> <li class="tg-commercial__item"><picture><source type="image/webp" srcset="/media/gh-commercial-dollar-tree-768x78.webp"></source><img src="/wp-content/uploads/2026/10/gh-commercial-dollar-tree-768x78.png" alt="Dollar Tree" width="768" height="78" loading="lazy" decoding="async" class="tg-commercial__logo" /></picture></li> </ul>
-</div></section> <section class="gh-section gh-dark gh-process"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">A SIMPLE WAY TO START</p>
-<h2>Your project,<br />one clear next step.</h2>
-</div><p>Send the essentials. We’ll review the work before arranging the next step. Learn more <a href="/about/">about Tim Golden Hands and how we work</a>.</p>
-</div><div class="gh-process-grid"><article><span>01</span><h3>Show us what you need</h3>
-<p>Describe the repair or improvement, add your city and include photos if you have them.</p>
-</article>
-<article><span>02</span><h3>Work out the details</h3>
-<p>We’ll discuss the scope, access, materials and timing for your particular project.</p>
-</article>
-<article><span>03</span><h3>Make a plan</h3>
-<p>Agree on the work before it begins. Sending a request doesn’t confirm an appointment.</p>
-</article>
-</div></div></section> <section id="gh-google-reviews" class="gh-section gh-google-reviews"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FROM OUR CUSTOMERS</p>
-<h2>What our customers say.</h2>
-</div><a class="gh-text-link" href="https://www.google.com/maps" rel="noopener noreferrer">{{business.google}} on Google <span aria-hidden="true">↗</span></a></div> <div class="slot-reviews"></div> </div></section> <section class="gh-shell home-guides" aria-labelledby="home-guides-title">
-<h2 id="home-guides-title">Before you plan a repair</h2>
-<ul>
-<li><a href="/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/">Spackle or joint compound for a drywall repair?</a><p>Lightweight spackle suits small, shallow dents. Taped seams need a suitable joint compound.</p></li>
-<li><a href="/2026/10/10/toilet-refills-by-itself/">Why does the toilet refill between flushes?</a><p>Short refill cycles can signal water leaking from the tank into the bowl.</p></li>
-<li><a href="/2026/10/28/paint-touch-up-or-repaint-whole-wall/">Can a paint touch-up blend into the wall?</a><p>Judge the dry patch in the room’s usual light. Check the sheen and texture as well as the color.</p></li>
-</ul>
-<a href="/blog/">Browse all repair guides</a>
-</section>
-<section id="gh-home-coverage" class="gh-section gh-home-coverage"><div class="gh-shell gh-coverage-layout"><div class="gh-area-art" aria-hidden="true"><svg viewBox="0 0 460 300" fill="none"><circle cx="230" cy="140" r="114" fill="#fff2b7"></circle><path d="m20 214 76-85 51 56 75-99 87 113 39-49 90 94" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M51 252h352M91 252v-64l35-29 35 29v64m-53 0v-38h36v38m73 0v-85l47-36 46 36v85m-74 0v-43h54v43m48 0v-48l27-23 27 23v48" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M236 90c-29-35-53-62-53-88a53 53 0 0 1 106 0c0 26-24 53-53 88Z" transform="translate(0 53) scale(.76 .76) translate(74 0)" fill="#ffd129" stroke="#19201e" stroke-width="4"></path><circle cx="236" cy="52" r="14" fill="#19201e"></circle></svg></div><div><p class="gh-eyebrow">LOCAL HELP, ACROSS THE DENVER AREA</p>
-<h2>Your handyman in Denver<br />and nearby communities</h2>
-<p class="gh-lead">We serve <a href="/handyman-denver/">Denver</a>, <a href="/services/service-areas/centennial/">Centennial</a>, <a href="/handyman-golden/">Golden</a>, <a href="/handyman-aurora/">Aurora</a>, <a href="/handyman-lakewood/">Lakewood</a>, <a href="/handyman-boulder/">Boulder</a>, <a href="/handyman-castle-rock/">Castle Rock</a> and nearby cities.</p>
-<details class="gh-coverage-details"><summary>See the full city list</summary><ul><li><a href="/handyman-arvada/">Arvada</a></li><li><a href="/handyman-aurora/">Aurora</a></li><li><a href="/handyman-boulder/">Boulder</a></li><li><a href="/handyman-bow-mar/">Bow Mar</a></li><li><a href="/handyman-brighton/">Brighton</a></li><li><a href="/handyman-broomfield/">Broomfield</a></li><li><a href="/handyman-castle-pines/">Castle Pines</a></li><li><a href="/handyman-castle-rock/">Castle Rock</a></li><li><a href="/services/service-areas/centennial/">Centennial</a></li><li><a href="/handyman-cherry-hills-village/">Cherry Hills Village</a></li><li><a href="/handyman-columbine-valley/">Columbine Valley</a></li><li><a href="/handyman-commerce-city/">Commerce City</a></li><li><a href="/handyman-denver/">Denver</a></li><li><a href="/handyman-edgewater/">Edgewater</a></li><li><a href="/handyman-elizabeth/">Elizabeth</a></li><li><a href="/handyman-englewood/">Englewood</a></li><li><a href="/handyman-federal-heights/">Federal Heights</a></li><li><a href="/handyman-foxfield/">Foxfield</a></li><li><a href="/handyman-glendale/">Glendale</a></li><li><a href="/handyman-golden/">Golden</a></li><li><a href="/services/service-areas/greenwood-village/">Greenwood Village</a></li><li><a href="/handyman-highlands-ranch/">Highlands Ranch</a></li><li><a href="/handyman-lakeside/">Lakeside</a></li><li><a href="/handyman-lakewood/">Lakewood</a></li><li><a href="/handyman-littleton/">Littleton</a></li><li><a href="/handyman-lone-tree/">Lone Tree</a></li><li><a href="/handyman-morrison/">Morrison</a></li><li><a href="/handyman-mountain-view/">Mountain View</a></li><li><a href="/handyman-northglenn/">Northglenn</a></li><li><a href="/handyman-parker/">Parker</a></li><li><a href="/handyman-sheridan/">Sheridan</a></li><li><a href="/handyman-superior/">Superior</a></li><li><a href="/handyman-thornton/">Thornton</a></li><li><a href="/handyman-westminster/">Westminster</a></li><li><a href="/handyman-wheat-ridge/">Wheat Ridge</a></li></ul>
-</details>
-<p class="gh-area-note">Send your city or ZIP code with your request so we can confirm the details for your location.</p>
-</div></div></section> <section class="gh-bottom-cta"><div class="gh-shell"><div><p class="gh-eyebrow">LET’S GET STARTED</p>
-<h2>What needs a<br />golden touch?</h2>
-<p>One repair or a list of projects — tell us what you have in mind.</p>
-</div><div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Request Service</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></section>
-</section>
-</div> </div> </div> </article> </div> </div> </div> </div>

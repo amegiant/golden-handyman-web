@@ -2,10 +2,6 @@
 .migrated :is(a, .gh-btn) { font-family: var(--accent-font); }
 .migrated a:focus-visible { outline: 3px solid #806409; outline-offset: 3px; }
 .migrated picture { display: contents; }
-.migrated .gh-site .gh-home-wide-photo .gh-hero-visual img.gh-hero-photo {
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
 .migrated .gh-site .desk-animation { display: block; max-width: 100%; min-width: 0; height: auto; }
 .migrated .gh-site .desk-animation img.desk-motion-fallback {
   display: block !important;
@@ -28,42 +24,6 @@
 .migrated .estimate-title { font-size: clamp(28px, 3vw, 44px); line-height: 1.1; font-weight: 750; letter-spacing: -.04em; }
 .migrated .estimate form { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
 .migrated summary { padding-block: 12px; cursor: pointer; }
-.migrated .source-reviews {
-  display: flex;
-  gap: 16px;
-  overflow: auto;
-  scroll-snap-type: x mandatory;
-  padding-block: 20px;
-  max-width: 100%;
-}
-.migrated .source-reviews figure {
-  flex: 0 0 min(90%, 360px);
-  padding: 22px;
-  background: white;
-  border: 1px solid var(--line);
-  border-top: 4px solid var(--gold);
-  border-radius: 8px;
-  margin: 0;
-  scroll-snap-align: start;
-  line-height: 1.6;
-  color: var(--ink);
-}
-.migrated .source-reviews .review-rating {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 14px;
-  color: var(--ink);
-  font: 700 15px/1.4 var(--accent-font);
-}
-.migrated .source-reviews .review-rating svg {
-  color: #f4ac00;
-  flex: none;
-  width: 116px;
-  height: 20px;
-}
-.migrated .source-reviews blockquote { margin: 0; }
-.migrated .source-reviews figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
 .migrated .gh-site a.gh-btn { text-decoration: none; }
 .migrated :is(.project-choice, .gh-carousel-frame) { display: block; }
 .migrated .gh-site .gh-carousel-frame img { object-fit: cover; }
@@ -387,21 +347,3 @@ html:has(dialog.project-viewer[open]) { overflow: hidden; }
 .migrated .local-service-question { border-bottom: 1px solid var(--line); }
 .migrated .local-service-question summary { font-weight: 700; padding-block: 16px; }
 .migrated .local-service-question summary:focus-visible { outline: 3px solid #806409; outline-offset: 2px; }
-
-.migrated .gh-site .home-guides { padding-block: clamp(32px, 5vw, 72px); }
-.migrated .gh-site .home-guides h2 { margin: 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.2; }
-.migrated .gh-site .home-guides ul {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  list-style: none;
-  margin: 24px 0;
-  padding: 0;
-}
-.migrated .gh-site .home-guides li { margin: 0; padding: 16px 0 0; border-top: 1px solid var(--line); }
-.migrated .gh-site .home-guides a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #806409; }
-.migrated .gh-site .home-guides li a { font-size: 18px; font-weight: 650; line-height: 1.45; }
-.migrated .gh-site .home-guides p { font-size: 16px; line-height: 1.55; margin: 10px 0 0; }
-@media (max-width: 760px) {
-  .migrated .gh-site .home-guides ul { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-}

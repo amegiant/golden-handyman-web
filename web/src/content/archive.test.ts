@@ -42,16 +42,17 @@ it("keeps all article text server-readable and all media local and labeled", { t
   }
 });
 
-it("keeps the approved team photo in the hero, WebP source and social preview", () => {
+it("shows the portrait from About on the home page and keeps the approved team photo as the social preview", () => {
   const home = getPage("/")!;
   const $ = load(renderMarkdown(home.body));
-  const photo = $(".gh-hero-visual picture");
+  // The team photo is a promotional composition, so it never stands next to words about who does the work.
+  const portrait = $(".home-who picture");
+  expect(portrait.find("source").attr("srcset")).toBe("/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp");
+  expect(portrait.find("img").attr("alt")).toBe(getPage("/about/")!.images[0]!.alt);
+  expect(home.body).not.toContain("tim-golden-hands-hero");
   const prefix = "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672";
   const jpeg = prefix + "-1024x576.jpg";
   const webp = "/media/tim-golden-hands-hero-1672-1024x576.webp";
-  expect(photo.find("source").attr("srcset")).toBe(webp);
-  expect(photo.find("img").attr("src")).toBe(jpeg);
-  expect(photo.find("img").attr("alt")).toBe("Promotional composition of three people beside a white van");
   expect(home.openGraph["og:image"]?.map(url => new URL(url).pathname)).toEqual([prefix + ".jpg"]);
   // Paths alone did not catch the previous substitute served under the same name.
   const digest = (file: string) => createHash("sha256").update(readFileSync(join("public", file))).digest("hex");

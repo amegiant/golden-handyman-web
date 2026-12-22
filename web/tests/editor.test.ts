@@ -116,8 +116,9 @@ it("keeps all 182 originals and can compose a future edit for each public templa
     }
   }
   // Nine section overviews gained three questions each. Four redundant
-  // variants of the same price question are now answered once.
-  expect(pairs).toBe(1345 + 9 * 3 - 4);
+  // variants of the same price question are now answered once. The home page
+  // answers eight.
+  expect(pairs).toBe(1345 + 9 * 3 - 4 + 8);
 }, 55_000);
 
 it("keeps drafts private, rejects stale tabs and exports only minimal changes", async () => {

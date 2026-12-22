@@ -12,6 +12,8 @@ type Props = { children: ReactNode; label?: string; partner?: boolean; onConflic
 // Chromium can consider a field visible even when the sticky actions cover
 // its lower edge. Use the page's scroll padding only for an obscured field.
 function showFocusedControl({ target }: FocusEvent<HTMLFormElement>) {
+  // The short form opens once and stays open. Its button only sends.
+  if (target.type !== "submit") target.closest("[data-short]")?.removeAttribute("data-short");
   const bar = document.querySelector(".mobile-actions")?.getBoundingClientRect();
   if (bar?.height && target.getBoundingClientRect().bottom > bar.top) {
     target.scrollIntoView({ block: "nearest", inline: "nearest" });

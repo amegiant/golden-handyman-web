@@ -38,8 +38,8 @@ it("distinguishes the maximum guarantee from the coverage range and other deadli
     expect(source, path).not.toMatch(/30-day (workmanship |quality )?guarantee/i);
     return source.includes("30 to 180 days");
   });
-  expect(coverage).toHaveLength(22);
-  for (const path of ["/about/", "/tv-mounting-in-the-denver-area/"]) expect(copy(path)).toContain("30 to 180 days");
+  expect(coverage).toHaveLength(23);
+  for (const path of ["/", "/about/", "/tv-mounting-in-the-denver-area/"]) expect(copy(path)).toContain("30 to 180 days");
   expect(copy("/tv-mounting-in-the-denver-area/")).toContain("up to 180 days");
   expect(copy("/privacy/")).toContain("normally within 30 days");
 });

@@ -13,5 +13,6 @@ export function requestOptions(page: SitePage) {
   return {
     service: page.kind === "city-service" ? page.heading : services.get(page.path),
     contact: page.kind === "contact",
+    short: page.kind === "home",
   };
 }

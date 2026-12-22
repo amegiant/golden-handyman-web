@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ContactActions } from "./ContactActions";
-import { bigJobs, smallJobs } from "@/config/popular-services";
+import { projects, smallJobs } from "@/config/popular-services";
 import serviceGroups from "@/config/service-menu.json";
 import type { PageLink } from "@/content/types";
 import { Brand } from "./Brand";
@@ -16,14 +16,14 @@ function Jobs({ title, links, tone }: { title: string; links: PageLink[]; tone: 
   );
 }
 
-// Common jobs first, half small and half big. The full list by type stays one step away.
+// Half small jobs, half bigger projects. The full list by type stays one step away.
 function Services() {
   return (
     <details className="services-toggle" data-panel="services">
       <summary>Services <span aria-hidden="true">⌄</span></summary>
       <div className="service-menu">
-        <Jobs title="Small jobs" links={smallJobs} tone="menu-small" />
-        <Jobs title="Bigger projects" links={bigJobs} tone="menu-big" />
+        <Jobs title="Small jobs" links={smallJobs} tone="menu-gold" />
+        <Jobs title="Bigger projects" links={projects} tone="menu-ink" />
         <div className="menu-all">
           <Link href="/services/" prefetch={false}>All services</Link>
           {serviceGroups.map(({ label, links }) => (

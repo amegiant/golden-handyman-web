@@ -3,7 +3,7 @@
   "path": "/about/",
   "kind": "about",
   "title": "About Tim Golden Hands | Denver Handyman Company",
-  "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
+  "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble, with a guarantee.",
   "canonical": "https://golden-handyman.com/about/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "About Tim Golden Hands | Denver Handyman Company"
     ],
     "og:description": [
-      "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee."
+      "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble, with a guarantee."
     ],
     "og:url": [
       "https://golden-handyman.com/about/"
@@ -73,8 +73,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
       "datePublished": "2024-11-19T09:50:15+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
-      "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
+      "dateModified": "2026-12-22T04:00:00+00:00",
+      "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We repair, install, paint and assemble, with a guarantee.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/about/#breadcrumb"
       },
@@ -166,7 +166,7 @@
 <section class="gh-about-intro" aria-labelledby="gh-topic-16-2"><div>
 <h1 id="gh-topic-16-2">About Tim Golden Hands</h1>
 <p>Tim Golden Hands is a handyman company in Denver. We take care of the things that break, wear out or wait too long: <a href="/services/drywall-repair/">a hole in the wall</a>, <a href="/services/plumbing-fixtures/faucet-replacement/">a dripping faucet</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">a door that sticks</a>, <a href="/tv-mounting-in-the-denver-area/">a TV to mount</a> or <a href="/services/assembly-home-safety/furniture-assembly/">furniture to put together</a>.</p>
-<p>We do bigger jobs too. We <a href="/services/handyman-repairs/interior-painting/">paint rooms</a>, <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">repair decks</a>, <a href="/services/property-maintenance/office-shop-repairs/">fix up offices</a> and look after rental homes with <a href="/services/property-maintenance/">regular property maintenance</a>.</p>
+<p>We also <a href="/services/handyman-repairs/interior-painting/">paint rooms</a>, <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">repair decks</a>, <a href="/services/property-maintenance/office-shop-repairs/">fix up offices</a> and look after rental homes with <a href="/services/property-maintenance/">regular property maintenance</a>.</p>
 <p>We have done this for 10 years. Customers rate us {{business.google}} on Google, {{business.yelp}} on Yelp and {{business.thumbtack}} on Thumbtack.</p>
 <p>Tim looks at every request himself. Send a few photos, and he will reply by email.</p>
 <div class="gh-actions"><a class="button gh-request" href="/contact/#gh-request-section">Request an estimate</a><a class="button about-call" href="{{business.tel}}">Call {{business.phone}}</a></div>

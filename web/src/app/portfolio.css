@@ -108,8 +108,7 @@
   object-fit: cover;
   border-radius: 12px;
 }
-.inline-project { position: relative; }
-:is(.work-frame, .inline-project) button {
+.work-frame button {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -119,7 +118,7 @@
   border-radius: inherit;
   cursor: zoom-in;
 }
-:is(.work-frame, .inline-project) button::after {
+.work-frame button::after {
   content: "+";
   position: absolute;
   bottom: 10px;
@@ -133,8 +132,8 @@
   background: rgb(17 25 22 / 83%);
   font: 22px/1 Arial, sans-serif;
 }
-:is(.work-frame, .inline-project) button:is(:hover, :focus-visible)::after { color: var(--ink); background: var(--gold); }
-:is(.work-frame, .inline-project) button:focus-visible { outline: 3px solid #856713; outline-offset: 3px; }
+.work-frame button:is(:hover, :focus-visible)::after { color: var(--ink); background: var(--gold); }
+.work-frame button:focus-visible { outline: 3px solid #856713; outline-offset: 3px; }
 @media (max-width: 1080px) {
   .work-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }

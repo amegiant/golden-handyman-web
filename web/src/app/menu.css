@@ -1,11 +1,11 @@
-/* Services menu: small jobs on gold, bigger projects on black, everything else by type. */
+/* Services menu: small jobs on gold, bigger projects on ink, everything else by type. */
 .menu-jobs strong { display: block; font-size: 24px; font-weight: 800; line-height: 1.1; letter-spacing: -.04em; }
 .menu-jobs ul { margin: 14px 0 0; padding: 0; list-style: none; }
 .menu-jobs li { border-top: 1px solid var(--rule); }
 .site-header .menu-jobs a { display: flex; align-items: center; min-height: 46px; padding-block: 6px; font-size: 16px; font-weight: 700; line-height: 1.25; }
-.menu-small { --rule: #19201e2e; background: var(--gold); }
-.menu-big { --rule: #ffffff30; background: var(--ink); color: white; }
-.menu-big :focus-visible { outline-color: var(--gold); }
+.menu-gold { --rule: #19201e2e; background: var(--gold); }
+.menu-ink { --rule: #ffffff30; background: var(--ink); color: white; }
+.menu-ink :focus-visible { outline-color: var(--gold); }
 
 @media (min-width: 1025px) {
   .navigation .services-toggle { position: static; }
@@ -25,7 +25,7 @@
     box-shadow: 0 24px 50px #17221933;
   }
   .menu-jobs { padding: 28px 30px 30px; }
-  .menu-all { max-height: calc(100vh - 120px); padding: 16px 14px; overflow: auto; overscroll-behavior: contain; }
+  .menu-all { max-height: calc(100vh - 120px); padding: 16px 14px 20px; overflow: auto; overscroll-behavior: contain; }
 }
 @media (max-width: 1024px) {
   .navigation .service-menu { max-height: none; padding: 0; overflow: visible; border-left: 0; background: white; }
@@ -38,3 +38,8 @@
 .menu-all > a { font-size: 24px; font-weight: 800; line-height: 1.1; letter-spacing: -.04em; padding-bottom: 14px; }
 .service-menu .menu-all details:first-of-type summary { background: none; font-weight: 700; }
 .service-menu .menu-all details:first-of-type summary:hover { background: #fff3be; }
+/* Ten groups end on the same line as the eight jobs next to them. */
+@media (min-width: 1025px) {
+  .menu-all summary { padding-block: 7px; }
+  .menu-all > a { padding-top: 12px; }
+}

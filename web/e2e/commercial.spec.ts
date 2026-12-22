@@ -9,7 +9,7 @@ test("serves one labeled copy of each logo, without caption or player controls",
   expect(html.match(/class="tg-commercial__logo"/g)).toHaveLength(sequence.length);
   expect(html).not.toContain("Logos identify work locations");
   const section = page.locator(".tg-commercial");
-  await expect(section.locator(".tg-commercial__title")).toBeVisible();
+  await expect(section.getByRole("heading", { name: "Places we’ve worked at" })).toBeVisible();
   await expect(section.locator("button, .tg-commercial__controls, .tg-commercial__note")).toHaveCount(0);
   expect(await section.locator("img").evaluateAll(images => images.map(image => image.getAttribute("alt")))).toEqual(sequence);
 });
@@ -144,7 +144,7 @@ test.describe("automatic logo strip", () => {
       expect(result.duration).toBeGreaterThan(30000);
       expect(result.error).toBeLessThan(1);
       expect(result.width).toBe(width);
-      expect(result.columns).toBe(width < 400 ? 3 : width < 620 ? 4 : width < 800 ? 6 : width < 1000 ? 7 : 8);
+      expect(result.columns).toBe(width < 761 ? 3 : 4);
     }
     await page.emulateMedia({ reducedMotion: "reduce" });
     await expect(rail.locator("img")).toHaveCount(sequence.length);

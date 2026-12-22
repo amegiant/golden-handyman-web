@@ -18,30 +18,35 @@ export function ReviewRating({ rating }: { rating?: number }) {
   );
 }
 
-export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
+// The home page opens with a quick job, easy contact and careful work.
+// The other reviews stay in the page, one tap away.
+const leading = [4, 7, 3].map(index => publicReviews[index]!);
+
+function Quote({ text, rating }: { text: string; rating: number }) {
   return (
-    <>
-      {reviews && <p className="review-count" data-crm="rating">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
-      <div className="source-reviews" aria-label="Google reviews" role="region" tabIndex={0}>
-        {publicReviews.map(({ text, rating }, i) => (
-          <figure key={i}>
-            <ReviewRating rating={rating} />
-            <blockquote>{text}</blockquote>
-            <figcaption>
-              Posted on Google
-              <details className={text.length > 190 ? "review-expand" : undefined}>
-                <summary>{text.length > 190 ? "Read full review and source" : "Review source"}</summary>
-                <p>Trustindex verifies that the original source of the review is Google.</p>
-              </details>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
-    </>
+    <figure>
+      <ReviewRating rating={rating} />
+      <blockquote>{text}</blockquote>
+      <figcaption>Posted on Google</figcaption>
+    </figure>
   );
 }
 
-export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; compact?: boolean }) {
+export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
+  const others = publicReviews.filter(review => !leading.includes(review));
+  return (
+    <div className="home-quotes">
+      {reviews && <p className="review-count" data-crm="rating">{reviews.rating.toFixed(1)} on Google · {reviews.count} reviews</p>}
+      {leading.map(review => <Quote key={review.text} {...review} />)}
+      <details>
+        <summary>Show {others.length} more reviews</summary>
+        {others.map(review => <Quote key={review.text} {...review} />)}
+      </details>
+    </div>
+  );
+}
+
+export function Trust({ reviews, compact = false, years = true }: { reviews?: ReviewSummary; compact?: boolean; years?: boolean }) {
   const { google, yelp, thumbtack } = business.ratings;
   const live = !!reviews && reviews.count > 0;
   return (
@@ -52,7 +57,7 @@ export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; c
         </svg>
         <b>{live ? reviews.rating.toFixed(1) : google}</b> Google&nbsp;· <b>{yelp}</b> Yelp&nbsp;· <b>{thumbtack}</b> Thumbtack
       </span>
-      {compact ? <span className="trust-facts">10 years&nbsp;· Guarantee {business.warranty.maximum}&nbsp;· Insured</span> :
+      {compact ? <span className="trust-facts">{years && <>10 years&nbsp;· </>}Guarantee {business.warranty.maximum}&nbsp;· Insured</span> :
         business.trust.map(item => <span className="trust-fact" key={item}>{item}</span>)}
     </p>
   );

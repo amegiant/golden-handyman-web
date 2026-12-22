@@ -4,7 +4,8 @@ test.use({ javaScriptEnabled: false });
 
 test("shows all nine individual ratings above the quotes without external images", async ({ page }) => {
   await page.goto("/");
-  const cards = page.locator(".source-reviews figure");
+  const cards = page.locator(".home-quotes figure");
+  await page.locator(".home-quotes summary").click();
   await expect(cards).toHaveCount(9);
   const example = cards.filter({ hasText: "stop my leaky toilet" });
   const score = example.getByRole("img", { name: "5 out of 5 stars" });

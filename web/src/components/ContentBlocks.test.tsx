@@ -23,6 +23,8 @@ it("shows the three checked ratings as plain text and prefers a live Google valu
     }
     expect(html).not.toMatch(/<a\b|data-crm/);
   }
+  expect(renderToStaticMarkup(<Trust compact />)).toContain("10 years");
+  expect(renderToStaticMarkup(<Trust compact years={false} />)).not.toContain("10 years");
   expect(renderToStaticMarkup(<Trust reviews={reviews} />)).toContain("<b>4.0</b> Google");
 });
 
@@ -43,7 +45,10 @@ it("uses only each approved quote's rating, independent of the business average"
   expect(html).toContain("4.0 on Google");
   expect(html.match(/aria-label="5 out of 5 stars"/g)).toHaveLength(9);
   expect(html.match(/<span>5\/5<\/span>/g)).toHaveLength(9);
-  expect(html).not.toContain("trustindex.io");
+  expect(html).not.toContain("trustindex");
+  const [first, more] = html.split("<details>");
+  expect(first!.match(/<blockquote>/g)).toHaveLength(3);
+  expect(more).toContain("Show 6 more reviews");
   expect(renderToStaticMarkup(<Reviews reviews={reviews} page={city} />)).not.toContain("out of 5 stars");
   expect(renderToStaticMarkup(<ReviewRating rating={3} />)).toContain("3 out of 5 stars");
   for (const rating of [undefined, 0, -1, 3.5, 6, NaN]) {

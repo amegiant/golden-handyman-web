@@ -3,12 +3,13 @@ import { pages } from "./pages";
 import { business } from "../src/config/business";
 
 for (const [url, selector, file] of [
-  ["/", ".gh-hero-visual", "tim-golden-hands-hero-1672-1024x576.jpg"],
+  ["/", ".home-who", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
   ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
 ] as const) {
   test(`renders the original local photo on ${url}`, async ({ page, baseURL }) => {
     await page.goto(url);
     const image = page.locator(selector + " > picture img");
+    await image.scrollIntoViewIfNeeded();
     await expect(image).toBeVisible();
     await expect(image).toHaveAttribute("src", new RegExp("/" + file.replace(".", "\\.") + "$"));
     await image.evaluate(node => (node as HTMLImageElement).decode());
@@ -65,9 +66,11 @@ for (const { name, url, heading } of pages) {
       const h1 = page.getByRole("heading", { level: 1 });
       await expect(h1).toBeVisible();
       await expect(h1).toHaveText(heading);
-      const phone = page.getByRole("main").getByRole("link", { name: /call now/i }).first();
+      // The home page asks for an email. Its phone link stays in the header or the bar below.
+      const phone = name === "home" ? page.getByRole("group", { name: "Quick contact" }).getByRole("link", { name: /^Call/ })
+        : page.getByRole("main").getByRole("link", { name: /call now/i }).first();
       await expect(phone).toHaveAttribute("href", business.tel);
-      await expect(phone).toContainText(business.phone);
+      if (name !== "home") await expect(phone).toContainText(business.phone);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     });
   });
