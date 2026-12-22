@@ -20,7 +20,7 @@
   color: var(--ink);
   box-shadow: 0 6px 24px #13201930;
   text-align: left;
-  font: 16px/1.45 Arial, sans-serif;
+  font: 16px/1.45 var(--accent-font);
   max-height: calc(100dvh - 110px);
   overflow: auto;
 }
@@ -34,41 +34,42 @@
   .site-footer .cookie-notice { bottom: calc(82px + env(safe-area-inset-bottom)); }
 }
 
-.ga-consent-slot { display: contents; }
-main .ga-consent-inline {
-  display: grid;
-  width: 100%;
-  max-width: 460px;
-  grid-template-columns: minmax(0, 1fr) auto auto;
+/* Google Analytics alone gets one slim line on the bottom edge. */
+.site-footer .cookie-bar {
+  position: fixed;
+  z-index: 29;
+  inset: auto 0 0;
+  display: flex;
   align-items: center;
-  gap: 6px;
-  margin: 6px 0 0;
-  padding: 2px 6px;
-  border: 1px solid #cad6cd;
-  border-radius: 12px;
-  background: #f7faf8;
-  color: #24382b;
-  font: 14px/1.25 Arial, sans-serif;
-  text-align: left;
-  box-sizing: border-box;
-}
-main .ga-consent-inline button {
-  min-height: 44px;
-  padding: 6px 7px;
-  border: 1px solid #60786b;
-  border-radius: 8px;
+  justify-content: center;
+  gap: 8px;
+  padding: 7px max(16px, env(safe-area-inset-right, 0px)) 7px max(16px, env(safe-area-inset-left, 0px));
   background: white;
-  color: #1d4231;
-  font: 600 14px/1.2 Arial, sans-serif;
-  cursor: pointer;
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -4px 15px #19201e14;
 }
-main .ga-consent-inline button:is(:focus-visible, :hover) { background: #e1efe6; }
-main .gh-gallery-intro .ga-consent-inline { margin: 14px 0 0; }
-@media (max-width: 700px) {
-  /* Use part of the existing space below the gallery introduction. */
-  main .migrated .gh-gallery-intro:has(.ga-consent-inline) { padding-bottom: 14px; }
+.site-footer .cookie-bar p { margin-right: 12px; color: inherit; font-size: 14px; line-height: 1.35; overflow-wrap: normal; }
+.site-footer .cookie-bar a { text-decoration: underline; text-underline-offset: 3px; }
+.site-footer .cookie-bar button {
+  flex: none;
+  min-height: 44px;
+  padding: 6px 16px;
+  color: var(--ink);
+  background: white;
+  border: 1px solid #60786b;
+  border-radius: 6px;
+  font: 700 14px/1.2 var(--accent-font);
 }
-@media (max-width: 355px) {
-  main .ga-consent-inline { grid-template-columns: 1fr 1fr; padding: 8px; }
-  main .ga-consent-inline span { grid-column: 1 / -1; }
+.site-footer .cookie-bar button:hover { background: var(--paper); }
+.site-footer .cookie-bar :focus-visible { outline-color: var(--ink); outline-offset: 2px; }
+@media (max-width: 1024px) {
+  /* Sit directly above the call and text buttons. */
+  .site-footer .cookie-bar { bottom: calc(67px + env(safe-area-inset-bottom, 0px)); box-shadow: none; }
+  .site-footer .cookie-bar p { flex: 1; margin-right: 4px; }
+  .site-footer .cookie-bar button { padding-inline: 12px; }
+}
+@media (max-width: 380px) {
+  .site-footer .cookie-bar { gap: 6px; padding-inline: 12px; }
+  .site-footer .cookie-bar p { font-size: 13px; }
 }

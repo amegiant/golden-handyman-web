@@ -54,7 +54,6 @@ test("the test form cannot send details with scripting disabled", async ({ page 
   });
   await form.getByLabel("Email address").fill("test@example.invalid");
   await form.getByLabel("ZIP code").fill("00000");
-  await form.getByLabel("How should we reply?").selectOption({ label: "Email" });
   await form.getByLabel("Project details").fill("Test only");
   await form.getByLabel("Email address").press("Enter");
   await expect(form.getByLabel("Project details")).toHaveValue("Test only");

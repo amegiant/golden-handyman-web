@@ -3,7 +3,7 @@
   "path": "/handyman-littleton/",
   "kind": "city",
   "title": "Littleton Handyman | Repairs & Assembly | Tim Golden Hands",
-  "description": "Handyman in Littleton for repairs, furniture assembly and fixture replacement. Share your task list, ZIP code and photos to plan the work.",
+  "description": "Handyman in Littleton for garbage disposals, faucets, furniture assembly, wall repair and painting. Send photos and your ZIP code for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-littleton/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Littleton Handyman | Repairs & Assembly | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman in Littleton for repairs, furniture assembly and fixture replacement. Share your task list, ZIP code and photos to plan the work."
+      "Handyman in Littleton for garbage disposals, faucets, furniture assembly, wall repair and painting. Send photos and your ZIP code for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-littleton/"
@@ -100,8 +100,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/media-2695-portfolio-v2.jpg",
       "datePublished": "2026-11-27T00:37:03+00:00",
-      "dateModified": "2026-12-19T22:11:00+00:00",
-      "description": "Handyman in Littleton for repairs, furniture assembly and fixture replacement. Share your task list, ZIP code and photos to plan the work.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in Littleton for garbage disposals, faucets, furniture assembly, wall repair and painting. Send photos and your ZIP code for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-littleton/#breadcrumb"
       },
@@ -258,7 +258,9 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-littleton-landing"> <section class="gh-shell gh-littleton-hero" aria-labelledby="littleton-title"> <div><span class="gh-littleton-kicker">Handyman repairs · Fixture installation</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Littleton</span></nav><h1 id="littleton-title">Handyman in Littleton</h1> <p class="gh-lead">Turn a list of repairs and installations into a clear request. Tim Golden Hands serves Littleton with everyday handyman work, garbage disposal installation and replacement, and furniture assembly.</p> <p>Start with the task that matters most. Tell us what needs fixing or installing, the product involved and how to reach the work area. We’ll review the details before agreeing on the work.</p> <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div> <p class="gh-littleton-small">At-home service by arrangement. Sending a request does not book an appointment.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-littleton-landing"> <section class="gh-shell gh-littleton-hero" aria-labelledby="littleton-title"> <div><span class="gh-littleton-kicker">Repairs · Plumbing fixtures · Assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman in Littleton</span></nav><h1 id="littleton-title">Handyman in Littleton</h1> <p class="gh-lead">Got a job in Littleton that you keep putting off? We replace garbage disposals and faucets, assemble furniture, patch walls and paint them.</p>
+<p>Start with the one that bothers you most. Send a photo of it and your ZIP code, and add the rest of the list if you have one.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a></div> <p class="gh-littleton-small">At-home service by arrangement. Sending a request does not book an appointment.</p>
 </div> <aside class="gh-littleton-note" aria-labelledby="littleton-brief"><span class="gh-littleton-kicker">A useful first message</span><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#littleton-brief">The job, the item, the access</a></li><li><a href="#gh-topic-4298-2">Handyman work in Littleton</a></li><li><a href="#littleton-services">Repairs, fixture installation and assembly</a></li><li><a href="#littleton-location">Planning a visit in Littleton</a></li><li><a href="#littleton-furniture">Make the assembly request specific</a></li><li><a href="#gh-topic-4298-9">Littleton handyman FAQ</a></li></ul>
 </nav><h2 id="littleton-brief">The job, the item, the access</h2>
 <ol class="gh-littleton-checklist"><li><strong>Your location:</strong> city and ZIP, plus the community or building name if useful.</li><li><strong>Your task list:</strong> what is wrong, what should be installed and how many items.</li><li><strong>The product:</strong> model or product link for furniture and a replacement disposal.</li><li><strong>Getting to the work:</strong> parking, stairs, elevator or building entry when relevant.</li></ol>

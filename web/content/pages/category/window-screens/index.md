@@ -5,7 +5,7 @@
   "title": "Window Screens Archives - Tim Golden Hands",
   "description": "Learn when torn window screen mesh can be replaced and when the frame needs review. Check fit, spline, dimensions and access before requesting screen repair.",
   "canonical": "https://golden-handyman.com/category/window-screens/",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "robots": "noindex, follow",
   "openGraph": {
     "og:locale": [
       "en_US"

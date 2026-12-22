@@ -42,7 +42,6 @@ async function estimate(page: Page) {
   const form = page.getByRole("form", { name: "Request an estimate" });
   await form.scrollIntoViewIfNeeded();
   await form.getByLabel("Email address").fill("fixture@example.invalid");
-  await form.getByLabel("How should we reply?").selectOption("Email");
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByLabel("Project details").fill("Never track this text");
   return form;
@@ -144,7 +143,6 @@ test("counts a booking request once and keeps address and phone outside the even
   await form.getByLabel("Preferred time in Denver").selectOption({ index: 1 });
   await form.getByLabel("Email address").fill("booking@example.invalid");
   await form.getByLabel("Phone number").fill("303-555-0101");
-  await form.getByLabel("How should we reply?").selectOption("SMS");
   await form.getByLabel("Service address and city").fill("Synthetic street");
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByRole("button", { name: "Request this time" }).click();
@@ -232,13 +230,27 @@ test("GA4 honors Global Privacy Control even after previous consent", async ({ p
   expect(await commands(page)).toEqual([]);
 });
 
-test("the Centennial estimate stays reachable before a cookie decision on small phones", async ({ page, baseURL }) => {
+test("the cookie question is one slim line that leaves the estimate, call and text buttons in reach", async ({ page, baseURL }) => {
   const { scripts, submissions } = await mock(page, baseURL!, gaOnly);
   for (const [width, height] of [[360, 740], [375, 667]] as const) {
     await page.setViewportSize({ width, height });
     await page.goto("/services/service-areas/centennial/", { waitUntil: "networkidle" });
     const notice = page.getByRole("complementary", { name: "Optional cookies" });
     await expect(notice).toBeVisible();
+    const line = (await notice.boundingBox())!;
+    const contact = (await page.locator(".mobile-actions").boundingBox())!;
+    expect(line.height).toBeLessThanOrEqual(64);
+    expect(line.x).toBe(0);
+    expect(line.width).toBe(width);
+    expect(line.y + line.height).toBeLessThanOrEqual(contact.y + 1);
+    const [decline, allow] = await Promise.all(["Decline", "Allow"].map(name =>
+      notice.getByRole("button", { name }).evaluate(el => {
+        const { height } = el.getBoundingClientRect();
+        const { backgroundColor, color, fontSize } = getComputedStyle(el);
+        return { height, backgroundColor, color, fontSize };
+      })));
+    expect(decline).toEqual(allow);
+    expect(allow!.height).toBeGreaterThanOrEqual(44);
     const action = page.locator("main .gh-actions").first().getByRole("link", { name: /Request an estimate/i });
     await expect(action).toBeInViewport();
     await action.click({ timeout: 3000 });

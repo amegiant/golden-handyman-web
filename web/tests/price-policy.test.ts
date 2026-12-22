@@ -104,5 +104,4 @@ it("keeps scope and access advice after retiring the lighting calculator", () =>
   expect($("#gh-lights-planner, .slot-light-estimate")).toHaveLength(0);
   expect($.text()).not.toMatch(/calculator|calculate an estimate/i);
   expect(visibleQuestions($).some(entry => /access/i.test(entry.answer))).toBe(true);
-  expect(getPage("/about/")!.body).toContain(aboutAfter);
 });

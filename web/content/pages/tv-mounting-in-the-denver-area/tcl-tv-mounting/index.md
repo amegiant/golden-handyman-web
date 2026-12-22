@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does TCL TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for TCL TV Mounting?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-tcl-logo-commons.png",
       "datePublished": "2026-11-10T19:29:36+00:00",
-      "dateModified": "2026-12-19T22:16:46+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does TCL TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -448,7 +448,7 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-tcl-faq"><h2 id="gh-tcl-faq">TCL mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does TCL TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for TCL TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>

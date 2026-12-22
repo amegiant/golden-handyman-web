@@ -2,8 +2,8 @@
 {
   "path": "/",
   "kind": "home",
-  "title": "Handyman Services in Denver, CO | Tim Golden Hands",
-  "description": "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate.",
+  "title": "Tim Golden Hands | Handyman for Denver Metro Homes",
+  "description": "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance.",
   "canonical": "https://golden-handyman.com/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "website"
     ],
     "og:title": [
-      "Handyman Services in Denver, CO | Tim Golden Hands"
+      "Tim Golden Hands | Handyman for Denver Metro Homes"
     ],
     "og:description": [
-      "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate."
+      "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance."
     ],
     "og:url": [
       "https://golden-handyman.com/"
@@ -125,7 +125,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/",
       "url": "https://golden-handyman.com/",
-      "name": "Handyman Services in Denver, CO | Tim Golden Hands",
+      "name": "Tim Golden Hands | Handyman for Denver Metro Homes",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -140,8 +140,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:49:46+00:00",
-      "dateModified": "2026-12-02",
-      "description": "Denver handyman for drywall repair, furniture assembly, TV mounting and property maintenance. Share photos or a list of jobs for an estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Handyman in the Denver metro area for small fixes and bigger projects: drywall, painting, faucets, TV mounting, furniture and property maintenance.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/#breadcrumb"
       },
@@ -280,7 +280,7 @@
 </article>
 </div></div></section> <section id="gh-google-reviews" class="gh-section gh-google-reviews"><div class="gh-shell"><div class="gh-section-heading"><div><p class="gh-eyebrow">FROM OUR CUSTOMERS</p>
 <h2>What our customers say.</h2>
-</div><a class="gh-text-link" href="https://www.google.com/maps" rel="noopener noreferrer">5.0 on Google <span aria-hidden="true">↗</span></a></div> <div class="slot-reviews"></div> </div></section> <section class="gh-shell home-guides" aria-labelledby="home-guides-title">
+</div><a class="gh-text-link" href="https://www.google.com/maps" rel="noopener noreferrer">{{business.google}} on Google <span aria-hidden="true">↗</span></a></div> <div class="slot-reviews"></div> </div></section> <section class="gh-shell home-guides" aria-labelledby="home-guides-title">
 <h2 id="home-guides-title">Before you plan a repair</h2>
 <ul>
 <li><a href="/2026/10/09/spackle-vs-joint-compound-what-to-use-for-small-drywall-repairs/">Spackle or joint compound for a drywall repair?</a><p>Lightweight spackle suits small, shallow dents. Taped seams need a suitable joint compound.</p></li>
@@ -291,8 +291,8 @@
 </section>
 <section id="gh-home-coverage" class="gh-section gh-home-coverage"><div class="gh-shell gh-coverage-layout"><div class="gh-area-art" aria-hidden="true"><svg viewBox="0 0 460 300" fill="none"><circle cx="230" cy="140" r="114" fill="#fff2b7"></circle><path d="m20 214 76-85 51 56 75-99 87 113 39-49 90 94" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M51 252h352M91 252v-64l35-29 35 29v64m-53 0v-38h36v38m73 0v-85l47-36 46 36v85m-74 0v-43h54v43m48 0v-48l27-23 27 23v48" stroke="#19201e" stroke-width="3" stroke-linejoin="round"></path><path d="M236 90c-29-35-53-62-53-88a53 53 0 0 1 106 0c0 26-24 53-53 88Z" transform="translate(0 53) scale(.76 .76) translate(74 0)" fill="#ffd129" stroke="#19201e" stroke-width="4"></path><circle cx="236" cy="52" r="14" fill="#19201e"></circle></svg></div><div><p class="gh-eyebrow">LOCAL HELP, ACROSS THE DENVER AREA</p>
 <h2>Your handyman in Denver<br />and nearby communities</h2>
-<p class="gh-lead">We serve <a href="/handyman-denver/">Denver</a>, <a href="/services/service-areas/centennial/">Centennial</a>, <a href="/handyman-golden/">Golden</a>, Aurora, Lakewood, Boulder, Castle Rock and surrounding communities.</p>
-<details class="gh-coverage-details"><summary>See the full city list</summary><ul><li>Arvada</li><li>Aurora</li><li>Boulder</li><li>Bow Mar</li><li>Brighton</li><li>Broomfield</li><li>Castle Pines</li><li>Castle Rock</li><li>Centennial</li><li>Cherry Hills Village</li><li>Columbine Valley</li><li>Commerce City</li><li>Denver</li><li>Edgewater</li><li>Elizabeth</li><li>Englewood</li><li>Federal Heights</li><li>Foxfield</li><li>Glendale</li><li>Golden</li><li>Greenwood Village</li><li>Lakeside</li><li>Lakewood</li><li>Littleton</li><li>Lone Tree</li><li>Morrison</li><li>Mountain View</li><li>Northglenn</li><li>Parker</li><li>Sheridan</li><li>Superior</li><li>Thornton</li><li>Westminster</li><li>Wheat Ridge</li></ul>
+<p class="gh-lead">We serve <a href="/handyman-denver/">Denver</a>, <a href="/services/service-areas/centennial/">Centennial</a>, <a href="/handyman-golden/">Golden</a>, <a href="/handyman-aurora/">Aurora</a>, <a href="/handyman-lakewood/">Lakewood</a>, <a href="/handyman-boulder/">Boulder</a>, <a href="/handyman-castle-rock/">Castle Rock</a> and nearby cities.</p>
+<details class="gh-coverage-details"><summary>See the full city list</summary><ul><li><a href="/handyman-arvada/">Arvada</a></li><li><a href="/handyman-aurora/">Aurora</a></li><li><a href="/handyman-boulder/">Boulder</a></li><li><a href="/handyman-bow-mar/">Bow Mar</a></li><li><a href="/handyman-brighton/">Brighton</a></li><li><a href="/handyman-broomfield/">Broomfield</a></li><li><a href="/handyman-castle-pines/">Castle Pines</a></li><li><a href="/handyman-castle-rock/">Castle Rock</a></li><li><a href="/services/service-areas/centennial/">Centennial</a></li><li><a href="/handyman-cherry-hills-village/">Cherry Hills Village</a></li><li><a href="/handyman-columbine-valley/">Columbine Valley</a></li><li><a href="/handyman-commerce-city/">Commerce City</a></li><li><a href="/handyman-denver/">Denver</a></li><li><a href="/handyman-edgewater/">Edgewater</a></li><li><a href="/handyman-elizabeth/">Elizabeth</a></li><li><a href="/handyman-englewood/">Englewood</a></li><li><a href="/handyman-federal-heights/">Federal Heights</a></li><li><a href="/handyman-foxfield/">Foxfield</a></li><li><a href="/handyman-glendale/">Glendale</a></li><li><a href="/handyman-golden/">Golden</a></li><li><a href="/services/service-areas/greenwood-village/">Greenwood Village</a></li><li><a href="/handyman-highlands-ranch/">Highlands Ranch</a></li><li><a href="/handyman-lakeside/">Lakeside</a></li><li><a href="/handyman-lakewood/">Lakewood</a></li><li><a href="/handyman-littleton/">Littleton</a></li><li><a href="/handyman-lone-tree/">Lone Tree</a></li><li><a href="/handyman-morrison/">Morrison</a></li><li><a href="/handyman-mountain-view/">Mountain View</a></li><li><a href="/handyman-northglenn/">Northglenn</a></li><li><a href="/handyman-parker/">Parker</a></li><li><a href="/handyman-sheridan/">Sheridan</a></li><li><a href="/handyman-superior/">Superior</a></li><li><a href="/handyman-thornton/">Thornton</a></li><li><a href="/handyman-westminster/">Westminster</a></li><li><a href="/handyman-wheat-ridge/">Wheat Ridge</a></li></ul>
 </details>
 <p class="gh-area-note">Send your city or ZIP code with your request so we can confirm the details for your location.</p>
 </div></div></section> <section class="gh-bottom-cta"><div class="gh-shell"><div><p class="gh-eyebrow">LET’S GET STARTED</p>

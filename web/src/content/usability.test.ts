@@ -3,7 +3,7 @@ import { expect, it } from "vitest";
 import { getPage, paths } from "./pages";
 import { isService } from "./types";
 import { prepareUsability } from "./usability";
-import { optionsFor } from "../lib/request-options";
+import { requestOptions } from "../lib/request-options";
 
 it("places a single trust line near primary actions and removes duplicate notices without altering headings", { timeout: 60_000 }, () => {
   const problems: string[] = [];
@@ -23,5 +23,5 @@ it("places a single trust line near primary actions and removes duplicate notice
   }
   expect(problems).toEqual([]);
   const service = getPage("/services/plumbing-fixtures/garbage-disposal-installation/")!;
-  expect(optionsFor(service)).toContain("Garbage Disposal Installation");
+  expect(requestOptions(service).service).toBe("Garbage Disposal Installation");
 });

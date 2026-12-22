@@ -13,6 +13,7 @@ const vectorAttrs = [
 export const contactFields = {
   phone: business.phone,
   tel: business.tel,
+  sms: business.sms,
   email: business.email,
   street: business.address.street,
   zip: business.address.zip,
@@ -20,6 +21,7 @@ export const contactFields = {
   closed: business.hours.closed,
   warrantymax: business.warranty.maximum,
   warrantyterm: business.warranty.duration,
+  ...business.ratings,
 };
 
 export function expandContacts(text: string) {

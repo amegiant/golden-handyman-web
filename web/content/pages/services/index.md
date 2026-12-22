@@ -2,8 +2,8 @@
 {
   "path": "/services/",
   "kind": "directory",
-  "title": "Denver Handyman Services | Tim Golden Hands",
-  "description": "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate.",
+  "title": "All Handyman Services in One List | Tim Golden Hands",
+  "description": "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance.",
   "canonical": "https://golden-handyman.com/services/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Denver Handyman Services | Tim Golden Hands"
+      "All Handyman Services in One List | Tim Golden Hands"
     ],
     "og:description": [
-      "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate."
+      "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance."
     ],
     "og:url": [
       "https://golden-handyman.com/services/"
@@ -64,13 +64,13 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/services/",
       "url": "https://golden-handyman.com/services/",
-      "name": "Denver Handyman Services | Tim Golden Hands",
+      "name": "All Handyman Services in One List | Tim Golden Hands",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2024-11-19T09:50:25+00:00",
-      "dateModified": "2026-12-19T21:03:58+00:00",
-      "description": "Handyman services in Denver, Centennial and Aurora: repairs, assembly, painting, TV mounting and property maintenance. Get an estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "See every handyman service we offer in the Denver area: repairs, painting, plumbing fixtures, doors, assembly, TV mounting, decks and maintenance.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/#breadcrumb"
       },
@@ -189,7 +189,7 @@
 <a class="gh-text-link" href="/services/property-maintenance/">View category overview</a></div><ul><li><a href="/services/property-maintenance/rental-turnover-repairs/">Rental Turnover Repairs</a></li><li><a href="/services/property-maintenance/recurring-property-maintenance/">Individual Property Maintenance</a></li><li><a href="/services/property-maintenance/office-shop-repairs/">Office and Shop Repairs</a></li><li><a href="/services/property-maintenance/office-shelving-signs-boards/">Office Shelving, Signs and Boards</a></li><li><a href="/services/property-maintenance/office-painting/">Office Painting</a></li></ul>
 </section>
 </div><section class="gh-section"><div class="gh-shell gh-prose"><h2>Choosing handyman services for your project</h2>
-<p>Already know the service? <a href="/book-online/">Choose your service and send an estimate request</a>. For photos or a mixed repair list, use the <a href="/contact/#gh-request-section">contact form</a>.</p>
+<p>Ready to start? <a href="/book-online/">Send an estimate request</a> or use the <a href="/contact/#gh-request-section">contact form</a>. Just write what needs to be done and add photos.</p>
 <p>Choose the service that matches your project, or discuss several tasks together. We’ll help define the work and pricing before work begins. You do not need to solve the repair or installation details before contacting us. Some projects need an on-site estimate first.</p>
 <p>To learn about other customers’ experiences before getting in touch, <a href="https://www.google.com/maps" rel="noopener noreferrer">read Tim Golden Hands reviews on Google</a>.</p>
 </div></section>

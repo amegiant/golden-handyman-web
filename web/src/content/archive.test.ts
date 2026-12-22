@@ -16,7 +16,7 @@ it("has one document per public URL including all city and service templates", (
   expect(pages.filter(p => ["city", "city-service", "areas"].includes(p.kind))).toHaveLength(46);
   expect(pages.filter(p => p.kind === "service")).toHaveLength(98);
   expect(pages.filter(p => p.kind === "article")).toHaveLength(9);
-  expect(pages.filter(p => !p.h1).map(p => p.path).sort()).toEqual(["/about/", "/gallery/"]);
+  expect(pages.filter(p => !p.h1).map(p => p.path).sort()).toEqual(["/gallery/"]);
   expect(getPage("/../")).toBeUndefined();
 });
 
@@ -63,7 +63,6 @@ it("keeps the approved team photo in the hero, WebP source and social preview", 
 it("keeps the original About and Gallery background photos in their own sections", () => {
   for (const [path, selector, name] of [
     ["/about/", ".gh-about-portrait", "DC2E50C9-0F3E-4958-A08D-2E69614840C3.png"],
-    ["/about/", ".gh-about-benefits", "8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.jpeg"],
     ["/gallery/", ".gh-gallery-intro", "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png"],
   ] as const) {
     const $ = load(renderMarkdown(getPage(path)!.body));

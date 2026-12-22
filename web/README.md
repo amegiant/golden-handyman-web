@@ -42,9 +42,23 @@ without its inner sandbox for the loopback-only checks in an isolated
 container that cannot run sandboxed Chrome. Never use that option against
 external sites.
 
-Public contact details are in `src/config/business.ts`. The site uses
-system Arial and locally served Poppins from Fontsource, with its license
-in `public/licenses/poppins.txt`.
+Public contact details and the three ratings shown on the pages are in
+`src/config/business.ts`. The site uses one typeface, locally served Poppins
+from Fontsource, with its license in `public/licenses/poppins.txt`. The system
+fallback in `src/app/globals.css` has matching metrics, so the text does not
+move when the font arrives.
+
+## Editing public pages
+
+- The request form has no list of services and no question about how to reply.
+  It takes the project details, photos, an email address and a ZIP code. A
+  request from a service page carries that service in a hidden field.
+- After changing the text, title or description of a page, set its date in
+  `content/updates.json`. The sitemap publishes it as `lastmod`.
+- `src/lib/indexing.ts` names the pages kept out of search results and sitemaps.
+- `content/google-reviews.json` keeps real Google reviews word for word. The
+  `jobs` and `groups` fields match a review to service addresses, so a page
+  shows the closest one first.
 
 ## A1 public inventory
 

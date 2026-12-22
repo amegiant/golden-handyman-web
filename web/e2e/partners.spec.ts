@@ -14,7 +14,7 @@ test("finds the partners page in navigation and XML with a useful unpopulated st
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", business.origin + "/partners/");
   await expect(page.getByRole("form", { name: "Send partnership request" })).toBeVisible();
   if (!await page.locator(".partner-list li").count()) {
-    await expect(page.getByText("No partner profiles are published yet.")).toBeVisible();
+    await expect(page.getByText("We’d like to hear from you.")).toBeVisible();
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
@@ -51,7 +51,6 @@ test("keeps a partner referral across tabs, submits a demo request and records t
   await expect(send).toBeEnabled();
   await form.getByLabel("Company", { exact: true }).fill("Fixture company");
   await form.getByLabel("Email address").fill("test@example.invalid");
-  await form.getByLabel("How should we reply?").selectOption("Email");
   await form.getByLabel("What does your company do?").fill("Test activity");
   await form.getByLabel("How many properties do you manage?").fill("0");
   await next.waitForTimeout(1600);

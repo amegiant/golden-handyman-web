@@ -40,7 +40,6 @@ test("submits a local sample from a second page and keeps attribution and CRM co
   await form.scrollIntoViewIfNeeded();
   await expect(form.getByRole("button", { name: "Request an estimate" })).toBeEnabled();
   await form.getByLabel("Email address").fill("test@example.invalid");
-  await form.getByLabel("How should we reply?").selectOption({ label: "Email" });
   await form.getByLabel("ZIP code").fill("00000");
   await form.getByLabel("Project details").fill("Synthetic test only.");
   await expect(form).toContainText("Local test only");
@@ -66,7 +65,7 @@ test("submits a local sample from a second page and keeps attribution and CRM co
 });
 
 for (const [path, kind] of [["/contact/", "estimate"], ["/partners/", "partner"]] as const) {
-  test(kind + " requires email and resets the reply choice if a number is cleared", async ({ page }) => {
+  test(kind + " requires only an email contact and accepts an optional US number", async ({ page }) => {
     const posted: string[] = [];
     await page.route("**/api/lead", route => {
       if (route.request().method() === "GET") return route.continue();
@@ -79,24 +78,20 @@ for (const [path, kind] of [["/contact/", "estimate"], ["/partners/", "partner"]
     await expect(form.locator('button[type="submit"]')).toBeEnabled();
     const email = form.getByLabel("Email address");
     const phone = form.getByLabel("Phone number (optional)");
-    const choice = form.getByLabel("How should we reply?");
     await expect(email).toHaveAttribute("type", "email");
     await expect(email).toHaveAttribute("required", "");
     await expect(phone).not.toHaveAttribute("required", "");
-    await expect(choice).toHaveValue("Email");
-    await expect(choice.locator("option", { hasText: "Call" })).toBeDisabled();
-    await expect(choice.locator("option", { hasText: "SMS" })).toBeDisabled();
+    await expect(form.getByLabel("How should we reply?")).toHaveCount(0);
+    await phone.fill("not a number");
+    expect(await phone.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(false);
     await phone.fill("303-555-0101");
-    await choice.selectOption("SMS");
-    await expect(choice).toHaveValue("SMS");
+    expect(await phone.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(true);
     await expect(email).toHaveJSProperty("value", "");
     expect(await email.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(false);
     await email.fill("test@invalid");
     expect(await email.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(false);
     await email.fill("fixture+job@example.invalid");
-    await choice.selectOption("Call");
     await phone.clear();
-    await expect(choice).toHaveValue("Email");
     await expect(email).toHaveValue("fixture+job@example.invalid");
     expect(await email.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(true);
     expect(await phone.evaluate(el => (el as HTMLInputElement).checkValidity())).toBe(true);

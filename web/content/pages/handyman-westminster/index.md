@@ -293,7 +293,7 @@
 <section class="gh-westminster-section gh-tint"><div class="gh-shell gh-westminster-two-col"><div><h2 id="gh-topic-4328-3">Make a Westminster walk-through count</h2>
 <p>Mark each item with a room, what should work when we leave and whether the replacement part is already on site. For offices and rentals, share the access window and who can authorize changes if the issue turns out to be different.</p>
 </div><aside class="gh-westminster-note"><h3>What to include</h3>
-<ul class="gh-westminster-checklist"><li>Give your Westminster ZIP and the best way to reach you.</li><li>Use one clear photo per area when possible.</li><li>Tell us about key access, stairs or restricted work hours.</li></ul>
+<ul class="gh-westminster-checklist"><li>Give your Westminster ZIP and your email.</li><li>Use one clear photo per area when possible.</li><li>Tell us about key access, stairs or restricted work hours.</li></ul>
 </aside>
 </div></section>
 <section class="gh-westminster-section gh-westminster-faq"><div class="gh-shell"><h2 id="gh-topic-4328-4">Questions about work in Westminster</h2>

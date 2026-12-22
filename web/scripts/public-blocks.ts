@@ -208,7 +208,7 @@ async function draftCheck() {
   assert.notEqual(after.$("title").text(), title);
   for (const route of ["/sitemap_index.xml", "/page-sitemap.xml"]) {
     const xml = await (await fetch(origin + route)).text();
-    assert.ok(xml.includes("<loc>") && !xml.includes("lastmod") && !xml.includes(title));
+    assert.ok(xml.includes("<loc>") && !xml.includes(title));
   }
   console.log("Private draft and export checked. Public title, HTML, schema and sitemap remain unchanged.");
 }

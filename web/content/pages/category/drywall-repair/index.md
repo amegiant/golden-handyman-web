@@ -5,7 +5,7 @@
   "title": "Drywall Repair Archives - Tim Golden Hands",
   "description": "Compare spackle and joint compound for small drywall repairs. Learn what to record about damage, surface condition and the paint finish before planning the work.",
   "canonical": "https://golden-handyman.com/category/drywall-repair/",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "robots": "noindex, follow",
   "openGraph": {
     "og:locale": [
       "en_US"

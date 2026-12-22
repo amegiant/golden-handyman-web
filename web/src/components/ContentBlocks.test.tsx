@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it } from "vitest";
+import { business } from "@/config/business";
 import { getPage } from "@/content/pages";
 import { ReviewRating, Reviews, SourceReviews, Trust } from "./ContentBlocks";
 
@@ -12,9 +13,17 @@ const reviews = {
   ],
 };
 
-it("does not invent a rating or reviews when the source is offline", () => {
+it("shows the three checked ratings as plain text and prefers a live Google value", () => {
   expect(renderToStaticMarkup(<Reviews page={city} />)).toBe("");
-  expect(renderToStaticMarkup(<Trust />)).not.toContain("Google");
+  const { google, yelp, thumbtack } = business.ratings;
+  for (const compact of [true, false]) {
+    const html = renderToStaticMarkup(<Trust compact={compact} />);
+    for (const [score, site] of [[google, "Google"], [yelp, "Yelp"], [thumbtack, "Thumbtack"]]) {
+      expect(html).toContain(`<b>${score}</b> ${site}`);
+    }
+    expect(html).not.toMatch(/<a\b|data-crm/);
+  }
+  expect(renderToStaticMarkup(<Trust reviews={reviews} />)).toContain("<b>4.0</b> Google");
 });
 
 it("only shows local items as local, falls back to general Google reviews, and ranks matching work first", () => {

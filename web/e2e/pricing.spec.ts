@@ -26,7 +26,7 @@ test("uses a real request form instead of a calculator, including without JavaSc
         const cost = page.locator(".service-faq details").filter({ hasText: /how much .*cost/i });
         await expect(cost).toHaveCount(1);
         await cost.locator("summary").click();
-        await expect(cost.locator("p")).toContainText("$138 per order");
+        await expect(cost.locator("p")).toContainText("$140 per order");
       }
     }
   } finally { await context.close(); }

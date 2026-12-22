@@ -76,7 +76,7 @@
   "faq": [
     {
       "question": "How much does Samsung TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
     },
     {
       "question": "Which areas do you cover for Samsung TV Mounting?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "datePublished": "2026-11-10T19:17:43+00:00",
-      "dateModified": "2026-12-19T21:02:29+00:00",
+      "dateModified": "2026-12-21T18:00:00+00:00",
       "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does Samsung TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
           }
         },
         {
@@ -448,7 +448,7 @@
 <p>Include your exact model and hardware details with your request. We review model-specific preparation and any additional work before confirming scope and price.</p>
 <section aria-labelledby="gh-samsung-faq"><h2 id="gh-samsung-faq">Samsung mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Samsung TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $138 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Which areas do you cover for Samsung TV Mounting?</h3>
 <p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
 <h3>Are materials included?</h3>

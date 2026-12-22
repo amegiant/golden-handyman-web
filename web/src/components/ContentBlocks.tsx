@@ -42,11 +42,18 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
 }
 
 export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; compact?: boolean }) {
+  const { google, yelp, thumbtack } = business.ratings;
+  const live = !!reviews && reviews.count > 0;
   return (
     <p className="trust">
-      {reviews && reviews.count > 0 && <span data-crm="rating">{reviews.rating.toFixed(1)} on Google ({reviews.count} reviews)</span>}
-      {compact ? <>10 years · Guarantee {business.warranty.maximum} · Insured</> :
-        business.trust.map(item => <span key={item}>{item}</span>)}
+      <span className="trust-ratings" data-crm={live ? "rating" : undefined}>
+        <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true">
+          <path fill="currentColor" d="M10 1 12.9 6.9 19.5 7.8 14.7 12.4 15.9 19 10 15.9 4.1 19 5.3 12.4 .5 7.8 7.1 6.9Z" />
+        </svg>
+        <b>{live ? reviews.rating.toFixed(1) : google}</b> Google&nbsp;· <b>{yelp}</b> Yelp&nbsp;· <b>{thumbtack}</b> Thumbtack
+      </span>
+      {compact ? <span className="trust-facts">10 years&nbsp;· Guarantee {business.warranty.maximum}&nbsp;· Insured</span> :
+        business.trust.map(item => <span className="trust-fact" key={item}>{item}</span>)}
     </p>
   );
 }

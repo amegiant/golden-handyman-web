@@ -2,8 +2,8 @@
 {
   "path": "/about/",
   "kind": "about",
-  "title": "About Tim Golden Hands | Denver Handyman Services",
-  "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
+  "title": "About Tim Golden Hands | Denver Handyman Company",
+  "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
   "canonical": "https://golden-handyman.com/about/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "About Tim Golden Hands | Denver Handyman Services"
+      "About Tim Golden Hands | Denver Handyman Company"
     ],
     "og:description": [
-      "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate."
+      "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee."
     ],
     "og:url": [
       "https://golden-handyman.com/about/"
@@ -32,15 +32,9 @@
   "twitter": {
     "twitter:card": [
       "summary_large_image"
-    ],
-    "twitter:label1": [
-      "Est. reading time"
-    ],
-    "twitter:data1": [
-      "2 minutes"
     ]
   },
-  "h1": null,
+  "h1": "About Tim Golden Hands",
   "heading": "About Tim Golden Hands",
   "crumbs": [
     {
@@ -56,34 +50,9 @@
     {
       "src": "/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
       "alt": "Tim Golden Hands team member in uniform"
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.jpeg",
-      "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/man.png",
-      "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/handyman-tools.png",
-      "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/credit-card.png",
-      "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/reliability.png",
-      "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2024/12/time-1.png",
-      "alt": ""
     }
   ],
   "styles": [
-    "1e7d9e2f73c72056",
     "9009e8d50a71784a"
   ],
   "faq": [],
@@ -92,7 +61,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/about/",
       "url": "https://golden-handyman.com/about/",
-      "name": "About Tim Golden Hands | Denver Handyman Services",
+      "name": "About Tim Golden Hands | Denver Handyman Company",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -104,8 +73,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/redesign-team-1280.jpg",
       "datePublished": "2024-11-19T09:50:15+00:00",
-      "dateModified": "2026-12-11T05:49:13+00:00",
-      "description": "Meet Tim Golden Hands, a Denver handyman team for residential repairs, office projects and property maintenance. See our work and request an estimate.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Tim Golden Hands is a Denver handyman company with 10 years of experience and over 3,500 clients. We do small repairs and bigger projects, with a guarantee.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/about/#breadcrumb"
       },
@@ -193,13 +162,33 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="elementor-16"> <div class="elementor-element elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile"> <div> <div class="elementor-element elementor-widget elementor-widget-elementskit-heading"> <div class="elementor-widget-container"> <div class="ekit-wid-con"><div class="ekit-heading"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-16-1">About Tim Golden Hands</a></li><li><a href="#gh-topic-16-2">About Tim Golden Hands</a></li><li><a href="#gh-topic-16-3">Why Choose Us?</a></li></ul>
-</nav><h2 class="ekit-heading--title" id="gh-topic-16-1">About Tim Golden Hands</h2>
-<h3 class="ekit-heading--subtitle"> Building Trust Through Quality Workmanship and Exceptional Service </h3>
-</div></div> </div> </div> </div> </div> <div class="elementor-element"> <div class="gh-about-intro"> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-elementskit-heading"> <div class="elementor-widget-container"> <div class="ekit-wid-con"><div class="ekit-heading"><h2 class="ekit-heading--title" id="gh-topic-16-2">About Tim Golden Hands</h2> <div class="ekit-heading__description"> <div> <div> <div> <div> <p>At <strong>Tim Golden Hands</strong>, we offer dependable handyman and property maintenance services for both residential and commercial clients. With 10 years of experience, we prioritize quality, transparency, and exceptional customer service. Whether it’s <a href="/services/assembly-home-safety/furniture-assembly/">furniture assembly</a>, <a href="/tv-mounting-in-the-denver-area/">TV mounting</a>, or <a href="/services/property-maintenance/">agreed property maintenance</a>, we review the products, surfaces and access before agreeing on the work.</p> <p>Our team of skilled professionals takes pride in delivering outstanding results for every project. By listening carefully to your needs, we provide personalized solutions designed to meet your goals. With flexible payment options and a quality guarantee of {{business.warrantymax}}, you can count on us for any home or business improvement.</p> <p>We’re not just here to solve problems—we’re here to build lasting relationships founded on trust and exceptional service. From one-time repairs to ongoing maintenance, <strong>Tim Golden Hands</strong> is your reliable partner for all your property care needs.</p> </div> </div> </div> </div> </div> </div></div> </div> </div> </div> <div class="elementor-element gh-about-portrait"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim Golden Hands team member in uniform" width="1191" height="1033" loading="eager" decoding="async" fetchpriority="high" /></picture> <div class="elementor-element elementor-widget elementor-widget-spacer"> <div class="elementor-widget-container"> <div class="elementor-spacer"> <div class="elementor-spacer-inner"></div> </div> </div> </div> </div> </div> </div> <div class="elementor-element gh-about-benefits"><picture><source type="image/webp" srcset="/media/8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.webp"></source><img src="/wp-content/uploads/2024/12/8C162194-B8FF-4CCD-87AB-2D9664DB6166-scaled.jpeg" alt="" width="1800" height="1350" loading="lazy" decoding="async" /></picture> <div> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-elementskit-heading"> <div class="elementor-widget-container"> <div class="ekit-wid-con"><div class="ekit-heading"><h2 class="ekit-heading--title" id="gh-topic-16-3">Why Choose Us?</h2>
-</div></div> </div> </div> </div> <div class="elementor-element"> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-tp-info-box"> <div class="elementor-widget-container"> <div id="info_box6b26f743716bd" class="info-box-style_3"><div class="post-inner-loop"><div class="info-box-inner"><div class="info-box-bg-box"><div class="info-box-content"><div><div class="info-icon-content"><picture><source type="image/webp" srcset="/media/man.webp"></source><img src="/wp-content/uploads/2024/12/man.png" alt="" width="512" height="512" loading="lazy" decoding="async" /></picture></div><h3> We Value Your Trust </h3>
-<div> </div><div> <p>Every job is completed with care, attention to detail, and a focus on your needs. You can count on <br />us to deliver the results you expect.</p> </div></div></div><div></div></div></div></div></div> </div> </div> </div> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-tp-info-box"> <div class="elementor-widget-container"> <div id="info_box6b26f74371d94" class="info-box-style_3"><div class="post-inner-loop"><div class="info-box-inner"><div class="info-box-bg-box"><div class="info-box-content"><div><div class="info-icon-content"><picture><source type="image/webp" srcset="/media/handyman-tools.webp"></source><img src="/wp-content/uploads/2024/12/handyman-tools.png" alt="" width="512" height="512" loading="lazy" decoding="async" /></picture></div><h3> Proven Expertise </h3>
-<div> </div><div> <p>With 10 years of experience and over 3,500 satisfied clients, we know how to make property care stress-free and reliable.</p> </div></div></div><div></div></div></div></div></div> </div> </div> </div> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-tp-info-box"> <div class="elementor-widget-container"> <div id="info_box6b26f743724f3" class="info-box-style_3"><div class="post-inner-loop"><div class="info-box-inner"><div class="info-box-bg-box"><div class="info-box-content"><div><div class="info-icon-content"><picture><source type="image/webp" srcset="/media/credit-card.webp"></source><img src="/wp-content/uploads/2024/12/credit-card.png" alt="" width="512" height="512" loading="lazy" decoding="async" /></picture></div><h3> Flexible Payment Options </h3>
-<div> </div><div> <p>Whether you prefer project-based or contract-based payment, we’ve got you covered.</p> </div></div></div><div></div></div></div></div></div> </div> </div> </div> </div> <div class="elementor-element"> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-tp-info-box"> <div class="elementor-widget-container"> <div id="info_box6b26f74373ce7" class="info-box-style_3"><div class="post-inner-loop"><div class="info-box-inner"><div class="info-box-bg-box"><div class="info-box-content"><div><div class="info-icon-content"><picture><source type="image/webp" srcset="/media/reliability.webp"></source><img src="/wp-content/uploads/2024/12/reliability.png" alt="" width="512" height="512" loading="lazy" decoding="async" /></picture></div><h3> Quality You Can Trust </h3>
-<div> </div><div> <p>We stand by the quality of our work and provide a workmanship guarantee of {{business.warrantyterm}}. Plus, your property is fully insured, so you can feel confident knowing everything is in safe hands.</p> </div></div></div><div></div></div></div></div></div> </div> </div> </div> <div class="elementor-element"> <div class="elementor-element elementor-widget elementor-widget-tp-info-box"> <div class="elementor-widget-container"> <div id="info_box6b26f74374402" class="info-box-style_3"><div class="post-inner-loop"><div class="info-box-inner"><div class="info-box-bg-box"><div class="info-box-content"><div><div class="info-icon-content"><picture><source type="image/webp" srcset="/media/time-1.webp"></source><img src="/wp-content/uploads/2024/12/time-1.png" alt="" width="512" height="512" loading="lazy" decoding="async" /></picture></div><h3> Business Hours </h3>
-<div> </div><div> <p>{{business.open}} · {{business.closed}}</p> </div></div></div><div></div></div></div></div></div> </div> </div> </div> </div> </div> </div> </div> </div> </div> </article> </div> </div> </div> </div>
+<div id="primary"><article class="entry"><div class="entry-content">
+<section class="gh-about-intro" aria-labelledby="gh-topic-16-2"><div>
+<h1 id="gh-topic-16-2">About Tim Golden Hands</h1>
+<p>Tim Golden Hands is a handyman company in Denver. We take care of the things that break, wear out or wait too long: <a href="/services/drywall-repair/">a hole in the wall</a>, <a href="/services/plumbing-fixtures/faucet-replacement/">a dripping faucet</a>, <a href="/services/doors-window-screens/sticking-door-adjustment/">a door that sticks</a>, <a href="/tv-mounting-in-the-denver-area/">a TV to mount</a> or <a href="/services/assembly-home-safety/furniture-assembly/">furniture to put together</a>.</p>
+<p>We do bigger jobs too. We <a href="/services/handyman-repairs/interior-painting/">paint rooms</a>, <a href="/services/outdoor-repairs-installations/deck-repair-painting-staining/">repair decks</a>, <a href="/services/property-maintenance/office-shop-repairs/">fix up offices</a> and look after rental homes with <a href="/services/property-maintenance/">regular property maintenance</a>.</p>
+<p>We have done this for 10 years. Customers rate us {{business.google}} on Google, {{business.yelp}} on Yelp and {{business.thumbtack}} on Thumbtack.</p>
+<p>Tim looks at every request himself. Send a few photos, and he will reply by email.</p>
+<div class="gh-actions"><a class="button gh-request" href="/contact/#gh-request-section">Request an estimate</a><a class="button about-call" href="{{business.tel}}">Call {{business.phone}}</a></div>
+</div><div class="gh-about-portrait"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim Golden Hands team member in uniform" width="1191" height="1033" loading="eager" decoding="async" fetchpriority="high" /></picture></div></section>
+<section class="gh-about-benefits" aria-labelledby="gh-topic-16-3"><div>
+<h2 id="gh-topic-16-3">What you can count on</h2>
+<ul>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5"></circle><path d="M9 13 7.5 21l4.5-2.500 4.500 2.500L15 13"></path></svg></span><h3>10 years of experience</h3>
+<p>Over 3,500 satisfied clients in homes, rentals and offices.</p>
+</li>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M16.500 7.700C15.700 6.500 14.100 5.700 12 5.700c-2.500 0-4.500 1.200-4.500 3.100 0 4.400 9.300 2 9.300 6.300 0 1.900-2.100 3.200-4.800 3.200-2.300 0-4.200-.9-5-2.400"></path></svg></span><h3>A price before we start</h3>
+<p>We agree on the work and the price first. You can pay for one project, or set up a contract for regular maintenance.</p>
+</li>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.500 2.700 2.700L16 9.500"></path></svg></span><h3>Work with a guarantee</h3>
+<p>We guarantee our workmanship for {{business.warrantyterm}}, depending on the job.</p>
+</li>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.500c0 4.500 3 7.700 7 9.500 4-1.800 7-5 7-9.500V6z"></path><path d="m9 12 2.200 2.200L15 10.300"></path></svg></span><h3>Insured</h3>
+<p>We carry business liability insurance.</p>
+</li>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5.300l3.300 2"></path></svg></span><h3>Six days a week</h3>
+<p>{{business.open}} · {{business.closed}}</p>
+</li>
+</ul>
+</div></section>
+</div></article></div>

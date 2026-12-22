@@ -72,7 +72,7 @@ export function ProjectPhotos() {
         <input ref={input} name="photos" type="file" accept={supported.join(",")} multiple disabled={busy}
           aria-describedby="photo-help photo-status" aria-invalid={error} onChange={select} />
       </label>
-      <small id="photo-help">Optional. Please leave out faces, house numbers and addresses.</small>
+      <small id="photo-help">Optional. A wide photo and a close-up help us understand the job.</small>
       <div id="photo-status" role="status" aria-busy={busy} className={error ? "form-error" : ""}>{message}</div>
       {count > 0 && <button type="button" className="clear-photos" onClick={() => reset()}>Remove photos</button>}
     </div>

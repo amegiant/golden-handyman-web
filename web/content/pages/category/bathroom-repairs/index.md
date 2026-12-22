@@ -5,7 +5,7 @@
   "title": "Bathroom Repairs Archives - Tim Golden Hands",
   "description": "Troubleshoot a running toilet or loose towel bar. Read practical checks, product details to record and when to request bathroom fixture or accessory repairs.",
   "canonical": "https://golden-handyman.com/category/bathroom-repairs/",
-  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "robots": "noindex, follow",
   "openGraph": {
     "og:locale": [
       "en_US"

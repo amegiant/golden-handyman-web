@@ -43,7 +43,7 @@
   padding: 5px 0;
   border-bottom: 1px solid var(--line);
 }
-.recent-list time { flex-shrink: 0; color: #535e57; font: 15px/1.4 Arial, sans-serif; }
+.recent-list time { flex-shrink: 0; color: #535e57; font: 15px/1.4 var(--accent-font); }
 .migrated .gh-site .recent-list a { text-decoration: underline; text-underline-offset: 4px; }
 .local-lists section + section { margin-top: 32px; }
 .migrated .local-story .popular-list, .migrated .local-story .area-zips {
@@ -60,7 +60,7 @@
 .local-story .area-diagram { padding: clamp(18px, 2vw, 30px); background: #f5f6f3; border-radius: 16px; }
 .local-story .area-diagram figure { margin: 12px 0; text-align: center; }
 .local-story .coverage-map { display: block; width: 100%; max-width: 390px; margin: auto; }
-.local-story .area-diagram figcaption { font: 14px/1.4 Arial, sans-serif; color: #515b53; }
+.local-story .area-diagram figcaption { font: 14px/1.4 var(--accent-font); color: #515b53; }
 .migrated .local-story .area-zips { margin: 10px 0; }
 .migrated .area-zips li {
   padding: 4px 9px;
@@ -81,7 +81,7 @@
   border-left: 5px solid var(--gold);
   background-color: #f5f6f3;
   color: var(--ink);
-  font: 18px/1.5 Arial, sans-serif;
+  font: 18px/1.5 var(--accent-font);
   margin: 0;
   padding: 20px 22px;
 }

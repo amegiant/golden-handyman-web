@@ -27,7 +27,6 @@ export interface SitePage {
   styles: string[];
   css: string;
   body: string;
-  options?: string[];
   published?: string;
   editorial?: { h1: string | null; faq: Question[]; modified: string };
 }

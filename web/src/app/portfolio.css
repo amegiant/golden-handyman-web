@@ -14,7 +14,7 @@
   content: "From our project gallery";
   display: block;
   margin-bottom: 14px;
-  font: 700 12px/1.4 Arial, sans-serif;
+  font: 700 12px/1.4 var(--accent-font);
   letter-spacing: .14em;
   text-transform: uppercase;
 }
@@ -58,7 +58,7 @@
   border: 1px solid #a8b2ad;
   background: white;
   color: var(--ink);
-  font: 600 16px/1.25 Arial, sans-serif;
+  font: 600 16px/1.25 var(--accent-font);
   padding: 8px 16px;
   cursor: pointer;
   list-style: none;

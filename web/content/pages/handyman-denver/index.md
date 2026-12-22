@@ -2,8 +2,8 @@
 {
   "path": "/handyman-denver/",
   "kind": "city",
-  "title": "Denver Handyman Services | Home, Rental & Office Repairs",
-  "description": "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work.",
+  "title": "Handyman in Denver, CO | Big & Small Jobs, 10 Years, Insured",
+  "description": "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate.",
   "canonical": "https://golden-handyman.com/handyman-denver/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -14,10 +14,10 @@
       "article"
     ],
     "og:title": [
-      "Denver Handyman Services | Home, Rental & Office Repairs"
+      "Handyman in Denver, CO | Big & Small Jobs, 10 Years, Insured"
     ],
     "og:description": [
-      "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work."
+      "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate."
     ],
     "og:url": [
       "https://golden-handyman.com/handyman-denver/"
@@ -109,7 +109,7 @@
       "@type": "WebPage",
       "@id": "https://golden-handyman.com/handyman-denver/",
       "url": "https://golden-handyman.com/handyman-denver/",
-      "name": "Denver Handyman Services | Home, Rental & Office Repairs",
+      "name": "Handyman in Denver, CO | Big & Small Jobs, 10 Years, Insured",
       "isPartOf": {
         "@id": "https://golden-handyman.com/#website"
       },
@@ -121,8 +121,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2.jpg",
       "datePublished": "2026-10-22T17:51:59+00:00",
-      "dateModified": "2026-12-19T21:03:27+00:00",
-      "description": "Get an estimate for drywall, door repairs, TV mounting or assembly in Denver. Plan access for homes, condos and offices and see examples of completed work.",
+      "dateModified": "2026-12-21T18:00:00+00:00",
+      "description": "Need a handyman in Denver? Drywall, doors, painting, TV mounting, furniture assembly and repairs for rentals and offices. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/handyman-denver/#breadcrumb"
       },
@@ -279,7 +279,7 @@
 }
 ---
 
-<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-denver-handyman-landing"> <section class="gh-page-intro gh-shell gh-quality-hero"> <div><span class="gh-quality-kicker">Repairs · Installation · Assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Services in Denver</span></nav><h1>Handyman Services in Denver, CO</h1> <p class="gh-lead">Request one repair or combine a list of jobs for your Denver home, rental or office. We patch walls, adjust doors, mount TVs and shelves, assemble furniture and replace fixtures.</p> <p class="gh-denver-estimate-note">Tell us your neighborhood, the repairs and when the space is available. We’ll check whether photos are enough for an estimate or a visit would help.</p>
+<div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-denver-handyman-landing"> <section class="gh-page-intro gh-shell gh-quality-hero"> <div><span class="gh-quality-kicker">Repairs · Installation · Assembly</span><nav class="gh-breadcrumb gh-seo-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/services/service-areas/">Service areas</a><span aria-hidden="true"> / </span><span aria-current="page">Handyman Services in Denver</span></nav><h1>Handyman Services in Denver, CO</h1> <p class="gh-lead">One repair or a whole list, big or small. We fix walls and doors, paint, mount TVs, assemble furniture and look after rentals and offices in Denver.</p> <p class="gh-denver-estimate-note">Tell us your neighborhood, what needs to be done and when we can come. We’ll tell you if photos are enough for a price or if we should see it first.</p>
 <div class="gh-actions"> <a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call {{business.phone}}</a> </div></div><figure><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Wall-mounted television above a mantel with floating shelves on both sides" width="768" height="1019" loading="eager" decoding="async" fetchpriority="high" /></picture><figcaption>TV, mantel and floating shelf mounting · Denver. <a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">Mounting &amp; installation</a></figcaption></figure>
 </section>
 <section class="gh-city-local gh-city-extra" aria-label="About handyman work in Denver"><div class="gh-shell"><h2>What kind of Denver property is it?</h2>
