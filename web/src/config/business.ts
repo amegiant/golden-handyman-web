@@ -17,8 +17,11 @@ export const business = {
     "https://www.yelp.com/biz/tim-golden-hands-denver",
     "https://www.thumbtack.com/co/englewood/handyman/tim-golden-hands/service/322620257681309703",
   ],
-  // Read on the public profiles on December 21, 2026. Update the three together.
-  ratings: { google: "4.9", yelp: "4.7", thumbtack: "4.8" },
+  // Google, Thumbtack and Yelp were read on the public profiles on December 21, 2026.
+  // The owner named TaskRabbit that day: 4.9 from 325 reviews. With 63 on Google, 125 on
+  // Thumbtack and 147 on Yelp this makes 660 reviews. Update all of these together.
+  ratings: { google: "4.9", taskrabbit: "4.9", thumbtack: "4.8", yelp: "4.7" },
+  reviews: "600",
   trust: ["10 years of experience", warrantyHeading, "Insured"],
   warranty,
   phone,

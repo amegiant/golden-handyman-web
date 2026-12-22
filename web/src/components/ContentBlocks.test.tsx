@@ -13,17 +13,18 @@ const reviews = {
   ],
 };
 
-it("shows the three checked ratings as plain text and prefers a live Google value", () => {
+it("shows the review count and four ratings as plain text and prefers a live Google value", () => {
   expect(renderToStaticMarkup(<Reviews page={city} />)).toBe("");
-  const { google, yelp, thumbtack } = business.ratings;
+  const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   for (const compact of [true, false]) {
     const html = renderToStaticMarkup(<Trust compact={compact} />);
-    for (const [score, site] of [[google, "Google"], [yelp, "Yelp"], [thumbtack, "Thumbtack"]]) {
-      expect(html).toContain(`<b>${score}</b> ${site}`);
+    for (const [score, site] of [[google, "Google"], [taskrabbit, "TaskRabbit"], [thumbtack, "Thumbtack"], [yelp, "Yelp"]]) {
+      expect(html).toContain(`<b>${score}</b>\u00a0${site}`);
     }
+    expect(html).toContain("600+ reviews:");
     expect(html).not.toMatch(/<a\b|data-crm/);
   }
-  expect(renderToStaticMarkup(<Trust reviews={reviews} />)).toContain("<b>4.0</b> Google");
+  expect(renderToStaticMarkup(<Trust reviews={reviews} />)).toContain("<b>4.0</b>\u00a0Google");
 });
 
 it("only shows local items as local, falls back to general Google reviews, and ranks matching work first", () => {
