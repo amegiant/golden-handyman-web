@@ -22,6 +22,7 @@ export const contactFields = {
   warrantymax: business.warranty.maximum,
   warrantyterm: business.warranty.duration,
   ...business.ratings,
+  reviews: business.reviews,
 };
 
 export function expandContacts(text: string) {

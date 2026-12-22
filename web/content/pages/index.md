@@ -3,7 +3,7 @@
   "path": "/",
   "kind": "home",
   "title": "Local Handyman Services in Denver, CO | Tim Golden Hands",
-  "description": "Local handyman company with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
+  "description": "Local handyman company: 10 years of experience, 600+ reviews, 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
   "canonical": "https://golden-handyman.com/",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "openGraph": {
@@ -17,7 +17,7 @@
       "Local Handyman Services in Denver, CO | Tim Golden Hands"
     ],
     "og:description": [
-      "Local handyman company with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email."
+      "Local handyman company: 10 years of experience, 600+ reviews, 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email."
     ],
     "og:url": [
       "https://golden-handyman.com/"
@@ -140,8 +140,8 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2024-11-19T09:49:46+00:00",
-      "dateModified": "2026-12-22T04:30:00+00:00",
-      "description": "Local handyman company with 10 years of experience and 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
+      "dateModified": "2026-12-22T05:00:00+00:00",
+      "description": "Local handyman company: 10 years of experience, 600+ reviews, 4.9 on Google. Write what needs to be done in Denver, add photos and get the price by email.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/#breadcrumb"
       },

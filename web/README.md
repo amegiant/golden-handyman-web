@@ -42,8 +42,8 @@ without its inner sandbox for the loopback-only checks in an isolated
 container that cannot run sandboxed Chrome. Never use that option against
 external sites.
 
-Public contact details and the three ratings shown on the pages are in
-`src/config/business.ts`. The site uses one typeface, locally served Poppins
+Public contact details, the four ratings and the number of reviews shown on
+the pages are in `src/config/business.ts`. The site uses one typeface, locally served Poppins
 from Fontsource, with its license in `public/licenses/poppins.txt`. The system
 fallback in `src/app/globals.css` has matching metrics, so the text does not
 move when the font arrives.

@@ -48,12 +48,13 @@ it("distinguishes the maximum guarantee from the coverage range and other deadli
 });
 
 it("uses one set of ratings in copy and structured data, with no visible links to the other profiles", () => {
-  const { google, yelp, thumbtack } = business.ratings;
+  const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   expect(copy("/")).toContain(google + " on Google");
-  expect(copy("/about/")).toContain(`${google} on Google, ${yelp} on Yelp and ${thumbtack} on Thumbtack`);
+  expect(copy("/about/")).toContain(`more than ${business.reviews} reviews. Customers rate us ${google} on Google, ` +
+    `${taskrabbit} on TaskRabbit, ${thumbtack} on Thumbtack and ${yelp} on Yelp`);
   for (const path of paths) {
     const page = getPage(path)!;
-    expect(page.body, path).not.toMatch(/href="https?:\/\/(?:www\.)?(?:yelp|thumbtack)\.com/);
+    expect(page.body, path).not.toMatch(/href="https?:\/\/(?:www\.)?(?:yelp|thumbtack|taskrabbit)\.com/);
     const company = pageGraph(page)["@graph"].filter(node => node.sameAs);
     expect(company, path).toHaveLength(1);
     expect(company[0]!.sameAs).toEqual(business.profiles);
