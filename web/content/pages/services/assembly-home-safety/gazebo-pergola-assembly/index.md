@@ -88,23 +88,23 @@
   "faq": [
     {
       "question": "How much does Gazebo and Pergola Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The size of the kit, the type of roof and the ground it stands on set the price. We review the instructions and your site photos, then agree on the cost before we build."
     },
     {
       "question": "Which areas do you cover for Gazebo and Pergola Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble gazebos and pergolas in Denver, Golden, Parker, Aurora and other cities in the metro area. If you have an HOA, check its rules before booking."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You buy the kit, and it needs a ready base. Anchors for your patio or deck may not be in the box, so we check that with you in advance."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the fence gate drags or a deck board is loose, we can look at that while we are in the backyard. Put it on the list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the kit model, a wide photo of the spot and your ZIP code through the form on this page. If the kit has not arrived yet, that is fine. You can also call {{business.phone}}."
     },
     {
       "question": "What should be ready before assembly?",
@@ -148,7 +148,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T07:54:36+00:00",
-      "dateModified": "2026-12-19T21:11:43+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/#breadcrumb"
@@ -354,7 +354,7 @@
           "name": "How much does Gazebo and Pergola Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The size of the kit, the type of roof and the ground it stands on set the price. We review the instructions and your site photos, then agree on the cost before we build."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "Which areas do you cover for Gazebo and Pergola Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble gazebos and pergolas in Denver, Golden, Parker, Aurora and other cities in the metro area. If you have an HOA, check its rules before booking."
           }
         },
         {
@@ -370,7 +370,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You buy the kit, and it needs a ready base. Anchors for your patio or deck may not be in the box, so we check that with you in advance."
           }
         },
         {
@@ -378,7 +378,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the fence gate drags or a deck board is loose, we can look at that while we are in the backyard. Put it on the list."
           }
         },
         {
@@ -386,7 +386,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the kit model, a wide photo of the spot and your ZIP code through the form on this page. If the kit has not arrived yet, that is fine. You can also call {{business.phone}}."
           }
         },
         {
@@ -456,15 +456,15 @@
 </section>
 <section id="questions"><h2 id="gh-topic-2839-6">Gazebo and pergola assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Gazebo and Pergola Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The size of the kit, the type of roof and the ground it stands on set the price. We review the instructions and your site photos, then agree on the cost before we build.</p>
 <h3>Which areas do you cover for Gazebo and Pergola Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble gazebos and pergolas in Denver, Golden, Parker, Aurora and other cities in the metro area. If you have an HOA, check its rules before booking.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You buy the kit, and it needs a ready base. Anchors for your patio or deck may not be in the box, so we check that with you in advance.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the fence gate drags or a deck board is loose, we can look at that while we are in the backyard. Put it on the list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the kit model, a wide photo of the spot and your ZIP code through the <a href="#request-estimate">form on this page</a>. If the kit has not arrived yet, that is fine. You can also call {{business.phone}}.</p>
 </div><h3>What should be ready before assembly?</h3>
 <p>The kit needs a suitable prepared site, room to work and access for its components. Keep the instructions and parts together. Tell us about missing or damaged pieces before scheduling so the remaining work can be reviewed.</p>
 <h3>Does the estimate include a base or footings?</h3>

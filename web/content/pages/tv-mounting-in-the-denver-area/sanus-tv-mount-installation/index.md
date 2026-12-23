@@ -76,23 +76,23 @@
   "faq": [
     {
       "question": "How much does SANUS TV Mount Installation cost in Denver?",
-      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "Our minimum is $140 per order for TV mounting, even with several TVs. A full-motion SANUS arm takes more work than a fixed plate. We confirm the final price once we know the model and the wall."
     },
     {
       "question": "Which areas do you cover for SANUS TV Mount Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install SANUS mounts in Denver, Centennial, Golden, Englewood and nearby cities. Send your ZIP code and say if the wall is brick or drywall."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Your SANUS box should have the wall plate, arms and several bags of screws. Keep them all together, because only some of them fit your TV."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Taking down the old bracket, patching its holes or hanging a shelf nearby can be included if you ask in advance."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the SANUS model, the TV model and a photo of the wall. The form on this page takes photos too, or you can call {{business.phone}}."
     },
     {
       "question": "Do I need to buy the mount before requesting help?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sanus-logo-official.png",
       "datePublished": "2026-11-10T19:30:19+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "SANUS TV mount installation in Denver. Match your bracket to the TV, wall surface and desired range of motion. Send photos and models for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does SANUS TV Mount Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "Our minimum is $140 per order for TV mounting, even with several TVs. A full-motion SANUS arm takes more work than a fixed plate. We confirm the final price once we know the model and the wall."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Which areas do you cover for SANUS TV Mount Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install SANUS mounts in Denver, Centennial, Golden, Englewood and nearby cities. Send your ZIP code and say if the wall is brick or drywall."
           }
         },
         {
@@ -352,7 +352,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Your SANUS box should have the wall plate, arms and several bags of screws. Keep them all together, because only some of them fit your TV."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Taking down the old bracket, patching its holes or hanging a shelf nearby can be included if you ask in advance."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the SANUS model, the TV model and a photo of the wall. The form on this page takes photos too, or you can call {{business.phone}}."
           }
         },
         {
@@ -447,15 +447,15 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sanus-faq"><h2 id="gh-sanus-faq">SANUS installation questions</h2>
 <div class="gh-added-faq"><h3>How much does SANUS TV Mount Installation cost in Denver?</h3>
-<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>Our minimum is $140 per order for TV mounting, even with several TVs. A full-motion SANUS arm takes more work than a fixed plate. We confirm the final price once we know the model and the wall.</p>
 <h3>Which areas do you cover for SANUS TV Mount Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install SANUS mounts in Denver, Centennial, Golden, Englewood and nearby cities. Send your ZIP code and say if the wall is brick or drywall.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Your SANUS box should have the wall plate, arms and several bags of screws. Keep them all together, because only some of them fit your TV.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Taking down the old bracket, patching its holes or hanging a shelf nearby can be included if you ask in advance.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the SANUS model, the TV model and a photo of the wall. The <a href="#request-estimate">form on this page</a> takes photos too, or you can call {{business.phone}}.</p>
 </div><h3>Do I need to buy the mount before requesting help?</h3>
 <p>You can send a product link while planning, or the model number if you already have it. This service concerns installation of your mount. Supplying a particular SANUS product is not included unless separately agreed.</p>
 <h3>Does a MountFinder result confirm that my wall is suitable?</h3>

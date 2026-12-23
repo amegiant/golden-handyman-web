@@ -62,23 +62,23 @@
   "faq": [
     {
       "question": "How much does Sauder Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Sauder pieces often have many panels and small fittings, so the model number tells us a lot. Send it over and we’ll confirm the price before we begin."
     },
     {
       "question": "Which areas do you cover for Sauder Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We build Sauder furniture in Denver, Englewood, Centennial, Lakewood and nearby cities. Add your ZIP code to the request."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We use the panels and hardware from your Sauder boxes. Count the cartons against your order, since a large piece can ship in two or three."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A TV stand may go together with a TV that needs mounting, or a bookcase with a wall restraint. Tell us the full plan."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take a photo of the carton label and send it with your ZIP code through the form on this page. You can also give us the model by phone at {{business.phone}}."
     },
     {
       "question": "Can you finish furniture I already started?",
@@ -115,7 +115,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-11-08T21:35:35+00:00",
-      "dateModified": "2026-12-19T22:15:06+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sauder Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/sauder-furniture-assembly/#breadcrumb"
@@ -312,7 +312,7 @@
           "name": "How much does Sauder Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Sauder pieces often have many panels and small fittings, so the model number tells us a lot. Send it over and we’ll confirm the price before we begin."
           }
         },
         {
@@ -320,7 +320,7 @@
           "name": "Which areas do you cover for Sauder Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We build Sauder furniture in Denver, Englewood, Centennial, Lakewood and nearby cities. Add your ZIP code to the request."
           }
         },
         {
@@ -328,7 +328,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We use the panels and hardware from your Sauder boxes. Count the cartons against your order, since a large piece can ship in two or three."
           }
         },
         {
@@ -336,7 +336,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A TV stand may go together with a TV that needs mounting, or a bookcase with a wall restraint. Tell us the full plan."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take a photo of the carton label and send it with your ZIP code through the form on this page. You can also give us the model by phone at {{business.phone}}."
           }
         },
         {
@@ -417,15 +417,15 @@
 <div class="gh-brand-resource-grid"><a class="gh-brand-resource" href="https://www.sauder.com/service/email-us" rel="noopener noreferrer"><strong>Request the instruction book</strong>Use the exact model details when contacting Sauder.</a><a class="gh-brand-resource" href="https://www.sauder.com/service/replacement-parts" rel="noopener noreferrer"><strong>Identify missing parts</strong>Use the model and part IDs from your booklet or parts list.</a><a class="gh-brand-resource" href="https://www.sauder.com/service/how-to-assemble" rel="noopener noreferrer"><strong>Assembly help videos</strong>Official guidance on connectors, drawer hardware and adjustments.</a></div></section>
 <section aria-labelledby="gh-sauder-faq"><h2 id="gh-sauder-faq">Sauder assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Sauder Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Sauder pieces often have many panels and small fittings, so the model number tells us a lot. Send it over and we’ll confirm the price before we begin.</p>
 <h3>Which areas do you cover for Sauder Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We build Sauder furniture in Denver, Englewood, Centennial, Lakewood and nearby cities. Add your ZIP code to the request.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We use the panels and hardware from your Sauder boxes. Count the cartons against your order, since a large piece can ship in two or three.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A TV stand may go together with a TV that needs mounting, or a bookcase with a wall restraint. Tell us the full plan.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take a photo of the carton label and send it with your ZIP code through the <a href="#request-estimate">form on this page</a>. You can also give us the model by phone at {{business.phone}}.</p>
 </div><h3>Can you finish furniture I already started?</h3>
 <p>Send photos of the current stage and explain where you stopped. We review the assembled sections, remaining parts and instructions before agreeing on the work. Incorrectly fitted or damaged parts may change what is needed.</p>
 <h3>What if I cannot find the model number?</h3>

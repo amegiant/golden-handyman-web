@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Gym Equipment Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price each machine by its model and by how much of it arrives unassembled. If you have several pieces, send them together and we’ll confirm one total before we start."
     },
     {
       "question": "Which areas do you cover for Gym Equipment Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We set up home gyms in Denver, Centennial, Parker, Englewood and around the metro area. Tell us which floor the gym is on."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The equipment and hardware come from your order. We don’t repair motors or electronics, so report a faulty machine to the seller first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Wall mirrors, a shelf or a TV in front of the treadmill can be part of the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "List each machine with its model, then add the room size and your ZIP code. Send it through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can several pieces be included in one request?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:26:42+00:00",
-      "dateModified": "2026-12-19T21:12:10+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Gym equipment assembly in Denver and nearby for treadmills, bikes and home gyms. Share product links and quantities for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/gym-equipment-assembly/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Gym Equipment Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price each machine by its model and by how much of it arrives unassembled. If you have several pieces, send them together and we’ll confirm one total before we start."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Gym Equipment Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We set up home gyms in Denver, Centennial, Parker, Englewood and around the metro area. Tell us which floor the gym is on."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The equipment and hardware come from your order. We don’t repair motors or electronics, so report a faulty machine to the seller first."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Wall mirrors, a shelf or a TV in front of the treadmill can be part of the same request."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "List each machine with its model, then add the room size and your ZIP code. Send it through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -455,15 +455,15 @@
 </section>
 <h2 id="gh-topic-2312-4">Gym Equipment Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Gym Equipment Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price each machine by its model and by how much of it arrives unassembled. If you have several pieces, send them together and we’ll confirm one total before we start.</p>
 <h3>Which areas do you cover for Gym Equipment Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We set up home gyms in Denver, Centennial, Parker, Englewood and around the metro area. Tell us which floor the gym is on.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The equipment and hardware come from your order. We don’t repair motors or electronics, so report a faulty machine to the seller first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Wall mirrors, a shelf or a TV in front of the treadmill can be part of the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>List each machine with its model, then add the room size and your ZIP code. Send it through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3 id="question-1">Can several pieces be included in one request?</h3> <p>Yes. List every item rather than requesting only the largest machine. The equipment and access determine the agreed scope; a combined request does not guarantee one-visit completion.</p>
 <h3>Does the visit include moving equipment upstairs?</h3>
 <p>Delivery, heavy moving between floors and relocation of an assembled machine need a separate assessment.</p>

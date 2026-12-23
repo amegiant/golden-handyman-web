@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Bathroom Accessory Mounting cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Count the towel bars, hooks and holders, and tell us if the wall is tile or drywall. Those two things decide most of the price, and we’ll confirm it before we drill."
     },
     {
       "question": "Which areas do you cover for Bathroom Accessory Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work in bathrooms across Denver, Centennial, Lakewood, Parker and nearby. Condos and rentals are fine as long as drilling is allowed."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You pick the accessories. Keep the mounting plates and paper template from each box, since the hole spacing is different for every brand."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Fresh caulk, a mirror or a new showerhead can be part of the same bathroom list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a photo of each spot, a link to the hardware and the number of pieces. Our number is {{business.phone}}, or you can use the form on this page."
     },
     {
       "question": "Can you replace a loose accessory?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:23:52+00:00",
-      "dateModified": "2026-12-19T21:14:22+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bathroom accessory mounting in Denver for towel bars and toilet paper holders. Send an item list and wall photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Bathroom Accessory Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Count the towel bars, hooks and holders, and tell us if the wall is tile or drywall. Those two things decide most of the price, and we’ll confirm it before we drill."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Bathroom Accessory Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work in bathrooms across Denver, Centennial, Lakewood, Parker and nearby. Condos and rentals are fine as long as drilling is allowed."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You pick the accessories. Keep the mounting plates and paper template from each box, since the hole spacing is different for every brand."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Fresh caulk, a mirror or a new showerhead can be part of the same bathroom list."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a photo of each spot, a link to the hardware and the number of pieces. Our number is {{business.phone}}, or you can use the form on this page."
           }
         },
         {
@@ -468,15 +468,15 @@
 </section>
 <h2 id="gh-topic-2072-5">Bathroom accessory mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Bathroom Accessory Mounting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Count the towel bars, hooks and holders, and tell us if the wall is tile or drywall. Those two things decide most of the price, and we’ll confirm it before we drill.</p>
 <h3>Which areas do you cover for Bathroom Accessory Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work in bathrooms across Denver, Centennial, Lakewood, Parker and nearby. Condos and rentals are fine as long as drilling is allowed.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You pick the accessories. Keep the mounting plates and paper template from each box, since the hole spacing is different for every brand.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Fresh caulk, a mirror or a new showerhead can be part of the same bathroom list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a photo of each spot, a link to the hardware and the number of pieces. Our number is {{business.phone}}, or you can use the <a href="#request-estimate">form on this page</a>.</p>
 </div><h3>Can you replace a loose accessory?</h3>
 <p>Yes. We’ll assess the mounting point and any damage before fitting the replacement. Reusing old holes is not always suitable. Include a close-up of the loose bracket and a wider view of the surrounding surface so we can distinguish a fitting issue from damage that needs separate repair.</p>
 <h3>Can wall or tile repairs be included?</h3>

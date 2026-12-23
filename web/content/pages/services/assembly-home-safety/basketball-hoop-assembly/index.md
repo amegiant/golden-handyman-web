@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Basketball Hoop Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A portable hoop and a large in-ground system are not the same amount of work. We look at the model, the site and how much is already built, then confirm the price before we start."
     },
     {
       "question": "Which areas do you cover for Basketball Hoop Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble hoops in Denver and around the metro area, including Parker, Centennial, Aurora and Golden. Tell us about a sloped driveway or a narrow gate when you send your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the hoop kit. Base filling, concrete and digging are not part of standard assembly, so tell us if the site still needs that work."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A trampoline, a playset or patio furniture can go on the same list. Each one gets its own look, since every kit has its own site needs."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the hoop model, a photo of the spot and your ZIP code through the form on this page, or call {{business.phone}}. Let us know if the parts are still boxed."
     },
     {
       "question": "What details help you estimate basketball hoop assembly?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T08:04:19+00:00",
-      "dateModified": "2026-12-19T21:09:48+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Basketball hoop assembly in Denver, Centennial and Aurora. Share your model, assembly status and access for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/basketball-hoop-assembly/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Basketball Hoop Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A portable hoop and a large in-ground system are not the same amount of work. We look at the model, the site and how much is already built, then confirm the price before we start."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Basketball Hoop Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble hoops in Denver and around the metro area, including Parker, Centennial, Aurora and Golden. Tell us about a sloped driveway or a narrow gate when you send your ZIP code."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the hoop kit. Base filling, concrete and digging are not part of standard assembly, so tell us if the site still needs that work."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A trampoline, a playset or patio furniture can go on the same list. Each one gets its own look, since every kit has its own site needs."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the hoop model, a photo of the spot and your ZIP code through the form on this page, or call {{business.phone}}. Let us know if the parts are still boxed."
           }
         },
         {
@@ -455,15 +455,15 @@
 </section>
 <section id="questions"><h2 id="gh-topic-2842-6">Basketball hoop assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Basketball Hoop Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A portable hoop and a large in-ground system are not the same amount of work. We look at the model, the site and how much is already built, then confirm the price before we start.</p>
 <h3>Which areas do you cover for Basketball Hoop Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble hoops in Denver and around the metro area, including Parker, Centennial, Aurora and Golden. Tell us about a sloped driveway or a narrow gate when you send your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the hoop kit. Base filling, concrete and digging are not part of standard assembly, so tell us if the site still needs that work.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A trampoline, a playset or patio furniture can go on the same list. Each one gets its own look, since every kit has its own site needs.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the hoop model, a photo of the spot and your ZIP code through the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}. Let us know if the parts are still boxed.</p>
 </div><h3>What details help you estimate basketball hoop assembly?</h3>
 <p>Send the manufacturer, exact model or product link, assembly instructions, and whether the parts are new in boxes or partly assembled. Add your Denver-area city or ZIP code and describe the route from the delivery area to the assembly location.</p>
 <h3>Can you assemble a hoop that has already been started?</h3>

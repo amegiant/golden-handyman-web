@@ -141,23 +141,23 @@
   "faq": [
     {
       "question": "How much does Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "It comes down to what you have and how many pieces there are. Send the links or model names, and we’ll give you one price for the list before we start."
     },
     {
       "question": "Which areas do you cover for Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble furniture in Denver, Aurora, Lakewood, Centennial, Englewood, Littleton, Parker, Golden and Greenwood Village. Tell us your ZIP code to get started."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the furniture. Check that every box has arrived, because one missing carton can stop the whole build."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, this is one of the easiest ways to use a visit. Along with the furniture, you can ask about shelves, curtain rods, pictures or a small wall repair."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Paste your product links into the form on this page, add quantities and say which rooms they go in. You can also call {{business.phone}}."
     },
     {
       "question": "Can you finish furniture I started assembling?",
@@ -197,7 +197,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:18:18+00:00",
-      "dateModified": "2026-12-19T21:02:07+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#breadcrumb"
@@ -403,7 +403,7 @@
           "name": "How much does Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "It comes down to what you have and how many pieces there are. Send the links or model names, and we’ll give you one price for the list before we start."
           }
         },
         {
@@ -411,7 +411,7 @@
           "name": "Which areas do you cover for Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble furniture in Denver, Aurora, Lakewood, Centennial, Englewood, Littleton, Parker, Golden and Greenwood Village. Tell us your ZIP code to get started."
           }
         },
         {
@@ -419,7 +419,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the furniture. Check that every box has arrived, because one missing carton can stop the whole build."
           }
         },
         {
@@ -427,7 +427,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, this is one of the easiest ways to use a visit. Along with the furniture, you can ask about shelves, curtain rods, pictures or a small wall repair."
           }
         },
         {
@@ -435,7 +435,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Paste your product links into the form on this page, add quantities and say which rooms they go in. You can also call {{business.phone}}."
           }
         },
         {
@@ -524,15 +524,15 @@
 <h3>Does assembly include moving furniture or removing packaging?</h3>
 <p>Tell us whether boxes need moving to another room or floor, whether existing furniture must be moved, and what you want done with the packaging. These tasks are not assumed to be included in assembly; list them before the scope and price are agreed.</p>
 <div class="gh-added-faq"><h3>How much does Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>It comes down to what you have and how many pieces there are. Send the links or model names, and we’ll give you one price for the list before we start.</p>
 <h3>Which areas do you cover for Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble furniture in Denver, Aurora, Lakewood, Centennial, Englewood, Littleton, Parker, Golden and Greenwood Village. Tell us your ZIP code to get started.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the furniture. Check that every box has arrived, because one missing carton can stop the whole build.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, this is one of the easiest ways to use a visit. Along with the furniture, you can ask about shelves, curtain rods, pictures or a small wall repair.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Paste your product links into the <a href="#request-estimate">form on this page</a>, add quantities and say which rooms they go in. You can also call {{business.phone}}.</p>
 </div><h3>Can you finish furniture I started assembling?</h3>
 <p>Often, yes. We’ll review its current condition and any missing or damaged parts before confirming the work.</p>
 <h3>Do you assemble wall beds and workout equipment?</h3>

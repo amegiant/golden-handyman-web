@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Furniture Anti-Tip Anchoring cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We count the pieces and check the walls. Three bookcases on drywall and one cabinet on brick are different jobs, so we confirm the price after we see your list and photos."
     },
     {
       "question": "Which areas do you cover for Furniture Anti-Tip Anchoring?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We anchor furniture in homes across Denver, Lakewood, Littleton, Centennial and the metro area. If you rent, check with your landlord about drilling first."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "If your furniture came with a restraint kit, keep it with the piece. If it did not, send us the model so we can agree on a suitable restraint and what it adds to the estimate."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Cabinet child locks are a good match for this visit. Send one list for the whole home."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take a photo of each piece and the wall behind it, then send them with your ZIP code through the form on this page. To talk it over, call {{business.phone}}."
     },
     {
       "question": "Can anchoring be included with furniture assembly?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:25:33+00:00",
-      "dateModified": "2026-12-19T21:01:48+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Furniture anti-tip anchoring in Denver and nearby. We review the furniture, restraint and wall. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-anti-tip-anchoring/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Furniture Anti-Tip Anchoring cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We count the pieces and check the walls. Three bookcases on drywall and one cabinet on brick are different jobs, so we confirm the price after we see your list and photos."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Furniture Anti-Tip Anchoring?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We anchor furniture in homes across Denver, Lakewood, Littleton, Centennial and the metro area. If you rent, check with your landlord about drilling first."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "If your furniture came with a restraint kit, keep it with the piece. If it did not, send us the model so we can agree on a suitable restraint and what it adds to the estimate."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Cabinet child locks are a good match for this visit. Send one list for the whole home."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take a photo of each piece and the wall behind it, then send them with your ZIP code through the form on this page. To talk it over, call {{business.phone}}."
           }
         },
         {
@@ -463,15 +463,15 @@
 </section>
 <h2 id="gh-topic-1996-4">Furniture Anti-Tip Anchoring questions</h2>
 <div class="gh-added-faq"><h3>How much does Furniture Anti-Tip Anchoring cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We count the pieces and check the walls. Three bookcases on drywall and one cabinet on brick are different jobs, so we confirm the price after we see your list and photos.</p>
 <h3>Which areas do you cover for Furniture Anti-Tip Anchoring?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We anchor furniture in homes across Denver, Lakewood, Littleton, Centennial and the metro area. If you rent, check with your landlord about drilling first.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>If your furniture came with a restraint kit, keep it with the piece. If it did not, send us the model so we can agree on a suitable restraint and what it adds to the estimate.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Cabinet child locks are a good match for this visit. Send one list for the whole home.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take a photo of each piece and the wall behind it, then send them with your ZIP code through the <a href="#request-estimate">form on this page</a>. To talk it over, call {{business.phone}}.</p>
 </div><h3>Can anchoring be included with furniture assembly?</h3>
 <p>Yes. We can estimate both tasks together when the furniture calls for a restraint.</p>
 <h3>Can every item use the same anchor?</h3>

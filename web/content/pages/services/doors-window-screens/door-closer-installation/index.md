@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Door Closer Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Replacing a closer with the same type is usually simpler than adding one to a door that never had it. We review the door and the model, then confirm the price."
     },
     {
       "question": "Which areas do you cover for Door Closer Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Homes, offices and shops in Denver, Centennial, Aurora and Greenwood Village are all within our area. Tell us if the door has to stay in use during the day."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Send us the model before you buy a closer, since it has to suit the door’s size and weight. The bracket and arm should come in the same box."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If other doors in the building rub, slam or won’t latch, list them and we’ll look at them together."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send photos of the top of the door and frame from both sides, and tell us how the door closes now. Start with the form on this page or a call to {{business.phone}}."
     },
     {
       "question": "Will a new closer use the old mounting holes?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Closer-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:54:09+00:00",
-      "dateModified": "2026-12-19T20:55:14+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door closer installation and replacement in Denver, Centennial, Aurora and nearby. Send photos of your door and closer for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-closer-installation/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Door Closer Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Replacing a closer with the same type is usually simpler than adding one to a door that never had it. We review the door and the model, then confirm the price."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Door Closer Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Homes, offices and shops in Denver, Centennial, Aurora and Greenwood Village are all within our area. Tell us if the door has to stay in use during the day."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Send us the model before you buy a closer, since it has to suit the door’s size and weight. The bracket and arm should come in the same box."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If other doors in the building rub, slam or won’t latch, list them and we’ll look at them together."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send photos of the top of the door and frame from both sides, and tell us how the door closes now. Start with the form on this page or a call to {{business.phone}}."
           }
         },
         {
@@ -459,15 +459,15 @@
 </section>
 <h2 id="gh-topic-2036-4">Door closer installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Closer Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Replacing a closer with the same type is usually simpler than adding one to a door that never had it. We review the door and the model, then confirm the price.</p>
 <h3>Which areas do you cover for Door Closer Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Homes, offices and shops in Denver, Centennial, Aurora and Greenwood Village are all within our area. Tell us if the door has to stay in use during the day.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Send us the model before you buy a closer, since it has to suit the door’s size and weight. The bracket and arm should come in the same box.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If other doors in the building rub, slam or won’t latch, list them and we’ll look at them together.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the door or window and its frame, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send photos of the top of the door and frame from both sides, and tell us how the door closes now. Start with the <a href="#request-estimate">form on this page</a> or a call to {{business.phone}}.</p>
 </div><h3>Will a new closer use the old mounting holes?</h3>
 <p>That depends on the replacement model, its arm and bracket, and the condition of the old attachment points. Send the model or product link and photos of the current mounting area, door swing and space above the door. We confirm the mounting arrangement before installation; a similar-looking unit is not necessarily a direct replacement.</p>
 <h3>Can a closer fix a damaged door?</h3>

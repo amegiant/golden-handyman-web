@@ -96,23 +96,23 @@
   "faq": [
     {
       "question": "How much does Toilet Repair and Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A running tank is usually a smaller job than a new toilet. Tell us what the toilet is doing, and we’ll confirm the price for the repair or replacement before we start."
     },
     {
       "question": "Which areas do you cover for Toilet Repair and Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work on toilets in Denver, Aurora, Centennial, Littleton, Lakewood and nearby cities. Tell us if it is the only toilet in the home."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "For a replacement, have the new toilet next to where it will be installed. For a repair, wait to buy parts until we know what has failed."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A bidet, a new faucet or fresh caulk around the tub are easy to add to the request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take the tank lid off and send a photo of the inside, plus one of the whole toilet. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
     },
     {
       "question": "Does replacement include delivery or carrying the toilet?",
@@ -156,7 +156,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:08:41+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/#breadcrumb"
@@ -362,7 +362,7 @@
           "name": "How much does Toilet Repair and Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A running tank is usually a smaller job than a new toilet. Tell us what the toilet is doing, and we’ll confirm the price for the repair or replacement before we start."
           }
         },
         {
@@ -370,7 +370,7 @@
           "name": "Which areas do you cover for Toilet Repair and Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work on toilets in Denver, Aurora, Centennial, Littleton, Lakewood and nearby cities. Tell us if it is the only toilet in the home."
           }
         },
         {
@@ -378,7 +378,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "For a replacement, have the new toilet next to where it will be installed. For a repair, wait to buy parts until we know what has failed."
           }
         },
         {
@@ -386,7 +386,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A bidet, a new faucet or fresh caulk around the tub are easy to add to the request."
           }
         },
         {
@@ -394,7 +394,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take the tank lid off and send a photo of the inside, plus one of the whole toilet. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
           }
         },
         {
@@ -485,15 +485,15 @@
 </section>
 <h2 id="gh-topic-2057-7">Toilet Repair &amp; Replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Toilet Repair and Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A running tank is usually a smaller job than a new toilet. Tell us what the toilet is doing, and we’ll confirm the price for the repair or replacement before we start.</p>
 <h3>Which areas do you cover for Toilet Repair and Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work on toilets in Denver, Aurora, Centennial, Littleton, Lakewood and nearby cities. Tell us if it is the only toilet in the home.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>For a replacement, have the new toilet next to where it will be installed. For a repair, wait to buy parts until we know what has failed.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A bidet, a new faucet or fresh caulk around the tub are easy to add to the request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take the tank lid off and send a photo of the inside, plus one of the whole toilet. It all fits in the <a href="#request-estimate">form on this page</a>. If you prefer the phone, call {{business.phone}}.</p>
 </div><h3>Does replacement include delivery or carrying the toilet?</h3>
 <p>No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $150, including carrying it out, loading and disposal. Standalone collection is not offered.</p>
 <h3>Can you install a bidet attachment too?</h3>

@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Showerhead Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Changing one head for another is a small job. A handheld set with a wall bar takes more, and we’ll confirm the price once we know the model."
     },
     {
       "question": "Which areas do you cover for Showerhead Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We change showerheads in Denver, Littleton, Englewood, Golden and nearby cities. For a rental with several bathrooms, send the count."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You pick the showerhead. If you haven’t bought it yet, send us the link with a photo of the pipe coming out of the wall."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Caulking the tub, a new shower rod or a loose towel bar can be done on the same trip."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a photo of the current head, the new model and a note about any leak you see. You can use the form on this page or give us a call at {{business.phone}}."
     },
     {
       "question": "Can you replace a fixed head with a handheld showerhead?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Showerhead-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:12:57+00:00",
-      "dateModified": "2026-12-09T12:58:04+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Showerhead Replacement in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/showerhead-replacement/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Showerhead Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Changing one head for another is a small job. A handheld set with a wall bar takes more, and we’ll confirm the price once we know the model."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Showerhead Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We change showerheads in Denver, Littleton, Englewood, Golden and nearby cities. For a rental with several bathrooms, send the count."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You pick the showerhead. If you haven’t bought it yet, send us the link with a photo of the pipe coming out of the wall."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Caulking the tub, a new shower rod or a loose towel bar can be done on the same trip."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a photo of the current head, the new model and a note about any leak you see. You can use the form on this page or give us a call at {{business.phone}}."
           }
         },
         {
@@ -465,15 +465,15 @@
 </section>
 <h2 id="gh-topic-2063-5">Showerhead replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Showerhead Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Changing one head for another is a small job. A handheld set with a wall bar takes more, and we’ll confirm the price once we know the model.</p>
 <h3>Which areas do you cover for Showerhead Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We change showerheads in Denver, Littleton, Englewood, Golden and nearby cities. For a rental with several bathrooms, send the count.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You pick the showerhead. If you haven’t bought it yet, send us the link with a photo of the pipe coming out of the wall.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Caulking the tub, a new shower rod or a loose towel bar can be done on the same trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a photo of the current head, the new model and a note about any leak you see. You can use the <a href="#request-estimate">form on this page</a> or give us a call at {{business.phone}}.</p>
 </div><h3>Can you replace a fixed head with a handheld showerhead?</h3>
 <p>We can review a compatible handheld or combination kit. The hose, holder, diverter and available space matter as well as the head itself. A holder that connects to the existing shower arm is different from a bracket or rail that needs separate wall mounting. Send the complete kit details before the visit.</p>
 <h3>Does a higher advertised flow rate guarantee stronger pressure?</h3>

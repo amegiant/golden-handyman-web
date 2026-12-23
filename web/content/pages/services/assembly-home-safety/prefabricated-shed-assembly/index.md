@@ -92,23 +92,23 @@
   "faq": [
     {
       "question": "How much does Prefabricated Shed Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Size, material and the number of parts drive the price of a shed. We also check the base and the way into the yard, and confirm the total before the first panel goes up."
     },
     {
       "question": "Which areas do you cover for Prefabricated Shed Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble sheds in Denver, Aurora, Golden, Lakewood and nearby cities. Your city or HOA may have rules about sheds, so check those before you order."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the shed kit, and the base has to be ready before we come. Tell us which anchors came with it, since many kits leave them out."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Shelves inside the shed, a gate that drags or a few loose fence boards can be part of the same visit request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the shed model, a photo of the finished base and your ZIP code through the form on this page. If the base is not built yet, tell us. You can also call {{business.phone}}."
     },
     {
       "question": "Is a foundation included?",
@@ -152,7 +152,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:21:22+00:00",
-      "dateModified": "2026-12-09T13:13:08+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Prefabricated Shed Assembly in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/prefabricated-shed-assembly/#breadcrumb"
@@ -358,7 +358,7 @@
           "name": "How much does Prefabricated Shed Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Size, material and the number of parts drive the price of a shed. We also check the base and the way into the yard, and confirm the total before the first panel goes up."
           }
         },
         {
@@ -366,7 +366,7 @@
           "name": "Which areas do you cover for Prefabricated Shed Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble sheds in Denver, Aurora, Golden, Lakewood and nearby cities. Your city or HOA may have rules about sheds, so check those before you order."
           }
         },
         {
@@ -374,7 +374,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the shed kit, and the base has to be ready before we come. Tell us which anchors came with it, since many kits leave them out."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Shelves inside the shed, a gate that drags or a few loose fence boards can be part of the same visit request."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the shed model, a photo of the finished base and your ZIP code through the form on this page. If the base is not built yet, tell us. You can also call {{business.phone}}."
           }
         },
         {
@@ -469,15 +469,15 @@
 </section>
 <h2 id="gh-topic-1993-4">Prefabricated shed assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Prefabricated Shed Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Size, material and the number of parts drive the price of a shed. We also check the base and the way into the yard, and confirm the total before the first panel goes up.</p>
 <h3>Which areas do you cover for Prefabricated Shed Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble sheds in Denver, Aurora, Golden, Lakewood and nearby cities. Your city or HOA may have rules about sheds, so check those before you order.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the shed kit, and the base has to be ready before we come. Tell us which anchors came with it, since many kits leave them out.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Shelves inside the shed, a gate that drags or a few loose fence boards can be part of the same visit request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the shed model, a photo of the finished base and your ZIP code through the <a href="#request-estimate">form on this page</a>. If the base is not built yet, tell us. You can also call {{business.phone}}.</p>
 </div><h3>Is a foundation included?</h3>
 <p>No. Site preparation and foundation construction are separate from shed assembly. The kit needs a suitable, ready base. Send its details before booking so we can review the manufacturer’s requirements and clarify anything that must be completed first.</p>
 <h3>Can you complete a partly assembled shed?</h3>

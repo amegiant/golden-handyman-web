@@ -85,23 +85,23 @@
   "faq": [
     {
       "question": "How much does Wardrobe Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Doors, drawers and height all add to the work. We look at the model and your ceiling, and confirm the price before we begin."
     },
     {
       "question": "Which areas do you cover for Wardrobe Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble wardrobes in Denver, Greenwood Village, Aurora, Englewood and the nearby cities. Mention narrow stairs, because the side panels are long."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The wardrobe and its fittings are yours. Look for the wall bracket in the hardware bag, since many tall units need one."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you are also setting up a bed or a dresser in that room, send the models together."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Measure the wall and the ceiling, then send those numbers with the wardrobe link. Our number is {{business.phone}}, or you can use the form on this page."
     },
     {
       "question": "Can several wardrobes be assembled together?",
@@ -133,7 +133,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T05:09:59+00:00",
-      "dateModified": "2026-12-19T22:15:23+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Wardrobe Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/wardrobe-assembly/#breadcrumb"
@@ -339,7 +339,7 @@
           "name": "How much does Wardrobe Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Doors, drawers and height all add to the work. We look at the model and your ceiling, and confirm the price before we begin."
           }
         },
         {
@@ -347,7 +347,7 @@
           "name": "Which areas do you cover for Wardrobe Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble wardrobes in Denver, Greenwood Village, Aurora, Englewood and the nearby cities. Mention narrow stairs, because the side panels are long."
           }
         },
         {
@@ -355,7 +355,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The wardrobe and its fittings are yours. Look for the wall bracket in the hardware bag, since many tall units need one."
           }
         },
         {
@@ -363,7 +363,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you are also setting up a bed or a dresser in that room, send the models together."
           }
         },
         {
@@ -371,7 +371,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Measure the wall and the ceiling, then send those numbers with the wardrobe link. Our number is {{business.phone}}, or you can use the form on this page."
           }
         },
         {
@@ -424,15 +424,15 @@
 </section>
 <section><h2 id="gh-topic-2768-5">Wardrobe Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Wardrobe Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Doors, drawers and height all add to the work. We look at the model and your ceiling, and confirm the price before we begin.</p>
 <h3>Which areas do you cover for Wardrobe Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble wardrobes in Denver, Greenwood Village, Aurora, Englewood and the nearby cities. Mention narrow stairs, because the side panels are long.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The wardrobe and its fittings are yours. Look for the wall bracket in the hardware bag, since many tall units need one.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you are also setting up a bed or a dresser in that room, send the models together.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Measure the wall and the ceiling, then send those numbers with the wardrobe link. Our number is {{business.phone}}, or you can use the <a href="#request-estimate">form on this page</a>.</p>
 </div> <h3>Can several wardrobes be assembled together?</h3>
 <p>Yes, send their models and quantities in one request. We’ll review the units, room and access before agreeing on the scope and timing.</p> <h3>Which dimensions are useful?</h3>
 <p>Send the wardrobe’s width, depth and height, plus the available wall width and floor-to-ceiling height. Mention trim and nearby doors. A finished wardrobe fitting under the ceiling does not prove there is room to build or raise it: the required floor space, headroom and assembly method depend on that exact model’s instructions.</p> <h3>Does the quote include preparing the room?</h3>

@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Over-the-Range Microwave Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Replacing the same size with a new bracket is the usual job. A different width or new venting takes more work. We check the model and your kitchen before we confirm the price."
     },
     {
       "question": "Which areas do you cover for Over-the-Range Microwave Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount microwaves in Denver, Centennial, Englewood, Golden and nearby. Let us know if the kitchen is up several flights of stairs."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the microwave, and its bracket and template should be in the box. We use an existing power outlet and don’t add new ones."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A shelf, new cabinet handles or a dishwasher swap can be added to your kitchen list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the model number and photos of the old microwave with the cabinet above it open. The form on this page takes both, or call {{business.phone}}."
     },
     {
       "question": "Can the old bracket be reused?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-20T15:35:38+00:00",
-      "dateModified": "2026-12-19T20:57:47+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Over-the-range microwave installation in Denver and nearby. We review fit, power and ventilation. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Over-the-Range Microwave Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Replacing the same size with a new bracket is the usual job. A different width or new venting takes more work. We check the model and your kitchen before we confirm the price."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Over-the-Range Microwave Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount microwaves in Denver, Centennial, Englewood, Golden and nearby. Let us know if the kitchen is up several flights of stairs."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the microwave, and its bracket and template should be in the box. We use an existing power outlet and don’t add new ones."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A shelf, new cabinet handles or a dishwasher swap can be added to your kitchen list."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the model number and photos of the old microwave with the cabinet above it open. The form on this page takes both, or call {{business.phone}}."
           }
         },
         {
@@ -446,15 +446,15 @@
 </section>
 <h2 id="gh-topic-2681-4">Microwave installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Over-the-Range Microwave Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Replacing the same size with a new bracket is the usual job. A different width or new venting takes more work. We check the model and your kitchen before we confirm the price.</p>
 <h3>Which areas do you cover for Over-the-Range Microwave Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount microwaves in Denver, Centennial, Englewood, Golden and nearby. Let us know if the kitchen is up several flights of stairs.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the microwave, and its bracket and template should be in the box. We use an existing power outlet and don’t add new ones.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A shelf, new cabinet handles or a dishwasher swap can be added to your kitchen list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the model number and photos of the old microwave with the cabinet above it open. The <a href="#request-estimate">form on this page</a> takes both, or call {{business.phone}}.</p>
 </div><h3>Can the old bracket be reused?</h3>
 <p>Not automatically. Brackets and mounting patterns vary, so the new appliance’s installation instructions determine what is suitable.</p>
 <h3>Can I switch from recirculating to outside venting?</h3>

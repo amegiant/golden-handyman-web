@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does ClosetMaid Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A few wire shelves cost less to fit than a full system with drawers and hanging rods. Send the kit name and your measurements and we’ll confirm the price first."
     },
     {
       "question": "Which areas do you cover for ClosetMaid Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Yes, we travel to Aurora, Lakewood, Parker, Golden and other cities near Denver. Your ZIP code tells us what we need to plan the visit."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The ClosetMaid parts are yours, and the wall decides which fixings are suitable. If the kit is short on brackets or anchors, we’ll tell you before the work starts."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A pantry, a laundry shelf and a bedroom closet can all be on one request. Tell us which space comes first."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the ClosetMaid product links, the width and height of the space and a photo from the front. The form on this page takes up to five photos, or call {{business.phone}}."
     },
     {
       "question": "Can I add pieces to an existing ClosetMaid setup?We can review an addition to an existing system. The new components need to be compatible with that system and its intended layout before installation can be confirmed.Do I need a custom closet design before contacting you?No. A product link or a brief description is enough to start. We can discuss the next step without assuming a custom-build project.Can you install a kit that is wider than my closet?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png",
       "datePublished": "2026-10-24T06:10:53+00:00",
-      "dateModified": "2026-12-19T21:10:20+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "ClosetMaid installation in Denver, Centennial and Aurora for closets and pantries. Share product links and quantities for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/closetmaid-installation/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does ClosetMaid Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A few wire shelves cost less to fit than a full system with drawers and hanging rods. Send the kit name and your measurements and we’ll confirm the price first."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for ClosetMaid Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Yes, we travel to Aurora, Lakewood, Parker, Golden and other cities near Denver. Your ZIP code tells us what we need to plan the visit."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The ClosetMaid parts are yours, and the wall decides which fixings are suitable. If the kit is short on brackets or anchors, we’ll tell you before the work starts."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A pantry, a laundry shelf and a bedroom closet can all be on one request. Tell us which space comes first."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the ClosetMaid product links, the width and height of the space and a photo from the front. The form on this page takes up to five photos, or call {{business.phone}}."
           }
         },
         {
@@ -420,15 +420,15 @@
 </section>
 <h2 id="gh-topic-2781-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does ClosetMaid Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A few wire shelves cost less to fit than a full system with drawers and hanging rods. Send the kit name and your measurements and we’ll confirm the price first.</p>
 <h3>Which areas do you cover for ClosetMaid Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Yes, we travel to Aurora, Lakewood, Parker, Golden and other cities near Denver. Your ZIP code tells us what we need to plan the visit.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The ClosetMaid parts are yours, and the wall decides which fixings are suitable. If the kit is short on brackets or anchors, we’ll tell you before the work starts.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A pantry, a laundry shelf and a bedroom closet can all be on one request. Tell us which space comes first.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the ClosetMaid product links, the width and height of the space and a photo from the front. The <a href="#request-estimate">form on this page</a> takes up to five photos, or call {{business.phone}}.</p>
 </div><h3>Can I add pieces to an existing ClosetMaid setup?</h3>
 <p>We can review an addition to an existing system. The new components need to be compatible with that system and its intended layout before installation can be confirmed.</p>
 <h3>Do I need a custom closet design before contacting you?</h3>

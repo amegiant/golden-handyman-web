@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Dishwasher Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A new dishwasher that fits the old opening and connections is the simple case. Changes to the cabinet, floor or connections are separate, and we’ll tell you about them before you agree to a price."
     },
     {
       "question": "Which areas do you cover for Dishwasher Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install dishwashers in Denver, Aurora, Littleton, Parker and nearby cities. Tell us if you live in a building with set work hours."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You buy the dishwasher and have it in the kitchen before we come. Some models leave out the connector or bracket, so check the box or send us the model."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A garbage disposal, a faucet or a loose cabinet handle can be looked at on the same visit."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the new model number, the size of the opening and a photo under the sink. Use the form on this page or call {{business.phone}}."
     },
     {
       "question": "Does this include delivery or hauling away the old appliance?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:28:09+00:00",
-      "dateModified": "2026-12-19T20:58:50+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Dishwasher Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A new dishwasher that fits the old opening and connections is the simple case. Changes to the cabinet, floor or connections are separate, and we’ll tell you about them before you agree to a price."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Dishwasher Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install dishwashers in Denver, Aurora, Littleton, Parker and nearby cities. Tell us if you live in a building with set work hours."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You buy the dishwasher and have it in the kitchen before we come. Some models leave out the connector or bracket, so check the box or send us the model."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A garbage disposal, a faucet or a loose cabinet handle can be looked at on the same visit."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the new model number, the size of the opening and a photo under the sink. Use the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -451,15 +451,15 @@
 <h3>What should I confirm about checks after installation?</h3>
 <p>Before booking, agree on the model-specific startup test and a check for visible leaks at the connections worked on. Keep the appliance installation instructions available. Existing leaks, faulty shutoffs or appliance faults need separate review and are not automatically covered by installation.</p>
 <div class="gh-added-faq"><h3>How much does Dishwasher Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A new dishwasher that fits the old opening and connections is the simple case. Changes to the cabinet, floor or connections are separate, and we’ll tell you about them before you agree to a price.</p>
 <h3>Which areas do you cover for Dishwasher Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install dishwashers in Denver, Aurora, Littleton, Parker and nearby cities. Tell us if you live in a building with set work hours.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You buy the dishwasher and have it in the kitchen before we come. Some models leave out the connector or bracket, so check the box or send us the model.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A garbage disposal, a faucet or a loose cabinet handle can be looked at on the same visit.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the new model number, the size of the opening and a photo under the sink. Use the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Does this include delivery or hauling away the old appliance?</h3>
 <p>Delivery and moving the new unit from elsewhere in the property are not included. When we replace your dishwasher, old-appliance haul-away can be added to the scope, including carrying it out, loading and disposal. We handle appliances no larger than a dishwasher and do not offer standalone appliance collection.</p>
 <h3>What if the kitchen needs electrical or cabinet changes?</h3>

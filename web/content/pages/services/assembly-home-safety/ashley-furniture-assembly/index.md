@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Ashley Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of pieces and their condition set the price. A boxed bed frame, a dining table and a half-built dresser are each looked at separately, and you get the full price before we start."
     },
     {
       "question": "Which areas do you cover for Ashley Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We cover Denver, Aurora, Centennial, Parker and other cities in the metro area. Add your ZIP code so we can plan the trip."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We build with the parts Ashley packed. If your order is missing hardware, Ashley’s customer care is the right place to get it, and it helps to sort that out before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Hanging a mirror or anchoring a tall dresser fits well with a bedroom set. Put it in the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the item numbers from the Ashley labels, the quantities and the rooms they go in. The form on this page takes photos too, or you can call {{business.phone}}."
     },
     {
       "question": "What if the instruction booklet is missing?Ashley provides instructions on product detail pages and a customer-care route when they are unavailable. Keep the item number handy so the correct version can be found.Can you add anti-tip anchoring?Yes. If the manufacturer requires anti-tip anchoring, it must be completed before the furniture is considered ready for use. We can discuss its scope and price separately, but required anchoring is not an optional safety step.Can one request cover a bed, nightstands and a dining set?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b04-official-brand-logo.png",
       "datePublished": "2026-10-24T07:24:41+00:00",
-      "dateModified": "2026-12-19T21:09:18+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Ashley furniture assembly in Denver, Centennial and Aurora for beds, tables and desks. Share product links and quantities for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/ashley-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Ashley Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of pieces and their condition set the price. A boxed bed frame, a dining table and a half-built dresser are each looked at separately, and you get the full price before we start."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Ashley Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We cover Denver, Aurora, Centennial, Parker and other cities in the metro area. Add your ZIP code so we can plan the trip."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We build with the parts Ashley packed. If your order is missing hardware, Ashley’s customer care is the right place to get it, and it helps to sort that out before the visit."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Hanging a mirror or anchoring a tall dresser fits well with a bedroom set. Put it in the same request."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the item numbers from the Ashley labels, the quantities and the rooms they go in. The form on this page takes photos too, or you can call {{business.phone}}."
           }
         },
         {
@@ -421,15 +421,15 @@
 </section>
 <h2 id="gh-topic-2817-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Ashley Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of pieces and their condition set the price. A boxed bed frame, a dining table and a half-built dresser are each looked at separately, and you get the full price before we start.</p>
 <h3>Which areas do you cover for Ashley Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We cover Denver, Aurora, Centennial, Parker and other cities in the metro area. Add your ZIP code so we can plan the trip.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We build with the parts Ashley packed. If your order is missing hardware, Ashley’s customer care is the right place to get it, and it helps to sort that out before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Hanging a mirror or anchoring a tall dresser fits well with a bedroom set. Put it in the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the item numbers from the Ashley labels, the quantities and the rooms they go in. The <a href="#request-estimate">form on this page</a> takes photos too, or you can call {{business.phone}}.</p>
 </div><h3>What if the instruction booklet is missing?</h3>
 <p>Ashley provides instructions on product detail pages and a customer-care route when they are unavailable. Keep the item number handy so the correct version can be found.</p>
 <h3>Can you add anti-tip anchoring?</h3>

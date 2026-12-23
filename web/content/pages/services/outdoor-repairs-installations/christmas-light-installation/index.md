@@ -107,23 +107,23 @@
   "faq": [
     {
       "question": "How much does Christmas Light Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price by the length of the light run: $3.50 per linear foot on a one-story house and $4.50 on a two-story house. We check the roofline and access before we confirm your total."
     },
     {
       "question": "Which areas do you cover for Christmas Light Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We hang lights in Denver, Parker, Littleton, Golden and other nearby cities. A photo of the house from the street helps us plan."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the lights. Test each string before the visit, and tell us if you still need clips or an extension cord."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the mailbox is loose or the gate won’t latch, we can look at it on the same trip. Tell us in advance."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a photo of the front of the house, how many feet of lights you have and your ZIP code. Fill in the form on this page or call {{business.phone}}."
     },
     {
       "question": "Do you supply the lights?",
@@ -163,7 +163,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-20T15:32:08+00:00",
-      "dateModified": "2026-12-19T22:26:44+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Christmas light installation in Denver with your own lights. Tell us about the display, location and access to request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/christmas-light-installation/#breadcrumb"
@@ -369,7 +369,7 @@
           "name": "How much does Christmas Light Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price by the length of the light run: $3.50 per linear foot on a one-story house and $4.50 on a two-story house. We check the roofline and access before we confirm your total."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Which areas do you cover for Christmas Light Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We hang lights in Denver, Parker, Littleton, Golden and other nearby cities. A photo of the house from the street helps us plan."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the lights. Test each string before the visit, and tell us if you still need clips or an extension cord."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the mailbox is loose or the gate won’t latch, we can look at it on the same trip. Tell us in advance."
           }
         },
         {
@@ -401,7 +401,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a photo of the front of the house, how many feet of lights you have and your ZIP code. Fill in the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -473,15 +473,15 @@
 </section>
 <h2 id="gh-topic-2677-6">Christmas light installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Christmas Light Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price by the length of the light run: $3.50 per linear foot on a one-story house and $4.50 on a two-story house. We check the roofline and access before we confirm your total.</p>
 <h3>Which areas do you cover for Christmas Light Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We hang lights in Denver, Parker, Littleton, Golden and other nearby cities. A photo of the house from the street helps us plan.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the lights. Test each string before the visit, and tell us if you still need clips or an extension cord.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the mailbox is loose or the gate won’t latch, we can look at it on the same trip. Tell us in advance.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the area and how to reach it, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a photo of the front of the house, how many feet of lights you have and your ZIP code. Fill in the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Do you supply the lights?</h3>
 <p>This service is for installing customer-supplied lights. Describe the lights and planned setup so we can review the work.</p>
 <h3>Can you hang lights anywhere on the house?</h3>

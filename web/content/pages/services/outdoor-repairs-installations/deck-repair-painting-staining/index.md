@@ -92,23 +92,23 @@
   "faq": [
     {
       "question": "How much does Deck Repair and Refinishing cost in Denver?",
-      "answer": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as a full deck refinishing, we arrange a free on-site estimate. The price is confirmed before the work begins."
+      "answer": "Loose boards, old stain and the size of the deck all count. Photos are a good start for small repairs. For a full refinishing or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we begin."
     },
     {
       "question": "Which areas do you cover for Deck Repair and Refinishing?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We repair and refinish decks in Denver, Golden, Centennial, Parker, Aurora and nearby cities. Tell us how high the deck is and how we can reach it."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The estimate shows whether boards and stain are part of the price. If you already have some, tell us, because the finish has to suit the wood and the old coating."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Fence sections, a dragging gate or patio furniture can go on the same outdoor list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a wide photo of the deck, close photos of the worn spots and the rough size. Send it with the form on this page, or call {{business.phone}} to talk it over."
     },
     {
       "question": "Does refinishing include rebuilding the deck?",
@@ -148,7 +148,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:35:38+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/#breadcrumb"
@@ -354,7 +354,7 @@
           "name": "How much does Deck Repair and Refinishing cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as a full deck refinishing, we arrange a free on-site estimate. The price is confirmed before the work begins."
+            "text": "Loose boards, old stain and the size of the deck all count. Photos are a good start for small repairs. For a full refinishing or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we begin."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "Which areas do you cover for Deck Repair and Refinishing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We repair and refinish decks in Denver, Golden, Centennial, Parker, Aurora and nearby cities. Tell us how high the deck is and how we can reach it."
           }
         },
         {
@@ -370,7 +370,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The estimate shows whether boards and stain are part of the price. If you already have some, tell us, because the finish has to suit the wood and the old coating."
           }
         },
         {
@@ -378,7 +378,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Fence sections, a dragging gate or patio furniture can go on the same outdoor list."
           }
         },
         {
@@ -386,7 +386,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a wide photo of the deck, close photos of the worn spots and the rough size. Send it with the form on this page, or call {{business.phone}} to talk it over."
           }
         },
         {
@@ -468,15 +468,15 @@
 <h3>Should I request painting or staining?</h3>
 <p>Tell us whether you want visible wood grain or a more opaque appearance, and identify the current coating if you can. The deck material, existing finish and selected product determine which option is suitable. We confirm compatibility and preparation before including a finish in the work.</p>
 <div class="gh-added-faq"><h3>How much does Deck Repair and Refinishing cost in Denver?</h3>
-<p>Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as a full deck refinishing, we arrange a free on-site estimate. The price is confirmed before the work begins.</p>
+<p>Loose boards, old stain and the size of the deck all count. Photos are a good start for small repairs. For a full refinishing or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we begin.</p>
 <h3>Which areas do you cover for Deck Repair and Refinishing?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We repair and refinish decks in Denver, Golden, Centennial, Parker, Aurora and nearby cities. Tell us how high the deck is and how we can reach it.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The estimate shows whether boards and stain are part of the price. If you already have some, tell us, because the finish has to suit the wood and the old coating.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Fence sections, a dragging gate or patio furniture can go on the same outdoor list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the area and how to reach it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a wide photo of the deck, close photos of the worn spots and the rough size. Send it with the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} to talk it over.</p>
 </div><h3>Does refinishing include rebuilding the deck?</h3>
 <p>No. This service is for an existing deck with a defined repair and finishing scope. A complete new deck or structural rebuild is not included.</p>
 <h3>Can every deck be painted or stained?</h3>

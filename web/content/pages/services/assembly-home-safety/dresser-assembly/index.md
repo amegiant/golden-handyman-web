@@ -77,23 +77,23 @@
   "faq": [
     {
       "question": "How much does Dresser Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of drawers makes the biggest difference, and wall anchoring adds a little more work. Send the model and we’ll confirm the price before assembly."
     },
     {
       "question": "Which areas do you cover for Dresser Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We cover Denver, Centennial, Aurora, Englewood and nearby cities. Just add your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the dresser with its runners, handles and hardware. If the anti-tip kit is missing, tell us so we can sort that out with you first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A matching bed or nightstand can go on the same request, and so can a mirror for above the dresser."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a link to the dresser and tell us what kind of wall it will stand against. The form on this page or a call to {{business.phone}} both work."
     },
     {
       "question": "Does a dresser that stands level still need a restraint?",
@@ -129,7 +129,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/asm-b02-official-brand-logo.png",
       "datePublished": "2026-10-24T05:07:43+00:00",
-      "dateModified": "2026-12-19T22:14:05+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Dresser Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/dresser-assembly/#breadcrumb"
@@ -335,7 +335,7 @@
           "name": "How much does Dresser Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of drawers makes the biggest difference, and wall anchoring adds a little more work. Send the model and we’ll confirm the price before assembly."
           }
         },
         {
@@ -343,7 +343,7 @@
           "name": "Which areas do you cover for Dresser Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We cover Denver, Centennial, Aurora, Englewood and nearby cities. Just add your ZIP code."
           }
         },
         {
@@ -351,7 +351,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the dresser with its runners, handles and hardware. If the anti-tip kit is missing, tell us so we can sort that out with you first."
           }
         },
         {
@@ -359,7 +359,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A matching bed or nightstand can go on the same request, and so can a mirror for above the dresser."
           }
         },
         {
@@ -367,7 +367,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a link to the dresser and tell us what kind of wall it will stand against. The form on this page or a call to {{business.phone}} both work."
           }
         },
         {
@@ -424,15 +424,15 @@
 </div></div></section>
 <section><h2 id="gh-topic-2766-4">Dresser Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Dresser Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of drawers makes the biggest difference, and wall anchoring adds a little more work. Send the model and we’ll confirm the price before assembly.</p>
 <h3>Which areas do you cover for Dresser Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We cover Denver, Centennial, Aurora, Englewood and nearby cities. Just add your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the dresser with its runners, handles and hardware. If the anti-tip kit is missing, tell us so we can sort that out with you first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A matching bed or nightstand can go on the same request, and so can a mirror for above the dresser.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a link to the dresser and tell us what kind of wall it will stand against. The <a href="#request-estimate">form on this page</a> or a call to {{business.phone}} both work.</p>
 </div><h3>Does a dresser that stands level still need a restraint?</h3>
 <p>Level placement does not replace an anti-tip restraint. Follow the manufacturer’s anchoring instructions before using the dresser. Include the restraint and wall details in the request so this separate task can be assessed with assembly.</p> <h3>Can you finish a dresser I started?</h3>
 <p>We can assess its current condition and remaining parts. Tell us about missing hardware, damaged panels or drawers that have already been fitted.</p> <h3>Can anchoring be included in the estimate?</h3>

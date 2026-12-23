@@ -107,23 +107,23 @@
   "faq": [
     {
       "question": "How much does Bed Frame Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A simple platform frame costs less to assemble than a storage bed with drawers. Send the model and size, and we’ll confirm the price before the work begins."
     },
     {
       "question": "Which areas do you cover for Bed Frame Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We come out across Denver, Englewood, Lakewood, Greenwood Village and nearby cities. If the bedroom is up a tight staircase, please say so."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The frame, slats and fittings come from your order. If the center support or a bag of bolts is missing, let us know early, because a bed should not be finished without it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Nightstands, a dresser or a headboard that needs fixing to the wall can go on the same request. List each one with its model."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us the bed model, its size and the room it goes in, and add your ZIP code. You can send that through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Will my existing mattress base or box spring fit?",
@@ -167,7 +167,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T04:55:45+00:00",
-      "dateModified": "2026-12-09T12:44:55+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bed Frame Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/bed-frame-assembly/#breadcrumb"
@@ -374,7 +374,7 @@
           "name": "How much does Bed Frame Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A simple platform frame costs less to assemble than a storage bed with drawers. Send the model and size, and we’ll confirm the price before the work begins."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Which areas do you cover for Bed Frame Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We come out across Denver, Englewood, Lakewood, Greenwood Village and nearby cities. If the bedroom is up a tight staircase, please say so."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The frame, slats and fittings come from your order. If the center support or a bag of bolts is missing, let us know early, because a bed should not be finished without it."
           }
         },
         {
@@ -398,7 +398,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Nightstands, a dresser or a headboard that needs fixing to the wall can go on the same request. List each one with its model."
           }
         },
         {
@@ -406,7 +406,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us the bed model, its size and the room it goes in, and add your ZIP code. You can send that through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -487,15 +487,15 @@
 </section>
 <section><h2 id="gh-topic-2762-6">Bed Frame Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Bed Frame Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A simple platform frame costs less to assemble than a storage bed with drawers. Send the model and size, and we’ll confirm the price before the work begins.</p>
 <h3>Which areas do you cover for Bed Frame Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We come out across Denver, Englewood, Lakewood, Greenwood Village and nearby cities. If the bedroom is up a tight staircase, please say so.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The frame, slats and fittings come from your order. If the center support or a bag of bolts is missing, let us know early, because a bed should not be finished without it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Nightstands, a dresser or a headboard that needs fixing to the wall can go on the same request. List each one with its model.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us the bed model, its size and the room it goes in, and add your ZIP code. You can send that through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Will my existing mattress base or box spring fit?</h3>
 <p>That depends on the exact bed and support system. Check the manufacturer’s requirements for mattress dimensions, the slatted base or foundation, and any center support. A familiar size name does not confirm that a separate base or headboard is compatible with the new frame.</p> <h3>Can you finish a partly assembled bed?</h3>
 <p>We can review what has been assembled and any missing or damaged parts before confirming the remaining work.</p> <h3>What should I send for a storage bed?</h3>

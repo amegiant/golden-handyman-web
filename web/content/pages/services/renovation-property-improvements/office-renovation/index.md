@@ -92,23 +92,23 @@
   "faq": [
     {
       "question": "How much does Office Renovation cost in Denver?",
-      "answer": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as an office renovation, we arrange a free on-site estimate. The price is confirmed before the work begins."
+      "answer": "Painting two rooms and changing the floors in a whole suite are different projects. When the work will take a day or more, we arrange a free on-site estimate. You approve the price before anything starts."
     },
     {
       "question": "Which areas do you cover for Office Renovation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We take on office projects in Denver, Greenwood Village, Aurora, Englewood and nearby cities. Your building may ask for paperwork, so tell us who manages it."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We go through paint, flooring and doors with you and write down who buys what. If you have already ordered something, send the product details."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Shelves, whiteboards and small repairs can be worked into the same plan, so your team is disturbed less."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send photos of the space, the changes you want and the dates that suit your business. The form on this page or a call to {{business.phone}} is a good first step."
     },
     {
       "question": "Can we combine several improvements?",
@@ -152,7 +152,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png",
       "datePublished": "2026-10-13T08:24:16+00:00",
-      "dateModified": "2026-12-19T22:19:29+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office renovation in Denver, Centennial and Aurora: painting, flooring and doors. Free on-site estimates for projects of a day or more.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/office-renovation/#breadcrumb"
@@ -358,7 +358,7 @@
           "name": "How much does Office Renovation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as an office renovation, we arrange a free on-site estimate. The price is confirmed before the work begins."
+            "text": "Painting two rooms and changing the floors in a whole suite are different projects. When the work will take a day or more, we arrange a free on-site estimate. You approve the price before anything starts."
           }
         },
         {
@@ -366,7 +366,7 @@
           "name": "Which areas do you cover for Office Renovation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We take on office projects in Denver, Greenwood Village, Aurora, Englewood and nearby cities. Your building may ask for paperwork, so tell us who manages it."
           }
         },
         {
@@ -374,7 +374,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We go through paint, flooring and doors with you and write down who buys what. If you have already ordered something, send the product details."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Shelves, whiteboards and small repairs can be worked into the same plan, so your team is disturbed less."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send photos of the space, the changes you want and the dates that suit your business. The form on this page or a call to {{business.phone}} is a good first step."
           }
         },
         {
@@ -476,15 +476,15 @@
 </section>
 <h2 id="gh-topic-2607-6">Office renovation questions</h2>
 <div class="gh-added-faq"><h3>How much does Office Renovation cost in Denver?</h3>
-<p>Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as an office renovation, we arrange a free on-site estimate. The price is confirmed before the work begins.</p>
+<p>Painting two rooms and changing the floors in a whole suite are different projects. When the work will take a day or more, we arrange a free on-site estimate. You approve the price before anything starts.</p>
 <h3>Which areas do you cover for Office Renovation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We take on office projects in Denver, Greenwood Village, Aurora, Englewood and nearby cities. Your building may ask for paperwork, so tell us who manages it.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We go through paint, flooring and doors with you and write down who buys what. If you have already ordered something, send the product details.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Shelves, whiteboards and small repairs can be worked into the same plan, so your team is disturbed less.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send photos of the space, the changes you want and the dates that suit your business. The <a href="#request-estimate">form on this page</a> or a call to {{business.phone}} is a good first step.</p>
 </div><h3>Can we combine several improvements?</h3>
 <p>Yes. We can discuss related improvements together and plan a sensible sequence. Separate service pages below explain the individual options.</p>
 <h3>Is a complete commercial build-out included?</h3>

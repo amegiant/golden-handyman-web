@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Door Hinge Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of hinges and the state of the screw holes set the price. If the wood around the screws is worn out, that is extra work and we’ll tell you before we begin."
     },
     {
       "question": "Which areas do you cover for Door Hinge Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work on doors in Denver, Englewood, Aurora, Lakewood and nearby cities. Add your ZIP code and how many doors need attention."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can supply the hinges, but check the size before you buy. Send a photo of the old ones, and we’ll help you work out the size and corner shape."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. New hinges and new handles in the same finish make sense together. A rubbing door can be checked at the same time."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a close photo of the hinge and one of the whole door, and tell us what is wrong. Then send the form on this page or call us at {{business.phone}}."
     },
     {
       "question": "Will new hinges stop a door from rubbing?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Hinge-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:48:03+00:00",
-      "dateModified": "2026-12-19T20:56:12+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door hinge replacement in Denver, Centennial, Aurora and nearby for worn, damaged or mismatched hardware. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-hinge-replacement/#breadcrumb"
@@ -354,7 +354,7 @@
           "name": "How much does Door Hinge Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of hinges and the state of the screw holes set the price. If the wood around the screws is worn out, that is extra work and we’ll tell you before we begin."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "Which areas do you cover for Door Hinge Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work on doors in Denver, Englewood, Aurora, Lakewood and nearby cities. Add your ZIP code and how many doors need attention."
           }
         },
         {
@@ -370,7 +370,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can supply the hinges, but check the size before you buy. Send a photo of the old ones, and we’ll help you work out the size and corner shape."
           }
         },
         {
@@ -378,7 +378,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. New hinges and new handles in the same finish make sense together. A rubbing door can be checked at the same time."
           }
         },
         {
@@ -386,7 +386,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a close photo of the hinge and one of the whole door, and tell us what is wrong. Then send the form on this page or call us at {{business.phone}}."
           }
         },
         {
@@ -466,15 +466,15 @@
 </section>
 <h2 id="gh-topic-2027-5">Door hinge replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Hinge Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of hinges and the state of the screw holes set the price. If the wood around the screws is worn out, that is extra work and we’ll tell you before we begin.</p>
 <h3>Which areas do you cover for Door Hinge Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work on doors in Denver, Englewood, Aurora, Lakewood and nearby cities. Add your ZIP code and how many doors need attention.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can supply the hinges, but check the size before you buy. Send a photo of the old ones, and we’ll help you work out the size and corner shape.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. New hinges and new handles in the same finish make sense together. A rubbing door can be checked at the same time.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the door or window and its frame, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a close photo of the hinge and one of the whole door, and tell us what is wrong. Then send the <a href="#request-estimate">form on this page</a> or call us at {{business.phone}}.</p>
 </div><h3>Will new hinges stop a door from rubbing?</h3>
 <p>They may help when the hinges are the cause. A sticking door can also need adjustment, so we review the movement before choosing the repair.</p>
 <h3>Can specialty hinges be replaced?</h3>

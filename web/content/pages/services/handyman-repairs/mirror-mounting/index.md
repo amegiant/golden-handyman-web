@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Mirror Installation and Mounting cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Weight and wall type set the price. A light hallway mirror and a heavy bathroom mirror over a vanity are different jobs, so we confirm the cost after we see both."
     },
     {
       "question": "Which areas do you cover for Mirror Installation and Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We hang mirrors in Denver, Greenwood Village, Englewood, Aurora and nearby. If the mirror has to go up stairs, tell us its size first."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the mirror. Look at the back for hooks, a wire or a bracket and send us a photo, because that tells us what else is needed."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Pictures, towel bars or a shelf in the same room can be added. Removing an old glued mirror is separate, so mention it."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the mirror’s size and weight, a photo of the back and one of the wall. The form on this page is fine, or call {{business.phone}}."
     },
     {
       "question": "Can the mirror hang horizontally or vertically?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:30:19+00:00",
-      "dateModified": "2026-12-19T22:24:51+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Mirror mounting in Denver and nearby for wall and bathroom mirrors. Share photos and measurements for a wall review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/mirror-mounting/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Mirror Installation and Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Weight and wall type set the price. A light hallway mirror and a heavy bathroom mirror over a vanity are different jobs, so we confirm the cost after we see both."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Mirror Installation and Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We hang mirrors in Denver, Greenwood Village, Englewood, Aurora and nearby. If the mirror has to go up stairs, tell us its size first."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the mirror. Look at the back for hooks, a wire or a bracket and send us a photo, because that tells us what else is needed."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Pictures, towel bars or a shelf in the same room can be added. Removing an old glued mirror is separate, so mention it."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the mirror’s size and weight, a photo of the back and one of the wall. The form on this page is fine, or call {{business.phone}}."
           }
         },
         {
@@ -467,15 +467,15 @@
 </section>
 <h2 id="gh-topic-2004-5">Mirror mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Mirror Installation and Mounting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Weight and wall type set the price. A light hallway mirror and a heavy bathroom mirror over a vanity are different jobs, so we confirm the cost after we see both.</p>
 <h3>Which areas do you cover for Mirror Installation and Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We hang mirrors in Denver, Greenwood Village, Englewood, Aurora and nearby. If the mirror has to go up stairs, tell us its size first.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the mirror. Look at the back for hooks, a wire or a bracket and send us a photo, because that tells us what else is needed.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Pictures, towel bars or a shelf in the same room can be added. Removing an old glued mirror is separate, so mention it.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the mirror’s size and weight, a photo of the back and one of the wall. The <a href="#request-estimate">form on this page</a> is fine, or call {{business.phone}}.</p>
 </div><h3>Can the mirror hang horizontally or vertically?</h3>
 <p>Check the model’s approved orientations and the mounting points on its back. Some mirrors support both positions, but turning the frame does not automatically make the fittings suitable. Tell us your preferred orientation before mounting is planned.</p>
 <h3>Can you mount a large or heavy mirror?</h3>

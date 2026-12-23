@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Cabinet Hinge Adjustment cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A few doors that need a small turn of a screw cost less than hinges that are broken or pulled loose. Tell us how many doors are off and we’ll confirm the price."
     },
     {
       "question": "Which areas do you cover for Cabinet Hinge Adjustment?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We adjust cabinets in Denver, Englewood, Lakewood, Centennial and nearby cities. Kitchens, bathrooms and laundry rooms are all fine."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "An adjustment on its own usually needs no new parts. If a hinge is broken, a photo of the stamp on it helps find a match, and we’ll price that separately."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. New handles or child locks can go on the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Open one of the doors, take a photo of the hinge and count the doors that rub. Send that through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Will aligning the door also fix soft closing?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:26:59+00:00",
-      "dateModified": "2026-12-09T12:56:48+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Hinge Adjustment in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Cabinet Hinge Adjustment cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A few doors that need a small turn of a screw cost less than hinges that are broken or pulled loose. Tell us how many doors are off and we’ll confirm the price."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Cabinet Hinge Adjustment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We adjust cabinets in Denver, Englewood, Lakewood, Centennial and nearby cities. Kitchens, bathrooms and laundry rooms are all fine."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "An adjustment on its own usually needs no new parts. If a hinge is broken, a photo of the stamp on it helps find a match, and we’ll price that separately."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. New handles or child locks can go on the same request."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Open one of the doors, take a photo of the hinge and count the doors that rub. Send that through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -442,15 +442,15 @@
 <div class="gh-hinge-brand-grid"><a href="https://www.blum.com/us/en/products/hingesystems/clip-top-blumotion/assembly/" rel="noopener noreferrer"><span class="gh-hinge-logo-cell"><svg aria-label="Blum" viewBox="0 0 100 50"><path d="m14.28 13.66h70.87v19.27h-70.87z"></path><path d="m14.36 13.81h70.71v18.99h-70.71z"></path><path d="m0 0h100v50h-100z" fill="#ff671f"></path><g fill="#fff"><path d="m20.85 25.24-.67-5.46c-.03-.25-.2-.48-.46-.57-.26-.09-.53-.02-.72.16l-3.95 3.83c-.08.08-.15.17-.19.29-.13.37.06.77.43.89.08.03.15.04.23.04h.63l.66-.01c.03 0 .05 0 .08.01.12.04.18.17.14.29l-.22.62-2.45 6.93h.5l2.6-7.38c0-.01.01-.01.01-.02.13-.36-.06-.77-.43-.89-.08-.03-.16-.04-.24-.04l-.62.01h-.31-.35c-.03 0-.05 0-.08-.01-.12-.04-.18-.17-.14-.29.01-.04.04-.07.07-.1l.47-.45 2.98-2.9.51-.5c.06-.06.15-.08.23-.05.08.03.14.1.15.19l.09.7.51 4.13.08.64c.01.04 0 .08-.01.12-.04.12-.17.18-.29.14-.03-.01-.05-.02-.07-.04l-.27-.22-.24-.19-.48-.39c-.06-.05-.13-.09-.21-.12-.36-.13-.77.06-.89.43 0 .01 0 .01-.01.02l-2.55 7.22h.5l2.28-6.46.22-.62c.04-.12.17-.18.29-.14.03.01.05.02.07.04l.51.42.49.4c.06.05.13.09.2.12.36.13.77-.06.89-.43.04-.13.05-.25.03-.36"></path><path d="m35.38 32.27h5.36l6.24-17.57h-5.38z"></path><path d="m56.83 32.27h5.31l2.77-7.74c1.11-1.86 3.33-1.44 2.92.19l-2.66 7.55h5.55l2.63-7.38c.7-1.85 3.61-1.97 2.97.22l-2.47 7.16h5.36l3-8.49c1-2.89-2.53-6.75-8.6-2.5-.72-1.94-3.71-3.16-7.71-.33l.27-1.15h-4.98z"></path><path d="m82.3 14.93c.16-.55.67-.96 1.28-.96.73 0 1.33.6 1.33 1.33 0 .74-.6 1.33-1.33 1.33-.74 0-1.34-.59-1.34-1.33-.01-.13.01-.25.06-.37l-.15-.07c-.04.14-.07.29-.07.44 0 .83.66 1.5 1.5 1.5.82 0 1.5-.67 1.5-1.5 0-.82-.68-1.5-1.5-1.5-.68 0-1.24.44-1.43 1.06z"></path><path d="m83.31 15.27h-.05v-.45h.62c.28.08.16.45-.05.45h-.52v.16h.37c.46.06.23.49.34.62h.16c-.12-.17.09-.5-.21-.65.4-.18.23-.74-.14-.73h-.73v1.38h.14v-.61h.07z"></path><path d="m51.38 19.78h-5.03l-2.96 8.3c-1.48 4.69 3.24 6.24 7.73 3l-.3 1.19h4.79l4.42-12.47h-5.13l-2.62 7.12c-.61 1.74-4.02 2.72-3.5.05z"></path><path d="m29.14 20.44 2-5.77h-5.38l-6.18 17.59h5.05l.58-1.39c.31 2.11 7.27 3.88 10.98-3.61 2.91-5.4-.42-10.76-7.05-6.82m1.83 6.69c-1 1.23-2.6 1.85-3.52 1.24-1-.67-.94-2.19.06-3.63.24-.36.5-.67.78-.92.94-.89 2.02-1.18 2.89-.61 1.01.67.84 2.61-.21 3.92"></path></g></svg></span><span class="gh-hinge-brand-label">Blum</span><small>CLIP top BLUMOTION hinges</small></a><a href="https://hta.hettich.com/en-de/hinges/sensys" rel="noopener noreferrer"><span class="gh-hinge-logo-cell"><svg aria-label="Hettich" viewBox="0 0 500 310"> <path fill="#00569d" d="m308.5 104.8 140.7-81V0L308.5 81.1V105z"></path> <path fill="#00965f" d="m308.5 138 140.7-81.1V33.1l-140.7 81.2V138z"></path> <path fill="#fab900" d="m308.5 171.1 140.7-81V66.2l-140.7 81.1v23.8z"></path> <path fill="#e20613" d="m308.5 204.1 140.7-81V99.4l-140.7 81.2v23.7z"></path> <path fill="#111" d="M277.8 165v45h26.4v20.2h-26.4v41c-.5 16.3 5.2 17.5 9.6 17.9h1.6l.1.1c4.1.1 12.2-2.3 12.2-2.3v20.7s-11.5 2-19.3 2h-.3c-6-.3-30.3.8-30-27.2v-52.2h-30.5v44.6l.1 2v.5c.5 6 2.3 11.8 11.2 12 3.1 0 12.2-2.4 12.2-2.4v20.7s-6.2 1-12.8 1.5h-.7l-.7.2h-1.4c-2.1.2-4.2.3-6 .2h-.3c-8.9-.5-27.5.2-27.7-27v-52.3h-17.5V210h17.5v-30l26-15v45h30.7v-30zm-136.6 42.7c40 .6 36.4 41.5 36.4 47.9H125c.3 4 2.2 20.3 16 29.4l.4.3c13.2 9.1 32.8-.2 34-.8V305s-13.3 5-27.1 4.5h-.5c-8.6 0-47.1-1.3-47.4-54.2v-1.6c0-13 2.2-44.1 39.6-46zm-1.6 19.2c-9.3 0-12.3 7-13.3 9.8v.2l-.3.7h26.4a12 12 0 0 0-12.4-10.7zm-71.4 80.7V256h-41v51.6H0V180h27.2v54.6h41V180h27.2v127.6zm270.8-53c.9-40.7 28.3-46.7 43.4-46.7 36.2 0 36.5 28.4 36.5 38.9h-27.4s2.3-19-10.9-18.6c-12.6.4-14.4 16-14.4 22.6a45 45 0 0 0 7.8 26 30.7 30.7 0 0 0 26.3 12.5c6 0 12-1.2 17.6-3.4v18.8s-14.2 5-28.7 5c-13.8 0-49.8-4-50.2-55zm135 53v-55.4c.2-19-2-19-6.6-18.8-14.7.3-18.4 24.7-18.2 31.7h-.1v42.5h-26V180l26-15v55.3c1.1-1.6 10-12.7 24.1-12.3 7.1 0 26.6 3.2 26.8 33v66.6zm-165.5 0V210h26v97.6z"></path> </svg></span><span class="gh-hinge-brand-label">Hettich</span><small>Sensys hinge adjustments</small></a><a href="https://www.salice.com/us/en/download/assembly-instructions" rel="noopener noreferrer"><span class="gh-hinge-logo-cell"><picture><source type="image/webp" srcset="/media/brand-097.webp"></source><img src="/media/brand-097.png" alt="" width="244" height="38" loading="lazy" decoding="async" /></picture></span><span class="gh-hinge-brand-label">Salice</span><small>Concealed and face-frame hinges</small></a><a href="https://www.grassusa.com/products/guides/" rel="noopener noreferrer"><span class="gh-hinge-logo-cell gh-hinge-logo-dark"><picture><source type="image/webp" srcset="/media/brand-070.webp"></source><img src="/media/brand-070.png" alt="" width="525" height="86" loading="lazy" decoding="async" /></picture></span><span class="gh-hinge-brand-label">GRASS</span><small>Tiomos and TEC hinge systems</small></a><a href="https://www.amerock.com/functional-hardware/" rel="noopener noreferrer"><span class="gh-hinge-logo-cell"><picture><source type="image/webp" srcset="/media/brand-050.webp"></source><img src="/media/brand-050.png" alt="" width="960" height="168" loading="lazy" decoding="async" /></picture></span><span class="gh-hinge-brand-label">Amerock</span><small>Concealed cabinet hinges</small></a></div><p>Have a different brand or an older hinge? Describe it in your <a href="#request-estimate" class="gh-request">hinge adjustment request</a>. We’ll review the hardware and the door’s condition before agreeing on the work. The linked manufacturer resources help identify model-specific instructions.</p>
 </section> <h2 id="gh-topic-2078-5">Cabinet hinge adjustment questions</h2>
 <div class="gh-added-faq"><h3>How much does Cabinet Hinge Adjustment cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A few doors that need a small turn of a screw cost less than hinges that are broken or pulled loose. Tell us how many doors are off and we’ll confirm the price.</p>
 <h3>Which areas do you cover for Cabinet Hinge Adjustment?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We adjust cabinets in Denver, Englewood, Lakewood, Centennial and nearby cities. Kitchens, bathrooms and laundry rooms are all fine.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>An adjustment on its own usually needs no new parts. If a hinge is broken, a photo of the stamp on it helps find a match, and we’ll price that separately.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. New handles or child locks can go on the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Open one of the doors, take a photo of the hinge and count the doors that rub. Send that through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div> <h3>Will aligning the door also fix soft closing?</h3> <p>Not necessarily. Door alignment and soft-close damping are different functions. Some hinges have a separate damping control; others use a different mechanism or have no soft-close feature. Describe whether the door rubs, stays open or closes abruptly. Replacement parts or a soft-close conversion are not automatically included in an adjustment request.</p> <h3>Can adjustment fix every cabinet problem?</h3> <p>No. Broken hardware or damaged screw holes may need more than adjustment. Cabinet rebuilding, new doors and surface repairs are not included automatically. Mention visible damage so it can be considered before the work is agreed.</p> <h3>Do I need to buy new hinges first?</h3> <p>Start by describing the existing hardware and the problem. An adjustment request does not automatically mean replacement hinges are needed. If you already have parts, include the model information so compatibility can be reviewed.</p> <h3>How much does cabinet hinge adjustment cost?</h3> <p>We’ll discuss the work and pricing with you. The number of doors, hinge design and condition of the attachment points help define the scope. Tell us about all the affected doors when requesting an estimate.</p> <h3>Can new handles be fitted during the same visit?</h3> <p>Yes. <a href="/services/kitchen-bathroom-fittings/cabinet-handle-replacement/">Cabinet handle replacement</a> can be estimated as a separate task alongside the hinge work.</p> <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

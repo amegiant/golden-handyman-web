@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Door Weatherstripping Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We need to know how many doors and which sides have worn seals. A bottom sweep, a full set around the frame and a door that has dropped are priced differently."
     },
     {
       "question": "Which areas do you cover for Door Weatherstripping Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We replace door seals in Denver, Golden, Aurora, Parker and nearby. Tell us if the draft is at an entry door, a side door or the door from the garage."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We agree on that once we know the seal, because it has to match your door. If you already bought a strip, send a photo of the label so we can check it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the door doesn’t latch well, mention it, since a new seal works best on a door that closes properly."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take a photo of the worn seal and one from inside with daylight showing through the gap. Send them through the form on this page or call {{business.phone}}."
     },
     {
       "question": "How do I know whether the seal needs replacement?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
       "datePublished": "2026-10-09T05:57:29+00:00",
-      "dateModified": "2026-12-19T20:57:16+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door weatherstripping replacement in Denver, Centennial, Aurora and nearby. Replace worn or missing door seals. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-weatherstripping-replacement/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Door Weatherstripping Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We need to know how many doors and which sides have worn seals. A bottom sweep, a full set around the frame and a door that has dropped are priced differently."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Door Weatherstripping Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We replace door seals in Denver, Golden, Aurora, Parker and nearby. Tell us if the draft is at an entry door, a side door or the door from the garage."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We agree on that once we know the seal, because it has to match your door. If you already bought a strip, send a photo of the label so we can check it."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the door doesn’t latch well, mention it, since a new seal works best on a door that closes properly."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take a photo of the worn seal and one from inside with daylight showing through the gap. Send them through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -471,15 +471,15 @@
 </section>
 <h2 id="gh-topic-2042-5">Door weatherstripping replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Weatherstripping Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We need to know how many doors and which sides have worn seals. A bottom sweep, a full set around the frame and a door that has dropped are priced differently.</p>
 <h3>Which areas do you cover for Door Weatherstripping Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We replace door seals in Denver, Golden, Aurora, Parker and nearby. Tell us if the draft is at an entry door, a side door or the door from the garage.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We agree on that once we know the seal, because it has to match your door. If you already bought a strip, send a photo of the label so we can check it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the door doesn’t latch well, mention it, since a new seal works best on a door that closes properly.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the door or window and its frame, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take a photo of the worn seal and one from inside with daylight showing through the gap. Send them through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>How do I know whether the seal needs replacement?</h3>
 <p>Look for torn, loose, flattened or missing sections and note where the draft or daylight appears. A gap can also come from the door’s position or a different part of the doorway. Share the location and condition so we can review the seal and the door’s fit together before choosing material.</p>
 <h3>Can I use a thicker strip to close a larger gap?</h3>

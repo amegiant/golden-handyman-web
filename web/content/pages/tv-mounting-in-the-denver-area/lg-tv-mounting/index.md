@@ -76,23 +76,23 @@
   "faq": [
     {
       "question": "How much does LG TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. For an LG, the model, the bracket and the wall decide the rest, and we confirm the final price with you first."
     },
     {
       "question": "Which areas do you cover for LG TV Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount LG TVs in Denver, Aurora, Centennial, Littleton and nearby cities. Tell us if the TV is going up in a building with an elevator."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Check whether your LG came with a wall bracket, because some models do and many don’t. If you need one, ask us for a compatible mount."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you want the cables covered or a shelf for the streaming box, tell us when you ask about the TV."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Find the full model number on the back of the LG or on the box and send it with a photo of the wall. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
     },
     {
       "question": "Can you use the bracket already on my wall?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-lg-secondary-logo-commons.png",
       "datePublished": "2026-11-10T19:28:06+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "LG TV mounting in Denver. Share the full LG model and bracket details so we can review wall clearance, cable access and your preferred viewing height.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/lg-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does LG TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum for TV mounting is $140 per order, even with several TVs. For an LG, the model, the bracket and the wall decide the rest, and we confirm the final price with you first."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Which areas do you cover for LG TV Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount LG TVs in Denver, Aurora, Centennial, Littleton and nearby cities. Tell us if the TV is going up in a building with an elevator."
           }
         },
         {
@@ -352,7 +352,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Check whether your LG came with a wall bracket, because some models do and many don’t. If you need one, ask us for a compatible mount."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you want the cables covered or a shelf for the streaming box, tell us when you ask about the TV."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Find the full model number on the back of the LG or on the box and send it with a photo of the wall. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
           }
         },
         {
@@ -449,15 +449,15 @@
 <p>Electrical work, new outlets and concealed wiring require a separate review and agreement. They are not included in a standard mounting request.</p>
 <section aria-labelledby="gh-lg-faq"><h2 id="gh-lg-faq">LG mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does LG TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum for TV mounting is $140 per order, even with several TVs. For an LG, the model, the bracket and the wall decide the rest, and we confirm the final price with you first.</p>
 <h3>Which areas do you cover for LG TV Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount LG TVs in Denver, Aurora, Centennial, Littleton and nearby cities. Tell us if the TV is going up in a building with an elevator.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Check whether your LG came with a wall bracket, because some models do and many don’t. If you need one, ask us for a compatible mount.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you want the cables covered or a shelf for the streaming box, tell us when you ask about the TV.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Find the full model number on the back of the LG or on the box and send it with a photo of the wall. It all fits in the <a href="#request-estimate">form on this page</a>. If you prefer the phone, call {{business.phone}}.</p>
 </div><h3>Can you use the bracket already on my wall?</h3>
 <p>Send its model, photos and the exact new LG model. The bracket’s fit, capacity, hardware, condition and attachment all need review. A previous TV hanging there does not confirm suitability for the replacement.</p>
 <h3>Will my OLED sit completely flush?</h3>

@@ -64,23 +64,23 @@
   "faq": [
     {
       "question": "How much does Macy's Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price it by the pieces that still need to be built. If the delivery team has already done part of the job, tell us, and you’ll pay only for the work we agree on."
     },
     {
       "question": "Which areas do you cover for Macy's Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Our area covers Denver, Centennial, Greenwood Village, Aurora and nearby cities. Include your ZIP code and the delivery date if you know it."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The furniture and fittings come from Macy’s. Wait until all the cartons are there before booking, because a bed may arrive in more than one shipment."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. New bedroom furniture can mean new pictures and curtain rods too. List those jobs and we’ll look at them together."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us what you ordered, how many pieces are still in boxes and where they are now. Send it through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Does Room of Choice mean assembled?Not under Macy's published furniture policy. It describes placement in the room separately from assembly. Your order details are the place to confirm what you purchased.Are you part of Macy's delivery team?No. Tim Golden Hands is independent. We can review an assembly project, but retailer delivery questions and claims stay with Macy's.What information helps you estimate a Macy's assembly job?",
@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:28:13+00:00",
-      "dateModified": "2026-12-19T22:15:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Macy's Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/macys-furniture-assembly/#breadcrumb"
@@ -306,7 +306,7 @@
           "name": "How much does Macy's Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price it by the pieces that still need to be built. If the delivery team has already done part of the job, tell us, and you’ll pay only for the work we agree on."
           }
         },
         {
@@ -314,7 +314,7 @@
           "name": "Which areas do you cover for Macy's Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Our area covers Denver, Centennial, Greenwood Village, Aurora and nearby cities. Include your ZIP code and the delivery date if you know it."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The furniture and fittings come from Macy’s. Wait until all the cartons are there before booking, because a bed may arrive in more than one shipment."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. New bedroom furniture can mean new pictures and curtain rods too. List those jobs and we’ll look at them together."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us what you ordered, how many pieces are still in boxes and where they are now. Send it through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -394,15 +394,15 @@
 </section>
 <h2 id="gh-topic-2823-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Macy's Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price it by the pieces that still need to be built. If the delivery team has already done part of the job, tell us, and you’ll pay only for the work we agree on.</p>
 <h3>Which areas do you cover for Macy's Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Our area covers Denver, Centennial, Greenwood Village, Aurora and nearby cities. Include your ZIP code and the delivery date if you know it.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The furniture and fittings come from Macy’s. Wait until all the cartons are there before booking, because a bed may arrive in more than one shipment.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. New bedroom furniture can mean new pictures and curtain rods too. List those jobs and we’ll look at them together.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us what you ordered, how many pieces are still in boxes and where they are now. Send it through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Does Room of Choice mean assembled?</h3>
 <p>Not under Macy’s published furniture policy. It describes placement in the room separately from assembly. Your order details are the place to confirm what you purchased.</p>
 <h3>Are you part of Macy’s delivery team?</h3>

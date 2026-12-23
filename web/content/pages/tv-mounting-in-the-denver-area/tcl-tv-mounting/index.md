@@ -76,23 +76,23 @@
   "faq": [
     {
       "question": "How much does TCL TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "The minimum order for TV mounting is $140, even with several TVs. That is $140 per order, not for each screen. We confirm the final price after we check your TCL model, the mount and the wall."
     },
     {
       "question": "Which areas do you cover for TCL TV Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount TCL TVs in Denver, Lakewood, Parker, Centennial and nearby cities. Tell us the floor and your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can use a mount you already own if it suits the weight and hole pattern of your TCL. If it doesn’t, ask us about one that does."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Hanging a second TV, covering the cables or building the TV stand can all go on the same list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the TCL model from the label on the back, the screen size and a photo of where it will go. Our number is {{business.phone}}, or you can use the form on this page."
     },
     {
       "question": "Is the screen size enough for an estimate?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-tcl-logo-commons.png",
       "datePublished": "2026-11-10T19:29:36+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "TCL TV mounting in Denver. Check screen placement, bracket fit and cable clearance with your exact model. Send your wall photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/tcl-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does TCL TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "The minimum order for TV mounting is $140, even with several TVs. That is $140 per order, not for each screen. We confirm the final price after we check your TCL model, the mount and the wall."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Which areas do you cover for TCL TV Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount TCL TVs in Denver, Lakewood, Parker, Centennial and nearby cities. Tell us the floor and your ZIP code."
           }
         },
         {
@@ -352,7 +352,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can use a mount you already own if it suits the weight and hole pattern of your TCL. If it doesn’t, ask us about one that does."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Hanging a second TV, covering the cables or building the TV stand can all go on the same list."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the TCL model from the label on the back, the screen size and a photo of where it will go. Our number is {{business.phone}}, or you can use the form on this page."
           }
         },
         {
@@ -448,15 +448,15 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-tcl-faq"><h2 id="gh-tcl-faq">TCL mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does TCL TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>The minimum order for TV mounting is $140, even with several TVs. That is $140 per order, not for each screen. We confirm the final price after we check your TCL model, the mount and the wall.</p>
 <h3>Which areas do you cover for TCL TV Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount TCL TVs in Denver, Lakewood, Parker, Centennial and nearby cities. Tell us the floor and your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can use a mount you already own if it suits the weight and hole pattern of your TCL. If it doesn’t, ask us about one that does.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Hanging a second TV, covering the cables or building the TV stand can all go on the same list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the TCL model from the label on the back, the screen size and a photo of where it will go. Our number is {{business.phone}}, or you can use the <a href="#request-estimate">form on this page</a>.</p>
 </div><h3>Is the screen size enough for an estimate?</h3>
 <p>Include the full model number as well. It lets us check the correct dimensions and mounting requirements rather than treating every TCL of that size as the same television.</p>
 <h3>Can I use a bracket left by the previous owner?</h3>

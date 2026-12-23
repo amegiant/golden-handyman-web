@@ -81,23 +81,23 @@
   "faq": [
     {
       "question": "How much does Bush Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A single desk is one price, and a desk with a hutch and file cabinet is another. Give us the model numbers and we’ll confirm the total before we open the boxes."
     },
     {
       "question": "Which areas do you cover for Bush Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble Bush furniture in home offices and workplaces across Denver, Centennial, Greenwood Village and the wider metro area."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The panels and hardware come in the Bush cartons. Keep the parts list handy, since it is the quickest way to identify a missing fitting."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the office also needs a whiteboard, a shelf or a file cabinet, add it to the list and we’ll review it with the desk."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Bush model number, the layout you want and your ZIP code. The form on this page is the easiest way, or call {{business.phone}}."
     },
     {
       "question": "Can you assemble a desk with a matching hutch?",
@@ -137,7 +137,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/bush-home-official-logo.webp",
       "datePublished": "2026-11-08T23:28:02+00:00",
-      "dateModified": "2026-12-19T22:13:55+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bush Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/bush-furniture-assembly/#breadcrumb"
@@ -343,7 +343,7 @@
           "name": "How much does Bush Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A single desk is one price, and a desk with a hutch and file cabinet is another. Give us the model numbers and we’ll confirm the total before we open the boxes."
           }
         },
         {
@@ -351,7 +351,7 @@
           "name": "Which areas do you cover for Bush Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble Bush furniture in home offices and workplaces across Denver, Centennial, Greenwood Village and the wider metro area."
           }
         },
         {
@@ -359,7 +359,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The panels and hardware come in the Bush cartons. Keep the parts list handy, since it is the quickest way to identify a missing fitting."
           }
         },
         {
@@ -367,7 +367,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the office also needs a whiteboard, a shelf or a file cabinet, add it to the list and we’ll review it with the desk."
           }
         },
         {
@@ -375,7 +375,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Bush model number, the layout you want and your ZIP code. The form on this page is the easiest way, or call {{business.phone}}."
           }
         },
         {
@@ -441,15 +441,15 @@
 </section>
 <h2 id="gh-topic-3145-3">Bush furniture assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Bush Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A single desk is one price, and a desk with a hutch and file cabinet is another. Give us the model numbers and we’ll confirm the total before we open the boxes.</p>
 <h3>Which areas do you cover for Bush Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble Bush furniture in home offices and workplaces across Denver, Centennial, Greenwood Village and the wider metro area.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The panels and hardware come in the Bush cartons. Keep the parts list handy, since it is the quickest way to identify a missing fitting.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the office also needs a whiteboard, a shelf or a file cabinet, add it to the list and we’ll review it with the desk.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Bush model number, the layout you want and your ZIP code. The <a href="#request-estimate">form on this page</a> is the easiest way, or call {{business.phone}}.</p>
 </div><h3>Can you assemble a desk with a matching hutch?</h3>
 <p>Send the model references for both and the supplied instructions. We review whether they are intended to fit together, the work area and the required securing steps before agreeing on the job. A similar finish or collection name alone does not confirm compatibility.</p>
 <h3>Can an L-shaped desk face either way?</h3>

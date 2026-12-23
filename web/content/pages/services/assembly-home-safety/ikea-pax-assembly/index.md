@@ -82,23 +82,23 @@
   "faq": [
     {
       "question": "How much does IKEA PAX Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of frames, the type of doors and the drawers inside make up the price. Send your PAX plan and we’ll confirm the cost before assembly."
     },
     {
       "question": "Which areas do you cover for IKEA PAX Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble PAX in Denver, Greenwood Village, Englewood, Aurora and other nearby cities. For an apartment, tell us about the elevator."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the PAX frames, doors and interior parts. We don’t cut panels or make fillers, so check that the plan fits the wall before you order."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you have a MALM dresser or a set of KALLAX shelves waiting too, put them on the same list as the wardrobe."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the planner drawing or order list, your ceiling height and a photo of the wall. The form on this page is best for this, or call {{business.phone}}."
     },
     {
       "question": "Why does the exact PAX frame version matter?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "datePublished": "2026-10-24T05:51:18+00:00",
-      "dateModified": "2026-12-19T22:14:38+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "IKEA PAX Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/ikea-pax-assembly/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does IKEA PAX Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of frames, the type of doors and the drawers inside make up the price. Send your PAX plan and we’ll confirm the cost before assembly."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for IKEA PAX Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble PAX in Denver, Greenwood Village, Englewood, Aurora and other nearby cities. For an apartment, tell us about the elevator."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the PAX frames, doors and interior parts. We don’t cut panels or make fillers, so check that the plan fits the wall before you order."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you have a MALM dresser or a set of KALLAX shelves waiting too, put them on the same list as the wardrobe."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the planner drawing or order list, your ceiling height and a photo of the wall. The form on this page is best for this, or call {{business.phone}}."
           }
         },
         {
@@ -457,15 +457,15 @@
 </section>
 <section><h2 id="gh-topic-2776-5">IKEA PAX Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does IKEA PAX Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of frames, the type of doors and the drawers inside make up the price. Send your PAX plan and we’ll confirm the cost before assembly.</p>
 <h3>Which areas do you cover for IKEA PAX Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble PAX in Denver, Greenwood Village, Englewood, Aurora and other nearby cities. For an apartment, tell us about the elevator.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the PAX frames, doors and interior parts. We don’t cut panels or make fillers, so check that the plan fits the wall before you order.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you have a MALM dresser or a set of KALLAX shelves waiting too, put them on the same list as the wardrobe.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the planner drawing or order list, your ceiling height and a photo of the wall. The <a href="#request-estimate">form on this page</a> is best for this, or call {{business.phone}}.</p>
 </div><h3>Why does the exact PAX frame version matter?</h3>
 <p>PAX construction has changed over time. Older and newer frames can use different assembly steps and fittings. The instructions for the supplied article number determine the method, required space and attachment details; a video for another version is not enough to confirm them.</p> <h3>What should I send from my PAX order?</h3>
 <p>The planner layout or order list, including frames, doors and interiors. Add the room dimensions you know and where the wardrobe will stand.</p> <h3>Does the room need preparation?</h3>

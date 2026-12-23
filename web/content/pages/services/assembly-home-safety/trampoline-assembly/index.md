@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Trampoline Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Size and accessories make the difference. A frame with a net and padding takes longer than the frame alone, and we’ll confirm the price once we know your model."
     },
     {
       "question": "Which areas do you cover for Trampoline Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We set up trampolines in Denver, Parker, Littleton, Lakewood and around the metro area. Tell us if the yard slopes."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the trampoline with its springs, mat, net and pads. For a used one, lay out the parts first so we can see what is missing."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If a playset or hoop is waiting in the garage too, add it. We’ll look at the space each one needs."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the brand and size, a photo of the yard and your ZIP code using the form on this page, or call {{business.phone}}."
     },
     {
       "question": "Does assembly include preparing the ground?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:20:26+00:00",
-      "dateModified": "2026-12-19T22:21:46+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Trampoline assembly in Denver and nearby, including the frame and supplied enclosure. Share kit details and location for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/trampoline-assembly/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Trampoline Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Size and accessories make the difference. A frame with a net and padding takes longer than the frame alone, and we’ll confirm the price once we know your model."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Trampoline Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We set up trampolines in Denver, Parker, Littleton, Lakewood and around the metro area. Tell us if the yard slopes."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the trampoline with its springs, mat, net and pads. For a used one, lay out the parts first so we can see what is missing."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If a playset or hoop is waiting in the garage too, add it. We’ll look at the space each one needs."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the brand and size, a photo of the yard and your ZIP code using the form on this page, or call {{business.phone}}."
           }
         },
         {
@@ -446,15 +446,15 @@
 </section>
 <h2 id="gh-topic-1991-4">Trampoline Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Trampoline Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Size and accessories make the difference. A frame with a net and padding takes longer than the frame alone, and we’ll confirm the price once we know your model.</p>
 <h3>Which areas do you cover for Trampoline Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We set up trampolines in Denver, Parker, Littleton, Lakewood and around the metro area. Tell us if the yard slopes.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the trampoline with its springs, mat, net and pads. For a used one, lay out the parts first so we can see what is missing.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If a playset or hoop is waiting in the garage too, add it. We’ll look at the space each one needs.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the brand and size, a photo of the yard and your ZIP code using the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}.</p>
 </div><h3>Does assembly include preparing the ground?</h3>
 <p>No. Site preparation is separate. The location must meet the product’s placement and clearance requirements. Assembly does not include leveling, excavation or converting an unsuitable location into a suitable one.</p>
 <h3>Can an unfinished trampoline be completed?</h3>

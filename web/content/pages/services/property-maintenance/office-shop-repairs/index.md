@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Office and Shop Repairs cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We go through your list and price the work by task. Once you know the total and agree to it, we set the date."
     },
     {
       "question": "Which areas do you cover for Office and Shop Repairs?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Shops and offices in Denver, Centennial, Aurora, Littleton and nearby cities can send us a list. Tell us your opening hours along with the ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "It depends on the task, so the estimate shows it line by line. Tell us what you already have on site, such as spare handles or paint."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "That is the best way to do it. Walk through the space, write down each small repair and mark what is urgent."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send your repair list with a photo of each item and the best time to get in. The form on this page or a call to {{business.phone}} will do."
     },
     {
       "question": "Can the work fit around our business access times?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:43:10+00:00",
-      "dateModified": "2026-12-19T21:17:31+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office and shop repairs in Denver and nearby for walls, hardware and mounting. Share your task list and access details for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-shop-repairs/#breadcrumb"
@@ -352,7 +352,7 @@
           "name": "How much does Office and Shop Repairs cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We go through your list and price the work by task. Once you know the total and agree to it, we set the date."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Which areas do you cover for Office and Shop Repairs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Shops and offices in Denver, Centennial, Aurora, Littleton and nearby cities can send us a list. Tell us your opening hours along with the ZIP code."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "It depends on the task, so the estimate shows it line by line. Tell us what you already have on site, such as spare handles or paint."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "That is the best way to do it. Walk through the space, write down each small repair and mark what is urgent."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send your repair list with a photo of each item and the best time to get in. The form on this page or a call to {{business.phone}} will do."
           }
         },
         {
@@ -467,15 +467,15 @@
 </section>
 <h2 id="gh-topic-2102-5">Office &amp; Shop Repairs questions</h2>
 <div class="gh-added-faq"><h3>How much does Office and Shop Repairs cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We go through your list and price the work by task. Once you know the total and agree to it, we set the date.</p>
 <h3>Which areas do you cover for Office and Shop Repairs?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Shops and offices in Denver, Centennial, Aurora, Littleton and nearby cities can send us a list. Tell us your opening hours along with the ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>It depends on the task, so the estimate shows it line by line. Tell us what you already have on site, such as spare handles or paint.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>That is the best way to do it. Walk through the space, write down each small repair and mark what is urgent.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send your repair list with a photo of each item and the best time to get in. The <a href="#request-estimate">form on this page</a> or a call to {{business.phone}} will do.</p>
 </div><h3>Can the work fit around our business access times?</h3>
 <p>We can discuss the available access windows and priorities before scheduling. A requested time is confirmed with the actual scope.</p>
 <h3>Does this include building systems or cleaning?</h3>

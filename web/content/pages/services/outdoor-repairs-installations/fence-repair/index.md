@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Fence Repair cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A few loose boards cost less than a leaning section with a bad post. We look at the damage and the posts, then agree on the price with you before we start."
     },
     {
       "question": "Which areas do you cover for Fence Repair?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We repair fences in Denver, Aurora, Lakewood, Littleton and nearby cities. If the fence is shared, talk to your neighbor before we come."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "New boards or posts are listed in your estimate if the repair needs them. Send a photo of a good section so we can see the style, and tell us if you have spare pieces."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A gate that sags is often part of the same problem. You can also ask about painting the repaired section."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take one photo of the whole side and one of the damage, and tell us roughly how many feet need work. The form on this page is open any time. For questions, call {{business.phone}}."
     },
     {
       "question": "Can one damaged section be repaired?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Fence-Repair-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:33:26+00:00",
-      "dateModified": "2026-12-19T22:27:05+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Get an estimate for loose boards or a damaged fence section in Denver or Golden. Share photos of the posts and access, and flag any gate issues.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/fence-repair/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Fence Repair cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A few loose boards cost less than a leaning section with a bad post. We look at the damage and the posts, then agree on the price with you before we start."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Fence Repair?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We repair fences in Denver, Aurora, Lakewood, Littleton and nearby cities. If the fence is shared, talk to your neighbor before we come."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "New boards or posts are listed in your estimate if the repair needs them. Send a photo of a good section so we can see the style, and tell us if you have spare pieces."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A gate that sags is often part of the same problem. You can also ask about painting the repaired section."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take one photo of the whole side and one of the damage, and tell us roughly how many feet need work. The form on this page is open any time. For questions, call {{business.phone}}."
           }
         },
         {
@@ -454,15 +454,15 @@
 </section>
 <h2 id="gh-topic-2087-7">Fence repair questions</h2>
 <div class="gh-added-faq"><h3>How much does Fence Repair cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A few loose boards cost less than a leaning section with a bad post. We look at the damage and the posts, then agree on the price with you before we start.</p>
 <h3>Which areas do you cover for Fence Repair?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We repair fences in Denver, Aurora, Lakewood, Littleton and nearby cities. If the fence is shared, talk to your neighbor before we come.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>New boards or posts are listed in your estimate if the repair needs them. Send a photo of a good section so we can see the style, and tell us if you have spare pieces.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A gate that sags is often part of the same problem. You can also ask about painting the repaired section.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the area and how to reach it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take one photo of the whole side and one of the damage, and tell us roughly how many feet need work. The <a href="#request-estimate">form on this page</a> is open any time. For questions, call {{business.phone}}.</p>
 </div> <h3>Can one damaged section be repaired?</h3> <p>A limited repair may be suitable when the surrounding fence can support it. We review the damaged pieces, posts and neighboring section before confirming the work, rather than assuming the entire fence needs replacing.</p> <h3>Can a leaning section be repaired?</h3> <p>It depends on the supporting posts and surrounding condition. A surface fix does not necessarily correct damaged or moving supports. Describe the lean and any loose or broken pieces so the cause can be assessed.</p> <h3>How much will the repair cost?</h3> <p>We’ll discuss the work and pricing with you. The affected area, its supporting structure, replacement pieces and access help define the scope. Any removal or debris handling is discussed separately before the job is agreed.</p> <h3>Does this service include a new fence or a full rebuild?</h3> <p>No. This service covers agreed repairs to an existing fence, not a complete new fence or rebuild. Describe the extent of the damage so we can review whether it fits a limited repair.</p> <h3>Are painting and debris removal included?</h3> <p>They are separate items to discuss for the agreed job. If the fence also needs finishing, see <a href="/services/renovation-property-improvements/fence-painting/">fence painting</a>. Include any removal or cleanup needs in your request.</p> <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

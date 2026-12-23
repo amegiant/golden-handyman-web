@@ -96,23 +96,23 @@
   "faq": [
     {
       "question": "How much does Interior Door Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Hanging a new slab in a good frame is different from fitting a full prehung door. We count the doors, look at the openings and confirm the price before we start."
     },
     {
       "question": "Which areas do you cover for Interior Door Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install interior doors in Denver, Centennial, Littleton, Aurora and nearby cities. Add your ZIP code and the number of doors."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Send us the opening sizes before you order the doors. Handles, hinges and trim may or may not come with them, so we list what is included in the estimate."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. New handles, door stops or paint for the trim can be planned with the doors. Tell us which rooms."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Measure one opening, take photos with the old door open and closed, and tell us which way it should swing. The form on this page is open any time. For questions, call {{business.phone}}."
     },
     {
       "question": "Should I buy a slab or a prehung interior door?",
@@ -152,7 +152,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Door-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-13T08:25:41+00:00",
-      "dateModified": "2026-12-09T12:46:24+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Interior Door Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/interior-door-installation/#breadcrumb"
@@ -358,7 +358,7 @@
           "name": "How much does Interior Door Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Hanging a new slab in a good frame is different from fitting a full prehung door. We count the doors, look at the openings and confirm the price before we start."
           }
         },
         {
@@ -366,7 +366,7 @@
           "name": "Which areas do you cover for Interior Door Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install interior doors in Denver, Centennial, Littleton, Aurora and nearby cities. Add your ZIP code and the number of doors."
           }
         },
         {
@@ -374,7 +374,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Send us the opening sizes before you order the doors. Handles, hinges and trim may or may not come with them, so we list what is included in the estimate."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. New handles, door stops or paint for the trim can be planned with the doors. Tell us which rooms."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Measure one opening, take photos with the old door open and closed, and tell us which way it should swing. The form on this page is open any time. For questions, call {{business.phone}}."
           }
         },
         {
@@ -458,15 +458,15 @@
 </section>
 <h2 id="gh-topic-2611-5">Interior door installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Interior Door Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Hanging a new slab in a good frame is different from fitting a full prehung door. We count the doors, look at the openings and confirm the price before we start.</p>
 <h3>Which areas do you cover for Interior Door Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install interior doors in Denver, Centennial, Littleton, Aurora and nearby cities. Add your ZIP code and the number of doors.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Send us the opening sizes before you order the doors. Handles, hinges and trim may or may not come with them, so we list what is included in the estimate.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. New handles, door stops or paint for the trim can be planned with the doors. Tell us which rooms.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Measure one opening, take photos with the old door open and closed, and tell us which way it should swing. The <a href="#request-estimate">form on this page</a> is open any time. For questions, call {{business.phone}}.</p>
 </div><h3>Should I buy a slab or a prehung interior door?</h3>
 <p>A slab is the door itself; a prehung unit includes a frame. A sound existing frame may suit a slab replacement, but its dimensions, hinge positions and latch location still need checking. Send photos of the full opening and hinge side before ordering if you are unsure.</p>
 <h3>What details help you prepare an estimate?</h3>

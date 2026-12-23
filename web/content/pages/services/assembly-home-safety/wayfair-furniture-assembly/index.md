@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Wayfair Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Wayfair sells many brands, so the price depends on the exact piece. Send the listing and we’ll confirm your cost before we start."
     },
     {
       "question": "Which areas do you cover for Wayfair Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We cover Denver, Littleton, Parker, Greenwood Village and the wider metro area. If your building needs a move-in slot, tell us when you send the ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Everything should be in the Wayfair boxes. If a part is missing, report it to Wayfair and let us know, so we don’t book the visit too early."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A patio set, a bed and a bookcase for the office can all be on one list. Tell us what matters most to you."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Wayfair link and the size or color you received, plus your ZIP code. The form on this page is the simplest way, or call {{business.phone}}."
     },
     {
       "question": "Can I enquire if the instruction booklet is missing?Yes. You can ask about the assembly before finding the booklet. The correct instructions still need to be identified before the affected work can proceed; another item's guide is not automatically suitable.Can you continue an unfinished Wayfair assembly?Often, yes. We review the remaining work and any parts concerns before confirming how to continue. A product link or photo is helpful if available.Does delivery mean the item is already assembled?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b22-official-brand-logo.png",
       "datePublished": "2026-10-24T07:32:47+00:00",
-      "dateModified": "2026-12-19T21:13:30+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Wayfair furniture assembly in Denver and nearby for beds, desks and storage. Share product links and quantities for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/wayfair-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Wayfair Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Wayfair sells many brands, so the price depends on the exact piece. Send the listing and we’ll confirm your cost before we start."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Wayfair Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We cover Denver, Littleton, Parker, Greenwood Village and the wider metro area. If your building needs a move-in slot, tell us when you send the ZIP code."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Everything should be in the Wayfair boxes. If a part is missing, report it to Wayfair and let us know, so we don’t book the visit too early."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A patio set, a bed and a bookcase for the office can all be on one list. Tell us what matters most to you."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Wayfair link and the size or color you received, plus your ZIP code. The form on this page is the simplest way, or call {{business.phone}}."
           }
         },
         {
@@ -421,15 +421,15 @@
 </section>
 <h2 id="gh-topic-2833-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Wayfair Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Wayfair sells many brands, so the price depends on the exact piece. Send the listing and we’ll confirm your cost before we start.</p>
 <h3>Which areas do you cover for Wayfair Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We cover Denver, Littleton, Parker, Greenwood Village and the wider metro area. If your building needs a move-in slot, tell us when you send the ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Everything should be in the Wayfair boxes. If a part is missing, report it to Wayfair and let us know, so we don’t book the visit too early.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A patio set, a bed and a bookcase for the office can all be on one list. Tell us what matters most to you.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Wayfair link and the size or color you received, plus your ZIP code. The <a href="#request-estimate">form on this page</a> is the simplest way, or call {{business.phone}}.</p>
 </div><h3>Can I enquire if the instruction booklet is missing?</h3>
 <p>Yes. You can ask about the assembly before finding the booklet. The correct instructions still need to be identified before the affected work can proceed; another item’s guide is not automatically suitable.</p>
 <h3>Can you continue an unfinished Wayfair assembly?</h3>

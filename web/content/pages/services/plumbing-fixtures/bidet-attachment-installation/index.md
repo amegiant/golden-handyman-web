@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Bidet Attachment Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A simple cold-water attachment is a small job. Warm-water and electric models need more checks, so tell us which one you have and we’ll confirm the price."
     },
     {
       "question": "Which areas do you cover for Bidet Attachment Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install bidets in Denver, Greenwood Village, Aurora, Lakewood and nearby cities. Your ZIP code and the model are a good start."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the bidet with its hose and fittings. An electric seat needs a suitable outlet close by, and we don’t add outlets."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the toilet also runs or rocks, tell us, because it is better to sort that out before the bidet goes on."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the bidet model and photos of the toilet, the seat bolts and the shutoff valve. Fill in the form on this page, or call {{business.phone}} if that is easier."
     },
     {
       "question": "Can you install a warm-water attachment?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:27:14+00:00",
-      "dateModified": "2026-12-19T21:14:40+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bidet attachment installation in Denver and nearby. We review the model, seat fit and existing connections. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/bidet-attachment-installation/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Bidet Attachment Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A simple cold-water attachment is a small job. Warm-water and electric models need more checks, so tell us which one you have and we’ll confirm the price."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Bidet Attachment Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install bidets in Denver, Greenwood Village, Aurora, Lakewood and nearby cities. Your ZIP code and the model are a good start."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the bidet with its hose and fittings. An electric seat needs a suitable outlet close by, and we don’t add outlets."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the toilet also runs or rocks, tell us, because it is better to sort that out before the bidet goes on."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the bidet model and photos of the toilet, the seat bolts and the shutoff valve. Fill in the form on this page, or call {{business.phone}} if that is easier."
           }
         },
         {
@@ -452,15 +452,15 @@
 </section>
 <h2 id="gh-topic-2314-5">Bidet installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Bidet Attachment Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A simple cold-water attachment is a small job. Warm-water and electric models need more checks, so tell us which one you have and we’ll confirm the price.</p>
 <h3>Which areas do you cover for Bidet Attachment Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install bidets in Denver, Greenwood Village, Aurora, Lakewood and nearby cities. Your ZIP code and the model are a good start.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the bidet with its hose and fittings. An electric seat needs a suitable outlet close by, and we don’t add outlets.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the toilet also runs or rocks, tell us, because it is better to sort that out before the bidet goes on.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the bidet model and photos of the toilet, the seat bolts and the shutoff valve. Fill in the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} if that is easier.</p>
 </div><h3>Can you install a warm-water attachment?</h3>
 <p>We assess the exact product and suitable existing water connection, including the hose route and supplied fittings. Warm-water models are not automatically compatible with every bathroom. New pipework, access holes or changes to the plumbing are not included in this attachment installation.</p>
 <h3>Does an electric bidet seat installation include a new outlet?</h3>
