@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Bath and Shower Caulking cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The length of the joints and the condition of the old caulk set the price. Tell us which edges are cracked and we’ll confirm it before we start."
     },
     {
       "question": "Which areas do you cover for Bath and Shower Caulking?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We renew caulk in bathrooms across Denver, Greenwood Village, Aurora, Lakewood and nearby. If it is your only shower, tell us so we can plan the drying time with you."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We settle the sealant with you before the job, since it has to suit a wet area. Let us know if you want a certain color or already have a tube."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A dripping showerhead, a loose towel bar or a shower rod can be looked at on the same visit."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take a photo of the worst joint and one of the whole tub or shower, and send them with your ZIP code. Fill in the form on this page, or call {{business.phone}} if that is easier."
     },
     {
       "question": "Can new sealant go straight over the old bead?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:44:19+00:00",
-      "dateModified": "2026-12-09T13:07:18+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bath and Shower Caulking in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/bath-shower-caulking/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Bath and Shower Caulking cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The length of the joints and the condition of the old caulk set the price. Tell us which edges are cracked and we’ll confirm it before we start."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Bath and Shower Caulking?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We renew caulk in bathrooms across Denver, Greenwood Village, Aurora, Lakewood and nearby. If it is your only shower, tell us so we can plan the drying time with you."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We settle the sealant with you before the job, since it has to suit a wet area. Let us know if you want a certain color or already have a tube."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A dripping showerhead, a loose towel bar or a shower rod can be looked at on the same visit."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take a photo of the worst joint and one of the whole tub or shower, and send them with your ZIP code. Fill in the form on this page, or call {{business.phone}} if that is easier."
           }
         },
         {
@@ -453,15 +453,15 @@
 </section>
 <h2 id="gh-topic-2019-5">Bath &amp; Shower Caulking questions</h2>
 <div class="gh-added-faq"><h3>How much does Bath and Shower Caulking cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The length of the joints and the condition of the old caulk set the price. Tell us which edges are cracked and we’ll confirm it before we start.</p>
 <h3>Which areas do you cover for Bath and Shower Caulking?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We renew caulk in bathrooms across Denver, Greenwood Village, Aurora, Lakewood and nearby. If it is your only shower, tell us so we can plan the drying time with you.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We settle the sealant with you before the job, since it has to suit a wet area. Let us know if you want a certain color or already have a tube.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A dripping showerhead, a loose towel bar or a shower rod can be looked at on the same visit.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take a photo of the worst joint and one of the whole tub or shower, and send them with your ZIP code. Fill in the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} if that is easier.</p>
 </div><h3>Can new sealant go straight over the old bead?</h3>
 <p>Covering failing caulk can leave a poor bond underneath. The selected joint needs old material and residue removed, then a clean, dry surface for the new sealant. Tell us if the tub or surround has been refinished so the preparation method can be checked against that finish.</p>
 <h3>How soon can I use the shower afterward?</h3>

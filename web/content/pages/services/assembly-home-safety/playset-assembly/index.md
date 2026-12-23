@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Playset Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Playsets run from a simple swing frame to a large tower with a slide. We look at the kit and the yard, then confirm the price before we unpack it."
     },
     {
       "question": "Which areas do you cover for Playset Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We build playsets in Denver, Parker, Aurora, Centennial and nearby cities. Tell us how wide the side gate is, because the boxes are long."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the kit. Leveling the ground and the soft surface under the swings are separate, so have the spot ready before assembly day."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A trampoline, a basketball hoop or a fence repair can be on the same backyard list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the playset link and a wide photo of the yard, and tell us if you are missing any boxes. The form on this page works well, or call {{business.phone}}."
     },
     {
       "question": "Does assembly include leveling the ground?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T08:06:33+00:00",
-      "dateModified": "2026-12-19T22:22:04+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Playset assembly in Denver and nearby for selected kits. Share your product link and location for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/playset-assembly/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Playset Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Playsets run from a simple swing frame to a large tower with a slide. We look at the kit and the yard, then confirm the price before we unpack it."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Playset Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We build playsets in Denver, Parker, Aurora, Centennial and nearby cities. Tell us how wide the side gate is, because the boxes are long."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the kit. Leveling the ground and the soft surface under the swings are separate, so have the spot ready before assembly day."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A trampoline, a basketball hoop or a fence repair can be on the same backyard list."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the playset link and a wide photo of the yard, and tell us if you are missing any boxes. The form on this page works well, or call {{business.phone}}."
           }
         },
         {
@@ -442,15 +442,15 @@
 </section>
 <section id="questions"><h2 id="gh-topic-2845-6">Questions about playset assembly</h2>
 <div class="gh-added-faq"><h3>How much does Playset Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Playsets run from a simple swing frame to a large tower with a slide. We look at the kit and the yard, then confirm the price before we unpack it.</p>
 <h3>Which areas do you cover for Playset Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We build playsets in Denver, Parker, Aurora, Centennial and nearby cities. Tell us how wide the side gate is, because the boxes are long.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the kit. Leveling the ground and the soft surface under the swings are separate, so have the spot ready before assembly day.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A trampoline, a basketball hoop or a fence repair can be on the same backyard list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the playset link and a wide photo of the yard, and tell us if you are missing any boxes. The <a href="#request-estimate">form on this page</a> works well, or call {{business.phone}}.</p>
 </div><h3>Does assembly include leveling the ground?</h3>
 <p>No. The location needs to be suitably prepared for the selected kit. Assembly does not include groundworks or establish that an unsuitable site can be used.</p>
 <h3>Can you assess a used or unfinished playset?</h3>

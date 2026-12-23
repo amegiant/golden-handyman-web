@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Cabinet Child Lock Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of doors and drawers matters most, along with the type of lock. Tell us the count and send the product link, and we’ll confirm the price before fitting anything."
     },
     {
       "question": "Which areas do you cover for Cabinet Child Lock Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We help families in Denver, Centennial, Parker, Littleton and nearby. Add your ZIP code to the request."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "If you already have the locks, tell us the brand and how many are in the pack. If you are still choosing, send a link first so we can check that they suit your cabinets."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, and it is a good time to anchor a dresser or fix a loose cabinet hinge. Put everything that worries you on one list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Count the doors and drawers, take a photo with one of them open, and send both through the form on this page with your ZIP code. You can also call {{business.phone}}."
     },
     {
       "question": "Can you install locks I already own?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:26:42+00:00",
-      "dateModified": "2026-12-09T13:12:41+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Child Lock Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/cabinet-child-locks/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Cabinet Child Lock Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of doors and drawers matters most, along with the type of lock. Tell us the count and send the product link, and we’ll confirm the price before fitting anything."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Cabinet Child Lock Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We help families in Denver, Centennial, Parker, Littleton and nearby. Add your ZIP code to the request."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "If you already have the locks, tell us the brand and how many are in the pack. If you are still choosing, send a link first so we can check that they suit your cabinets."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, and it is a good time to anchor a dresser or fix a loose cabinet hinge. Put everything that worries you on one list."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Count the doors and drawers, take a photo with one of them open, and send both through the form on this page with your ZIP code. You can also call {{business.phone}}."
           }
         },
         {
@@ -465,15 +465,15 @@
 </section>
 <h2 id="gh-topic-1998-5">Cabinet Child Locks questions</h2>
 <div class="gh-added-faq"><h3>How much does Cabinet Child Lock Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of doors and drawers matters most, along with the type of lock. Tell us the count and send the product link, and we’ll confirm the price before fitting anything.</p>
 <h3>Which areas do you cover for Cabinet Child Lock Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We help families in Denver, Centennial, Parker, Littleton and nearby. Add your ZIP code to the request.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>If you already have the locks, tell us the brand and how many are in the pack. If you are still choosing, send a link first so we can check that they suit your cabinets.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, and it is a good time to anchor a dresser or fix a loose cabinet hinge. Put everything that worries you on one list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Count the doors and drawers, take a photo with one of them open, and send both through the <a href="#request-estimate">form on this page</a> with your ZIP code. You can also call {{business.phone}}.</p>
 </div><h3>Can you install locks I already own?</h3>
 <p>Yes. We’ll check that the locks suit the cabinet and mounting surface before fitting them.</p>
 <h3>Will the locks fix a door that does not close?</h3>

@@ -95,23 +95,23 @@
   "faq": [
     {
       "question": "How much does Sticking Door Adjustment cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A small hinge adjustment costs less than a door that needs repair work around the frame. We look at where it rubs, then confirm the price before doing anything."
     },
     {
       "question": "Which areas do you cover for Sticking Door Adjustment?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We adjust doors in Denver, Centennial, Littleton, Englewood and nearby cities. Older homes are fine, just tell us how long the door has been sticking."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Often there is nothing for you to buy. If the hinges or the strike plate turn out to be worn, we’ll tell you what is needed before we replace it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Walk through the house and note every door that rubs, squeaks or won’t latch. We can check them in one go."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us where the door sticks and send a photo of the gap at the top and the latch side. Send it with the form on this page, or call {{business.phone}} to talk it over."
     },
     {
       "question": "Can a door that rubs be adjusted without replacing it?",
@@ -155,7 +155,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:47:09+00:00",
-      "dateModified": "2026-12-19T22:22:58+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sticking door adjustment in Denver, Centennial and Aurora. We check rubbing and latching trouble. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/sticking-door-adjustment/#breadcrumb"
@@ -361,7 +361,7 @@
           "name": "How much does Sticking Door Adjustment cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A small hinge adjustment costs less than a door that needs repair work around the frame. We look at where it rubs, then confirm the price before doing anything."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Which areas do you cover for Sticking Door Adjustment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We adjust doors in Denver, Centennial, Littleton, Englewood and nearby cities. Older homes are fine, just tell us how long the door has been sticking."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Often there is nothing for you to buy. If the hinges or the strike plate turn out to be worn, we’ll tell you what is needed before we replace it."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Walk through the house and note every door that rubs, squeaks or won’t latch. We can check them in one go."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us where the door sticks and send a photo of the gap at the top and the latch side. Send it with the form on this page, or call {{business.phone}} to talk it over."
           }
         },
         {
@@ -470,15 +470,15 @@
 </section>
 <h2 id="gh-topic-2025-5">Sticking door adjustment questions</h2>
 <div class="gh-added-faq"><h3>How much does Sticking Door Adjustment cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A small hinge adjustment costs less than a door that needs repair work around the frame. We look at where it rubs, then confirm the price before doing anything.</p>
 <h3>Which areas do you cover for Sticking Door Adjustment?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We adjust doors in Denver, Centennial, Littleton, Englewood and nearby cities. Older homes are fine, just tell us how long the door has been sticking.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Often there is nothing for you to buy. If the hinges or the strike plate turn out to be worn, we’ll tell you what is needed before we replace it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Walk through the house and note every door that rubs, squeaks or won’t latch. We can check them in one go.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the door or window and its frame, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us where the door sticks and send a photo of the gap at the top and the latch side. Send it with the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} to talk it over.</p>
 </div><h3>Can a door that rubs be adjusted without replacing it?</h3>
 <p>It may be possible when the door, frame and attachment points remain suitable. We check where it touches, the gaps around it, hinge movement and latch alignment before choosing an adjustment. A damaged door or frame may need a separate repair or replacement rather than a change in position.</p>
 <h3>Why does my door stick only at certain times of year?</h3>

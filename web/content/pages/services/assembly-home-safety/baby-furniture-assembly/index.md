@@ -84,23 +84,23 @@
   "faq": [
     {
       "question": "How much does Nursery and Baby Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Send us the exact crib, dresser or changing table and we’ll price that. If a piece needs a wall restraint, we’ll go over that and its cost with you before the visit."
     },
     {
       "question": "Which areas do you cover for Nursery and Baby Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We come to homes in Denver, Littleton, Lakewood, Centennial and the surrounding area. Your ZIP code is enough to check."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We use only the parts made for your model, which should be in the box. We don’t swap in other hardware on a crib, so a missing piece has to come from the manufacturer first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A nursery list might include the crib, the dresser, a shelf and blackout curtains. Send it all at once and tell us which piece you need first."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the model name or link for each nursery item and say whether it is new or already partly built. Then send the form on this page or call us at {{business.phone}}."
     },
     {
       "question": "Can you assemble used or partly assembled furniture?",
@@ -132,7 +132,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T07:51:40+00:00",
-      "dateModified": "2026-12-19T22:13:48+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Nursery and Baby Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/baby-furniture-assembly/#breadcrumb"
@@ -338,7 +338,7 @@
           "name": "How much does Nursery and Baby Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Send us the exact crib, dresser or changing table and we’ll price that. If a piece needs a wall restraint, we’ll go over that and its cost with you before the visit."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Which areas do you cover for Nursery and Baby Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We come to homes in Denver, Littleton, Lakewood, Centennial and the surrounding area. Your ZIP code is enough to check."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We use only the parts made for your model, which should be in the box. We don’t swap in other hardware on a crib, so a missing piece has to come from the manufacturer first."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A nursery list might include the crib, the dresser, a shelf and blackout curtains. Send it all at once and tell us which piece you need first."
           }
         },
         {
@@ -370,7 +370,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the model name or link for each nursery item and say whether it is new or already partly built. Then send the form on this page or call us at {{business.phone}}."
           }
         },
         {
@@ -422,15 +422,15 @@
 </section>
 <h2 id="gh-topic-2836-5">Baby Furniture Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Nursery and Baby Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Send us the exact crib, dresser or changing table and we’ll price that. If a piece needs a wall restraint, we’ll go over that and its cost with you before the visit.</p>
 <h3>Which areas do you cover for Nursery and Baby Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We come to homes in Denver, Littleton, Lakewood, Centennial and the surrounding area. Your ZIP code is enough to check.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We use only the parts made for your model, which should be in the box. We don’t swap in other hardware on a crib, so a missing piece has to come from the manufacturer first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A nursery list might include the crib, the dresser, a shelf and blackout curtains. Send it all at once and tell us which piece you need first.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the model name or link for each nursery item and say whether it is new or already partly built. Then send the <a href="#request-estimate">form on this page</a> or call us at {{business.phone}}.</p>
 </div> <h3>Can you assemble used or partly assembled furniture?</h3>
 <p>We can review the exact model, condition and available instructions. A used crib is not automatically suitable just because its pieces appear to fit.</p> <h3>Can several nursery items be included?</h3>
 <p>Yes, list them together. Each product and any separate restraint work will be reviewed before the scope is agreed.</p> <h3>What if a part or manual is missing?</h3>

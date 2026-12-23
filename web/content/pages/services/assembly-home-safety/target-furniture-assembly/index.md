@@ -64,23 +64,23 @@
   "faq": [
     {
       "question": "How much does Target Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Most Target pieces are flat-packed, so the number of items sets the price. Send the list and we’ll confirm the total before we open the first box."
     },
     {
       "question": "Which areas do you cover for Target Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble Target furniture in Denver, Englewood, Littleton, Aurora and nearby. For student housing or an apartment, tell us where we can park."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The furniture and hardware come in the Target box. If a panel is chipped or a bag of screws is missing, take it up with Target before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Furnishing a new place usually means shelves, curtains and pictures as well. Put it all in one message."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Target links and quantities and say what is already started. The form on this page is open any time, or call {{business.phone}}."
     },
     {
       "question": "Can I request a whole room of furniture?Yes. Send the items together with quantities. We will discuss the full project so the bed, dresser and other pieces are not treated as unrelated requests.Can the dresser be anchored too?Yes. If the manufacturer requires anti-tip anchoring, it must be completed before the furniture is considered ready for use. We can discuss its scope and price separately, but required anchoring is not an optional safety step.Does Room of Choice delivery mean the furniture is assembled?",
@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:31:04+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Target Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/target-furniture-assembly/#breadcrumb"
@@ -306,7 +306,7 @@
           "name": "How much does Target Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Most Target pieces are flat-packed, so the number of items sets the price. Send the list and we’ll confirm the total before we open the first box."
           }
         },
         {
@@ -314,7 +314,7 @@
           "name": "Which areas do you cover for Target Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble Target furniture in Denver, Englewood, Littleton, Aurora and nearby. For student housing or an apartment, tell us where we can park."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The furniture and hardware come in the Target box. If a panel is chipped or a bag of screws is missing, take it up with Target before the visit."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Furnishing a new place usually means shelves, curtains and pictures as well. Put it all in one message."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Target links and quantities and say what is already started. The form on this page is open any time, or call {{business.phone}}."
           }
         },
         {
@@ -394,15 +394,15 @@
 </section>
 <h2 id="gh-topic-2829-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Target Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Most Target pieces are flat-packed, so the number of items sets the price. Send the list and we’ll confirm the total before we open the first box.</p>
 <h3>Which areas do you cover for Target Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble Target furniture in Denver, Englewood, Littleton, Aurora and nearby. For student housing or an apartment, tell us where we can park.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The furniture and hardware come in the Target box. If a panel is chipped or a bag of screws is missing, take it up with Target before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Furnishing a new place usually means shelves, curtains and pictures as well. Put it all in one message.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Target links and quantities and say what is already started. The <a href="#request-estimate">form on this page</a> is open any time, or call {{business.phone}}.</p>
 </div><h3>Can I request a whole room of furniture?</h3>
 <p>Yes. Send the items together with quantities. We will discuss the full project so the bed, dresser and other pieces are not treated as unrelated requests.</p>
 <h3>Can the dresser be anchored too?</h3>

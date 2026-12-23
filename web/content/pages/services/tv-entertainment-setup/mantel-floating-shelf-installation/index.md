@@ -95,23 +95,23 @@
   "faq": [
     {
       "question": "How much does Mantel and Floating Shelf Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A solid wood mantel is heavier and harder to support than a small floating shelf. We check the wall and the weight, then confirm the price before we drill."
     },
     {
       "question": "Which areas do you cover for Mantel and Floating Shelf Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install mantels and floating shelves in Denver, Golden, Greenwood Village, Littleton and nearby cities. Tell us if the wall is stone, brick or drywall."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the mantel or shelves with their brackets. For a fireplace, keep its manual handy, because it gives the safe distance above the opening."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A TV above the mantel, a soundbar or art beside it can be planned together so everything lines up."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the wall type and equipment details, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the size and weight of the mantel or shelf and a photo of the wall. The form on this page is fine, or call {{business.phone}}."
     },
     {
       "question": "How high should a mantel be above a fireplace?",
@@ -155,7 +155,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:28:59+00:00",
-      "dateModified": "2026-12-19T21:19:17+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/#breadcrumb"
@@ -361,7 +361,7 @@
           "name": "How much does Mantel and Floating Shelf Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A solid wood mantel is heavier and harder to support than a small floating shelf. We check the wall and the weight, then confirm the price before we drill."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Which areas do you cover for Mantel and Floating Shelf Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install mantels and floating shelves in Denver, Golden, Greenwood Village, Littleton and nearby cities. Tell us if the wall is stone, brick or drywall."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the mantel or shelves with their brackets. For a fireplace, keep its manual handy, because it gives the safe distance above the opening."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A TV above the mantel, a soundbar or art beside it can be planned together so everything lines up."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the wall type and equipment details, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the size and weight of the mantel or shelf and a photo of the wall. The form on this page is fine, or call {{business.phone}}."
           }
         },
         {
@@ -474,15 +474,15 @@
 </section>
 <h2 id="gh-topic-2318-5">Mantel and floating shelf installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Mantel and Floating Shelf Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A solid wood mantel is heavier and harder to support than a small floating shelf. We check the wall and the weight, then confirm the price before we drill.</p>
 <h3>Which areas do you cover for Mantel and Floating Shelf Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install mantels and floating shelves in Denver, Golden, Greenwood Village, Littleton and nearby cities. Tell us if the wall is stone, brick or drywall.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the mantel or shelves with their brackets. For a fireplace, keep its manual handy, because it gives the safe distance above the opening.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A TV above the mantel, a soundbar or art beside it can be planned together so everything lines up.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the wall type and equipment details, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the size and weight of the mantel or shelf and a photo of the wall. The <a href="#request-estimate">form on this page</a> is fine, or call {{business.phone}}.</p>
 </div><h3>How high should a mantel be above a fireplace?</h3>
 <p>There is no single height for every fireplace. The fireplace instructions, mantel material and projection determine the required clearances, which must be resolved before installation. Include both product models so the proposed location can be reviewed before mounting.</p>
 <h3>Can a floating shelf go anywhere on the wall?</h3>

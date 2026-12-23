@@ -58,23 +58,23 @@
   "faq": [
     {
       "question": "How much does Lowe's Furniture and Outdoor Kit Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A garage cabinet and a backyard shed are priced in different ways. Give us the item number from Lowe’s and we’ll confirm the price once we understand the job."
     },
     {
       "question": "Which areas do you cover for Lowe's Furniture and Outdoor Kit Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work in Denver, Lakewood, Golden, Parker and other cities in the metro area. For outdoor kits, a photo of the yard helps along with your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You buy the kit from Lowe’s. Some outdoor kits need a base or anchors that are sold separately, so look at the parts list before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you picked up a mailbox, shelves or a new faucet on the same trip to the store, add them to your request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Lowe’s link or model number, a photo of the boxes and the place it will go. Add it to the form on this page or tell us by phone at {{business.phone}}."
     },
     {
       "question": "Can you assemble storage furniture as well as outdoor kits?Yes. Include each product in your request. Cabinet assembly, a freestanding unit and an outdoor structure may need different installation work.Are ground preparation and other site work automatically included?No package is assumed from the store name alone. We will review what your kit and location need and agree the scope before work begins.Which number should I send from the Lowe's listing?",
@@ -103,7 +103,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T06:48:34+00:00",
-      "dateModified": "2026-12-19T22:14:27+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Lowe's Furniture and Outdoor Kit Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/lowes-assembly/#breadcrumb"
@@ -300,7 +300,7 @@
           "name": "How much does Lowe's Furniture and Outdoor Kit Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A garage cabinet and a backyard shed are priced in different ways. Give us the item number from Lowe’s and we’ll confirm the price once we understand the job."
           }
         },
         {
@@ -308,7 +308,7 @@
           "name": "Which areas do you cover for Lowe's Furniture and Outdoor Kit Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work in Denver, Lakewood, Golden, Parker and other cities in the metro area. For outdoor kits, a photo of the yard helps along with your ZIP code."
           }
         },
         {
@@ -316,7 +316,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You buy the kit from Lowe’s. Some outdoor kits need a base or anchors that are sold separately, so look at the parts list before the visit."
           }
         },
         {
@@ -324,7 +324,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you picked up a mailbox, shelves or a new faucet on the same trip to the store, add them to your request."
           }
         },
         {
@@ -332,7 +332,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Lowe’s link or model number, a photo of the boxes and the place it will go. Add it to the form on this page or tell us by phone at {{business.phone}}."
           }
         },
         {
@@ -390,15 +390,15 @@
 </section>
 <h2 id="gh-topic-2801-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Lowe's Furniture and Outdoor Kit Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A garage cabinet and a backyard shed are priced in different ways. Give us the item number from Lowe’s and we’ll confirm the price once we understand the job.</p>
 <h3>Which areas do you cover for Lowe's Furniture and Outdoor Kit Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work in Denver, Lakewood, Golden, Parker and other cities in the metro area. For outdoor kits, a photo of the yard helps along with your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You buy the kit from Lowe’s. Some outdoor kits need a base or anchors that are sold separately, so look at the parts list before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you picked up a mailbox, shelves or a new faucet on the same trip to the store, add them to your request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Lowe’s link or model number, a photo of the boxes and the place it will go. Add it to the <a href="#request-estimate">form on this page</a> or tell us by phone at {{business.phone}}.</p>
 </div><h3>Can you assemble storage furniture as well as outdoor kits?</h3>
 <p>Yes. Include each product in your request. Cabinet assembly, a freestanding unit and an outdoor structure may need different installation work.</p>
 <h3>Are ground preparation and other site work automatically included?</h3>

@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Baseboard Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Total length and the number of corners matter most. Give us rough room sizes and a photo of the walls, and we’ll confirm the price before we cut any trim."
     },
     {
       "question": "Which areas do you cover for Baseboard Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install baseboards in Denver, Parker, Littleton, Golden and across the metro area. Tell us if the flooring is already finished."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The trim itself is discussed separately from the fitting. If you have picked a profile, send the link and how much you have bought. If not, tell us the height you like."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Door adjustments, wall patches and paint touch-ups go well with new trim. Taking out old trim and painting are priced separately."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Measure each wall in feet, count the corners and send a photo of one of them. The form on this page or a call to {{business.phone}} will get it started."
     },
     {
       "question": "Does installation include removing old trim or painting?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baseboard-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:39:51+00:00",
-      "dateModified": "2026-12-09T13:07:50+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Baseboard Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/baseboard-installation/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Baseboard Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Total length and the number of corners matter most. Give us rough room sizes and a photo of the walls, and we’ll confirm the price before we cut any trim."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Baseboard Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install baseboards in Denver, Parker, Littleton, Golden and across the metro area. Tell us if the flooring is already finished."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The trim itself is discussed separately from the fitting. If you have picked a profile, send the link and how much you have bought. If not, tell us the height you like."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Door adjustments, wall patches and paint touch-ups go well with new trim. Taking out old trim and painting are priced separately."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Measure each wall in feet, count the corners and send a photo of one of them. The form on this page or a call to {{business.phone}} will get it started."
           }
         },
         {
@@ -445,15 +445,15 @@
 </section>
 <h2 id="gh-topic-2014-4">Baseboard Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Baseboard Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Total length and the number of corners matter most. Give us rough room sizes and a photo of the walls, and we’ll confirm the price before we cut any trim.</p>
 <h3>Which areas do you cover for Baseboard Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install baseboards in Denver, Parker, Littleton, Golden and across the metro area. Tell us if the flooring is already finished.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The trim itself is discussed separately from the fitting. If you have picked a profile, send the link and how much you have bought. If not, tell us the height you like.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Door adjustments, wall patches and paint touch-ups go well with new trim. Taking out old trim and painting are priced separately.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Measure each wall in feet, count the corners and send a photo of one of them. The <a href="#request-estimate">form on this page</a> or a call to {{business.phone}} will get it started.</p>
 </div><h3>Does installation include removing old trim or painting?</h3>
 <p>No. Demolition and painting are outside this fitting service. Preparation must be resolved first, and painting can be estimated separately.</p>
 <h3>What if the walls or floors are uneven?</h3>

@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Academy Sports Equipment Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "It depends on the machine. A folding treadmill, a rower and a weight bench come with very different amounts of assembly. Send the model and we’ll confirm the price before we start."
     },
     {
       "question": "Which areas do you cover for Academy Sports Equipment Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Denver and the metro area, including Centennial, Aurora, Englewood and Littleton. If the equipment is going to a basement or an upstairs room, mention it along with your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The equipment and its hardware come from your Academy Sports order. If a bolt pack or a panel is missing, tell us before the visit so we can agree on what to do first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you also have a dresser to put together or a mirror to hang in the workout room, add them to your request and we’ll look at everything together."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the product link, how many pieces you have and which room they go in. Start with the form on this page or a call to {{business.phone}}."
     },
     {
       "question": "Does every treadmill require a full assembly visit?Not necessarily. The CENTR example shows why the exact model matters. We review the product and the work you want help with before discussing the service and price.Where should the equipment be assembled?We plan assembly for the equipment's intended position. Delivery and heavy moving between floors are separate from assembly and need their own assessment.Can you assemble more than one fitness item?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b01-official-brand-logo.png",
       "datePublished": "2026-10-24T06:42:21+00:00",
-      "dateModified": "2026-12-19T22:13:31+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Academy Sports Equipment Assembly in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/academy-sports-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Academy Sports Equipment Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "It depends on the machine. A folding treadmill, a rower and a weight bench come with very different amounts of assembly. Send the model and we’ll confirm the price before we start."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Academy Sports Equipment Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver and the metro area, including Centennial, Aurora, Englewood and Littleton. If the equipment is going to a basement or an upstairs room, mention it along with your ZIP code."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The equipment and its hardware come from your Academy Sports order. If a bolt pack or a panel is missing, tell us before the visit so we can agree on what to do first."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you also have a dresser to put together or a mirror to hang in the workout room, add them to your request and we’ll look at everything together."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the product link, how many pieces you have and which room they go in. Start with the form on this page or a call to {{business.phone}}."
           }
         },
         {
@@ -425,15 +425,15 @@
 </section>
 <h2 id="gh-topic-2796-4">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Academy Sports Equipment Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>It depends on the machine. A folding treadmill, a rower and a weight bench come with very different amounts of assembly. Send the model and we’ll confirm the price before we start.</p>
 <h3>Which areas do you cover for Academy Sports Equipment Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Denver and the metro area, including Centennial, Aurora, Englewood and Littleton. If the equipment is going to a basement or an upstairs room, mention it along with your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The equipment and its hardware come from your Academy Sports order. If a bolt pack or a panel is missing, tell us before the visit so we can agree on what to do first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you also have a dresser to put together or a mirror to hang in the workout room, add them to your request and we’ll look at everything together.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the product link, how many pieces you have and which room they go in. Start with the <a href="#request-estimate">form on this page</a> or a call to {{business.phone}}.</p>
 </div><h3>Does every treadmill require a full assembly visit?</h3>
 <p>Not necessarily. The CENTR example shows why the exact model matters. We review the product and the work you want help with before discussing the service and price.</p>
 <h3>Where should the equipment be assembled?</h3>

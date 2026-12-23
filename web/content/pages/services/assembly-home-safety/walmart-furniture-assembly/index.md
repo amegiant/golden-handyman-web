@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Walmart Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price each piece by its size and how many parts it has. Send your Walmart links and we’ll confirm the total before any assembly starts."
     },
     {
       "question": "Which areas do you cover for Walmart Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Denver, Aurora, Centennial, Lakewood and other nearby cities. Your ZIP code tells us where to plan the visit."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The parts should be in the box from Walmart or its marketplace seller. If the piece is missing hardware, the seller on your order is the one to contact."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. You can add patio chairs, a bookshelf or a small repair in another room. One list is easier for everyone."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the item links, how many you have and whether any of them are already started. Fill in the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can you assemble a piece bought from a marketplace seller?Send the exact listing and manufacturer/model details. The furniture and its instructions determine the work, not just where you checked out.Can you take over after I started?Often, yes. A photo of the current build helps us review what remains and any damaged or missing parts before confirming the assembly.Can you fulfill an Angi service purchased with my Walmart order?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b21-official-brand-logo.png",
       "datePublished": "2026-10-24T07:31:57+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Walmart furniture assembly in Denver and nearby for beds, desks and shelving. Share product links and quantities for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/walmart-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Walmart Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price each piece by its size and how many parts it has. Send your Walmart links and we’ll confirm the total before any assembly starts."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Walmart Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver, Aurora, Centennial, Lakewood and other nearby cities. Your ZIP code tells us where to plan the visit."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The parts should be in the box from Walmart or its marketplace seller. If the piece is missing hardware, the seller on your order is the one to contact."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. You can add patio chairs, a bookshelf or a small repair in another room. One list is easier for everyone."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the item links, how many you have and whether any of them are already started. Fill in the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -420,15 +420,15 @@
 </section>
 <h2 id="gh-topic-2831-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Walmart Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price each piece by its size and how many parts it has. Send your Walmart links and we’ll confirm the total before any assembly starts.</p>
 <h3>Which areas do you cover for Walmart Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Denver, Aurora, Centennial, Lakewood and other nearby cities. Your ZIP code tells us where to plan the visit.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The parts should be in the box from Walmart or its marketplace seller. If the piece is missing hardware, the seller on your order is the one to contact.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. You can add patio chairs, a bookshelf or a small repair in another room. One list is easier for everyone.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the item links, how many you have and whether any of them are already started. Fill in the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can you assemble a piece bought from a marketplace seller?</h3>
 <p>Send the exact listing and manufacturer/model details. The furniture and its instructions determine the work, not just where you checked out.</p>
 <h3>Can you take over after I started?</h3>

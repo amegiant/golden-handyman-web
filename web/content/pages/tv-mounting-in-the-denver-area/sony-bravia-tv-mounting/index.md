@@ -76,23 +76,23 @@
   "faq": [
     {
       "question": "How much does Sony BRAVIA TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "You can plan on a minimum of $140 per order for TV mounting, even with several TVs. The BRAVIA model, the bracket and the wall set the final price, and you’ll have it before we start."
     },
     {
       "question": "Which areas do you cover for Sony BRAVIA TV Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount Sony TVs in Denver, Littleton, Aurora, Greenwood Village and nearby cities. Your ZIP code helps us plan the visit."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Look in the BRAVIA box for spacers and screws, since some models need their own. You can bring a mount or ask us for one that fits."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If a Sony soundbar goes under the screen, or an old TV has to come down first, put it in the same message."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the full BRAVIA model number, your bracket model and a photo of the wall. The form on this page or {{business.phone}} is all you need."
     },
     {
       "question": "Is “BRAVIA 7” or the screen size enough to identify the TV?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-sony-logo-commons.png",
       "datePublished": "2026-11-10T19:29:03+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sony BRAVIA TV mounting in Denver. Share the full model, supplied parts, mount and wall location to review the fit and request an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does Sony BRAVIA TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "You can plan on a minimum of $140 per order for TV mounting, even with several TVs. The BRAVIA model, the bracket and the wall set the final price, and you’ll have it before we start."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Which areas do you cover for Sony BRAVIA TV Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount Sony TVs in Denver, Littleton, Aurora, Greenwood Village and nearby cities. Your ZIP code helps us plan the visit."
           }
         },
         {
@@ -352,7 +352,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Look in the BRAVIA box for spacers and screws, since some models need their own. You can bring a mount or ask us for one that fits."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If a Sony soundbar goes under the screen, or an old TV has to come down first, put it in the same message."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the full BRAVIA model number, your bracket model and a photo of the wall. The form on this page or {{business.phone}} is all you need."
           }
         },
         {
@@ -447,15 +447,15 @@
 <p>Electrical work, new outlets and concealed wiring are not included in a standard mounting request. Additional work needs a separate review and agreement.</p>
 <section aria-labelledby="gh-sony-faq"><h2 id="gh-sony-faq">Sony BRAVIA mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Sony BRAVIA TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>You can plan on a minimum of $140 per order for TV mounting, even with several TVs. The BRAVIA model, the bracket and the wall set the final price, and you’ll have it before we start.</p>
 <h3>Which areas do you cover for Sony BRAVIA TV Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount Sony TVs in Denver, Littleton, Aurora, Greenwood Village and nearby cities. Your ZIP code helps us plan the visit.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Look in the BRAVIA box for spacers and screws, since some models need their own. You can bring a mount or ask us for one that fits.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If a Sony soundbar goes under the screen, or an old TV has to come down first, put it in the same message.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the full BRAVIA model number, your bracket model and a photo of the wall. The <a href="#request-estimate">form on this page</a> or {{business.phone}} is all you need.</p>
 </div><h3>Is “BRAVIA 7” or the screen size enough to identify the TV?</h3>
 <p>Please send the complete model number from the label, order or model support page. A family name can cover more than one size or version with different mounting details.</p>
 <h3>Can the new screen use the old mounting holes?</h3>

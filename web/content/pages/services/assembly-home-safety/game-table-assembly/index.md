@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Game Table Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The type of table matters. A foosball table and a slate pool table have little in common, so send the model and we’ll tell you what we can do and what it costs."
     },
     {
       "question": "Which areas do you cover for Game Table Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We come to homes and game rooms in Denver, Parker, Centennial, Littleton and nearby. A basement table needs a note about the stairs."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "All the table parts should come in your kit. Specialist work such as re-felting or handling slate needs a separate review before we agree to it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Bar stools, a cabinet or a TV for the game room can be added to the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the table link, the size of the room and a photo of the way in. The form on this page is open any time. For questions, call {{business.phone}}."
     },
     {
       "question": "Can I request assembly of a pool table?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png",
       "datePublished": "2026-10-24T05:20:28+00:00",
-      "dateModified": "2026-12-19T22:14:42+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Game Table Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/game-table-assembly/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Game Table Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The type of table matters. A foosball table and a slate pool table have little in common, so send the model and we’ll tell you what we can do and what it costs."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Game Table Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We come to homes and game rooms in Denver, Parker, Centennial, Littleton and nearby. A basement table needs a note about the stairs."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "All the table parts should come in your kit. Specialist work such as re-felting or handling slate needs a separate review before we agree to it."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Bar stools, a cabinet or a TV for the game room can be added to the same request."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the table link, the size of the room and a photo of the way in. The form on this page is open any time. For questions, call {{business.phone}}."
           }
         },
         {
@@ -442,15 +442,15 @@
 </section>
 <section id="questions"><h2 id="gh-topic-2771-6">Game table assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Game Table Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The type of table matters. A foosball table and a slate pool table have little in common, so send the model and we’ll tell you what we can do and what it costs.</p>
 <h3>Which areas do you cover for Game Table Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We come to homes and game rooms in Denver, Parker, Centennial, Littleton and nearby. A basement table needs a note about the stairs.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>All the table parts should come in your kit. Specialist work such as re-felting or handling slate needs a separate review before we agree to it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Bar stools, a cabinet or a TV for the game room can be added to the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the table link, the size of the room and a photo of the way in. The <a href="#request-estimate">form on this page</a> is open any time. For questions, call {{business.phone}}.</p>
 </div><h3>Can I request assembly of a pool table?</h3>
 <p>Yes, subject to model review. Tell us whether it has a slate playing surface and send the product link. Slate handling, re-felting, specialist leveling and restoration are not assumed to be ordinary kit assembly.</p>
 <h3>How much room should I leave around the table?</h3>

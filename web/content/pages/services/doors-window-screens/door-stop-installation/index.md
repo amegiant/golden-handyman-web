@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Door Stop Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A door stop is a small job on its own, so it is worth checking the rest of the house for others. We’ll confirm the price once we know how many you need."
     },
     {
       "question": "Which areas do you cover for Door Stop Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We fit door stops in Denver, Lakewood, Littleton, Greenwood Village and across the metro area. Your ZIP code is enough to get started."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can buy the stops yourself or ask us which type would suit the door. We’ll write in the estimate who supplies them."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, and we’d suggest it. If the handle has already dented the wall, we can look at the drywall repair on the same visit."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a photo of the open door and what it hits, plus the number of doors. The form on this page works, or call {{business.phone}}."
     },
     {
       "question": "Can you help if I have not chosen a stop?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:55:58+00:00",
-      "dateModified": "2026-12-19T20:56:32+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door stop installation in Denver, Centennial, Aurora and nearby. Help keep doors clear of walls or furniture. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-stop-installation/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Door Stop Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A door stop is a small job on its own, so it is worth checking the rest of the house for others. We’ll confirm the price once we know how many you need."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Door Stop Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We fit door stops in Denver, Lakewood, Littleton, Greenwood Village and across the metro area. Your ZIP code is enough to get started."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can buy the stops yourself or ask us which type would suit the door. We’ll write in the estimate who supplies them."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, and we’d suggest it. If the handle has already dented the wall, we can look at the drywall repair on the same visit."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the door or window and its frame, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a photo of the open door and what it hits, plus the number of doors. The form on this page works, or call {{business.phone}}."
           }
         },
         {
@@ -471,15 +471,15 @@
 </section>
 <h2 id="gh-topic-2039-5">Door stop installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Door Stop Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A door stop is a small job on its own, so it is worth checking the rest of the house for others. We’ll confirm the price once we know how many you need.</p>
 <h3>Which areas do you cover for Door Stop Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We fit door stops in Denver, Lakewood, Littleton, Greenwood Village and across the metro area. Your ZIP code is enough to get started.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can buy the stops yourself or ask us which type would suit the door. We’ll write in the estimate who supplies them.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, and we’d suggest it. If the handle has already dented the wall, we can look at the drywall repair on the same visit.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the door or window and its frame, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a photo of the open door and what it hits, plus the number of doors. The <a href="#request-estimate">form on this page</a> works, or call {{business.phone}}.</p>
 </div><h3>Can you help if I have not chosen a stop?</h3>
 <p>Yes. We can discuss the intended stopping point and which mounting arrangement suits the door and surrounding space. Photos of the open door, its handle and the wall or cabinet behind it are a useful starting point. We confirm the product and material arrangement before the visit.</p>
 <h3>Is a wall, floor or hinge-mounted stop best?</h3>

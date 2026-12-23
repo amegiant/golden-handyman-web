@@ -81,23 +81,23 @@
   "faq": [
     {
       "question": "How much does Selective Demolition cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "What comes out, how it is attached and where the debris goes decide the price. We need photos before we can say yes to the job and confirm the cost."
     },
     {
       "question": "Which areas do you cover for Selective Demolition?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We remove fixtures and built-ins in Denver, Lakewood, Littleton, Centennial and nearby cities. In an apartment building, check the hours when noisy work is allowed."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You don’t have to buy anything for the removal. Mark what must stay, because saving a cabinet or a countertop takes more care."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. After the old pieces are out, you may want the wall patched or the debris taken away. Ask for both in the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a wide photo, a close one and a list of what should go. If you suspect asbestos or lead, tell us first. Fill in the form on this page, or call {{business.phone}} if that is easier."
     },
     {
       "question": "Can you remove a wall?",
@@ -141,7 +141,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
       "datePublished": "2026-10-20T15:34:03+00:00",
-      "dateModified": "2026-12-19T21:19:54+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Selective demolition in Denver and nearby for selected fixtures, built-ins or finishes. Share photos for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/selective-demolition/#breadcrumb"
@@ -347,7 +347,7 @@
           "name": "How much does Selective Demolition cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "What comes out, how it is attached and where the debris goes decide the price. We need photos before we can say yes to the job and confirm the cost."
           }
         },
         {
@@ -355,7 +355,7 @@
           "name": "Which areas do you cover for Selective Demolition?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We remove fixtures and built-ins in Denver, Lakewood, Littleton, Centennial and nearby cities. In an apartment building, check the hours when noisy work is allowed."
           }
         },
         {
@@ -363,7 +363,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You don’t have to buy anything for the removal. Mark what must stay, because saving a cabinet or a countertop takes more care."
           }
         },
         {
@@ -371,7 +371,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. After the old pieces are out, you may want the wall patched or the debris taken away. Ask for both in the same request."
           }
         },
         {
@@ -379,7 +379,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a wide photo, a close one and a list of what should go. If you suspect asbestos or lead, tell us first. Fill in the form on this page, or call {{business.phone}} if that is easier."
           }
         },
         {
@@ -461,15 +461,15 @@
 </section>
 <h2 id="gh-topic-2679-5">Selective demolition questions</h2>
 <div class="gh-added-faq"><h3>How much does Selective Demolition cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>What comes out, how it is attached and where the debris goes decide the price. We need photos before we can say yes to the job and confirm the cost.</p>
 <h3>Which areas do you cover for Selective Demolition?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We remove fixtures and built-ins in Denver, Lakewood, Littleton, Centennial and nearby cities. In an apartment building, check the hours when noisy work is allowed.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You don’t have to buy anything for the removal. Mark what must stay, because saving a cabinet or a countertop takes more care.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. After the old pieces are out, you may want the wall patched or the debris taken away. Ask for both in the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a wide photo, a close one and a list of what should go. If you suspect asbestos or lead, tell us first. Fill in the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} if that is easier.</p>
 </div><h3>Can you remove a wall?</h3>
 <p>Wall removal is not included in this limited service. A wall can contain structural supports or building systems even when it looks like a simple partition.</p>
 <h3>Is disposal included?</h3>

@@ -64,23 +64,23 @@
   "faq": [
     {
       "question": "How much does Article Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A sofa that only needs legs takes far less work than a bed or a full room of pieces. Tell us what you ordered and we’ll give you the price before any work begins."
     },
     {
       "question": "Which areas do you cover for Article Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Yes, if you are in Denver or close by. That includes Greenwood Village, Englewood, Littleton and the rest of the metro area."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The parts should all be in your Article boxes. Check them against the instructions if you can, and send us a photo of anything damaged."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Sure. If you are setting up a whole room, list the other pieces, the curtain rods or the art you want hung, and we’ll plan the visit around the full list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Article product link, the version you chose and your ZIP code through the form on this page. For a sectional, a quick sketch of the layout helps. Prefer to talk? Call {{business.phone}}."
     },
     {
       "question": "Do all Article pieces need the same amount of assembly?No. The product and configuration determine the work. A sofa needing its legs fitted is a different request from a bed or a multi-piece room setup.Can you finish a piece I have already started?Often, yes. Send a photo of its current condition. We will review the remaining work and any damaged or missing parts before confirming the job.What should I send for a sectional with a chaise?",
@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:23:39+00:00",
-      "dateModified": "2026-12-19T22:13:37+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Article Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/article-furniture-assembly/#breadcrumb"
@@ -306,7 +306,7 @@
           "name": "How much does Article Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A sofa that only needs legs takes far less work than a bed or a full room of pieces. Tell us what you ordered and we’ll give you the price before any work begins."
           }
         },
         {
@@ -314,7 +314,7 @@
           "name": "Which areas do you cover for Article Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Yes, if you are in Denver or close by. That includes Greenwood Village, Englewood, Littleton and the rest of the metro area."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The parts should all be in your Article boxes. Check them against the instructions if you can, and send us a photo of anything damaged."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Sure. If you are setting up a whole room, list the other pieces, the curtain rods or the art you want hung, and we’ll plan the visit around the full list."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Article product link, the version you chose and your ZIP code through the form on this page. For a sectional, a quick sketch of the layout helps. Prefer to talk? Call {{business.phone}}."
           }
         },
         {
@@ -396,15 +396,15 @@
 </section>
 <h2 id="gh-topic-2815-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Article Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A sofa that only needs legs takes far less work than a bed or a full room of pieces. Tell us what you ordered and we’ll give you the price before any work begins.</p>
 <h3>Which areas do you cover for Article Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Yes, if you are in Denver or close by. That includes Greenwood Village, Englewood, Littleton and the rest of the metro area.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The parts should all be in your Article boxes. Check them against the instructions if you can, and send us a photo of anything damaged.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Sure. If you are setting up a whole room, list the other pieces, the curtain rods or the art you want hung, and we’ll plan the visit around the full list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Article product link, the version you chose and your ZIP code through the <a href="#request-estimate">form on this page</a>. For a sectional, a quick sketch of the layout helps. Prefer to talk? Call {{business.phone}}.</p>
 </div><h3>Do all Article pieces need the same amount of assembly?</h3>
 <p>No. The product and configuration determine the work. A sofa needing its legs fitted is a different request from a bed or a multi-piece room setup.</p>
 <h3>Can you finish a piece I have already started?</h3>

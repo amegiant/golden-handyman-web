@@ -99,23 +99,23 @@
   "faq": [
     {
       "question": "How much does Blind Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We count the windows and check the type of mount. Wide blinds and high windows take more work, and we’ll confirm the price before we drill."
     },
     {
       "question": "Which areas do you cover for Blind Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We hang blinds in Denver, Centennial, Parker, Greenwood Village and nearby cities. Mention any windows above a staircase."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You buy the blinds, and brackets usually come in the same box. Send us the window sizes before you order if you are unsure about inside or outside mount."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Curtain rods, picture frames or a patch over old bracket holes can all be on the same list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the window sizes, a photo of the frame and the blind you chose. The form on this page takes photos, or call {{business.phone}}."
     },
     {
       "question": "Should I subtract space for brackets from my measurements?",
@@ -159,7 +159,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-09T05:38:09+00:00",
-      "dateModified": "2026-12-09T13:08:19+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Blind Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/blind-installation/#breadcrumb"
@@ -365,7 +365,7 @@
           "name": "How much does Blind Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We count the windows and check the type of mount. Wide blinds and high windows take more work, and we’ll confirm the price before we drill."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Which areas do you cover for Blind Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We hang blinds in Denver, Centennial, Parker, Greenwood Village and nearby cities. Mention any windows above a staircase."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You buy the blinds, and brackets usually come in the same box. Send us the window sizes before you order if you are unsure about inside or outside mount."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Curtain rods, picture frames or a patch over old bracket holes can all be on the same list."
           }
         },
         {
@@ -397,7 +397,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the window sizes, a photo of the frame and the blind you chose. The form on this page takes photos, or call {{business.phone}}."
           }
         },
         {
@@ -485,15 +485,15 @@
 </section>
 <h2 id="gh-topic-2010-7">Blind installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Blind Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We count the windows and check the type of mount. Wide blinds and high windows take more work, and we’ll confirm the price before we drill.</p>
 <h3>Which areas do you cover for Blind Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We hang blinds in Denver, Centennial, Parker, Greenwood Village and nearby cities. Mention any windows above a staircase.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You buy the blinds, and brackets usually come in the same box. Send us the window sizes before you order if you are unsure about inside or outside mount.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Curtain rods, picture frames or a patch over old bracket holes can all be on the same list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the window sizes, a photo of the frame and the blind you chose. The <a href="#request-estimate">form on this page</a> takes photos, or call {{business.phone}}.</p>
 </div><h3>Should I subtract space for brackets from my measurements?</h3>
 <p>Use the measuring instructions for the exact blind and mount type. Some manufacturers make their own deductions from the opening size; subtracting again can leave the blind too narrow. Keep the original measurements and order details so the fit can be checked.</p>
 <h3>Is inside or outside mounting better for my window?</h3>

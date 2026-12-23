@@ -68,23 +68,23 @@
   "faq": [
     {
       "question": "How much does Weber Grill Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A Weber kettle goes together faster than a large gas model. Tell us the model name and we’ll confirm the price before the visit."
     },
     {
       "question": "Which areas do you cover for Weber Grill Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble Weber grills in Denver, Golden, Englewood, Centennial and nearby. Let us know if we need a gate code to reach the patio."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Your Weber box should hold every part except fuel. We put the grill together but don’t connect gas lines or convert the fuel type."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the patio table also needs building or the gate latch sticks, tell us and we’ll look at them on the same trip."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Weber model number, a photo of the patio and your ZIP code. Use the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can you finish a partly assembled Weber grill?",
@@ -121,7 +121,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-11-08T18:59:57+00:00",
-      "dateModified": "2026-12-19T21:13:55+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Weber grill assembly in Denver and nearby. Share your model, product link and location photo for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/weber-grill-assembly/#breadcrumb"
@@ -318,7 +318,7 @@
           "name": "How much does Weber Grill Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A Weber kettle goes together faster than a large gas model. Tell us the model name and we’ll confirm the price before the visit."
           }
         },
         {
@@ -326,7 +326,7 @@
           "name": "Which areas do you cover for Weber Grill Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble Weber grills in Denver, Golden, Englewood, Centennial and nearby. Let us know if we need a gate code to reach the patio."
           }
         },
         {
@@ -334,7 +334,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Your Weber box should hold every part except fuel. We put the grill together but don’t connect gas lines or convert the fuel type."
           }
         },
         {
@@ -342,7 +342,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the patio table also needs building or the gate latch sticks, tell us and we’ll look at them on the same trip."
           }
         },
         {
@@ -350,7 +350,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Weber model number, a photo of the patio and your ZIP code. Use the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -425,15 +425,15 @@
 <p>If you have already started, leave the remaining hardware organized and identify the step where you stopped. Photos of the current frame, parts and instruction page help us determine whether the request is a straightforward continuation or requires correcting earlier steps. Do not force a mismatched fastener or operate an incomplete grill.</p>
 <h2 id="gh-topic-3119-3">Weber assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Weber Grill Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A Weber kettle goes together faster than a large gas model. Tell us the model name and we’ll confirm the price before the visit.</p>
 <h3>Which areas do you cover for Weber Grill Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble Weber grills in Denver, Golden, Englewood, Centennial and nearby. Let us know if we need a gate code to reach the patio.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Your Weber box should hold every part except fuel. We put the grill together but don’t connect gas lines or convert the fuel type.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the patio table also needs building or the gate latch sticks, tell us and we’ll look at them on the same trip.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Weber model number, a photo of the patio and your ZIP code. Use the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can you finish a partly assembled Weber grill?</h3>
 <p>Send the exact model, progress photos and the step where assembly stopped. We review the condition and remaining parts before confirming the work. Missing or damaged components may need to be replaced before assembly can continue.</p>
 <h3>Are gas connections or fuel conversions included?</h3>

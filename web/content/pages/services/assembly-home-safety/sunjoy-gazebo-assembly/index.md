@@ -85,23 +85,23 @@
   "faq": [
     {
       "question": "How much does Sunjoy Gazebo Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Sunjoy makes small canopies and large hardtop gazebos, and the roof makes a big difference. Send the model number and site photos so we can confirm your price."
     },
     {
       "question": "Which areas do you cover for Sunjoy Gazebo Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble Sunjoy gazebos in Denver, Parker, Centennial, Golden and nearby. A photo of the path to the yard helps us plan for the long boxes."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The gazebo kit is yours to buy. Anchoring depends on whether it stands on concrete, pavers or a deck, so we settle that with you before assembly."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Patio furniture, a grill or outdoor storage can be put together on the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Sunjoy model, the size and two or three photos of the patio through the form on this page, or call {{business.phone}}. You can ask before the boxes arrive."
     },
     {
       "question": "Can I request an estimate before the gazebo arrives?",
@@ -145,7 +145,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/sunjoy-official-logo.png",
       "datePublished": "2026-11-08T20:47:16+00:00",
-      "dateModified": "2026-12-19T21:12:51+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sunjoy gazebo assembly in Denver and nearby. Share your model, product link and location photos for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/sunjoy-gazebo-assembly/#breadcrumb"
@@ -351,7 +351,7 @@
           "name": "How much does Sunjoy Gazebo Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Sunjoy makes small canopies and large hardtop gazebos, and the roof makes a big difference. Send the model number and site photos so we can confirm your price."
           }
         },
         {
@@ -359,7 +359,7 @@
           "name": "Which areas do you cover for Sunjoy Gazebo Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble Sunjoy gazebos in Denver, Parker, Centennial, Golden and nearby. A photo of the path to the yard helps us plan for the long boxes."
           }
         },
         {
@@ -367,7 +367,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The gazebo kit is yours to buy. Anchoring depends on whether it stands on concrete, pavers or a deck, so we settle that with you before assembly."
           }
         },
         {
@@ -375,7 +375,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Patio furniture, a grill or outdoor storage can be put together on the same request."
           }
         },
         {
@@ -383,7 +383,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Sunjoy model, the size and two or three photos of the patio through the form on this page, or call {{business.phone}}. You can ask before the boxes arrive."
           }
         },
         {
@@ -455,15 +455,15 @@
 <div class="gh-brand-resource-grid"><a class="gh-brand-resource" href="https://sunjoyshop.com/pages/instruction-manuals" rel="noopener noreferrer"><strong>Sunjoy instruction manuals</strong>Match the model on your carton or order to the correct guide.</a><a class="gh-brand-resource" href="https://sunjoyshop.com/pages/contact-us" rel="noopener noreferrer"><strong>Sunjoy product support</strong>Ask about missing instructions, product parts or your specific kit.</a><a class="gh-brand-resource" href="https://sunjoyshop.com/pages/frequently-asked-questions" rel="noopener noreferrer"><strong>Sunjoy product questions</strong>Read the manufacturer’s guidance, then check the requirements of your model.</a></div></section>
 <section aria-labelledby="gh-sunjoy-faq"><h2 id="gh-sunjoy-faq">Sunjoy gazebo assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Sunjoy Gazebo Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Sunjoy makes small canopies and large hardtop gazebos, and the roof makes a big difference. Send the model number and site photos so we can confirm your price.</p>
 <h3>Which areas do you cover for Sunjoy Gazebo Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble Sunjoy gazebos in Denver, Parker, Centennial, Golden and nearby. A photo of the path to the yard helps us plan for the long boxes.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The gazebo kit is yours to buy. Anchoring depends on whether it stands on concrete, pavers or a deck, so we settle that with you before assembly.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Patio furniture, a grill or outdoor storage can be put together on the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Sunjoy model, the size and two or three photos of the patio through the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}. You can ask before the boxes arrive.</p>
 </div><h3>Can I request an estimate before the gazebo arrives?</h3>
 <p>Yes. Send the exact model link, dimensions and site photos, and tell us the expected delivery status. Before scheduling assembly, confirm that all cartons and required parts have arrived and that the location is ready for review.</p>
 <h3>Is my patio or deck automatically suitable?</h3>

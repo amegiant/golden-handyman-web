@@ -107,23 +107,23 @@
   "faq": [
     {
       "question": "How much does Desk Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "One simple desk is quick to describe and price. Several workstations, a height-adjustable frame or a hutch need a closer look, and we’ll confirm the total before the visit."
     },
     {
       "question": "Which areas do you cover for Desk Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble desks in homes and offices around Denver, Centennial, Greenwood Village, Lakewood and the rest of the metro area."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the desk and its hardware. If you bought the top and the frame separately, send both links so we can check that they fit together."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Shelves, a bookcase or a whiteboard for the same office can go on the list. New outlets and wiring are not something we do."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the desk model, how many you have and a photo of the room. You can use the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can I combine a desktop and frame bought separately?",
@@ -163,7 +163,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T04:58:54+00:00",
-      "dateModified": "2026-12-19T22:14:09+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Desk Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/desk-assembly/#breadcrumb"
@@ -369,7 +369,7 @@
           "name": "How much does Desk Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "One simple desk is quick to describe and price. Several workstations, a height-adjustable frame or a hutch need a closer look, and we’ll confirm the total before the visit."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Which areas do you cover for Desk Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble desks in homes and offices around Denver, Centennial, Greenwood Village, Lakewood and the rest of the metro area."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the desk and its hardware. If you bought the top and the frame separately, send both links so we can check that they fit together."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Shelves, a bookcase or a whiteboard for the same office can go on the list. New outlets and wiring are not something we do."
           }
         },
         {
@@ -401,7 +401,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the desk model, how many you have and a photo of the room. You can use the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -475,15 +475,15 @@
 </section>
 <section><h2 id="gh-topic-2764-6">Desk Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Desk Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>One simple desk is quick to describe and price. Several workstations, a height-adjustable frame or a hutch need a closer look, and we’ll confirm the total before the visit.</p>
 <h3>Which areas do you cover for Desk Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble desks in homes and offices around Denver, Centennial, Greenwood Village, Lakewood and the rest of the metro area.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the desk and its hardware. If you bought the top and the frame separately, send both links so we can check that they fit together.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Shelves, a bookcase or a whiteboard for the same office can go on the list. New outlets and wiring are not something we do.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the desk model, how many you have and a photo of the room. You can use the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can I combine a desktop and frame bought separately?</h3>
 <p>Send the exact details of both parts before booking. Their sizes, attachment points and manufacturer requirements must be compatible. A similar appearance or width alone does not establish that they fit. Identify any manufacturer-specified modification before the assembly scope is agreed.</p> <h3>Can several desks be included?</h3>
 <p>Yes. Send the models and quantities together, along with the intended rooms or layout. Timing and the final scope need to be agreed for that project.</p> <h3>Can you assemble a height-adjustable desk?</h3>

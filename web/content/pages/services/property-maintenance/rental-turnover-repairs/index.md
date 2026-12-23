@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Rental Turnover Repairs cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The list from your walk-through sets the price. Patching a few walls is one thing, and repainting plus repairs in every room is another. We confirm the total before we begin."
     },
     {
       "question": "Which areas do you cover for Rental Turnover Repairs?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work on rentals in Denver, Lakewood, Aurora, Littleton, Englewood and nearby. Tell us when the unit will be empty and how we get the keys."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We go over what has to be bought before we start. If you use the same paint and hardware in all your units, tell us the brand and color."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Wall patches, loose handles, cabinet hinges and torn screens are normal for one turnover list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take photos room by room, note the move-in date and send them with the ZIP code. The form on this page is easiest, or call {{business.phone}}."
     },
     {
       "question": "Can you work toward a planned move-in date?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Rental-Turnover-Repairs-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:40:56+00:00",
-      "dateModified": "2026-12-19T21:18:29+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Rental turnover repairs in Denver and nearby: walls, painting and hardware. Send your task list and photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/rental-turnover-repairs/#breadcrumb"
@@ -352,7 +352,7 @@
           "name": "How much does Rental Turnover Repairs cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The list from your walk-through sets the price. Patching a few walls is one thing, and repainting plus repairs in every room is another. We confirm the total before we begin."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Which areas do you cover for Rental Turnover Repairs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work on rentals in Denver, Lakewood, Aurora, Littleton, Englewood and nearby. Tell us when the unit will be empty and how we get the keys."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We go over what has to be bought before we start. If you use the same paint and hardware in all your units, tell us the brand and color."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Wall patches, loose handles, cabinet hinges and torn screens are normal for one turnover list."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take photos room by room, note the move-in date and send them with the ZIP code. The form on this page is easiest, or call {{business.phone}}."
           }
         },
         {
@@ -467,15 +467,15 @@
 </section>
 <h2 id="gh-topic-2098-5">Rental Turnover Repairs questions</h2>
 <div class="gh-added-faq"><h3>How much does Rental Turnover Repairs cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The list from your walk-through sets the price. Patching a few walls is one thing, and repainting plus repairs in every room is another. We confirm the total before we begin.</p>
 <h3>Which areas do you cover for Rental Turnover Repairs?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work on rentals in Denver, Lakewood, Aurora, Littleton, Englewood and nearby. Tell us when the unit will be empty and how we get the keys.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We go over what has to be bought before we start. If you use the same paint and hardware in all your units, tell us the brand and color.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Wall patches, loose handles, cabinet hinges and torn screens are normal for one turnover list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take photos room by room, note the move-in date and send them with the ZIP code. The <a href="#request-estimate">form on this page</a> is easiest, or call {{business.phone}}.</p>
 </div><h3>Can you work toward a planned move-in date?</h3>
 <p>We can review that timing with the scope and property access. A completion date is confirmed after the work is assessed.</p>
 <h3>Is cleaning part of turnover work?</h3>

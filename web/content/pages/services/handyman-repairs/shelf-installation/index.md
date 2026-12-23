@@ -108,23 +108,23 @@
   "faq": [
     {
       "question": "How much does Shelf Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of shelves, the wall and what you plan to store all matter. Books need stronger support than a few plants. We confirm the price once we know those details."
     },
     {
       "question": "Which areas do you cover for Shelf Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install shelves in Denver, Golden, Aurora, Centennial, Littleton and nearby cities. Send your ZIP code and the type of wall if you know it."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You choose the shelves. The screws in the box may not suit your wall, so send a photo of the hardware and we’ll check it with you."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you are organizing a room, add a closet system, picture ledges or a desk to the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the shelf sizes, a photo of the wall and a note on what will sit on them. The form on this page or a call to {{business.phone}} works."
     },
     {
       "question": "Can you install floating shelves or a fireplace mantel?",
@@ -168,7 +168,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Shelf-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:27:55+00:00",
-      "dateModified": "2026-12-19T22:25:26+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Need shelves installed in Denver or Golden? Send the shelf dimensions, bracket type and a photo of the wall for a storage or display shelving estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/shelf-installation/#breadcrumb"
@@ -374,7 +374,7 @@
           "name": "How much does Shelf Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of shelves, the wall and what you plan to store all matter. Books need stronger support than a few plants. We confirm the price once we know those details."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Which areas do you cover for Shelf Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install shelves in Denver, Golden, Aurora, Centennial, Littleton and nearby cities. Send your ZIP code and the type of wall if you know it."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You choose the shelves. The screws in the box may not suit your wall, so send a photo of the hardware and we’ll check it with you."
           }
         },
         {
@@ -398,7 +398,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you are organizing a room, add a closet system, picture ledges or a desk to the same request."
           }
         },
         {
@@ -406,7 +406,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the shelf sizes, a photo of the wall and a note on what will sit on them. The form on this page or a call to {{business.phone}} works."
           }
         },
         {
@@ -493,15 +493,15 @@
 </section>
 <h2 id="gh-topic-2000-5">Shelf installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Shelf Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of shelves, the wall and what you plan to store all matter. Books need stronger support than a few plants. We confirm the price once we know those details.</p>
 <h3>Which areas do you cover for Shelf Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install shelves in Denver, Golden, Aurora, Centennial, Littleton and nearby cities. Send your ZIP code and the type of wall if you know it.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You choose the shelves. The screws in the box may not suit your wall, so send a photo of the hardware and we’ll check it with you.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you are organizing a room, add a closet system, picture ledges or a desk to the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the shelf sizes, a photo of the wall and a note on what will sit on them. The <a href="#request-estimate">form on this page</a> or a call to {{business.phone}} works.</p>
 </div><h3>Can you install floating shelves or a fireplace mantel?</h3>
 <p>Yes. <a href="/services/tv-entertainment-setup/mantel-floating-shelf-installation/">Mantel &amp; Floating Shelf Installation</a> covers those requests, including review of fireplace clearances where relevant. Share the exact product and location so the mounting requirements can be considered before the work is agreed.</p>
 <h3>Does the job include removing an old shelf?</h3>

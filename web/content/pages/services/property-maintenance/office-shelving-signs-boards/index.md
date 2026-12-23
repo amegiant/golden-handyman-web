@@ -95,23 +95,23 @@
   "faq": [
     {
       "question": "How much does Office Shelving, Signs and Boards cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We look at the number of items, their weight and the wall. A row of whiteboards and one heavy sign are different jobs, and we’ll confirm the price before we drill."
     },
     {
       "question": "Which areas do you cover for Office Shelving, Signs and Boards?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount office shelves and signs in Denver, Aurora, Greenwood Village, Lakewood and nearby. Tell us if the building manager has to approve the work."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the shelves, boards or signs. We don’t make signs or wire lighted ones. If brackets are missing, tell us before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Desks to assemble, a loose door handle or wall patches from the old layout can be added."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a list of the items with sizes and a photo of each wall. A simple sketch of the positions is great. Start with the form on this page or a call to {{business.phone}}."
     },
     {
       "question": "Can you help arrange several boards or signs?",
@@ -155,7 +155,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:44:21+00:00",
-      "dateModified": "2026-12-19T21:18:07+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office shelving, boards and non-illuminated signs in Denver and nearby. Share item details, wall photos and access for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-shelving-signs-boards/#breadcrumb"
@@ -361,7 +361,7 @@
           "name": "How much does Office Shelving, Signs and Boards cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We look at the number of items, their weight and the wall. A row of whiteboards and one heavy sign are different jobs, and we’ll confirm the price before we drill."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Which areas do you cover for Office Shelving, Signs and Boards?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount office shelves and signs in Denver, Aurora, Greenwood Village, Lakewood and nearby. Tell us if the building manager has to approve the work."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the shelves, boards or signs. We don’t make signs or wire lighted ones. If brackets are missing, tell us before the visit."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Desks to assemble, a loose door handle or wall patches from the old layout can be added."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a list of the items with sizes and a photo of each wall. A simple sketch of the positions is great. Start with the form on this page or a call to {{business.phone}}."
           }
         },
         {
@@ -482,15 +482,15 @@
 </section>
 <h2 id="gh-topic-2104-6">Office Shelving, Signs &amp; Boards questions</h2>
 <div class="gh-added-faq"><h3>How much does Office Shelving, Signs and Boards cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We look at the number of items, their weight and the wall. A row of whiteboards and one heavy sign are different jobs, and we’ll confirm the price before we drill.</p>
 <h3>Which areas do you cover for Office Shelving, Signs and Boards?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount office shelves and signs in Denver, Aurora, Greenwood Village, Lakewood and nearby. Tell us if the building manager has to approve the work.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the shelves, boards or signs. We don’t make signs or wire lighted ones. If brackets are missing, tell us before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Desks to assemble, a loose door handle or wall patches from the old layout can be added.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a list of the items with sizes and a photo of each wall. A simple sketch of the positions is great. Start with the <a href="#request-estimate">form on this page</a> or a call to {{business.phone}}.</p>
 </div><h3>Can you help arrange several boards or signs?</h3>
 <p>Yes. We can discuss the layout and confirm positions together before mounting, with access coordinated for the work area.</p>
 <h3>Does installation include custom signs or electrical work?</h3>

@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Amazon Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price it by what is in the boxes. One nightstand and a bed with drawers are very different jobs, so send the product links and we’ll confirm the total before we begin."
     },
     {
       "question": "Which areas do you cover for Amazon Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work across Denver and nearby cities such as Lakewood, Aurora, Centennial and Parker. Put your ZIP code in the request and we’ll confirm the visit."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the furniture and the hardware that came with it. If something in the box is missing or broken, let us know which part, because Amazon or the seller is the one to replace it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, and orders from other stores are fine too. You can also add a shelf to put up or a few pictures to hang."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Copy the Amazon product links into the form on this page, add the quantities and your ZIP code, and tell us if anything is already half built. You can also call {{business.phone}}."
     },
     {
       "question": "Can I include items from different Amazon orders?Yes. Send the links together and tell us how many of each item you have. We will discuss the full assembly scope and price before work begins.What if a part is missing?Keep the product label and instructions. Tell us which part is missing before the appointment so the next step can be agreed without guessing at a replacement.Do you need access to my Amazon account?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/asm-b02-official-brand-logo.png",
       "datePublished": "2026-10-24T07:21:59+00:00",
-      "dateModified": "2026-12-19T22:13:25+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Amazon Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/amazon-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Amazon Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price it by what is in the boxes. One nightstand and a bed with drawers are very different jobs, so send the product links and we’ll confirm the total before we begin."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Amazon Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work across Denver and nearby cities such as Lakewood, Aurora, Centennial and Parker. Put your ZIP code in the request and we’ll confirm the visit."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the furniture and the hardware that came with it. If something in the box is missing or broken, let us know which part, because Amazon or the seller is the one to replace it."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, and orders from other stores are fine too. You can also add a shelf to put up or a few pictures to hang."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Copy the Amazon product links into the form on this page, add the quantities and your ZIP code, and tell us if anything is already half built. You can also call {{business.phone}}."
           }
         },
         {
@@ -419,15 +419,15 @@
 </section>
 <h2 id="gh-topic-2813-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Amazon Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price it by what is in the boxes. One nightstand and a bed with drawers are very different jobs, so send the product links and we’ll confirm the total before we begin.</p>
 <h3>Which areas do you cover for Amazon Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work across Denver and nearby cities such as Lakewood, Aurora, Centennial and Parker. Put your ZIP code in the request and we’ll confirm the visit.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the furniture and the hardware that came with it. If something in the box is missing or broken, let us know which part, because Amazon or the seller is the one to replace it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, and orders from other stores are fine too. You can also add a shelf to put up or a few pictures to hang.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Copy the Amazon product links into the <a href="#request-estimate">form on this page</a>, add the quantities and your ZIP code, and tell us if anything is already half built. You can also call {{business.phone}}.</p>
 </div><h3>Can I include items from different Amazon orders?</h3>
 <p>Yes. Send the links together and tell us how many of each item you have. We will discuss the full assembly scope and price before work begins.</p>
 <h3>What if a part is missing?</h3>

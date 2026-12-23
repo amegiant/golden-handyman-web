@@ -90,23 +90,23 @@
   "faq": [
     {
       "question": "How much does Fence Painting cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Length, height and whether you want both sides painted make up most of the price. Peeling paint adds prep work. We confirm the cost after we see photos."
     },
     {
       "question": "Which areas do you cover for Fence Painting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We paint fences in Denver, Golden, Parker, Lakewood and nearby cities. If your HOA has approved colors, send us the name."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We agree on who buys the paint before the work. It has to suit the wood and what is on it now, so please check with us before you buy a lot."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Loose boards and a sagging gate should be fixed before we paint. We can also look at the deck."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Measure the fence roughly, say one side or both, and send a wide photo with a close one. Send it with the form on this page, or call {{business.phone}} to talk it over."
     },
     {
       "question": "Can you match an existing fence color?",
@@ -150,7 +150,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Fence-Painting-clean-poster-v02.png",
       "datePublished": "2026-10-13T08:26:06+00:00",
-      "dateModified": "2026-12-19T21:01:23+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Fence painting in Denver, Centennial, Aurora and nearby. We review the coating, condition and access. Share the fence length for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/fence-painting/#breadcrumb"
@@ -356,7 +356,7 @@
           "name": "How much does Fence Painting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Length, height and whether you want both sides painted make up most of the price. Peeling paint adds prep work. We confirm the cost after we see photos."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Which areas do you cover for Fence Painting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We paint fences in Denver, Golden, Parker, Lakewood and nearby cities. If your HOA has approved colors, send us the name."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We agree on who buys the paint before the work. It has to suit the wood and what is on it now, so please check with us before you buy a lot."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Loose boards and a sagging gate should be fixed before we paint. We can also look at the deck."
           }
         },
         {
@@ -388,7 +388,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Measure the fence roughly, say one side or both, and send a wide photo with a close one. Send it with the form on this page, or call {{business.phone}} to talk it over."
           }
         },
         {
@@ -474,15 +474,15 @@
 </section>
 <h2 id="gh-topic-2613-6">Fence painting questions</h2>
 <div class="gh-added-faq"><h3>How much does Fence Painting cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Length, height and whether you want both sides painted make up most of the price. Peeling paint adds prep work. We confirm the cost after we see photos.</p>
 <h3>Which areas do you cover for Fence Painting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We paint fences in Denver, Golden, Parker, Lakewood and nearby cities. If your HOA has approved colors, send us the name.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We agree on who buys the paint before the work. It has to suit the wood and what is on it now, so please check with us before you buy a lot.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Loose boards and a sagging gate should be fixed before we paint. We can also look at the deck.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Measure the fence roughly, say one side or both, and send a wide photo with a close one. Send it with the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} to talk it over.</p>
 </div><h3>Can you match an existing fence color?</h3>
 <p>We can review the current color and available coating information. Weathering can make a new finish look different, so we discuss the result and which sections should be coated together.</p>
 <h3>Can fence repairs and painting be combined?</h3>

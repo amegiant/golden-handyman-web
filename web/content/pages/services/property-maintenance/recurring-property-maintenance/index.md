@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Property Maintenance cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "It depends on what is on the list and whether you want one visit or regular ones. We agree on the work and the price with you before we start."
     },
     {
       "question": "Which areas do you cover for Property Maintenance?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We look after homes and rentals in Denver, Aurora, Lakewood, Englewood, Centennial and nearby cities. If you have several properties, send all the ZIP codes."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Anything that has to be bought is agreed with you before the work. Let us know if you already keep spare parts or paint at the property."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, that is what this service is for. Group the tasks by room and tell us which ones can’t wait."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the ZIP code, your list and a few photos, and say if you want a regular contract. Then send the form on this page or call us at {{business.phone}}."
     },
     {
       "question": "Do you offer a contract for regular maintenance?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:42:06+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#breadcrumb"
@@ -352,7 +352,7 @@
           "name": "How much does Property Maintenance cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "It depends on what is on the list and whether you want one visit or regular ones. We agree on the work and the price with you before we start."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Which areas do you cover for Property Maintenance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We look after homes and rentals in Denver, Aurora, Lakewood, Englewood, Centennial and nearby cities. If you have several properties, send all the ZIP codes."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Anything that has to be bought is agreed with you before the work. Let us know if you already keep spare parts or paint at the property."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, that is what this service is for. Group the tasks by room and tell us which ones can’t wait."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the ZIP code, your list and a few photos, and say if you want a regular contract. Then send the form on this page or call us at {{business.phone}}."
           }
         },
         {
@@ -467,15 +467,15 @@
 </section>
 <h2 id="gh-topic-2100-5">Individual Property Maintenance questions</h2>
 <div class="gh-added-faq"><h3>How much does Property Maintenance cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>It depends on what is on the list and whether you want one visit or regular ones. We agree on the work and the price with you before we start.</p>
 <h3>Which areas do you cover for Property Maintenance?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We look after homes and rentals in Denver, Aurora, Lakewood, Englewood, Centennial and nearby cities. If you have several properties, send all the ZIP codes.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Anything that has to be bought is agreed with you before the work. Let us know if you already keep spare parts or paint at the property.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, that is what this service is for. Group the tasks by room and tell us which ones can’t wait.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the ZIP code, your list and a few photos, and say if you want a regular contract. Then send the <a href="#request-estimate">form on this page</a> or call us at {{business.phone}}.</p>
 </div><h3>Do you offer a contract for regular maintenance?</h3>
 <p>Yes. You can book an individual visit or set up a contract for regular maintenance. Tell us about the property and what it needs, and we will agree on the work and the price before we start.</p>
 <h3>Does maintenance include cleaning or appliances?</h3>

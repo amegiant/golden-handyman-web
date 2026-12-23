@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Cabinet Handle Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "It is mostly a matter of how many knobs and pulls you have. If the new ones match the old holes the job is simpler, and we’ll confirm the price after a quick check."
     },
     {
       "question": "Which areas do you cover for Cabinet Handle Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We change cabinet hardware in Denver, Greenwood Village, Littleton, Aurora and nearby kitchens and bathrooms."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You buy the handles. Measure from the center of one screw hole to the center of the other before you order, or buy one sample first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If some doors hang unevenly, ask for a hinge adjustment too. New handles look better on straight doors."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Count the doors and drawers, measure the hole spacing and send a photo of the front and back. The form on this page or {{business.phone}} is the way to reach us."
     },
     {
       "question": "Will the new handle cover marks left by the old one?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:25:59+00:00",
-      "dateModified": "2026-12-09T12:57:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Handle Replacement in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-handle-replacement/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Cabinet Handle Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "It is mostly a matter of how many knobs and pulls you have. If the new ones match the old holes the job is simpler, and we’ll confirm the price after a quick check."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Cabinet Handle Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We change cabinet hardware in Denver, Greenwood Village, Littleton, Aurora and nearby kitchens and bathrooms."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You buy the handles. Measure from the center of one screw hole to the center of the other before you order, or buy one sample first."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If some doors hang unevenly, ask for a hinge adjustment too. New handles look better on straight doors."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Count the doors and drawers, measure the hole spacing and send a photo of the front and back. The form on this page or {{business.phone}} is the way to reach us."
           }
         },
         {
@@ -468,15 +468,15 @@
 </section>
 <h2 id="gh-topic-2076-5">Cabinet handle replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Cabinet Handle Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>It is mostly a matter of how many knobs and pulls you have. If the new ones match the old holes the job is simpler, and we’ll confirm the price after a quick check.</p>
 <h3>Which areas do you cover for Cabinet Handle Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We change cabinet hardware in Denver, Greenwood Village, Littleton, Aurora and nearby kitchens and bathrooms.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You buy the handles. Measure from the center of one screw hole to the center of the other before you order, or buy one sample first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If some doors hang unevenly, ask for a hinge adjustment too. New handles look better on straight doors.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Count the doors and drawers, measure the hole spacing and send a photo of the front and back. The <a href="#request-estimate">form on this page</a> or {{business.phone}} is the way to reach us.</p>
 </div><h3>Will the new handle cover marks left by the old one?</h3>
 <p>Matching screw holes does not guarantee that the base covers the same area. A smaller base can expose old outlines or wear. Compare the footprint and finish before choosing a full set; covering or repairing those marks is separate from simply exchanging the hardware.</p>
 <h3>Will my new pulls fit the old holes?</h3>

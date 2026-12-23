@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Garbage Disposal Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Replacing an old unit with one that fits the same mount is the simple case. A first-time installation needs a look at the drain and the power. We confirm the price before we start."
     },
     {
       "question": "Which areas do you cover for Garbage Disposal Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install disposals in Denver, Aurora, Lakewood, Parker and nearby cities. Tell us if the kitchen sink is out of use right now."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Send us the disposal you have or plan to buy. We’ll check the size and the mount against your sink. New wiring and outlets are not included."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. This is a good time to replace the faucet or fix a small leak under the same sink."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Open the cabinet, take a photo of the old unit and the pipes, and send the model if you can read it. The form on this page or {{business.phone}} both work."
     },
     {
       "question": "Does this include a new outlet or electrical wiring?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Garbage-Disposal-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:11:57+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Garbage Disposal Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Replacing an old unit with one that fits the same mount is the simple case. A first-time installation needs a look at the drain and the power. We confirm the price before we start."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Garbage Disposal Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install disposals in Denver, Aurora, Lakewood, Parker and nearby cities. Tell us if the kitchen sink is out of use right now."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Send us the disposal you have or plan to buy. We’ll check the size and the mount against your sink. New wiring and outlets are not included."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. This is a good time to replace the faucet or fix a small leak under the same sink."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Open the cabinet, take a photo of the old unit and the pipes, and send the model if you can read it. The form on this page or {{business.phone}} both work."
           }
         },
         {
@@ -482,15 +482,15 @@
 </section>
 <h2 id="gh-topic-2061-8">Garbage disposal installation and replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Garbage Disposal Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Replacing an old unit with one that fits the same mount is the simple case. A first-time installation needs a look at the drain and the power. We confirm the price before we start.</p>
 <h3>Which areas do you cover for Garbage Disposal Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install disposals in Denver, Aurora, Lakewood, Parker and nearby cities. Tell us if the kitchen sink is out of use right now.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Send us the disposal you have or plan to buy. We’ll check the size and the mount against your sink. New wiring and outlets are not included.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. This is a good time to replace the faucet or fix a small leak under the same sink.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Open the cabinet, take a photo of the old unit and the pipes, and send the model if you can read it. The <a href="#request-estimate">form on this page</a> or {{business.phone}} both work.</p>
 </div><h3>Does this include a new outlet or electrical wiring?</h3>
 <p>No. Wiring, outlet installation and circuit changes are outside the offered scope. The unit needs a suitable existing power arrangement.</p>
 <h3>Are removal and drain changes included?</h3>

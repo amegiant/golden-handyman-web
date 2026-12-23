@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Sink Drain and Minor Clog cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A clogged bathroom sink and a cracked trap under a kitchen sink need different work. We ask a few questions, look at your photos and confirm the price before we take anything apart."
     },
     {
       "question": "Which areas do you cover for Sink Drain and Minor Clog?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We help with sink drains in Denver, Centennial, Lakewood, Aurora and nearby. If several drains are backing up at once, tell us right away, because that may be a sewer problem we don’t handle."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "If the drain needs new parts, we’ll tell you and add them to the price before we go on. Please don’t buy any yet, because the sizes differ."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the faucet drips or the stopper is broken, tell us now and we’ll look at the whole sink."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us which sink it is, how fast it drains and whether you used drain cleaner. Send a photo from under it with the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can you handle every blocked drain?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:14:01+00:00",
-      "dateModified": "2026-12-19T21:06:43+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sink drains and minor clogs in Denver and nearby. Describe slow drainage or a visible leak and share photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/sink-drains-minor-clogs/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Sink Drain and Minor Clog cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A clogged bathroom sink and a cracked trap under a kitchen sink need different work. We ask a few questions, look at your photos and confirm the price before we take anything apart."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Sink Drain and Minor Clog?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We help with sink drains in Denver, Centennial, Lakewood, Aurora and nearby. If several drains are backing up at once, tell us right away, because that may be a sewer problem we don’t handle."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "If the drain needs new parts, we’ll tell you and add them to the price before we go on. Please don’t buy any yet, because the sizes differ."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the faucet drips or the stopper is broken, tell us now and we’ll look at the whole sink."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us which sink it is, how fast it drains and whether you used drain cleaner. Send a photo from under it with the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -469,15 +469,15 @@
 </section>
 <h2 id="gh-topic-2065-5">Sink Drains &amp; Minor Clogs questions</h2>
 <div class="gh-added-faq"><h3>How much does Sink Drain and Minor Clog cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A clogged bathroom sink and a cracked trap under a kitchen sink need different work. We ask a few questions, look at your photos and confirm the price before we take anything apart.</p>
 <h3>Which areas do you cover for Sink Drain and Minor Clog?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We help with sink drains in Denver, Centennial, Lakewood, Aurora and nearby. If several drains are backing up at once, tell us right away, because that may be a sewer problem we don’t handle.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>If the drain needs new parts, we’ll tell you and add them to the price before we go on. Please don’t buy any yet, because the sizes differ.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the faucet drips or the stopper is broken, tell us now and we’ll look at the whole sink.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us which sink it is, how fast it drains and whether you used drain cleaner. Send a photo from under it with the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can you handle every blocked drain?</h3>
 <p>No. Main sewer-line work is outside this service, and a wider drainage problem needs more than a small sink task.</p>
 <h3>What if I have already used drain cleaner?</h3>

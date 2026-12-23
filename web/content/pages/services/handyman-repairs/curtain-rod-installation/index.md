@@ -103,23 +103,23 @@
   "faq": [
     {
       "question": "How much does Curtain Rod Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "One rod over a normal window is simple. Double rods, long spans and high ceilings take longer, so tell us about those and we’ll confirm the price first."
     },
     {
       "question": "Which areas do you cover for Curtain Rod Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We put up curtain rods in Denver, Englewood, Lakewood, Littleton and across the metro area. Add your ZIP code and the number of windows."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the rod, brackets and curtains. If the kit has no anchors for your type of wall, we’ll let you know before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. New rods often go with blinds, pictures or a TV mount in the same room. Send them together."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us how wide the window is, how long the curtains are and what the wall is made of. Send a photo through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can the new brackets use the old holes?",
@@ -163,7 +163,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:37:25+00:00",
-      "dateModified": "2026-12-19T22:23:29+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Curtain rod installation in Denver and nearby for single or double rods. Share photos and rough measurements for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/curtain-rod-installation/#breadcrumb"
@@ -369,7 +369,7 @@
           "name": "How much does Curtain Rod Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "One rod over a normal window is simple. Double rods, long spans and high ceilings take longer, so tell us about those and we’ll confirm the price first."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Which areas do you cover for Curtain Rod Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We put up curtain rods in Denver, Englewood, Lakewood, Littleton and across the metro area. Add your ZIP code and the number of windows."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the rod, brackets and curtains. If the kit has no anchors for your type of wall, we’ll let you know before the visit."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. New rods often go with blinds, pictures or a TV mount in the same room. Send them together."
           }
         },
         {
@@ -401,7 +401,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us how wide the window is, how long the curtains are and what the wall is made of. Send a photo through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -484,15 +484,15 @@
 </section>
 <h2 id="gh-topic-2008-6">Curtain rod installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Curtain Rod Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>One rod over a normal window is simple. Double rods, long spans and high ceilings take longer, so tell us about those and we’ll confirm the price first.</p>
 <h3>Which areas do you cover for Curtain Rod Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We put up curtain rods in Denver, Englewood, Lakewood, Littleton and across the metro area. Add your ZIP code and the number of windows.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the rod, brackets and curtains. If the kit has no anchors for your type of wall, we’ll let you know before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. New rods often go with blinds, pictures or a TV mount in the same room. Send them together.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us how wide the window is, how long the curtains are and what the wall is made of. Send a photo through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can the new brackets use the old holes?</h3>
 <p>Only if their positions, fasteners and supporting material suit the new rod and curtains. New hardware may need different positions. Patching and painting are separate tasks; mention them when requesting the estimate.</p>
 <h3>Can you help choose the final height and spacing?</h3>

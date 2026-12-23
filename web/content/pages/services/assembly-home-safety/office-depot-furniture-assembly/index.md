@@ -58,23 +58,23 @@
   "faq": [
     {
       "question": "How much does Office Depot Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "One chair is a small job and a row of desks is a bigger one. Send the item numbers and quantities, and we’ll give you a price for the whole setup before we begin."
     },
     {
       "question": "Which areas do you cover for Office Depot Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We assemble office furniture in Denver, Greenwood Village, Centennial, Aurora and nearby. For an office building, include the access hours."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the furniture and its hardware. Open one box of each type if you can, so missing parts show up before the day of the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Mounting a whiteboard or putting up shelves in the same office can be added to the list. Computers and network cables are not something we set up."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the item numbers, the quantities and a simple layout. You can use the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can you assemble several desks and chairs together?Yes. Desks, chairs and matching hutches or storage can be discussed together. We review the complete setup rather than assume every workstation contains the same parts.Does assembly include computer or network setup?This page is for furniture assembly. If you need other office work, tell us separately so it can be reviewed without being bundled into a furniture quote by assumption.What should I send for an L-shaped desk and hutch?",
@@ -103,7 +103,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T06:29:46+00:00",
-      "dateModified": "2026-12-19T22:14:53+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office Depot Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/office-depot-furniture-assembly/#breadcrumb"
@@ -300,7 +300,7 @@
           "name": "How much does Office Depot Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "One chair is a small job and a row of desks is a bigger one. Send the item numbers and quantities, and we’ll give you a price for the whole setup before we begin."
           }
         },
         {
@@ -308,7 +308,7 @@
           "name": "Which areas do you cover for Office Depot Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We assemble office furniture in Denver, Greenwood Village, Centennial, Aurora and nearby. For an office building, include the access hours."
           }
         },
         {
@@ -316,7 +316,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the furniture and its hardware. Open one box of each type if you can, so missing parts show up before the day of the visit."
           }
         },
         {
@@ -324,7 +324,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Mounting a whiteboard or putting up shelves in the same office can be added to the list. Computers and network cables are not something we set up."
           }
         },
         {
@@ -332,7 +332,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the item numbers, the quantities and a simple layout. You can use the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -395,15 +395,15 @@
 </section>
 <h2 id="gh-topic-2790-4">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Office Depot Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>One chair is a small job and a row of desks is a bigger one. Send the item numbers and quantities, and we’ll give you a price for the whole setup before we begin.</p>
 <h3>Which areas do you cover for Office Depot Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We assemble office furniture in Denver, Greenwood Village, Centennial, Aurora and nearby. For an office building, include the access hours.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the furniture and its hardware. Open one box of each type if you can, so missing parts show up before the day of the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Mounting a whiteboard or putting up shelves in the same office can be added to the list. Computers and network cables are not something we set up.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the item numbers, the quantities and a simple layout. You can use the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can you assemble several desks and chairs together?</h3>
 <p>Yes. Desks, chairs and matching hutches or storage can be discussed together. We review the complete setup rather than assume every workstation contains the same parts.</p>
 <h3>Does assembly include computer or network setup?</h3>

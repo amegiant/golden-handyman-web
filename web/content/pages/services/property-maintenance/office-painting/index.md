@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Office Painting cost in Denver?",
-      "answer": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting a whole office, we arrange a free on-site estimate. The price is confirmed before the work begins."
+      "answer": "The size of the space, the wall condition and the hours we can work all matter. For a whole office or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we start."
     },
     {
       "question": "Which areas do you cover for Office Painting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We paint offices in Denver, Greenwood Village, Centennial, Englewood and nearby business areas. Tell us about parking, elevators and building rules."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We settle who supplies the paint before the work. If your brand has set colors, send the codes and the sheen."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Filling old screw holes, moving a whiteboard or fixing a door that sticks can be planned with the painting."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send photos of the rooms, rough sizes and the hours when we could get in. Use the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can wall repairs be included before painting?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:45:38+00:00",
-      "dateModified": "2026-12-19T22:18:17+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office painting in Denver, Centennial and Aurora. Share room photos and size. Free on-site estimates for larger projects (a day or more).",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-painting/#breadcrumb"
@@ -352,7 +352,7 @@
           "name": "How much does Office Painting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting a whole office, we arrange a free on-site estimate. The price is confirmed before the work begins."
+            "text": "The size of the space, the wall condition and the hours we can work all matter. For a whole office or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we start."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Which areas do you cover for Office Painting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We paint offices in Denver, Greenwood Village, Centennial, Englewood and nearby business areas. Tell us about parking, elevators and building rules."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We settle who supplies the paint before the work. If your brand has set colors, send the codes and the sheen."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Filling old screw holes, moving a whiteboard or fixing a door that sticks can be planned with the painting."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send photos of the rooms, rough sizes and the hours when we could get in. Use the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -466,15 +466,15 @@
 </section>
 <h2 id="gh-topic-2106-5">Office Painting questions</h2>
 <div class="gh-added-faq"><h3>How much does Office Painting cost in Denver?</h3>
-<p>Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting a whole office, we arrange a free on-site estimate. The price is confirmed before the work begins.</p>
+<p>The size of the space, the wall condition and the hours we can work all matter. For a whole office or other work of a day or more, we arrange a free on-site estimate. The price is agreed before we start.</p>
 <h3>Which areas do you cover for Office Painting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We paint offices in Denver, Greenwood Village, Centennial, Englewood and nearby business areas. Tell us about parking, elevators and building rules.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We settle who supplies the paint before the work. If your brand has set colors, send the codes and the sheen.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Filling old screw holes, moving a whiteboard or fixing a door that sticks can be planned with the painting.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a short list of the tasks, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send photos of the rooms, rough sizes and the hours when we could get in. Use the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can wall repairs be included before painting?</h3>
 <p>Yes. Drywall repairs can be estimated with the painting. Removing and reinstalling signs, shelving or other mounted items needs separate agreement.</p>
 <h3>Can you work around an occupied office?</h3>

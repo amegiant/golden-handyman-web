@@ -101,23 +101,23 @@
   "faq": [
     {
       "question": "How much does Picture Hanging cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We go by the number of pieces, their weight and the layout. A gallery wall takes more planning than two frames, and you’ll know the price before we make a hole."
     },
     {
       "question": "Which areas do you cover for Picture Hanging?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We hang pictures in Denver, Lakewood, Centennial, Greenwood Village and nearby cities. Tall stairwell walls are worth a photo."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the art and any hooks or templates that came with it. If a frame has no hanger on the back, let us know."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Mirrors, floating shelves or curtain rods can be done along with your pictures. It helps to know the room for each one."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Lay the frames on the floor in the order you like, take a photo and send it with the sizes. The form on this page takes photos too, or you can call {{business.phone}}."
     },
     {
       "question": "Will identical wall-hook heights give level frame tops?",
@@ -161,7 +161,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:29:02+00:00",
-      "dateModified": "2026-12-19T22:25:08+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Picture hanging in Denver and nearby for framed art, canvases and grouped displays. Share photos and measurements for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/picture-hanging/#breadcrumb"
@@ -367,7 +367,7 @@
           "name": "How much does Picture Hanging cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We go by the number of pieces, their weight and the layout. A gallery wall takes more planning than two frames, and you’ll know the price before we make a hole."
           }
         },
         {
@@ -375,7 +375,7 @@
           "name": "Which areas do you cover for Picture Hanging?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We hang pictures in Denver, Lakewood, Centennial, Greenwood Village and nearby cities. Tall stairwell walls are worth a photo."
           }
         },
         {
@@ -383,7 +383,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the art and any hooks or templates that came with it. If a frame has no hanger on the back, let us know."
           }
         },
         {
@@ -391,7 +391,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Mirrors, floating shelves or curtain rods can be done along with your pictures. It helps to know the room for each one."
           }
         },
         {
@@ -399,7 +399,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Lay the frames on the floor in the order you like, take a photo and send it with the sizes. The form on this page takes photos too, or you can call {{business.phone}}."
           }
         },
         {
@@ -484,15 +484,15 @@
 </section>
 <h2 id="gh-topic-2002-6">Picture hanging questions</h2>
 <div class="gh-added-faq"><h3>How much does Picture Hanging cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We go by the number of pieces, their weight and the layout. A gallery wall takes more planning than two frames, and you’ll know the price before we make a hole.</p>
 <h3>Which areas do you cover for Picture Hanging?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We hang pictures in Denver, Lakewood, Centennial, Greenwood Village and nearby cities. Tall stairwell walls are worth a photo.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the art and any hooks or templates that came with it. If a frame has no hanger on the back, let us know.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Mirrors, floating shelves or curtain rods can be done along with your pictures. It helps to know the room for each one.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Lay the frames on the floor in the order you like, take a photo and send it with the sizes. The <a href="#request-estimate">form on this page</a> takes photos too, or you can call {{business.phone}}.</p>
 </div><h3>Will identical wall-hook heights give level frame tops?</h3>
 <p>Not always. The hanging point may sit at a different distance below the top of each frame, particularly when one uses wire and another uses fixed rings. The agreed layout needs each piece’s actual hanging points measured before the wall positions are marked.</p>
 <h3>Can you help with a gallery-wall arrangement?</h3>

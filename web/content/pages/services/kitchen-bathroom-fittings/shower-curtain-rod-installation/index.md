@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Shower Curtain Rod Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A tension rod is a quick fit, while a curved rod on tile needs drilling and more care. Tell us which one you have and we’ll confirm the price."
     },
     {
       "question": "Which areas do you cover for Shower Curtain Rod Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We fit shower rods in Denver, Aurora, Centennial, Lakewood and nearby. For a hotel or rental with several bathrooms, tell us how many."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You provide the rod and its end brackets. If it goes on tile, send a photo first so we can check that the wall suits it."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Towel bars, a new showerhead or fresh caulk around the tub are common additions."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Measure the opening from wall to wall and send a photo of both sides with your ZIP code. Then send the form on this page or call us at {{business.phone}}."
     },
     {
       "question": "Can a rod be mounted on tile?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Shower-Curtain-Rod-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:24:53+00:00",
-      "dateModified": "2026-12-09T12:57:13+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Shower Curtain Rod Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Shower Curtain Rod Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A tension rod is a quick fit, while a curved rod on tile needs drilling and more care. Tell us which one you have and we’ll confirm the price."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Shower Curtain Rod Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We fit shower rods in Denver, Aurora, Centennial, Lakewood and nearby. For a hotel or rental with several bathrooms, tell us how many."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You provide the rod and its end brackets. If it goes on tile, send a photo first so we can check that the wall suits it."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Towel bars, a new showerhead or fresh caulk around the tub are common additions."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Measure the opening from wall to wall and send a photo of both sides with your ZIP code. Then send the form on this page or call us at {{business.phone}}."
           }
         },
         {
@@ -451,15 +451,15 @@
 </section>
 <h2 id="gh-topic-2074-5">Shower Curtain Rod Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Shower Curtain Rod Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A tension rod is a quick fit, while a curved rod on tile needs drilling and more care. Tell us which one you have and we’ll confirm the price.</p>
 <h3>Which areas do you cover for Shower Curtain Rod Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We fit shower rods in Denver, Aurora, Centennial, Lakewood and nearby. For a hotel or rental with several bathrooms, tell us how many.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You provide the rod and its end brackets. If it goes on tile, send a photo first so we can check that the wall suits it.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Towel bars, a new showerhead or fresh caulk around the tub are common additions.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Measure the opening from wall to wall and send a photo of both sides with your ZIP code. Then send the <a href="#request-estimate">form on this page</a> or call us at {{business.phone}}.</p>
 </div><h3>Can a rod be mounted on tile?</h3>
 <p>The tile condition and product requirements need review first. We’ll confirm a suitable attachment method for the proposed location.</p>
 <h3>Does the service include repairing old holes?</h3>

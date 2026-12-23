@@ -98,23 +98,23 @@
   "faq": [
     {
       "question": "How much does Sofa Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A sofa with screw-on legs is a small job, and a large sectional takes longer. Send the model and layout and we’ll confirm the price before the visit."
     },
     {
       "question": "Which areas do you cover for Sofa Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We help with sofas in Denver, Aurora, Greenwood Village, Lakewood and the surrounding cities. Measure the narrowest doorway before you send your ZIP code."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Legs, brackets and connectors should come with your sofa. Check the zipped pocket under the seat, where some brands pack the hardware."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A coffee table, a TV mount or curtains for the same living room can be added to your request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the sofa link, the layout you want and a photo of the way into the room. The form on this page is quick, or call {{business.phone}}."
     },
     {
       "question": "Will assembling the sofa in the room solve a narrow doorway?",
@@ -150,7 +150,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sofa-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-24T05:22:01+00:00",
-      "dateModified": "2026-12-19T22:15:10+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sofa Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/sofa-assembly/#breadcrumb"
@@ -356,7 +356,7 @@
           "name": "How much does Sofa Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A sofa with screw-on legs is a small job, and a large sectional takes longer. Send the model and layout and we’ll confirm the price before the visit."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Which areas do you cover for Sofa Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We help with sofas in Denver, Aurora, Greenwood Village, Lakewood and the surrounding cities. Measure the narrowest doorway before you send your ZIP code."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Legs, brackets and connectors should come with your sofa. Check the zipped pocket under the seat, where some brands pack the hardware."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A coffee table, a TV mount or curtains for the same living room can be added to your request."
           }
         },
         {
@@ -388,7 +388,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the sofa link, the layout you want and a photo of the way into the room. The form on this page is quick, or call {{business.phone}}."
           }
         },
         {
@@ -444,15 +444,15 @@
 </div></div></section>
 <section><h2 id="gh-topic-2773-4">Sofa Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Sofa Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A sofa with screw-on legs is a small job, and a large sectional takes longer. Send the model and layout and we’ll confirm the price before the visit.</p>
 <h3>Which areas do you cover for Sofa Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We help with sofas in Denver, Aurora, Greenwood Village, Lakewood and the surrounding cities. Measure the narrowest doorway before you send your ZIP code.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Legs, brackets and connectors should come with your sofa. Check the zipped pocket under the seat, where some brands pack the hardware.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A coffee table, a TV mount or curtains for the same living room can be added to your request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the sofa link, the layout you want and a photo of the way into the room. The <a href="#request-estimate">form on this page</a> is quick, or call {{business.phone}}.</p>
 </div><h3>Will assembling the sofa in the room solve a narrow doorway?</h3>
 <p>Not necessarily. The largest delivered component still needs to reach the room. Share its packaged or component dimensions and the narrowest doorway, hall turn or stair landing on the route. Do not assume the frame or arms can be dismantled unless the manufacturer provides that option.</p> <h3>Can you assemble a modular sofa?</h3>
 <p>We can review the model and the modules in your order. Include the intended arrangement so the scope covers the pieces you actually want connected.</p> <h3>What if I already started assembly?</h3>

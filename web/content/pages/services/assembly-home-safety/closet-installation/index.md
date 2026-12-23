@@ -91,23 +91,23 @@
   "faq": [
     {
       "question": "How much does Closet System Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The size of the system, the wall behind it and any old shelves in the way all affect the price. We go through your plan first and agree on the total before installing anything."
     },
     {
       "question": "Which areas do you cover for Closet System Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install closets in Denver, Englewood, Greenwood Village, Aurora and other cities in the metro area. For a condo or apartment, tell us about parking and elevator access."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the closet system. We check its parts list against your wall and layout, and tell you if something else is needed before we begin."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the closet doors stick or an old shelf left holes in the wall, add that to the request so we can plan the order of work."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the product link or closet plan, the inside measurements and a photo of the space. Send it with the form on this page, or call {{business.phone}} to talk it over."
     },
     {
       "question": "Should I buy the system before checking the room?",
@@ -151,7 +151,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-24T05:52:39+00:00",
-      "dateModified": "2026-12-19T22:14:13+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Closet System Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/closet-installation/#breadcrumb"
@@ -357,7 +357,7 @@
           "name": "How much does Closet System Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The size of the system, the wall behind it and any old shelves in the way all affect the price. We go through your plan first and agree on the total before installing anything."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Which areas do you cover for Closet System Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install closets in Denver, Englewood, Greenwood Village, Aurora and other cities in the metro area. For a condo or apartment, tell us about parking and elevator access."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the closet system. We check its parts list against your wall and layout, and tell you if something else is needed before we begin."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the closet doors stick or an old shelf left holes in the wall, add that to the request so we can plan the order of work."
           }
         },
         {
@@ -389,7 +389,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the product link or closet plan, the inside measurements and a photo of the space. Send it with the form on this page, or call {{business.phone}} to talk it over."
           }
         },
         {
@@ -466,15 +466,15 @@
 </section>
 <section><h2 id="gh-topic-2778-5">Closet System Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Closet System Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The size of the system, the wall behind it and any old shelves in the way all affect the price. We go through your plan first and agree on the total before installing anything.</p>
 <h3>Which areas do you cover for Closet System Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install closets in Denver, Englewood, Greenwood Village, Aurora and other cities in the metro area. For a condo or apartment, tell us about parking and elevator access.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the closet system. We check its parts list against your wall and layout, and tell you if something else is needed before we begin.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the closet doors stick or an old shelf left holes in the wall, add that to the request so we can plan the order of work.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the product link or closet plan, the inside measurements and a photo of the space. Send it with the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} to talk it over.</p>
 </div><h3>Should I buy the system before checking the room?</h3>
 <p>A product link and proposed layout can be reviewed before you order. Measure the full space and its opening, not only the back wall, and note any existing fixtures. A kit’s advertised size alone does not confirm that its moving parts or chosen arrangement will fit.</p> <h3>Can you install a system I already bought?</h3>
 <p>Yes, subject to review of the product, layout, supplied components and suitable attachment. Send the order or product link before assuming the room is ready.</p> <h3>What wall information do you need?</h3>

@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Smoke Detector Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "The number of detectors and the height of the ceilings matter most. Tell us both and we’ll confirm the price before we climb a ladder."
     },
     {
       "question": "Which areas do you cover for Smoke Detector Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We fit smoke detectors in Denver, Centennial, Littleton, Aurora and nearby. If this is for a rental, tell us who will let us in."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can buy the detectors yourself, but send us the model first. A new unit may not fit the old base. We don’t run new wiring."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. It is a handy time to fix a loose handle, anchor a bookcase or add cabinet locks. Send the full list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us how many detectors you have, how high the ceilings are and the model if you can read it. The form on this page takes photos too, or you can call {{business.phone}}."
     },
     {
       "question": "What should I include in my request?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-20T15:30:27+00:00",
-      "dateModified": "2026-12-09T12:45:46+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Smoke Detector Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/smoke-detector-installation/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Smoke Detector Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "The number of detectors and the height of the ceilings matter most. Tell us both and we’ll confirm the price before we climb a ladder."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Smoke Detector Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We fit smoke detectors in Denver, Centennial, Littleton, Aurora and nearby. If this is for a rental, tell us who will let us in."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can buy the detectors yourself, but send us the model first. A new unit may not fit the old base. We don’t run new wiring."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. It is a handy time to fix a loose handle, anchor a bookcase or add cabinet locks. Send the full list."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us how many detectors you have, how high the ceilings are and the model if you can read it. The form on this page takes photos too, or you can call {{business.phone}}."
           }
         },
         {
@@ -445,15 +445,15 @@
 </section>
 <h2 id="gh-topic-2675-4">Smoke detector installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Smoke Detector Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>The number of detectors and the height of the ceilings matter most. Tell us both and we’ll confirm the price before we climb a ladder.</p>
 <h3>Which areas do you cover for Smoke Detector Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We fit smoke detectors in Denver, Centennial, Littleton, Aurora and nearby. If this is for a rental, tell us who will let us in.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can buy the detectors yourself, but send us the model first. A new unit may not fit the old base. We don’t run new wiring.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. It is a handy time to fix a loose handle, anchor a bookcase or add cabinet locks. Send the full list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us how many detectors you have, how high the ceilings are and the model if you can read it. The <a href="#request-estimate">form on this page</a> takes photos too, or you can call {{business.phone}}.</p>
 </div><h3>What should I include in my request?</h3>
 <p>Tell us how many detectors need attention and the approximate ceiling height. A model number or photo is helpful if safely accessible; there is no need to remove a detector or touch wiring to make an inquiry. Use Project details for the model and location.</p>
 <h3>Can you change the battery?</h3>

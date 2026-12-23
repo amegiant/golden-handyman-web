@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Under-Sink Reverse Osmosis Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Space under the sink, the drain connection and a hole for the faucet all affect the price. We go over them with you and confirm the cost before we install the system."
     },
     {
       "question": "Which areas do you cover for Under-Sink Reverse Osmosis Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install under-sink RO systems in Denver, Parker, Golden, Centennial and nearby. Tell us if you have a stone countertop."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You supply the RO system with its tubing, faucet and filters. Send the model first so we can check that it fits your cabinet."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you want a new kitchen faucet or disposal as well, plan them together, since they share the same cabinet."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the system’s model, the cabinet measurements and a photo of the pipes. Our number is {{business.phone}}, or you can use the form on this page."
     },
     {
       "question": "What if there is no opening for the faucet?",
@@ -146,7 +146,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:28:10+00:00",
-      "dateModified": "2026-12-09T12:53:22+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Under-Sink Reverse Osmosis Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/#breadcrumb"
@@ -352,7 +352,7 @@
           "name": "How much does Under-Sink Reverse Osmosis Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Space under the sink, the drain connection and a hole for the faucet all affect the price. We go over them with you and confirm the cost before we install the system."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Which areas do you cover for Under-Sink Reverse Osmosis Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install under-sink RO systems in Denver, Parker, Golden, Centennial and nearby. Tell us if you have a stone countertop."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You supply the RO system with its tubing, faucet and filters. Send the model first so we can check that it fits your cabinet."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you want a new kitchen faucet or disposal as well, plan them together, since they share the same cabinet."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the system’s model, the cabinet measurements and a photo of the pipes. Our number is {{business.phone}}, or you can use the form on this page."
           }
         },
         {
@@ -462,15 +462,15 @@
 </section>
 <h2 id="gh-topic-2316-4">Under-Sink Reverse Osmosis Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Under-Sink Reverse Osmosis Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Space under the sink, the drain connection and a hole for the faucet all affect the price. We go over them with you and confirm the cost before we install the system.</p>
 <h3>Which areas do you cover for Under-Sink Reverse Osmosis Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install under-sink RO systems in Denver, Parker, Golden, Centennial and nearby. Tell us if you have a stone countertop.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You supply the RO system with its tubing, faucet and filters. Send the model first so we can check that it fits your cabinet.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you want a new kitchen faucet or disposal as well, plan them together, since they share the same cabinet.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the system’s model, the cabinet measurements and a photo of the pipes. Our number is {{business.phone}}, or you can use the <a href="#request-estimate">form on this page</a>.</p>
 </div><h3>What if there is no opening for the faucet?</h3>
 <p>Drilling, drain alterations and supply changes need separate assessment, especially with stone countertops. Electrical wiring, new outlets and circuit work are outside the service.</p>
 <h3>Are all systems suitable for the same connections?</h3>

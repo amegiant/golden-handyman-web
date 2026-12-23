@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Bob's Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "New boxes and a bed that was taken apart for a move are priced differently. A few photos of what you have let us give you a price before we agree on the work."
     },
     {
       "question": "Which areas do you cover for Bob's Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Denver, Aurora, Lakewood, Littleton and other nearby cities are all in our area. Send your ZIP code with the request."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We work with the parts you have. For a piece that has been moved, check that the rails, supports and bolts are all there and tell us what is missing."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes, send one list for the whole home. We can look at a sticking door or a loose handle on the same trip as your Bob’s furniture."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the SKU from the label, a photo of the piece and your ZIP code using the form on this page. If you would rather explain it, call {{business.phone}}."
     },
     {
       "question": "Can you assemble furniture I already own?Yes, we can review an existing piece as well as new boxed furniture. Tell us whether it is new, partly built or disassembled, and share a photo if available.Is this a Bob's delivery or protection-plan appointment?No. This is a separate Tim Golden Hands assembly service. Retailer delivery, claims and protection plans remain with their own providers.Can you put a bed back together after a move?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b07-official-brand-logo.png",
       "datePublished": "2026-10-24T06:27:28+00:00",
-      "dateModified": "2026-12-19T22:13:52+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bob's Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/bobs-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Bob's Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "New boxes and a bed that was taken apart for a move are priced differently. A few photos of what you have let us give you a price before we agree on the work."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Bob's Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver, Aurora, Lakewood, Littleton and other nearby cities are all in our area. Send your ZIP code with the request."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We work with the parts you have. For a piece that has been moved, check that the rails, supports and bolts are all there and tell us what is missing."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes, send one list for the whole home. We can look at a sticking door or a loose handle on the same trip as your Bob’s furniture."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the SKU from the label, a photo of the piece and your ZIP code using the form on this page. If you would rather explain it, call {{business.phone}}."
           }
         },
         {
@@ -421,15 +421,15 @@
 </section>
 <h2 id="gh-topic-2787-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Bob's Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>New boxes and a bed that was taken apart for a move are priced differently. A few photos of what you have let us give you a price before we agree on the work.</p>
 <h3>Which areas do you cover for Bob's Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Denver, Aurora, Lakewood, Littleton and other nearby cities are all in our area. Send your ZIP code with the request.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We work with the parts you have. For a piece that has been moved, check that the rails, supports and bolts are all there and tell us what is missing.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes, send one list for the whole home. We can look at a sticking door or a loose handle on the same trip as your Bob’s furniture.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the SKU from the label, a photo of the piece and your ZIP code using the <a href="#request-estimate">form on this page</a>. If you would rather explain it, call {{business.phone}}.</p>
 </div><h3>Can you assemble furniture I already own?</h3>
 <p>Yes, we can review an existing piece as well as new boxed furniture. Tell us whether it is new, partly built or disassembled, and share a photo if available.</p>
 <h3>Is this a Bob’s delivery or protection-plan appointment?</h3>

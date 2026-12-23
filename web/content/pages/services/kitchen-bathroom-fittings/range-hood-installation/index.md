@@ -107,23 +107,23 @@
   "faq": [
     {
       "question": "How much does Range Hood Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Ducted or recirculating, wall or under-cabinet: the type of hood changes the work. We look at your kitchen and the model, then confirm the price before removing the old one."
     },
     {
       "question": "Which areas do you cover for Range Hood Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install range hoods in Denver, Lakewood, Greenwood Village, Littleton and nearby cities. Include your ZIP code and the ceiling height."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You choose the hood. If it vents outside, check the size of the duct you already have, because new ducts and wiring are not part of this job."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If you are refreshing the kitchen, add shelves, cabinet hardware or a new faucet to the request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send both model numbers if you can, plus a photo of the wall and the duct. Start with the form on this page or a call to {{business.phone}}."
     },
     {
       "question": "Can you replace my existing range hood?",
@@ -163,7 +163,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-09T06:31:24+00:00",
-      "dateModified": "2026-12-19T22:25:44+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Range hood installation in Denver and nearby. We review clearance, ventilation and power. Send a photo and product details for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/range-hood-installation/#breadcrumb"
@@ -369,7 +369,7 @@
           "name": "How much does Range Hood Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Ducted or recirculating, wall or under-cabinet: the type of hood changes the work. We look at your kitchen and the model, then confirm the price before removing the old one."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Which areas do you cover for Range Hood Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install range hoods in Denver, Lakewood, Greenwood Village, Littleton and nearby cities. Include your ZIP code and the ceiling height."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You choose the hood. If it vents outside, check the size of the duct you already have, because new ducts and wiring are not part of this job."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If you are refreshing the kitchen, add shelves, cabinet hardware or a new faucet to the request."
           }
         },
         {
@@ -401,7 +401,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the area and the product details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send both model numbers if you can, plus a photo of the wall and the duct. Start with the form on this page or a call to {{business.phone}}."
           }
         },
         {
@@ -477,15 +477,15 @@
 </section>
 <h2 id="gh-topic-2083-5">Range Hood Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Range Hood Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Ducted or recirculating, wall or under-cabinet: the type of hood changes the work. We look at your kitchen and the model, then confirm the price before removing the old one.</p>
 <h3>Which areas do you cover for Range Hood Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install range hoods in Denver, Lakewood, Greenwood Village, Littleton and nearby cities. Include your ZIP code and the ceiling height.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You choose the hood. If it vents outside, check the size of the duct you already have, because new ducts and wiring are not part of this job.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If you are refreshing the kitchen, add shelves, cabinet hardware or a new faucet to the request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the area and the product details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send both model numbers if you can, plus a photo of the wall and the duct. Start with the <a href="#request-estimate">form on this page</a> or a call to {{business.phone}}.</p>
 </div><h3>Can you replace my existing range hood?</h3>
 <p>Yes, after reviewing the new hood against the existing mounting area and connections. Send both model numbers if available. A similar size does not guarantee the same mounting pattern or duct position, so we review those details before agreeing on the work.</p>
 <h3>Does installation include new ducts or wiring?</h3>

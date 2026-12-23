@@ -81,23 +81,23 @@
   "faq": [
     {
       "question": "How much does West Elm Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A bed, a sectional and a wall unit each take a different amount of work. We confirm the price for your pieces before we start."
     },
     {
       "question": "Which areas do you cover for West Elm Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work in Denver, Greenwood Village, Lakewood, Golden and nearby cities. Add your ZIP code and the floor if you live in a building."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "West Elm supplies the parts, and its site has instructions for most pieces. If you can’t find your booklet, send us the product link."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. You can finish the room in one go, with art, a mirror or curtain rods on the same list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the West Elm links, the arrangement you have in mind and your ZIP code through the form on this page. Questions first? Call {{business.phone}}."
     },
     {
       "question": "Can you help if I cannot find the booklet?West Elm provides downloadable assembly instructions on product pages and in its instruction library. The exact item or configuration helps identify the correct guide.Should I book if my order has White Glove service?Check the order first. Some West Elm product pages describe assembly as part of White Glove delivery, so a separate appointment may not be needed for the same work.Can you assemble a sectional in my chosen arrangement?",
@@ -133,7 +133,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/gh-commercial-westelm.png",
       "datePublished": "2026-10-24T06:32:06+00:00",
-      "dateModified": "2026-12-19T22:15:26+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "West Elm Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/west-elm-furniture-assembly/#breadcrumb"
@@ -339,7 +339,7 @@
           "name": "How much does West Elm Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A bed, a sectional and a wall unit each take a different amount of work. We confirm the price for your pieces before we start."
           }
         },
         {
@@ -347,7 +347,7 @@
           "name": "Which areas do you cover for West Elm Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work in Denver, Greenwood Village, Lakewood, Golden and nearby cities. Add your ZIP code and the floor if you live in a building."
           }
         },
         {
@@ -355,7 +355,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "West Elm supplies the parts, and its site has instructions for most pieces. If you can’t find your booklet, send us the product link."
           }
         },
         {
@@ -363,7 +363,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. You can finish the room in one go, with art, a mirror or curtain rods on the same list."
           }
         },
         {
@@ -371,7 +371,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the West Elm links, the arrangement you have in mind and your ZIP code through the form on this page. Questions first? Call {{business.phone}}."
           }
         },
         {
@@ -429,15 +429,15 @@
 <p>For a Denver-area home or apartment, include stairs, elevator requirements, narrow turns and where the boxes will be placed. Clear space around the final location and keep fittings with their original item. Moving existing furniture, transporting cartons and packaging removal should be agreed in advance rather than assumed to be part of assembly.</p>
 <h2 id="gh-topic-2793-4">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does West Elm Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A bed, a sectional and a wall unit each take a different amount of work. We confirm the price for your pieces before we start.</p>
 <h3>Which areas do you cover for West Elm Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work in Denver, Greenwood Village, Lakewood, Golden and nearby cities. Add your ZIP code and the floor if you live in a building.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>West Elm supplies the parts, and its site has instructions for most pieces. If you can’t find your booklet, send us the product link.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. You can finish the room in one go, with art, a mirror or curtain rods on the same list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the West Elm links, the arrangement you have in mind and your ZIP code through the <a href="#request-estimate">form on this page</a>. Questions first? Call {{business.phone}}.</p>
 </div><h3>Can you help if I cannot find the booklet?</h3>
 <p>West Elm provides downloadable assembly instructions on product pages and in its instruction library. The exact item or configuration helps identify the correct guide.</p>
 <h3>Should I book if my order has White Glove service?</h3>

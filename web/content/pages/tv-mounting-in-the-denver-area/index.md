@@ -114,19 +114,19 @@
   "faq": [
     {
       "question": "Which areas do you cover for TV Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount TVs in Denver, Centennial, Aurora, Greenwood Village, Lakewood, Littleton, Englewood, Parker and Golden. Send your ZIP code and we’ll confirm the visit."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can use your own bracket or ask us for a flat, tilt or swivel mount. Tell us which you prefer, and we’ll show it in the estimate."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A floating shelf, a soundbar or a patch over old bracket holes often goes with a new TV. You can also add small jobs in other rooms."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us the TV size, the kind of wall and whether you have a mount. Send a photo through the form on this page or call {{business.phone}}."
     },
     {
       "question": "How much does TV mounting in Denver cost?",
@@ -170,7 +170,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
       "datePublished": "2026-10-09T03:48:04+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "TV mounting in Denver for one screen or several. Share your TV model, wall type and bracket details to request an estimate from Tim Golden Hands.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/#breadcrumb"
@@ -364,7 +364,7 @@
           "name": "Which areas do you cover for TV Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount TVs in Denver, Centennial, Aurora, Greenwood Village, Lakewood, Littleton, Englewood, Parker and Golden. Send your ZIP code and we’ll confirm the visit."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can use your own bracket or ask us for a flat, tilt or swivel mount. Tell us which you prefer, and we’ll show it in the estimate."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A floating shelf, a soundbar or a patch over old bracket holes often goes with a new TV. You can also add small jobs in other rooms."
           }
         },
         {
@@ -388,7 +388,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us the TV size, the kind of wall and whether you have a mount. Send a photo through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -480,13 +480,13 @@
 <div class="gh-added-faq">
 
 <h3>Which areas do you cover for TV Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount TVs in Denver, Centennial, Aurora, Greenwood Village, Lakewood, Littleton, Englewood, Parker and Golden. Send your ZIP code and we’ll confirm the visit.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can use your own bracket or ask us for a flat, tilt or swivel mount. Tell us which you prefer, and we’ll show it in the estimate.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A floating shelf, a soundbar or a patch over old bracket holes often goes with a new TV. You can also add small jobs in other rooms.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us the TV size, the kind of wall and whether you have a mount. Send a photo through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>How much does TV mounting in Denver cost?</h3>
 <p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
 <h3>Can I use my own TV mount?</h3>

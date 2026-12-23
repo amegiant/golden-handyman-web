@@ -76,23 +76,23 @@
   "faq": [
     {
       "question": "How much does Samsung TV Mounting cost in Denver?",
-      "answer": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+      "answer": "TV mounting starts at a minimum of $140 per order, even with several TVs. A Frame TV with a One Connect Box needs more planning than a standard screen, so we confirm the final price after we see your setup."
     },
     {
       "question": "Which areas do you cover for Samsung TV Mounting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We mount Samsung TVs in Denver, Greenwood Village, Lakewood, Parker and nearby cities. Add your ZIP code and the type of wall."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Keep the bracket and screws that came with your Samsung, above all with The Frame. For other models, you can use your own mount or ask us about one."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A place for the One Connect Box, a soundbar or a picture ledge can be worked out at the same time."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the Samsung model number and a photo of the wall and the nearest outlet. The form on this page takes both, or call {{business.phone}}."
     },
     {
       "question": "Is the Samsung series name enough for an estimate?",
@@ -136,7 +136,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "datePublished": "2026-11-10T19:17:43+00:00",
-      "dateModified": "2026-12-21T18:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Samsung TV mounting in Denver. Send the exact TV and bracket models, wall photos and One Connect plans if applicable for a mounting estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/samsung-tv-mounting/#breadcrumb"
@@ -336,7 +336,7 @@
           "name": "How much does Samsung TV Mounting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price."
+            "text": "TV mounting starts at a minimum of $140 per order, even with several TVs. A Frame TV with a One Connect Box needs more planning than a standard screen, so we confirm the final price after we see your setup."
           }
         },
         {
@@ -344,7 +344,7 @@
           "name": "Which areas do you cover for Samsung TV Mounting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We mount Samsung TVs in Denver, Greenwood Village, Lakewood, Parker and nearby cities. Add your ZIP code and the type of wall."
           }
         },
         {
@@ -352,7 +352,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Keep the bracket and screws that came with your Samsung, above all with The Frame. For other models, you can use your own mount or ask us about one."
           }
         },
         {
@@ -360,7 +360,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A place for the One Connect Box, a soundbar or a picture ledge can be worked out at the same time."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the Samsung model number and a photo of the wall and the nearest outlet. The form on this page takes both, or call {{business.phone}}."
           }
         },
         {
@@ -448,15 +448,15 @@
 <p>Include your exact model and hardware details with your request. We review model-specific preparation and any additional work before confirming scope and price.</p>
 <section aria-labelledby="gh-samsung-faq"><h2 id="gh-samsung-faq">Samsung mounting questions</h2>
 <div class="gh-added-faq"><h3>How much does Samsung TV Mounting cost in Denver?</h3>
-<p>The minimum for TV mounting is $140 per order, even with several TVs. We review the TV size, wall, bracket, access and any extras with you before confirming the final price.</p>
+<p>TV mounting starts at a minimum of $140 per order, even with several TVs. A Frame TV with a One Connect Box needs more planning than a standard screen, so we confirm the final price after we see your setup.</p>
 <h3>Which areas do you cover for Samsung TV Mounting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We mount Samsung TVs in Denver, Greenwood Village, Lakewood, Parker and nearby cities. Add your ZIP code and the type of wall.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Keep the bracket and screws that came with your Samsung, above all with The Frame. For other models, you can use your own mount or ask us about one.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A place for the One Connect Box, a soundbar or a picture ledge can be worked out at the same time.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the TV size, wall type and mount, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the Samsung model number and a photo of the wall and the nearest outlet. The <a href="#request-estimate">form on this page</a> takes both, or call {{business.phone}}.</p>
 </div><h3>Is the Samsung series name enough for an estimate?</h3>
 <p>Please send the full model number or a product link, screen size and bracket model. “The Frame” or “QLED” alone does not identify the mounting arrangement, weight or connection equipment.</p>
 <h3>Can you reuse the bracket from my previous TV?</h3>

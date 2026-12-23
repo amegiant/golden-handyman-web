@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Faucet Replacement cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A bathroom faucet, a kitchen faucet with a sprayer and a pedestal sink all take different work. Send a photo from under the sink and we’ll confirm the price before we disconnect anything."
     },
     {
       "question": "Which areas do you cover for Faucet Replacement?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We replace faucets in Denver, Centennial, Aurora, Englewood, Littleton and nearby cities. Let us know if the water shutoff is hard to reach."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You can choose the faucet you like. Count the holes in the sink before you buy, or send us the link and we’ll check it with you."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A disposal, a slow drain or a running toilet can be looked at on the same visit. Tell us about each one."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take one photo of the faucet and one of the pipes under the sink, then add the new model. Add it to the form on this page or tell us by phone at {{business.phone}}."
     },
     {
       "question": "Can you replace a faucet on a pedestal sink?",
@@ -147,7 +147,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:07:46+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Faucet replacement in Denver, Centennial, Aurora and nearby. Replace a kitchen or bathroom sink faucet. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/faucet-replacement/#breadcrumb"
@@ -353,7 +353,7 @@
           "name": "How much does Faucet Replacement cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A bathroom faucet, a kitchen faucet with a sprayer and a pedestal sink all take different work. Send a photo from under the sink and we’ll confirm the price before we disconnect anything."
           }
         },
         {
@@ -361,7 +361,7 @@
           "name": "Which areas do you cover for Faucet Replacement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We replace faucets in Denver, Centennial, Aurora, Englewood, Littleton and nearby cities. Let us know if the water shutoff is hard to reach."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You can choose the faucet you like. Count the holes in the sink before you buy, or send us the link and we’ll check it with you."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A disposal, a slow drain or a running toilet can be looked at on the same visit. Tell us about each one."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take one photo of the faucet and one of the pipes under the sink, then add the new model. Add it to the form on this page or tell us by phone at {{business.phone}}."
           }
         },
         {
@@ -473,15 +473,15 @@
 </section>
 <h2 id="gh-topic-2055-6">Faucet Replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Faucet Replacement cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A bathroom faucet, a kitchen faucet with a sprayer and a pedestal sink all take different work. Send a photo from under the sink and we’ll confirm the price before we disconnect anything.</p>
 <h3>Which areas do you cover for Faucet Replacement?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We replace faucets in Denver, Centennial, Aurora, Englewood, Littleton and nearby cities. Let us know if the water shutoff is hard to reach.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You can choose the faucet you like. Count the holes in the sink before you buy, or send us the link and we’ll check it with you.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A disposal, a slow drain or a running toilet can be looked at on the same visit. Tell us about each one.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take one photo of the faucet and one of the pipes under the sink, then add the new model. Add it to the <a href="#request-estimate">form on this page</a> or tell us by phone at {{business.phone}}.</p>
 </div><h3>Can you replace a faucet on a pedestal sink?</h3>
 <p>Pedestal sinks need a separate assessment because their mounting and access differ from an ordinary cabinet-mounted sink.</p>
 <h3>Will replacement fix every leak below the sink?</h3>

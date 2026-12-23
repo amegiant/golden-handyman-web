@@ -64,23 +64,23 @@
   "faq": [
     {
       "question": "How much does Sam's Club Furniture and Kit Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "We price the item you bought and the work that is left. A finished table with four boxed chairs, for example, is a smaller job than the whole dining set."
     },
     {
       "question": "Which areas do you cover for Sam's Club Furniture and Kit Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Denver, Aurora, Lakewood, Littleton and Parker are all in our area, along with other nearby cities. Your ZIP code is all we need to check."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The kit from Sam’s Club should have all its hardware. If a part is damaged, contact the store first so the replacement is there when we come."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. One request can cover the storage racks, the patio set and a couple of small repairs around the house."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the item number, a photo of what is already built and where it will go. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
     },
     {
       "question": "Can you help with an item I bought some time ago?Send the model and a photo of its condition. We can review existing furniture and selected partly assembled items, not just unopened purchases.Is this the installation service sold by Sam's Club?No. Tim Golden Hands is a separate independent service. If you already purchased retailer installation, check that appointment before booking the same work again.What should I send if the manual is missing?",
@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:30:00+00:00",
-      "dateModified": "2026-12-19T22:15:17+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sam's Club Furniture and Kit Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/sams-club-assembly/#breadcrumb"
@@ -306,7 +306,7 @@
           "name": "How much does Sam's Club Furniture and Kit Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "We price the item you bought and the work that is left. A finished table with four boxed chairs, for example, is a smaller job than the whole dining set."
           }
         },
         {
@@ -314,7 +314,7 @@
           "name": "Which areas do you cover for Sam's Club Furniture and Kit Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver, Aurora, Lakewood, Littleton and Parker are all in our area, along with other nearby cities. Your ZIP code is all we need to check."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The kit from Sam’s Club should have all its hardware. If a part is damaged, contact the store first so the replacement is there when we come."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. One request can cover the storage racks, the patio set and a couple of small repairs around the house."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the item number, a photo of what is already built and where it will go. It all fits in the form on this page. If you prefer the phone, call {{business.phone}}."
           }
         },
         {
@@ -397,15 +397,15 @@
 </section>
 <h2 id="gh-topic-2827-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Sam's Club Furniture and Kit Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>We price the item you bought and the work that is left. A finished table with four boxed chairs, for example, is a smaller job than the whole dining set.</p>
 <h3>Which areas do you cover for Sam's Club Furniture and Kit Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Denver, Aurora, Lakewood, Littleton and Parker are all in our area, along with other nearby cities. Your ZIP code is all we need to check.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The kit from Sam’s Club should have all its hardware. If a part is damaged, contact the store first so the replacement is there when we come.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. One request can cover the storage racks, the patio set and a couple of small repairs around the house.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the item number, a photo of what is already built and where it will go. It all fits in the <a href="#request-estimate">form on this page</a>. If you prefer the phone, call {{business.phone}}.</p>
 </div><h3>Can you help with an item I bought some time ago?</h3>
 <p>Send the model and a photo of its condition. We can review existing furniture and selected partly assembled items, not just unopened purchases.</p>
 <h3>Is this the installation service sold by Sam’s Club?</h3>

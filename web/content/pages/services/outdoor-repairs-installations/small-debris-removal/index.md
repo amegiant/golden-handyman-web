@@ -75,23 +75,23 @@
   "faq": [
     {
       "question": "How much does Small Debris Removal cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "How much there is and what it is made of set the price. Show us the whole pile, and we’ll confirm the cost before we load anything."
     },
     {
       "question": "Which areas do you cover for Small Debris Removal?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We pick up small loads in Denver, Lakewood, Aurora, Littleton and nearby cities. Tell us if the pile is in a yard, a garage or on an upper floor."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "There is nothing for you to buy. Tell us about paint, chemicals or anything that needs special handling, because we have to approve each material first."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If a repair at your home will leave old boards or drywall behind, ask us to include hauling them away."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Take a photo of everything that has to go and tell us where it sits. Send it with your ZIP code through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can I request a small collection without another repair?",
@@ -135,7 +135,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png",
       "datePublished": "2026-10-09T06:39:33+00:00",
-      "dateModified": "2026-12-19T21:07:09+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Small debris removal in Denver, Centennial and Aurora. Share the amount, materials and access photos for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/small-debris-removal/#breadcrumb"
@@ -341,7 +341,7 @@
           "name": "How much does Small Debris Removal cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "How much there is and what it is made of set the price. Show us the whole pile, and we’ll confirm the cost before we load anything."
           }
         },
         {
@@ -349,7 +349,7 @@
           "name": "Which areas do you cover for Small Debris Removal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We pick up small loads in Denver, Lakewood, Aurora, Littleton and nearby cities. Tell us if the pile is in a yard, a garage or on an upper floor."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "There is nothing for you to buy. Tell us about paint, chemicals or anything that needs special handling, because we have to approve each material first."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If a repair at your home will leave old boards or drywall behind, ask us to include hauling them away."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos of the area and how to reach it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Take a photo of everything that has to go and tell us where it sits. Send it with your ZIP code through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -456,15 +456,15 @@
 </section>
 <h2 id="gh-topic-2095-5">Small Debris Removal questions</h2>
 <div class="gh-added-faq"><h3>How much does Small Debris Removal cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>How much there is and what it is made of set the price. Show us the whole pile, and we’ll confirm the cost before we load anything.</p>
 <h3>Which areas do you cover for Small Debris Removal?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We pick up small loads in Denver, Lakewood, Aurora, Littleton and nearby cities. Tell us if the pile is in a yard, a garage or on an upper floor.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>There is nothing for you to buy. Tell us about paint, chemicals or anything that needs special handling, because we have to approve each material first.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If a repair at your home will leave old boards or drywall behind, ask us to include hauling them away.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos of the area and how to reach it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Take a photo of everything that has to go and tell us where it sits. Send it with your ZIP code through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can I request a small collection without another repair?</h3>
 <p>Yes. Small debris removal can be requested separately, with materials, quantity and price agreed before work. Describe the complete amount and access so we can review whether it fits a limited collection task.</p>
 <h3>Can you take debris from a repair project?</h3>

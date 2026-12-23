@@ -75,23 +75,23 @@
   "faq": [
     {
       "question": "How much does IKEA Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Count the finished pieces, not the boxes. A few small items cost less than a bedroom set, and we’ll confirm the price for your exact list before we open anything."
     },
     {
       "question": "Which areas do you cover for IKEA Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We build IKEA furniture in Denver, Centennial, Aurora, Lakewood, Littleton and nearby. Send your ZIP code and the floor you live on."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "All the parts should be in the IKEA packages. If a fitting is missing, note its number from the booklet and ask IKEA for a replacement."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Hanging a mirror, putting up curtains or anchoring a bookcase fits well with an IKEA day. Add it to your list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the article numbers or your order list with private details covered, plus your ZIP code. Fill in the form on this page, or call {{business.phone}} if that is easier."
     },
     {
       "question": "Can you assemble PAX wardrobes?Yes. PAX has its own assembly page because the configuration, room height and wall attachment deserve a closer look than a small freestanding item.Can extra shelves or doors be included?Yes, include the exact parts with your request. Compatibility and installation follow the instructions for your combination; we do not assume every IKEA component can be mixed or stacked.Should I count the cartons or the finished furniture?",
@@ -127,7 +127,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "datePublished": "2026-10-24T06:14:11+00:00",
-      "dateModified": "2026-12-19T21:12:23+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "IKEA furniture assembly in Denver and nearby for beds and storage. Share product links and quantities for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/ikea-furniture-assembly/#breadcrumb"
@@ -333,7 +333,7 @@
           "name": "How much does IKEA Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Count the finished pieces, not the boxes. A few small items cost less than a bedroom set, and we’ll confirm the price for your exact list before we open anything."
           }
         },
         {
@@ -341,7 +341,7 @@
           "name": "Which areas do you cover for IKEA Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We build IKEA furniture in Denver, Centennial, Aurora, Lakewood, Littleton and nearby. Send your ZIP code and the floor you live on."
           }
         },
         {
@@ -349,7 +349,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "All the parts should be in the IKEA packages. If a fitting is missing, note its number from the booklet and ask IKEA for a replacement."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Hanging a mirror, putting up curtains or anchoring a bookcase fits well with an IKEA day. Add it to your list."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the article numbers or your order list with private details covered, plus your ZIP code. Fill in the form on this page, or call {{business.phone}} if that is easier."
           }
         },
         {
@@ -423,15 +423,15 @@
 </section>
 <h2 id="gh-topic-2784-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does IKEA Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Count the finished pieces, not the boxes. A few small items cost less than a bedroom set, and we’ll confirm the price for your exact list before we open anything.</p>
 <h3>Which areas do you cover for IKEA Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We build IKEA furniture in Denver, Centennial, Aurora, Lakewood, Littleton and nearby. Send your ZIP code and the floor you live on.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>All the parts should be in the IKEA packages. If a fitting is missing, note its number from the booklet and ask IKEA for a replacement.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Hanging a mirror, putting up curtains or anchoring a bookcase fits well with an IKEA day. Add it to your list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the article numbers or your order list with private details covered, plus your ZIP code. Fill in the <a href="#request-estimate">form on this page</a>, or call {{business.phone}} if that is easier.</p>
 </div><h3>Can you assemble PAX wardrobes?</h3>
 <p>Yes. PAX has its own assembly page because the configuration, room height and wall attachment deserve a closer look than a small freestanding item.</p>
 <h3>Can extra shelves or doors be included?</h3>

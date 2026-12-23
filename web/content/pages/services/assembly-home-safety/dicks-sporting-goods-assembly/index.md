@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does DICK'S Sporting Goods Equipment Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Tell us which machine you bought. A bike, a treadmill and a home gym each take a different amount of assembly, so we price the exact model and confirm it before we begin."
     },
     {
       "question": "Which areas do you cover for DICK'S Sporting Goods Equipment Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We work in Denver, Littleton, Parker, Aurora and nearby cities. Mention stairs or tight corners between the delivery spot and the workout room."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The machine, bolts and accessories should all be in the DICK’S boxes. If anything arrived damaged, take a photo and contact the store before we book the assembly."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A garage gym may also need a storage rack or a wall mirror. List them together so we can plan the space with you."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the model name, the room size and your ZIP code through the form on this page, or call {{business.phone}}."
     },
     {
       "question": "Will a compact machine fit in the corner I have chosen?We can review the model's assembled dimensions and required operating space with the assembly request. A product link is helpful if available.Can the same placement plan be used for a different model?Not automatically. A stepper with a handlebar, a folding treadmill and a weight station occupy and use space differently. The plan should follow the equipment you actually bought.Does assembly include carrying a treadmill downstairs?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b12-official-brand-logo.png",
       "datePublished": "2026-10-24T06:44:22+00:00",
-      "dateModified": "2026-12-19T21:11:29+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "DICK'S Sporting Goods equipment assembly in Denver and nearby for treadmills, bikes and rowers. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/dicks-sporting-goods-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does DICK'S Sporting Goods Equipment Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Tell us which machine you bought. A bike, a treadmill and a home gym each take a different amount of assembly, so we price the exact model and confirm it before we begin."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for DICK'S Sporting Goods Equipment Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We work in Denver, Littleton, Parker, Aurora and nearby cities. Mention stairs or tight corners between the delivery spot and the workout room."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The machine, bolts and accessories should all be in the DICK’S boxes. If anything arrived damaged, take a photo and contact the store before we book the assembly."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A garage gym may also need a storage rack or a wall mirror. List them together so we can plan the space with you."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the model name, the room size and your ZIP code through the form on this page, or call {{business.phone}}."
           }
         },
         {
@@ -420,15 +420,15 @@
 </section>
 <h2 id="gh-topic-2798-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does DICK'S Sporting Goods Equipment Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Tell us which machine you bought. A bike, a treadmill and a home gym each take a different amount of assembly, so we price the exact model and confirm it before we begin.</p>
 <h3>Which areas do you cover for DICK'S Sporting Goods Equipment Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We work in Denver, Littleton, Parker, Aurora and nearby cities. Mention stairs or tight corners between the delivery spot and the workout room.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The machine, bolts and accessories should all be in the DICK’S boxes. If anything arrived damaged, take a photo and contact the store before we book the assembly.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A garage gym may also need a storage rack or a wall mirror. List them together so we can plan the space with you.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the model name, the room size and your ZIP code through the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}.</p>
 </div><h3>Will a compact machine fit in the corner I have chosen?</h3>
 <p>We can review the model’s assembled dimensions and required operating space with the assembly request. A product link is helpful if available.</p>
 <h3>Can the same placement plan be used for a different model?</h3>

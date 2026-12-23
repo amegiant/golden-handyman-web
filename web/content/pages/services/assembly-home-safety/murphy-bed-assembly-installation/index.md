@@ -87,23 +87,23 @@
   "faq": [
     {
       "question": "How much does Murphy Bed Assembly and Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A wall bed is a bigger job than a normal frame, because it has to be fixed to a strong wall. We check the model, the room and the wall, then confirm the price before any drilling."
     },
     {
       "question": "Which areas do you cover for Murphy Bed Assembly and Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install Murphy beds in Denver, Englewood, Lakewood, Littleton and the rest of the metro area. Tell us about stairs, since the panels are large and heavy."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The bed kit and its lifting mechanism come from you. The right wall fixings depend on what is behind the drywall, so we agree on those before the visit."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A side shelf, a small desk or a patch on the same wall can be included. Mention it early, because the wall has to be ready before the bed goes up."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the model, the room measurements and a photo of the whole wall. The form on this page takes up to five photos, or call {{business.phone}}."
     },
     {
       "question": "What model and room details should I send?",
@@ -143,7 +143,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png",
       "datePublished": "2026-10-10T01:25:53+00:00",
-      "dateModified": "2026-12-19T22:22:25+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Murphy bed assembly and installation in Denver, Centennial and Aurora. Share your model and room details for a fit and attachment review.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/murphy-bed-assembly-installation/#breadcrumb"
@@ -349,7 +349,7 @@
           "name": "How much does Murphy Bed Assembly and Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A wall bed is a bigger job than a normal frame, because it has to be fixed to a strong wall. We check the model, the room and the wall, then confirm the price before any drilling."
           }
         },
         {
@@ -357,7 +357,7 @@
           "name": "Which areas do you cover for Murphy Bed Assembly and Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install Murphy beds in Denver, Englewood, Lakewood, Littleton and the rest of the metro area. Tell us about stairs, since the panels are large and heavy."
           }
         },
         {
@@ -365,7 +365,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The bed kit and its lifting mechanism come from you. The right wall fixings depend on what is behind the drywall, so we agree on those before the visit."
           }
         },
         {
@@ -373,7 +373,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A side shelf, a small desk or a patch on the same wall can be included. Mention it early, because the wall has to be ready before the bed goes up."
           }
         },
         {
@@ -381,7 +381,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the model, the room measurements and a photo of the whole wall. The form on this page takes up to five photos, or call {{business.phone}}."
           }
         },
         {
@@ -449,15 +449,15 @@
 </section>
 <h2 id="gh-topic-2310-4">Murphy Bed Assembly &amp; Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Murphy Bed Assembly and Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A wall bed is a bigger job than a normal frame, because it has to be fixed to a strong wall. We check the model, the room and the wall, then confirm the price before any drilling.</p>
 <h3>Which areas do you cover for Murphy Bed Assembly and Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install Murphy beds in Denver, Englewood, Lakewood, Littleton and the rest of the metro area. Tell us about stairs, since the panels are large and heavy.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The bed kit and its lifting mechanism come from you. The right wall fixings depend on what is behind the drywall, so we agree on those before the visit.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A side shelf, a small desk or a patch on the same wall can be included. Mention it early, because the wall has to be ready before the bed goes up.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the model, the room measurements and a photo of the whole wall. The <a href="#request-estimate">form on this page</a> takes up to five photos, or call {{business.phone}}.</p>
 </div><h3>What model and room details should I send?</h3>
 <p>Include the product link or model number, whether the kit is new or partly assembled, the room dimensions and photos of the proposed location. Tell us about stairs, access and any shelves or desk components. If some details are missing, start with what you know and we’ll clarify the scope.</p>
 <h3>What if the wall cannot support the bed?</h3>

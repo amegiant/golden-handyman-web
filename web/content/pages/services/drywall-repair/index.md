@@ -100,23 +100,23 @@
   "faq": [
     {
       "question": "How much does Drywall Repair cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A nail hole, a doorknob dent and a large opening are very different repairs. Texture and paint also count. Send photos and we’ll confirm the price before we cut or sand anything."
     },
     {
       "question": "Which areas do you cover for Drywall Repair?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We patch drywall in Denver, Aurora, Lakewood, Centennial, Englewood and nearby. If you are moving out, tell us the date you need to hand back the keys."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "The estimate will say what the patch needs, so you don’t have to pick the compound. If you have leftover paint from that wall, keep it handy."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Drywall often goes with painting, a door stop or a shelf that needs a new spot. List everything and we’ll plan the order."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and the key details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send one close photo of the damage and one of the whole wall, and put a coin or a tape measure next to the hole. The form on this page is open any time. For questions, call {{business.phone}}."
     },
     {
       "question": "Does a small drywall repair create dust?",
@@ -160,7 +160,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
       "datePublished": "2026-10-09T03:48:42+00:00",
-      "dateModified": "2026-12-22T20:00:00+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/drywall-repair/#breadcrumb"
@@ -360,7 +360,7 @@
           "name": "How much does Drywall Repair cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A nail hole, a doorknob dent and a large opening are very different repairs. Texture and paint also count. Send photos and we’ll confirm the price before we cut or sand anything."
           }
         },
         {
@@ -368,7 +368,7 @@
           "name": "Which areas do you cover for Drywall Repair?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We patch drywall in Denver, Aurora, Lakewood, Centennial, Englewood and nearby. If you are moving out, tell us the date you need to hand back the keys."
           }
         },
         {
@@ -376,7 +376,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "The estimate will say what the patch needs, so you don’t have to pick the compound. If you have leftover paint from that wall, keep it handy."
           }
         },
         {
@@ -384,7 +384,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Drywall often goes with painting, a door stop or a shelf that needs a new spot. List everything and we’ll plan the order."
           }
         },
         {
@@ -392,7 +392,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and the key details, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send one close photo of the damage and one of the whole wall, and put a coin or a tape measure next to the hole. The form on this page is open any time. For questions, call {{business.phone}}."
           }
         },
         {
@@ -480,15 +480,15 @@
 </section>
 <h2 id="gh-topic-1937-6">Drywall repair questions</h2>
 <div class="gh-added-faq"><h3>How much does Drywall Repair cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A nail hole, a doorknob dent and a large opening are very different repairs. Texture and paint also count. Send photos and we’ll confirm the price before we cut or sand anything.</p>
 <h3>Which areas do you cover for Drywall Repair?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We patch drywall in Denver, Aurora, Lakewood, Centennial, Englewood and nearby. If you are moving out, tell us the date you need to hand back the keys.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>The estimate will say what the patch needs, so you don’t have to pick the compound. If you have leftover paint from that wall, keep it handy.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Drywall often goes with painting, a door stop or a shelf that needs a new spot. List everything and we’ll plan the order.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and the key details, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send one close photo of the damage and one of the whole wall, and put a coin or a tape measure next to the hole. The <a href="#request-estimate">form on this page</a> is open any time. For questions, call {{business.phone}}.</p>
 </div><h3>Does a small drywall repair create dust?</h3>
 <p>Sanding can create dust even when the repair is small. Protection and cleanup are discussed as part of the agreed repair. Let us know about nearby furnishings or an occupied work area so we can plan access and preparation.</p>
 <h3>Will the patch disappear after a paint touch-up?</h3>

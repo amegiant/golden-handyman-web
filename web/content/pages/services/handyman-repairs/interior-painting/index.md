@@ -92,23 +92,23 @@
   "faq": [
     {
       "question": "How much does Interior Painting cost in Denver?",
-      "answer": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting several rooms, we arrange a free on-site estimate. The price is confirmed before the work begins."
+      "answer": "Room size, wall condition and the number of coats all count. Photos are a good start. For a larger project of a day or more, such as several rooms, we arrange a free on-site estimate. You get the price before we start."
     },
     {
       "question": "Which areas do you cover for Interior Painting?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We paint homes, apartments and workspaces in Denver, Aurora, Centennial, Lakewood and nearby cities. Tell us if people or pets will be home during the work."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "We agree on who buys the paint before the job. If you already have a color, send the brand, the code and the sheen."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Holes, dents and old anchors are best fixed before we paint, so put them on the same list."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send photos of each room, rough sizes and what you want painted: walls, ceiling, doors or trim. You can use the form on this page or give us a call at {{business.phone}}."
     },
     {
       "question": "When can newly painted walls be cleaned?",
@@ -152,7 +152,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:39:07+00:00",
-      "dateModified": "2026-12-19T22:18:46+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Interior painting in Denver, Centennial and Aurora. Send photos. Free on-site estimates for larger projects (a day or more).",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/interior-painting/#breadcrumb"
@@ -358,7 +358,7 @@
           "name": "How much does Interior Painting cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting several rooms, we arrange a free on-site estimate. The price is confirmed before the work begins."
+            "text": "Room size, wall condition and the number of coats all count. Photos are a good start. For a larger project of a day or more, such as several rooms, we arrange a free on-site estimate. You get the price before we start."
           }
         },
         {
@@ -366,7 +366,7 @@
           "name": "Which areas do you cover for Interior Painting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We paint homes, apartments and workspaces in Denver, Aurora, Centennial, Lakewood and nearby cities. Tell us if people or pets will be home during the work."
           }
         },
         {
@@ -374,7 +374,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "We agree on who buys the paint before the job. If you already have a color, send the brand, the code and the sheen."
           }
         },
         {
@@ -382,7 +382,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Holes, dents and old anchors are best fixed before we paint, so put them on the same list."
           }
         },
         {
@@ -390,7 +390,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send photos of each room, rough sizes and what you want painted: walls, ceiling, doors or trim. You can use the form on this page or give us a call at {{business.phone}}."
           }
         },
         {
@@ -474,15 +474,15 @@
 </section>
 <h2 id="gh-topic-2012-6">Interior painting questions</h2>
 <div class="gh-added-faq"><h3>How much does Interior Painting cost in Denver?</h3>
-<p>Send a few photos and Tim will review the scope with you. For larger projects (a day or more), such as painting several rooms, we arrange a free on-site estimate. The price is confirmed before the work begins.</p>
+<p>Room size, wall condition and the number of coats all count. Photos are a good start. For a larger project of a day or more, such as several rooms, we arrange a free on-site estimate. You get the price before we start.</p>
 <h3>Which areas do you cover for Interior Painting?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We paint homes, apartments and workspaces in Denver, Aurora, Centennial, Lakewood and nearby cities. Tell us if people or pets will be home during the work.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>We agree on who buys the paint before the job. If you already have a color, send the brand, the code and the sheen.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Holes, dents and old anchors are best fixed before we paint, so put them on the same list.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send photos of each room, rough sizes and what you want painted: walls, ceiling, doors or trim. You can use the <a href="#request-estimate">form on this page</a> or give us a call at {{business.phone}}.</p>
 </div><h3>When can newly painted walls be cleaned?</h3>
 <p>Dry to the touch does not mean fully cured. Follow the selected paint manufacturer’s curing and cleaning instructions before washing the surface. Use the recommended gentle method and test an inconspicuous spot first; vigorous scrubbing or too much water can damage the finish, especially on flat or matte paint.</p>
 <h3>Can you match an existing paint color?</h3>

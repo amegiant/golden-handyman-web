@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Toilet Unclogging cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A typical clog in one toilet is $180. If several drains are blocked or the main line may be the cause, that is a different job and we don’t offer it here."
     },
     {
       "question": "Which areas do you cover for Toilet Unclogging?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We clear toilets in Denver, Englewood, Aurora, Greenwood Village and nearby cities by appointment. Send your ZIP code and we’ll reply with what is possible."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "There is nothing you need to buy for this. If you have already used a plunger, a snake or a chemical cleaner, please tell us which one."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the same toilet runs, rocks or won’t fill, mention it so we can look at both problems."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Tell us if the water rises, drains slowly or doesn’t move at all, and whether other drains act up too. The form on this page takes photos too, or you can call {{business.phone}}."
     }
   ],
   "schema": [
@@ -108,7 +108,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png",
       "datePublished": "2026-11-26T19:26:18+00:00",
-      "dateModified": "2026-12-19T21:15:08+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Toilet unclogging in Denver for a typical blockage in one toilet. Tell us how it flushes and if other drains are affected.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-unclogging/#breadcrumb"
@@ -314,7 +314,7 @@
           "name": "How much does Toilet Unclogging cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A typical clog in one toilet is $180. If several drains are blocked or the main line may be the cause, that is a different job and we don’t offer it here."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Which areas do you cover for Toilet Unclogging?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We clear toilets in Denver, Englewood, Aurora, Greenwood Village and nearby cities by appointment. Send your ZIP code and we’ll reply with what is possible."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "There is nothing you need to buy for this. If you have already used a plunger, a snake or a chemical cleaner, please tell us which one."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the same toilet runs, rocks or won’t fill, mention it so we can look at both problems."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Tell us if the water rises, drains slowly or doesn’t move at all, and whether other drains act up too. The form on this page takes photos too, or you can call {{business.phone}}."
           }
         }
       ]
@@ -374,15 +374,15 @@
 <p>For a running toilet, refill problem or planned fixture replacement, see <a href="/services/plumbing-fixtures/toilet-repair-replacement/">Toilet Repair &amp; Replacement</a>. For a slow or clogged sink, see <a href="/services/plumbing-fixtures/sink-drains-minor-clogs/">Sink Drains &amp; Minor Clogs</a>.</p> <div class="gh-service-coverage"><p>Service is available by arrangement in the <a href="/services/service-areas/">Denver-area service locations</a>. Include your location when you request help.</p>
 </div><h2 id="gh-topic-4156-5">Toilet Unclogging questions</h2>
 <div class="gh-added-faq"><h3>How much does Toilet Unclogging cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A typical clog in one toilet is $180. If several drains are blocked or the main line may be the cause, that is a different job and we don’t offer it here.</p>
 <h3>Which areas do you cover for Toilet Unclogging?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We clear toilets in Denver, Englewood, Aurora, Greenwood Village and nearby cities by appointment. Send your ZIP code and we’ll reply with what is possible.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>There is nothing you need to buy for this. If you have already used a plunger, a snake or a chemical cleaner, please tell us which one.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the same toilet runs, rocks or won’t fill, mention it so we can look at both problems.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus a photo of the fixture and the space around it, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Tell us if the water rises, drains slowly or doesn’t move at all, and whether other drains act up too. The <a href="#request-estimate">form on this page</a> takes photos too, or you can call {{business.phone}}.</p>
 </div><p class="gh-also-serving"><strong>Also serving:</strong> <a href="/handyman-denver/">Handyman in Denver</a> · <a href="/services/service-areas/centennial/">Handyman in Centennial</a> · <a href="/services/service-areas/greenwood-village/">Handyman in Greenwood Village</a> · <a href="/handyman-aurora/">Handyman in Aurora</a> · <a href="/handyman-englewood/">Handyman in Englewood</a> · <a href="/handyman-littleton/">Handyman in Littleton</a> · <a href="/handyman-lakewood/">Handyman in Lakewood</a> · <a href="/handyman-parker/">Handyman in Parker</a> · <a href="/handyman-golden/">Handyman in Golden</a> · <a href="/handyman-highlands-ranch/">Handyman in Highlands Ranch</a>. <a href="/services/plumbing-fixtures/">More plumbing fixtures services</a> · <a href="/services/service-areas/">All service areas</a>.</p>
 </article> <aside class="gh-service-aside"><div><div class="gh-eyebrow">PLAN THE RIGHT SERVICE</div><h2>Tell us what is blocked</h2>
 <p>One toilet or several drains? Include that detail so the request can be matched to the right scope.</p>

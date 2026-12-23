@@ -99,23 +99,23 @@
   "faq": [
     {
       "question": "How much does House Number Installation cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "One plaque on siding is easier to mount than separate digits on brick or stone. Send a photo of the wall and we’ll confirm the price before we drill."
     },
     {
       "question": "Which areas do you cover for House Number Installation?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We install house numbers in Denver, Aurora, Golden, Centennial and nearby. If your HOA has a rule on size or color, check it first."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "You choose the numbers. Keep the paper template and the small spacers from the package, because we use them to line everything up."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. A new mailbox, a new door handle or a sticking front door can go on the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send a photo of the wall from the street, the number style you picked and your ZIP code. Add it to the form on this page or tell us by phone at {{business.phone}}."
     },
     {
       "question": "Can you replace my existing house numbers?",
@@ -155,7 +155,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png",
       "datePublished": "2026-10-09T04:56:47+00:00",
-      "dateModified": "2026-12-09T13:14:13+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "House Number Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/house-number-installation/#breadcrumb"
@@ -361,7 +361,7 @@
           "name": "How much does House Number Installation cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "One plaque on siding is easier to mount than separate digits on brick or stone. Send a photo of the wall and we’ll confirm the price before we drill."
           }
         },
         {
@@ -369,7 +369,7 @@
           "name": "Which areas do you cover for House Number Installation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We install house numbers in Denver, Aurora, Golden, Centennial and nearby. If your HOA has a rule on size or color, check it first."
           }
         },
         {
@@ -377,7 +377,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "You choose the numbers. Keep the paper template and the small spacers from the package, because we use them to line everything up."
           }
         },
         {
@@ -385,7 +385,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. A new mailbox, a new door handle or a sticking front door can go on the same request."
           }
         },
         {
@@ -393,7 +393,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus photos and rough measurements, through the Contact form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send a photo of the wall from the street, the number style you picked and your ZIP code. Add it to the form on this page or tell us by phone at {{business.phone}}."
           }
         },
         {
@@ -464,15 +464,15 @@
 </section>
 <h2 id="gh-topic-1975-4">House Number Installation questions</h2>
 <div class="gh-added-faq"><h3>How much does House Number Installation cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>One plaque on siding is easier to mount than separate digits on brick or stone. Send a photo of the wall and we’ll confirm the price before we drill.</p>
 <h3>Which areas do you cover for House Number Installation?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We install house numbers in Denver, Aurora, Golden, Centennial and nearby. If your HOA has a rule on size or color, check it first.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>You choose the numbers. Keep the paper template and the small spacers from the package, because we use them to line everything up.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. A new mailbox, a new door handle or a sticking front door can go on the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus photos and rough measurements, through the <a href="/contact/#gh-request-section">Contact form</a> or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send a photo of the wall from the street, the number style you picked and your ZIP code. Add it to the <a href="#request-estimate">form on this page</a> or tell us by phone at {{business.phone}}.</p>
 </div><h3>Can you replace my existing house numbers?</h3>
 <p>Yes. We can review removal and installation of the new set together. Mention old holes, paint marks or damaged surfaces in the request so any related repairs can be included in the discussion before work starts.</p>
 <h3>Can you install floating numbers with spacers?</h3>

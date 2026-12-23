@@ -86,23 +86,23 @@
   "faq": [
     {
       "question": "How much does Grill Assembly Service cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A small charcoal grill and a large cart with side burners are priced differently. Send us the model, and we’ll confirm the price before the visit."
     },
     {
       "question": "Which areas do you cover for Grill Assembly Service?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "Denver and nearby cities, including Lakewood, Golden, Centennial and Littleton. Tell us if the grill is going to a rooftop or a balcony."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Your grill, shelves and hardware should be in the box. Gas lines, hookups and leak testing are not part of our work, so plan those with a qualified gas professional."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. Patio chairs, a storage box or a loose deck board can go on the same request."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the grill model and tell us whether it is still boxed. Add a photo of the patio and your ZIP code in the form on this page, or call {{business.phone}}."
     },
     {
       "question": "Does assembly include a gas line or hookup?",
@@ -142,7 +142,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png",
       "datePublished": "2026-10-09T05:19:25+00:00",
-      "dateModified": "2026-12-19T21:11:57+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Grill assembly in Denver and nearby for customer-supplied grills and carts. Share your model and assembly status for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/grill-assembly/#breadcrumb"
@@ -348,7 +348,7 @@
           "name": "How much does Grill Assembly Service cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A small charcoal grill and a large cart with side burners are priced differently. Send us the model, and we’ll confirm the price before the visit."
           }
         },
         {
@@ -356,7 +356,7 @@
           "name": "Which areas do you cover for Grill Assembly Service?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "Denver and nearby cities, including Lakewood, Golden, Centennial and Littleton. Tell us if the grill is going to a rooftop or a balcony."
           }
         },
         {
@@ -364,7 +364,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Your grill, shelves and hardware should be in the box. Gas lines, hookups and leak testing are not part of our work, so plan those with a qualified gas professional."
           }
         },
         {
@@ -372,7 +372,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. Patio chairs, a storage box or a loose deck board can go on the same request."
           }
         },
         {
@@ -380,7 +380,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the grill model and tell us whether it is still boxed. Add a photo of the patio and your ZIP code in the form on this page, or call {{business.phone}}."
           }
         },
         {
@@ -452,15 +452,15 @@
 </section>
 <h2 id="gh-topic-1989-5">Grill assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Grill Assembly Service cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A small charcoal grill and a large cart with side burners are priced differently. Send us the model, and we’ll confirm the price before the visit.</p>
 <h3>Which areas do you cover for Grill Assembly Service?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>Denver and nearby cities, including Lakewood, Golden, Centennial and Littleton. Tell us if the grill is going to a rooftop or a balcony.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Your grill, shelves and hardware should be in the box. Gas lines, hookups and leak testing are not part of our work, so plan those with a qualified gas professional.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. Patio chairs, a storage box or a loose deck board can go on the same request.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the grill model and tell us whether it is still boxed. Add a photo of the patio and your ZIP code in the <a href="#request-estimate">form on this page</a>, or call {{business.phone}}.</p>
 </div><h3>Does assembly include a gas line or hookup?</h3>
 <p>No. Gas-line installation and changes to fixed utilities are outside this assembly service. Gas hookups, leak testing and commissioning are not promised as part of a general assembly request. Mechanical assembly should not be treated as confirmation that a grill is ready to operate.</p>
 <h3>Can you finish a partly assembled grill?</h3>

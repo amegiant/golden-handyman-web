@@ -72,23 +72,23 @@
   "faq": [
     {
       "question": "How much does Costco Furniture and Kit Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "A Costco order can be a set of chairs or a full gazebo, so there is no single price. Send the item number and we’ll confirm the cost for your purchase before we begin."
     },
     {
       "question": "Which areas do you cover for Costco Furniture and Kit Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We cover Denver and the metro area, including Aurora, Centennial, Parker and Littleton. For a yard kit, tell us how we can reach the backyard."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Everything in the Costco kit should be on site before we start. A base, footings or extra anchors are often not in the box, so check the parts list for outdoor kits."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. You can put the dining set, the storage shelves and the treadmill on one list, even if they are going to different rooms."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Give us the Costco item number or link, where the boxes are now and where the item will stand. Send it through the form on this page or call {{business.phone}}."
     },
     {
       "question": "Can you assemble a Costco gazebo or shed?Yes, we can review those kits as separate assembly projects. The model and intended location determine the scope; they should not be treated as a dining-table-sized job.Are you booked through Costco?No. We are an independent local service. Costco order support and any assembly purchased through the retailer remain separate from a Tim Golden Hands appointment.Should I book assembly before checking my Costco delivery?",
@@ -124,7 +124,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/10/asm-b10-official-brand-logo.png",
       "datePublished": "2026-10-24T07:03:51+00:00",
-      "dateModified": "2026-12-19T21:10:41+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Costco furniture and kit assembly in Denver, Centennial and Aurora. Share your product link and quantities for a scope review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/costco-furniture-assembly/#breadcrumb"
@@ -330,7 +330,7 @@
           "name": "How much does Costco Furniture and Kit Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "A Costco order can be a set of chairs or a full gazebo, so there is no single price. Send the item number and we’ll confirm the cost for your purchase before we begin."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "Which areas do you cover for Costco Furniture and Kit Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We cover Denver and the metro area, including Aurora, Centennial, Parker and Littleton. For a yard kit, tell us how we can reach the backyard."
           }
         },
         {
@@ -346,7 +346,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Everything in the Costco kit should be on site before we start. A base, footings or extra anchors are often not in the box, so check the parts list for outdoor kits."
           }
         },
         {
@@ -354,7 +354,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. You can put the dining set, the storage shelves and the treadmill on one list, even if they are going to different rooms."
           }
         },
         {
@@ -362,7 +362,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Give us the Costco item number or link, where the boxes are now and where the item will stand. Send it through the form on this page or call {{business.phone}}."
           }
         },
         {
@@ -420,15 +420,15 @@
 </section>
 <h2 id="gh-topic-2808-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Costco Furniture and Kit Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>A Costco order can be a set of chairs or a full gazebo, so there is no single price. Send the item number and we’ll confirm the cost for your purchase before we begin.</p>
 <h3>Which areas do you cover for Costco Furniture and Kit Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We cover Denver and the metro area, including Aurora, Centennial, Parker and Littleton. For a yard kit, tell us how we can reach the backyard.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Everything in the Costco kit should be on site before we start. A base, footings or extra anchors are often not in the box, so check the parts list for outdoor kits.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. You can put the dining set, the storage shelves and the treadmill on one list, even if they are going to different rooms.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Give us the Costco item number or link, where the boxes are now and where the item will stand. Send it through the <a href="#request-estimate">form on this page</a> or call {{business.phone}}.</p>
 </div><h3>Can you assemble a Costco gazebo or shed?</h3>
 <p>Yes, we can review those kits as separate assembly projects. The model and intended location determine the scope; they should not be treated as a dining-table-sized job.</p>
 <h3>Are you booked through Costco?</h3>

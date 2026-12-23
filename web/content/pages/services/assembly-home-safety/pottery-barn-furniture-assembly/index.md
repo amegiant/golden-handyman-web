@@ -64,23 +64,23 @@
   "faq": [
     {
       "question": "How much does Pottery Barn Furniture Assembly cost in Denver?",
-      "answer": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+      "answer": "Many Pottery Barn orders are made of several parts that join together. We price the full arrangement and confirm it with you before we start."
     },
     {
       "question": "Which areas do you cover for Pottery Barn Furniture Assembly?",
-      "answer": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+      "answer": "We come to homes in Denver, Greenwood Village, Centennial, Golden and across the metro area. Add your ZIP code and any building access rules."
     },
     {
       "question": "Are materials included?",
-      "answer": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+      "answer": "Your order should include the panels, connectors and hardware. If you are adding to an older set, send both item numbers so we can check that they match."
     },
     {
       "question": "Can I add other small jobs to the same visit?",
-      "answer": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+      "answer": "Yes. If the room also needs a mirror, a floating shelf or picture frames hung, list them with the furniture."
     },
     {
       "question": "How do I get an estimate?",
-      "answer": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+      "answer": "Send the item numbers, the layout you want and your ZIP code in the form on this page. You are welcome to call {{business.phone}} too."
     },
     {
       "question": "Can you assemble a desk and its matching storage?Yes. Send the component links together and a photo of where they will go. The full configuration helps us discuss the job accurately.What if I have a different size or older version?Include the item label or instructions you received. We use the guide for your version rather than assume a collection name identifies every connection and fitting.Do I need another assembler if I paid for White Glove delivery?",
@@ -109,7 +109,7 @@
         "@id": "https://golden-handyman.com/#website"
       },
       "datePublished": "2026-10-24T07:29:01+00:00",
-      "dateModified": "2026-12-19T22:14:56+00:00",
+      "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Pottery Barn Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/pottery-barn-furniture-assembly/#breadcrumb"
@@ -306,7 +306,7 @@
           "name": "How much does Pottery Barn Furniture Assembly cost in Denver?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins."
+            "text": "Many Pottery Barn orders are made of several parts that join together. We price the full arrangement and confirm it with you before we start."
           }
         },
         {
@@ -314,7 +314,7 @@
           "name": "Which areas do you cover for Pottery Barn Furniture Assembly?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate."
+            "text": "We come to homes in Denver, Greenwood Village, Centennial, Golden and across the metro area. Add your ZIP code and any building access rules."
           }
         },
         {
@@ -322,7 +322,7 @@
           "name": "Are materials included?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins."
+            "text": "Your order should include the panels, connectors and hardware. If you are adding to an older set, send both item numbers so we can check that they match."
           }
         },
         {
@@ -330,7 +330,7 @@
           "name": "Can I add other small jobs to the same visit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip."
+            "text": "Yes. If the room also needs a mirror, a floating shelf or picture frames hung, list them with the furniture."
           }
         },
         {
@@ -338,7 +338,7 @@
           "name": "How do I get an estimate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins."
+            "text": "Send the item numbers, the layout you want and your ZIP code in the form on this page. You are welcome to call {{business.phone}} too."
           }
         },
         {
@@ -395,15 +395,15 @@
 </section>
 <h2 id="gh-topic-2825-3">Assembly questions</h2>
 <div class="gh-added-faq"><h3>How much does Pottery Barn Furniture Assembly cost in Denver?</h3>
-<p>The price is confirmed after reviewing photos or an estimate visit. It depends on the work, access and products involved, and Tim confirms it before the work begins.</p>
+<p>Many Pottery Barn orders are made of several parts that join together. We price the full arrangement and confirm it with you before we start.</p>
 <h3>Which areas do you cover for Pottery Barn Furniture Assembly?</h3>
-<p>Tim Golden Hands LLC serves Denver and the metro area, including Centennial, Greenwood Village, Aurora, Englewood, Littleton, Lakewood, Parker and Golden. Add your ZIP code when you request an estimate.</p>
+<p>We come to homes in Denver, Greenwood Village, Centennial, Golden and across the metro area. Add your ZIP code and any building access rules.</p>
 <h3>Are materials included?</h3>
-<p>It depends on the job. Tell us which parts or products are already at the property and which still need to be bought, and Tim confirms what the estimate covers before the work begins.</p>
+<p>Your order should include the panels, connectors and hardware. If you are adding to an older set, send both item numbers so we can check that they match.</p>
 <h3>Can I add other small jobs to the same visit?</h3>
-<p>Yes. List all the small tasks in one request and Tim can often handle them in the same visit, so you get more done in one trip.</p>
+<p>Yes. If the room also needs a mirror, a floating shelf or picture frames hung, list them with the furniture.</p>
 <h3>How do I get an estimate?</h3>
-<p>Send your ZIP code and a short description, plus the product link and quantities, through the estimate form or call {{business.phone}}. A request starts the conversation; it does not confirm a price or an appointment, and Tim names the final price before the work begins.</p>
+<p>Send the item numbers, the layout you want and your ZIP code in the <a href="#request-estimate">form on this page</a>. You are welcome to call {{business.phone}} too.</p>
 </div><h3>Can you assemble a desk and its matching storage?</h3>
 <p>Yes. Send the component links together and a photo of where they will go. The full configuration helps us discuss the job accurately.</p>
 <h3>What if I have a different size or older version?</h3>
