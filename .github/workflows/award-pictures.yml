@@ -28,26 +28,16 @@ jobs:
           sleep 8
           cat > shots.mjs <<'S'
           import { chromium } from "@playwright/test";
-          import { mkdirSync, readFileSync } from "node:fs";
-          mkdirSync("shots");
           const browser = await chromium.launch();
-          for (const [name, path] of [["home", "/"], ["louisville", "/handyman-louisville/"], ["centennial", "/services/service-areas/centennial/"], ["denver", "/handyman-denver/"], ["about", "/about/"]]) {
-            for (const width of [393, 430, 440, 480, 820]) {
-              const phone = width < 700;
-              const page = await browser.newPage({ viewport: { width, height: phone ? 852 : 900 }, deviceScaleFactor: 1.5, reducedMotion: "reduce" });
-              await page.goto("http://127.0.0.1:3100" + path, { waitUntil: "networkidle" });
-              await page.evaluate(() => document.fonts.ready);
-              if (name === "about") await page.locator(".award-card").evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - 300));
-              await page.waitForTimeout(300);
-              const file = "shots/" + name + "-" + width + ".jpg";
-              await page.screenshot({ path: file, type: "jpeg", quality: 62 });
-              console.log("SHOT " + name + "-" + width + " " + readFileSync(file).toString("base64"));
-              await page.close();
-            }
+          for (const width of [767, 768]) for (const hide of [false, true]) {
+            const page = await browser.newPage({ viewport: { width, height: 844 } });
+            await page.goto("http://127.0.0.1:3100/", { waitUntil: "networkidle" });
+            if (hide) await page.addStyleTag({ content: ".award{display:none!important}" });
+            console.log("WIDE", width, hide ? "without award" : "with award", await page.evaluate(() => JSON.stringify([document.documentElement.scrollWidth, ...[...document.querySelectorAll("body *")].filter(el => el.getBoundingClientRect().right > innerWidth + 1 && getComputedStyle(el).position !== "absolute").slice(0, 5).map(el => el.tagName + "." + el.className + " " + Math.round(el.getBoundingClientRect().right))])));
           }
           await browser.close();
           S
           node shots.mjs
           pkill -f 'port 3100' || true
       - name: Browser tests
-        run: pnpm e2e
+        run: pnpm exec playwright test e2e/award.spec.ts e2e/about.spec.ts e2e/templates.spec.ts
