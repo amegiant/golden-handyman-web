@@ -3,8 +3,8 @@
 export const regions = {
   "Denver": ["Denver", "Glendale"],
   "West metro": ["Arvada", "Edgewater", "Golden", "Lakeside", "Lakewood", "Morrison", "Mountain View", "Wheat Ridge"],
-  "North metro": ["Brighton", "Broomfield", "Commerce City", "Federal Heights", "Northglenn", "Thornton", "Westminster"],
-  "Boulder area": ["Boulder", "Superior"],
+  "North metro": ["Brighton", "Broomfield", "Commerce City", "Dacono", "Federal Heights", "Lochbuie", "Northglenn", "Thornton", "Westminster"],
+  "Boulder area": ["Boulder", "Erie", "Lafayette", "Louisville", "Superior"],
   "South metro": ["Bow Mar", "Castle Pines", "Castle Rock", "Columbine Valley", "Englewood", "Littleton", "Lone Tree", "Sheridan", "Highlands Ranch"],
   "East & southeast": ["Aurora", "Centennial", "Cherry Hills Village", "Elizabeth", "Foxfield", "Greenwood Village", "Parker"],
 } as const;
@@ -36,6 +36,11 @@ export const nearby: Record<City, [City, City, City?]> = {
   Westminster: ["Arvada", "Broomfield", "Federal Heights"],
   Boulder: ["Superior", "Broomfield"],
   Superior: ["Boulder", "Broomfield"],
+  Erie: ["Lafayette", "Dacono", "Broomfield"],
+  Lafayette: ["Louisville", "Erie", "Broomfield"],
+  Louisville: ["Superior", "Lafayette", "Broomfield"],
+  Lochbuie: ["Brighton", "Thornton"],
+  Dacono: ["Erie", "Thornton", "Broomfield"],
   "Bow Mar": ["Littleton", "Columbine Valley", "Sheridan"],
   "Castle Pines": ["Castle Rock", "Lone Tree", "Highlands Ranch"],
   "Castle Rock": ["Castle Pines", "Parker"],
