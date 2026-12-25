@@ -174,7 +174,6 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
     return row;
   });
   const h1 = compact($("h1").text());
-  const poster = $(".desk-animation picture").first().toString();
   const review = heading($, $("#gh-google-reviews h2").get(0));
   const form = heading($, $(".gh-service-request h2").get(0));
   const gallery = $(galleries).first();
@@ -202,7 +201,7 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
     block.find(".gh-actions, .gh-eyebrow").remove();
     actions.append(block);
   }
-  $("h1, .gh-breadcrumb, .gh-page-contents, .desk-animation, .gh-service-subject-icon, .gh-actions, .gh-eyebrow").remove();
+  $("h1, .gh-breadcrumb, .gh-page-contents, .gh-service-subject-icon, .gh-actions, .gh-eyebrow").remove();
   $(".slot-trust, .slot-estimate, .slot-booking-link, .slot-reviews, .gh-service-request, #gh-google-reviews").remove();
   $(".gh-hero-trust, .gh-carousel-controls, .gh-carousel-note, .gh-photo-option, .gh-also-serving").remove();
   $(".gh-service-aside > div").filter((_, el) => !$(el).find("p, h2, h3, ul").length).remove();
@@ -237,5 +236,5 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
     const node = $(el);
     if (!node.attr("id") && !compact(node.text()) && !node.find("img,svg,[id]").length) node.remove();
   }
-  return { h1, poster, links, review, form, photo, photoAnchor, faq, questions, tip, notes: $.root().html() ?? "" };
+  return { h1, links, review, form, photo, photoAnchor, faq, questions, tip, notes: $.root().html() ?? "" };
 }

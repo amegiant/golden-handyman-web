@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "alt": "IKEA"
@@ -145,7 +141,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-anti-tip-anchoring/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:25:33+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Furniture anti-tip anchoring in Denver and nearby. We review the furniture, restraint and wall. Send photos for an estimate.",
@@ -166,10 +162,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-anti-tip-anchoring/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +440,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1996"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Furniture Anti-Tip Anchoring</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Furniture Anti-Tip Anchoring in Denver</h1>
 <div class="gh-service-promise">Help keep tall furniture anchored in place.</div><p class="gh-service-summary">Get help anchoring suitable dressers, bookcases and cabinets in your Denver-area home. We review the furniture, its restraint system and the supporting wall before agreeing on the attachment.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Furniture-Anti-Tip-Anchoring-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-anti-tip-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1996-1">Anti-tip anchoring options</a></li><li><a href="#gh-anti-tip-plan-title">Prepare the furniture and its final position</a></li><li><a href="#gh-anti-tip-brands-title">Start with the furniture model and restraint</a></li><li><a href="#gh-topic-1996-4">Furniture Anti-Tip Anchoring questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-anti-tip-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1996-1">Anti-tip anchoring options</a></li><li><a href="#gh-anti-tip-plan-title">Prepare the furniture and its final position</a></li><li><a href="#gh-anti-tip-brands-title">Start with the furniture model and restraint</a></li><li><a href="#gh-topic-1996-4">Furniture Anti-Tip Anchoring questions</a></li></ul>
 </nav><h2 id="gh-topic-1996-1">Anti-tip anchoring options</h2>
 <p>Tim Golden Hands fits furniture restraints with the product instructions and the actual mounting surface in mind. The attachment needs to work for both the furniture and the wall.</p>
 <ul><li>Anchoring for suitable assembled furniture.</li><li>Review of the supplied restraint system and mounting points.</li><li>Assembly and anchoring considered together when needed.</li></ul>

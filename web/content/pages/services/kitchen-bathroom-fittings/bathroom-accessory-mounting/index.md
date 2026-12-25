@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-088.png",
       "alt": "Moen"
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:23:52+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bathroom accessory mounting in Denver for towel bars and toilet paper holders. Send an item list and wall photos for an estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2072"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Bathroom Accessory Mounting</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 17h48M12 14v6m40-6v6M19 17v35h26V17M25 26h14m-14 8h14m-14 8h14"></path><circle cx="12" cy="17" r="5"></circle><circle cx="52" cy="17" r="5"></circle></svg></span><h1>Bathroom Accessory Mounting in Denver</h1>
 <div class="gh-service-promise">Put the bathroom essentials within easy reach.</div><p class="gh-service-summary">Bathroom accessory mounting in Denver, Centennial and Aurora for towel bars, toilet paper holders and robe hooks. Send your item list and wall photos so we can review the mounting surface, replacement holes and everyday clearances.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Bathroom-Accessory-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-bath-accessory-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2072-1">Accessory mounting options</a></li><li><a href="#gh-bath-accessory-plan-title">Plan positions around everyday use</a></li><li><a href="#gh-topic-2072-3">What to include in your Denver mounting request</a></li><li><a href="#gh-bath-accessory-brands-title">Bring the matching hardware and model details</a></li><li><a href="#gh-topic-2072-5">Bathroom accessory mounting questions</a></li><li><a href="#gh-topic-2072-6">Plan your bathroom accessory installation</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-bath-accessory-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2072-1">Accessory mounting options</a></li><li><a href="#gh-bath-accessory-plan-title">Plan positions around everyday use</a></li><li><a href="#gh-topic-2072-3">What to include in your Denver mounting request</a></li><li><a href="#gh-bath-accessory-brands-title">Bring the matching hardware and model details</a></li><li><a href="#gh-topic-2072-5">Bathroom accessory mounting questions</a></li><li><a href="#gh-topic-2072-6">Plan your bathroom accessory installation</a></li></ul>
 </nav><h2 id="gh-topic-2072-1">Accessory mounting options</h2>
 <p>Tim Golden Hands helps set the position around the fixtures you already use. The accessory, supplied brackets and wall surface determine the mounting approach, including suitable tiled locations.</p>
 <ul><li>Towel bars, holders and hooks.</li><li>New locations or replacement fittings.</li><li>Several accessories across one or more bathrooms.</li></ul>

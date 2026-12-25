@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/media/white-bidet-toilet-seat.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-031.png",
       "alt": "LUXE Bidet"
@@ -141,7 +137,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/bidet-attachment-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/white-bidet-toilet-seat.webp",
       "datePublished": "2026-10-10T01:27:14+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bidet attachment installation in Denver and nearby. We review the model, seat fit and existing connections. Send photos for an estimate.",
@@ -162,10 +158,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/bidet-attachment-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/white-bidet-toilet-seat.webp",
+      "contentUrl": "https://golden-handyman.com/media/white-bidet-toilet-seat.webp",
+      "width": 562,
+      "height": 1000
     },
     {
       "@type": "BreadcrumbList",
@@ -432,7 +428,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="bidet-attachment-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Bidet Attachment Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="8" width="18" height="23" rx="3"></rect><path d="M12 32h36v6c0 8-6 13-15 13H23c-6 0-10-5-10-11V32ZM25 51v7h18l-4-8M46 23l5-5m-3 10h9m-11-9 2-6M21 17h6"></path></svg></span><h1>Bidet Attachment Installation in Denver</h1>
 <div class="gh-service-promise">Add a bidet attachment to a compatible toilet.</div><p class="gh-service-summary">Get help installing a bidet attachment or electric bidet seat on a compatible toilet in Denver. We review the exact model, seat fit and existing water and power connections before confirming the installation.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Bidet-Attachment-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-bidet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2314-1">Bidet attachment options</a></li><li><a href="#gh-bidet-plan-title">Check the fit before choosing the attachment</a></li><li><a href="#gh-topic-2314-3">What to include with your installation request</a></li><li><a href="#gh-bidet-brands-title">Bidet attachment brands and fit guides</a></li><li><a href="#gh-topic-2314-5">Bidet installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-bidet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2314-1">Bidet attachment options</a></li><li><a href="#gh-bidet-plan-title">Check the fit before choosing the attachment</a></li><li><a href="#gh-topic-2314-3">What to include with your installation request</a></li><li><a href="#gh-bidet-brands-title">Bidet attachment brands and fit guides</a></li><li><a href="#gh-topic-2314-5">Bidet installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2314-1">Bidet attachment options</h2>
 <p>We assess the product instructions, supplied parts and accessible connections before confirming the work. Fit and any required backflow protection must suit the particular installation.</p>
 <ul><li>Attachments for compatible existing toilets.</li><li>Review of seat clearance and water connections.</li><li>Supplied hose and adapter fittings assessed for the setup.</li></ul>

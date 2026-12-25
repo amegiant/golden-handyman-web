@@ -1,151 +1,151 @@
-template,page_path,service,city,poster,source
-gallery,/gallery/,,,no,photo (review replacement)
-city,/handyman-arvada/,,Arvada,no,photo
-city,/handyman-aurora/,,Aurora,no,photo
-city,/handyman-boulder/,,Boulder,no,photo
-city,/handyman-bow-mar/,,Bow Mar,no,photo
-city,/handyman-brighton/,,Brighton,no,photo
-city,/handyman-broomfield/,,Broomfield,no,photo
-city,/handyman-castle-pines/,,Castle Pines,no,photo
-city,/handyman-castle-rock/,,Castle Rock,no,photo
-city,/handyman-cherry-hills-village/,,Cherry Hills Village,no,photo
-city,/handyman-columbine-valley/,,Columbine Valley,no,photo
-city,/handyman-commerce-city/,,Commerce City,no,photo
-city,/handyman-denver/,,Denver,no,photo
-city,/handyman-edgewater/,,Edgewater,no,photo
-city,/handyman-elizabeth/,,Elizabeth,no,photo
-city,/handyman-englewood/,,Englewood,no,photo
-city,/handyman-federal-heights/,,Federal Heights,no,photo
-city,/handyman-foxfield/,,Foxfield,no,photo
-city,/handyman-glendale/,,Glendale,no,photo
-city,/handyman-golden/,,Golden,no,photo
-city,/handyman-highlands-ranch/,,Highlands Ranch,no,no example
-city,/handyman-lakeside/,,Lakeside,no,photo
-city,/handyman-lakewood/,,Lakewood,no,photo
-city,/handyman-littleton/,,Littleton,no,photo
-city,/handyman-lone-tree/,,Lone Tree,no,photo
-city,/handyman-morrison/,,Morrison,no,photo
-city,/handyman-mountain-view/,,Mountain View,no,photo
-city,/handyman-northglenn/,,Northglenn,no,photo
-city,/handyman-parker/,,Parker,no,photo
-city,/handyman-sheridan/,,Sheridan,no,photo
-city,/handyman-superior/,,Superior,no,photo
-city,/handyman-thornton/,,Thornton,no,photo
-city,/handyman-westminster/,,Westminster,no,photo
-city,/handyman-wheat-ridge/,,Wheat Ridge,no,photo
-service,/services/assembly-home-safety/academy-sports-assembly/,/services/assembly-home-safety/academy-sports-assembly/,,no,no example
-service,/services/assembly-home-safety/amazon-furniture-assembly/,/services/assembly-home-safety/amazon-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/article-furniture-assembly/,/services/assembly-home-safety/article-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/ashley-furniture-assembly/,/services/assembly-home-safety/ashley-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/baby-furniture-assembly/,/services/assembly-home-safety/baby-furniture-assembly/,,yes,poster
-service,/services/assembly-home-safety/basketball-hoop-assembly/,/services/assembly-home-safety/basketball-hoop-assembly/,,yes,poster
-service,/services/assembly-home-safety/bed-frame-assembly/,/services/assembly-home-safety/bed-frame-assembly/,,yes,poster
-service,/services/assembly-home-safety/bobs-furniture-assembly/,/services/assembly-home-safety/bobs-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/bush-furniture-assembly/,/services/assembly-home-safety/bush-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/cabinet-child-locks/,/services/assembly-home-safety/cabinet-child-locks/,,yes,poster
-service,/services/assembly-home-safety/closet-installation/,/services/assembly-home-safety/closet-installation/,,yes,poster
-service,/services/assembly-home-safety/closetmaid-installation/,/services/assembly-home-safety/closetmaid-installation/,,no,no example
-service,/services/assembly-home-safety/costco-furniture-assembly/,/services/assembly-home-safety/costco-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/crate-and-barrel-furniture-assembly/,/services/assembly-home-safety/crate-and-barrel-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/desk-assembly/,/services/assembly-home-safety/desk-assembly/,,yes,photo
-service,/services/assembly-home-safety/dicks-sporting-goods-assembly/,/services/assembly-home-safety/dicks-sporting-goods-assembly/,,no,no example
-service,/services/assembly-home-safety/dresser-assembly/,/services/assembly-home-safety/dresser-assembly/,,no,no example
-service,/services/assembly-home-safety/furniture-anti-tip-anchoring/,/services/assembly-home-safety/furniture-anti-tip-anchoring/,,yes,poster
-service,/services/assembly-home-safety/furniture-assembly/,/services/assembly-home-safety/furniture-assembly/,,yes,photo
-service,/services/assembly-home-safety/game-table-assembly/,/services/assembly-home-safety/game-table-assembly/,,yes,poster
-service,/services/assembly-home-safety/gazebo-pergola-assembly/,/services/assembly-home-safety/gazebo-pergola-assembly/,,yes,poster
-service,/services/assembly-home-safety/grill-assembly/,/services/assembly-home-safety/grill-assembly/,,yes,poster
-service,/services/assembly-home-safety/gym-equipment-assembly/,/services/assembly-home-safety/gym-equipment-assembly/,,yes,photo
-service,/services/assembly-home-safety/ikea-furniture-assembly/,/services/assembly-home-safety/ikea-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/ikea-pax-assembly/,/services/assembly-home-safety/ikea-pax-assembly/,,no,no example
-service,/services/assembly-home-safety/lowes-assembly/,/services/assembly-home-safety/lowes-assembly/,,no,no example
-service,/services/assembly-home-safety/macys-furniture-assembly/,/services/assembly-home-safety/macys-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/murphy-bed-assembly-installation/,/services/assembly-home-safety/murphy-bed-assembly-installation/,,yes,poster
-service,/services/assembly-home-safety/office-depot-furniture-assembly/,/services/assembly-home-safety/office-depot-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/overhead-garage-storage-rack-installation/,/services/assembly-home-safety/overhead-garage-storage-rack-installation/,,no,no example
-service,/services/assembly-home-safety/playset-assembly/,/services/assembly-home-safety/playset-assembly/,,yes,poster
-service,/services/assembly-home-safety/pottery-barn-furniture-assembly/,/services/assembly-home-safety/pottery-barn-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/prefabricated-shed-assembly/,/services/assembly-home-safety/prefabricated-shed-assembly/,,yes,poster
-service,/services/assembly-home-safety/sams-club-assembly/,/services/assembly-home-safety/sams-club-assembly/,,no,no example
-service,/services/assembly-home-safety/sauder-furniture-assembly/,/services/assembly-home-safety/sauder-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/smoke-detector-installation/,/services/assembly-home-safety/smoke-detector-installation/,,yes,poster
-service,/services/assembly-home-safety/sofa-assembly/,/services/assembly-home-safety/sofa-assembly/,,yes,poster
-service,/services/assembly-home-safety/sunjoy-gazebo-assembly/,/services/assembly-home-safety/sunjoy-gazebo-assembly/,,no,no example
-service,/services/assembly-home-safety/target-furniture-assembly/,/services/assembly-home-safety/target-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/trampoline-assembly/,/services/assembly-home-safety/trampoline-assembly/,,yes,poster
-service,/services/assembly-home-safety/walmart-furniture-assembly/,/services/assembly-home-safety/walmart-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/wardrobe-assembly/,/services/assembly-home-safety/wardrobe-assembly/,,yes,poster
-service,/services/assembly-home-safety/wayfair-furniture-assembly/,/services/assembly-home-safety/wayfair-furniture-assembly/,,no,no example
-service,/services/assembly-home-safety/weber-grill-assembly/,/services/assembly-home-safety/weber-grill-assembly/,,no,no example
-service,/services/assembly-home-safety/west-elm-furniture-assembly/,/services/assembly-home-safety/west-elm-furniture-assembly/,,no,no example
-service,/services/doors-window-screens/deadbolt-installation/,/services/doors-window-screens/deadbolt-installation/,,yes,poster
-service,/services/doors-window-screens/door-closer-installation/,/services/doors-window-screens/door-closer-installation/,,yes,poster
-service,/services/doors-window-screens/door-handle-replacement/,/services/doors-window-screens/door-handle-replacement/,,yes,poster
-service,/services/doors-window-screens/door-hinge-replacement/,/services/doors-window-screens/door-hinge-replacement/,,yes,poster
-service,/services/doors-window-screens/door-stop-installation/,/services/doors-window-screens/door-stop-installation/,,yes,poster
-service,/services/doors-window-screens/door-weatherstripping-replacement/,/services/doors-window-screens/door-weatherstripping-replacement/,,yes,poster
-service,/services/doors-window-screens/sticking-door-adjustment/,/services/doors-window-screens/sticking-door-adjustment/,,yes,poster
-service,/services/doors-window-screens/window-screen-mesh-replacement/,/services/doors-window-screens/window-screen-mesh-replacement/,,yes,poster
-service,/services/drywall-repair/,/services/drywall-repair/,,yes,poster
-service,/services/handyman-repairs/baseboard-installation/,/services/handyman-repairs/baseboard-installation/,,yes,poster
-service,/services/handyman-repairs/bath-shower-caulking/,/services/handyman-repairs/bath-shower-caulking/,,yes,poster
-service,/services/handyman-repairs/blind-installation/,/services/handyman-repairs/blind-installation/,,yes,photo
-service,/services/handyman-repairs/curtain-rod-installation/,/services/handyman-repairs/curtain-rod-installation/,,yes,photo
-service,/services/handyman-repairs/house-number-installation/,/services/handyman-repairs/house-number-installation/,,yes,photo
-service,/services/handyman-repairs/interior-painting/,/services/handyman-repairs/interior-painting/,,yes,photo
-service,/services/handyman-repairs/laminate-lvp-installation/,/services/handyman-repairs/laminate-lvp-installation/,,yes,photo + drawing
-service,/services/handyman-repairs/mailbox-installation/,/services/handyman-repairs/mailbox-installation/,,yes,photo
-service,/services/handyman-repairs/mirror-mounting/,/services/handyman-repairs/mirror-mounting/,,yes,poster
-service,/services/handyman-repairs/picture-hanging/,/services/handyman-repairs/picture-hanging/,,yes,photo
-service,/services/handyman-repairs/shelf-installation/,/services/handyman-repairs/shelf-installation/,,yes,photo
-service,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/,,yes,poster
-service,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/,,yes,poster
-service,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/,,yes,poster
-service,/services/kitchen-bathroom-fittings/dishwasher-installation/,/services/kitchen-bathroom-fittings/dishwasher-installation/,,yes,poster
-service,/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/,/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/,,yes,poster
-service,/services/kitchen-bathroom-fittings/range-hood-installation/,/services/kitchen-bathroom-fittings/range-hood-installation/,,yes,poster
-service,/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/,/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/,,yes,poster
-service,/services/outdoor-repairs-installations/christmas-light-installation/,/services/outdoor-repairs-installations/christmas-light-installation/,,yes,photo
-service,/services/outdoor-repairs-installations/deck-repair-painting-staining/,/services/outdoor-repairs-installations/deck-repair-painting-staining/,,yes,drawing
-service,/services/outdoor-repairs-installations/fence-repair/,/services/outdoor-repairs-installations/fence-repair/,,yes,poster
-service,/services/outdoor-repairs-installations/gate-repair/,/services/outdoor-repairs-installations/gate-repair/,,yes,poster
-service,/services/outdoor-repairs-installations/small-debris-removal/,/services/outdoor-repairs-installations/small-debris-removal/,,yes,poster
-service,/services/plumbing-fixtures/bidet-attachment-installation/,/services/plumbing-fixtures/bidet-attachment-installation/,,yes,poster
-service,/services/plumbing-fixtures/faucet-replacement/,/services/plumbing-fixtures/faucet-replacement/,,yes,poster
-service,/services/plumbing-fixtures/garbage-disposal-installation/,/services/plumbing-fixtures/garbage-disposal-installation/,,yes,poster
-service,/services/plumbing-fixtures/showerhead-replacement/,/services/plumbing-fixtures/showerhead-replacement/,,yes,poster
-service,/services/plumbing-fixtures/sink-drains-minor-clogs/,/services/plumbing-fixtures/sink-drains-minor-clogs/,,yes,poster
-service,/services/plumbing-fixtures/toilet-repair-replacement/,/services/plumbing-fixtures/toilet-repair-replacement/,,yes,photo
-service,/services/plumbing-fixtures/toilet-unclogging/,/services/plumbing-fixtures/toilet-unclogging/,,yes,poster
-service,/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/,/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/,,yes,poster
-service,/services/plumbing-fixtures/vanity-installation/,/services/plumbing-fixtures/vanity-installation/,,yes,poster
-service,/services/property-maintenance/office-painting/,/services/property-maintenance/office-painting/,,yes,poster
-service,/services/property-maintenance/office-shelving-signs-boards/,/services/property-maintenance/office-shelving-signs-boards/,,yes,photo
-service,/services/property-maintenance/office-shop-repairs/,/services/property-maintenance/office-shop-repairs/,,yes,poster
-service,/services/property-maintenance/recurring-property-maintenance/,/services/property-maintenance/recurring-property-maintenance/,,yes,poster
-service,/services/property-maintenance/rental-turnover-repairs/,/services/property-maintenance/rental-turnover-repairs/,,yes,poster
-service,/services/renovation-property-improvements/fence-painting/,/services/renovation-property-improvements/fence-painting/,,yes,drawing
-service,/services/renovation-property-improvements/interior-door-installation/,/services/renovation-property-improvements/interior-door-installation/,,yes,drawing
-service,/services/renovation-property-improvements/office-renovation/,/services/renovation-property-improvements/office-renovation/,,yes,drawing
-service,/services/renovation-property-improvements/selective-demolition/,/services/renovation-property-improvements/selective-demolition/,,yes,poster
-service,/services/renovation-property-improvements/wall-texture-finishing/,/services/renovation-property-improvements/wall-texture-finishing/,,yes,drawing
-city,/services/service-areas/centennial/,,Centennial,no,photo
-city-service,/services/service-areas/centennial/deck-repair-painting-staining/,/services/outdoor-repairs-installations/deck-repair-painting-staining/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/drywall-repair/,/services/drywall-repair/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/gazebo-pergola-assembly/,/services/assembly-home-safety/gazebo-pergola-assembly/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/laminate-lvp-installation/,/services/handyman-repairs/laminate-lvp-installation/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/recurring-property-maintenance/,/services/property-maintenance/recurring-property-maintenance/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/rental-turnover-repairs/,/services/property-maintenance/rental-turnover-repairs/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/selective-demolition/,/services/renovation-property-improvements/selective-demolition/,Centennial,yes,poster
-city-service,/services/service-areas/centennial/vanity-installation/,/services/plumbing-fixtures/vanity-installation/,Centennial,yes,poster
-city,/services/service-areas/greenwood-village/,,Greenwood Village,no,photo
-city-service,/services/service-areas/greenwood-village/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,Greenwood Village,yes,poster
-service,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,,yes,poster
-service,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,,yes,photo
-tv,/tv-mounting-in-the-denver-area/,/tv-mounting-in-the-denver-area/,,yes,photo
-brand,/tv-mounting-in-the-denver-area/lg-tv-mounting/,/tv-mounting-in-the-denver-area/lg-tv-mounting/,,yes,poster
-brand,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,,yes,poster
-brand,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,,yes,poster
-brand,/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/,/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/,,yes,poster
-brand,/tv-mounting-in-the-denver-area/tcl-tv-mounting/,/tv-mounting-in-the-denver-area/tcl-tv-mounting/,,yes,poster
+template,page_path,service,city,source
+gallery,/gallery/,,,photo (review replacement)
+city,/handyman-arvada/,,Arvada,photo
+city,/handyman-aurora/,,Aurora,photo
+city,/handyman-boulder/,,Boulder,photo
+city,/handyman-bow-mar/,,Bow Mar,photo
+city,/handyman-brighton/,,Brighton,photo
+city,/handyman-broomfield/,,Broomfield,photo
+city,/handyman-castle-pines/,,Castle Pines,photo
+city,/handyman-castle-rock/,,Castle Rock,photo
+city,/handyman-cherry-hills-village/,,Cherry Hills Village,photo
+city,/handyman-columbine-valley/,,Columbine Valley,photo
+city,/handyman-commerce-city/,,Commerce City,photo
+city,/handyman-denver/,,Denver,photo
+city,/handyman-edgewater/,,Edgewater,photo
+city,/handyman-elizabeth/,,Elizabeth,photo
+city,/handyman-englewood/,,Englewood,photo
+city,/handyman-federal-heights/,,Federal Heights,photo
+city,/handyman-foxfield/,,Foxfield,photo
+city,/handyman-glendale/,,Glendale,photo
+city,/handyman-golden/,,Golden,photo
+city,/handyman-highlands-ranch/,,Highlands Ranch,no example
+city,/handyman-lakeside/,,Lakeside,photo
+city,/handyman-lakewood/,,Lakewood,photo
+city,/handyman-littleton/,,Littleton,photo
+city,/handyman-lone-tree/,,Lone Tree,photo
+city,/handyman-morrison/,,Morrison,photo
+city,/handyman-mountain-view/,,Mountain View,photo
+city,/handyman-northglenn/,,Northglenn,photo
+city,/handyman-parker/,,Parker,photo
+city,/handyman-sheridan/,,Sheridan,photo
+city,/handyman-superior/,,Superior,photo
+city,/handyman-thornton/,,Thornton,photo
+city,/handyman-westminster/,,Westminster,photo
+city,/handyman-wheat-ridge/,,Wheat Ridge,photo
+service,/services/assembly-home-safety/academy-sports-assembly/,/services/assembly-home-safety/academy-sports-assembly/,,no example
+service,/services/assembly-home-safety/amazon-furniture-assembly/,/services/assembly-home-safety/amazon-furniture-assembly/,,no example
+service,/services/assembly-home-safety/article-furniture-assembly/,/services/assembly-home-safety/article-furniture-assembly/,,no example
+service,/services/assembly-home-safety/ashley-furniture-assembly/,/services/assembly-home-safety/ashley-furniture-assembly/,,no example
+service,/services/assembly-home-safety/baby-furniture-assembly/,/services/assembly-home-safety/baby-furniture-assembly/,,no example
+service,/services/assembly-home-safety/basketball-hoop-assembly/,/services/assembly-home-safety/basketball-hoop-assembly/,,no example
+service,/services/assembly-home-safety/bed-frame-assembly/,/services/assembly-home-safety/bed-frame-assembly/,,no example
+service,/services/assembly-home-safety/bobs-furniture-assembly/,/services/assembly-home-safety/bobs-furniture-assembly/,,no example
+service,/services/assembly-home-safety/bush-furniture-assembly/,/services/assembly-home-safety/bush-furniture-assembly/,,no example
+service,/services/assembly-home-safety/cabinet-child-locks/,/services/assembly-home-safety/cabinet-child-locks/,,no example
+service,/services/assembly-home-safety/closet-installation/,/services/assembly-home-safety/closet-installation/,,no example
+service,/services/assembly-home-safety/closetmaid-installation/,/services/assembly-home-safety/closetmaid-installation/,,no example
+service,/services/assembly-home-safety/costco-furniture-assembly/,/services/assembly-home-safety/costco-furniture-assembly/,,no example
+service,/services/assembly-home-safety/crate-and-barrel-furniture-assembly/,/services/assembly-home-safety/crate-and-barrel-furniture-assembly/,,no example
+service,/services/assembly-home-safety/desk-assembly/,/services/assembly-home-safety/desk-assembly/,,photo
+service,/services/assembly-home-safety/dicks-sporting-goods-assembly/,/services/assembly-home-safety/dicks-sporting-goods-assembly/,,no example
+service,/services/assembly-home-safety/dresser-assembly/,/services/assembly-home-safety/dresser-assembly/,,no example
+service,/services/assembly-home-safety/furniture-anti-tip-anchoring/,/services/assembly-home-safety/furniture-anti-tip-anchoring/,,no example
+service,/services/assembly-home-safety/furniture-assembly/,/services/assembly-home-safety/furniture-assembly/,,photo
+service,/services/assembly-home-safety/game-table-assembly/,/services/assembly-home-safety/game-table-assembly/,,no example
+service,/services/assembly-home-safety/gazebo-pergola-assembly/,/services/assembly-home-safety/gazebo-pergola-assembly/,,no example
+service,/services/assembly-home-safety/grill-assembly/,/services/assembly-home-safety/grill-assembly/,,no example
+service,/services/assembly-home-safety/gym-equipment-assembly/,/services/assembly-home-safety/gym-equipment-assembly/,,photo
+service,/services/assembly-home-safety/ikea-furniture-assembly/,/services/assembly-home-safety/ikea-furniture-assembly/,,no example
+service,/services/assembly-home-safety/ikea-pax-assembly/,/services/assembly-home-safety/ikea-pax-assembly/,,no example
+service,/services/assembly-home-safety/lowes-assembly/,/services/assembly-home-safety/lowes-assembly/,,no example
+service,/services/assembly-home-safety/macys-furniture-assembly/,/services/assembly-home-safety/macys-furniture-assembly/,,no example
+service,/services/assembly-home-safety/murphy-bed-assembly-installation/,/services/assembly-home-safety/murphy-bed-assembly-installation/,,no example
+service,/services/assembly-home-safety/office-depot-furniture-assembly/,/services/assembly-home-safety/office-depot-furniture-assembly/,,no example
+service,/services/assembly-home-safety/overhead-garage-storage-rack-installation/,/services/assembly-home-safety/overhead-garage-storage-rack-installation/,,no example
+service,/services/assembly-home-safety/playset-assembly/,/services/assembly-home-safety/playset-assembly/,,no example
+service,/services/assembly-home-safety/pottery-barn-furniture-assembly/,/services/assembly-home-safety/pottery-barn-furniture-assembly/,,no example
+service,/services/assembly-home-safety/prefabricated-shed-assembly/,/services/assembly-home-safety/prefabricated-shed-assembly/,,no example
+service,/services/assembly-home-safety/sams-club-assembly/,/services/assembly-home-safety/sams-club-assembly/,,no example
+service,/services/assembly-home-safety/sauder-furniture-assembly/,/services/assembly-home-safety/sauder-furniture-assembly/,,no example
+service,/services/assembly-home-safety/smoke-detector-installation/,/services/assembly-home-safety/smoke-detector-installation/,,no example
+service,/services/assembly-home-safety/sofa-assembly/,/services/assembly-home-safety/sofa-assembly/,,no example
+service,/services/assembly-home-safety/sunjoy-gazebo-assembly/,/services/assembly-home-safety/sunjoy-gazebo-assembly/,,no example
+service,/services/assembly-home-safety/target-furniture-assembly/,/services/assembly-home-safety/target-furniture-assembly/,,no example
+service,/services/assembly-home-safety/trampoline-assembly/,/services/assembly-home-safety/trampoline-assembly/,,no example
+service,/services/assembly-home-safety/walmart-furniture-assembly/,/services/assembly-home-safety/walmart-furniture-assembly/,,no example
+service,/services/assembly-home-safety/wardrobe-assembly/,/services/assembly-home-safety/wardrobe-assembly/,,no example
+service,/services/assembly-home-safety/wayfair-furniture-assembly/,/services/assembly-home-safety/wayfair-furniture-assembly/,,no example
+service,/services/assembly-home-safety/weber-grill-assembly/,/services/assembly-home-safety/weber-grill-assembly/,,no example
+service,/services/assembly-home-safety/west-elm-furniture-assembly/,/services/assembly-home-safety/west-elm-furniture-assembly/,,no example
+service,/services/doors-window-screens/deadbolt-installation/,/services/doors-window-screens/deadbolt-installation/,,no example
+service,/services/doors-window-screens/door-closer-installation/,/services/doors-window-screens/door-closer-installation/,,no example
+service,/services/doors-window-screens/door-handle-replacement/,/services/doors-window-screens/door-handle-replacement/,,no example
+service,/services/doors-window-screens/door-hinge-replacement/,/services/doors-window-screens/door-hinge-replacement/,,no example
+service,/services/doors-window-screens/door-stop-installation/,/services/doors-window-screens/door-stop-installation/,,no example
+service,/services/doors-window-screens/door-weatherstripping-replacement/,/services/doors-window-screens/door-weatherstripping-replacement/,,no example
+service,/services/doors-window-screens/sticking-door-adjustment/,/services/doors-window-screens/sticking-door-adjustment/,,no example
+service,/services/doors-window-screens/window-screen-mesh-replacement/,/services/doors-window-screens/window-screen-mesh-replacement/,,no example
+service,/services/drywall-repair/,/services/drywall-repair/,,no example
+service,/services/handyman-repairs/baseboard-installation/,/services/handyman-repairs/baseboard-installation/,,no example
+service,/services/handyman-repairs/bath-shower-caulking/,/services/handyman-repairs/bath-shower-caulking/,,no example
+service,/services/handyman-repairs/blind-installation/,/services/handyman-repairs/blind-installation/,,photo
+service,/services/handyman-repairs/curtain-rod-installation/,/services/handyman-repairs/curtain-rod-installation/,,photo
+service,/services/handyman-repairs/house-number-installation/,/services/handyman-repairs/house-number-installation/,,photo
+service,/services/handyman-repairs/interior-painting/,/services/handyman-repairs/interior-painting/,,photo
+service,/services/handyman-repairs/laminate-lvp-installation/,/services/handyman-repairs/laminate-lvp-installation/,,photo + drawing
+service,/services/handyman-repairs/mailbox-installation/,/services/handyman-repairs/mailbox-installation/,,photo
+service,/services/handyman-repairs/mirror-mounting/,/services/handyman-repairs/mirror-mounting/,,no example
+service,/services/handyman-repairs/picture-hanging/,/services/handyman-repairs/picture-hanging/,,photo
+service,/services/handyman-repairs/shelf-installation/,/services/handyman-repairs/shelf-installation/,,photo
+service,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/,/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/,,no example
+service,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/,/services/kitchen-bathroom-fittings/cabinet-handle-replacement/,,no example
+service,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/,/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/,,no example
+service,/services/kitchen-bathroom-fittings/dishwasher-installation/,/services/kitchen-bathroom-fittings/dishwasher-installation/,,no example
+service,/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/,/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/,,no example
+service,/services/kitchen-bathroom-fittings/range-hood-installation/,/services/kitchen-bathroom-fittings/range-hood-installation/,,no example
+service,/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/,/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/,,no example
+service,/services/outdoor-repairs-installations/christmas-light-installation/,/services/outdoor-repairs-installations/christmas-light-installation/,,photo
+service,/services/outdoor-repairs-installations/deck-repair-painting-staining/,/services/outdoor-repairs-installations/deck-repair-painting-staining/,,drawing
+service,/services/outdoor-repairs-installations/fence-repair/,/services/outdoor-repairs-installations/fence-repair/,,no example
+service,/services/outdoor-repairs-installations/gate-repair/,/services/outdoor-repairs-installations/gate-repair/,,no example
+service,/services/outdoor-repairs-installations/small-debris-removal/,/services/outdoor-repairs-installations/small-debris-removal/,,no example
+service,/services/plumbing-fixtures/bidet-attachment-installation/,/services/plumbing-fixtures/bidet-attachment-installation/,,no example
+service,/services/plumbing-fixtures/faucet-replacement/,/services/plumbing-fixtures/faucet-replacement/,,no example
+service,/services/plumbing-fixtures/garbage-disposal-installation/,/services/plumbing-fixtures/garbage-disposal-installation/,,no example
+service,/services/plumbing-fixtures/showerhead-replacement/,/services/plumbing-fixtures/showerhead-replacement/,,no example
+service,/services/plumbing-fixtures/sink-drains-minor-clogs/,/services/plumbing-fixtures/sink-drains-minor-clogs/,,no example
+service,/services/plumbing-fixtures/toilet-repair-replacement/,/services/plumbing-fixtures/toilet-repair-replacement/,,photo
+service,/services/plumbing-fixtures/toilet-unclogging/,/services/plumbing-fixtures/toilet-unclogging/,,no example
+service,/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/,/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/,,no example
+service,/services/plumbing-fixtures/vanity-installation/,/services/plumbing-fixtures/vanity-installation/,,no example
+service,/services/property-maintenance/office-painting/,/services/property-maintenance/office-painting/,,no example
+service,/services/property-maintenance/office-shelving-signs-boards/,/services/property-maintenance/office-shelving-signs-boards/,,photo
+service,/services/property-maintenance/office-shop-repairs/,/services/property-maintenance/office-shop-repairs/,,no example
+service,/services/property-maintenance/recurring-property-maintenance/,/services/property-maintenance/recurring-property-maintenance/,,no example
+service,/services/property-maintenance/rental-turnover-repairs/,/services/property-maintenance/rental-turnover-repairs/,,no example
+service,/services/renovation-property-improvements/fence-painting/,/services/renovation-property-improvements/fence-painting/,,drawing
+service,/services/renovation-property-improvements/interior-door-installation/,/services/renovation-property-improvements/interior-door-installation/,,drawing
+service,/services/renovation-property-improvements/office-renovation/,/services/renovation-property-improvements/office-renovation/,,drawing
+service,/services/renovation-property-improvements/selective-demolition/,/services/renovation-property-improvements/selective-demolition/,,no example
+service,/services/renovation-property-improvements/wall-texture-finishing/,/services/renovation-property-improvements/wall-texture-finishing/,,drawing
+city,/services/service-areas/centennial/,,Centennial,photo
+city-service,/services/service-areas/centennial/deck-repair-painting-staining/,/services/outdoor-repairs-installations/deck-repair-painting-staining/,Centennial,no example
+city-service,/services/service-areas/centennial/drywall-repair/,/services/drywall-repair/,Centennial,no example
+city-service,/services/service-areas/centennial/gazebo-pergola-assembly/,/services/assembly-home-safety/gazebo-pergola-assembly/,Centennial,no example
+city-service,/services/service-areas/centennial/laminate-lvp-installation/,/services/handyman-repairs/laminate-lvp-installation/,Centennial,no example
+city-service,/services/service-areas/centennial/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,Centennial,no example
+city-service,/services/service-areas/centennial/recurring-property-maintenance/,/services/property-maintenance/recurring-property-maintenance/,Centennial,no example
+city-service,/services/service-areas/centennial/rental-turnover-repairs/,/services/property-maintenance/rental-turnover-repairs/,Centennial,no example
+city-service,/services/service-areas/centennial/selective-demolition/,/services/renovation-property-improvements/selective-demolition/,Centennial,no example
+city-service,/services/service-areas/centennial/vanity-installation/,/services/plumbing-fixtures/vanity-installation/,Centennial,no example
+city,/services/service-areas/greenwood-village/,,Greenwood Village,photo
+city-service,/services/service-areas/greenwood-village/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,Greenwood Village,no example
+service,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,/services/tv-entertainment-setup/cable-concealment-soundbar-installation/,,no example
+service,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,/services/tv-entertainment-setup/mantel-floating-shelf-installation/,,photo
+tv,/tv-mounting-in-the-denver-area/,/tv-mounting-in-the-denver-area/,,photo
+brand,/tv-mounting-in-the-denver-area/lg-tv-mounting/,/tv-mounting-in-the-denver-area/lg-tv-mounting/,,no example
+brand,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,/tv-mounting-in-the-denver-area/samsung-tv-mounting/,,no example
+brand,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/,,no example
+brand,/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/,/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/,,no example
+brand,/tv-mounting-in-the-denver-area/tcl-tv-mounting/,/tv-mounting-in-the-denver-area/tcl-tv-mounting/,,no example

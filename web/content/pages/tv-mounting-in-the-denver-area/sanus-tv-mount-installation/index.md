@@ -56,10 +56,6 @@
     {
       "src": "/wp-content/uploads/2026/11/tv-sanus-logo-official.png",
       "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
     }
   ],
   "styles": [
@@ -429,7 +425,7 @@
 <p class="gh-service-promise">Review your SANUS mount, TV compatibility and wall requirements before installation.</p>
 <p class="gh-service-summary">If you have a SANUS mount, send its full model number, the television model and photos of the hardware and intended wall. Tim Golden Hands can review the customer-supplied mount for an installation at your Denver-area property.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the SANUS mount model, TV model or link, wall surface and desired screen movement. You can attach up to five photos to your request.</p>
-</div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3212-1">Identify the exact SANUS mount</a></li><li><a href="#gh-topic-3212-2">Check TV compatibility</a></li><li><a href="#gh-topic-3212-3">Review the wall and movement clearance</a></li><li><a href="#gh-sanus-plan">Describe how you want the screen to move</a></li><li><a href="#gh-topic-3212-5">Send your installation details</a></li><li><a href="#gh-sanus-faq">SANUS installation questions</a></li></ul>
+</div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3212-1">Identify the exact SANUS mount</a></li><li><a href="#gh-topic-3212-2">Check TV compatibility</a></li><li><a href="#gh-topic-3212-3">Review the wall and movement clearance</a></li><li><a href="#gh-sanus-plan">Describe how you want the screen to move</a></li><li><a href="#gh-topic-3212-5">Send your installation details</a></li><li><a href="#gh-sanus-faq">SANUS installation questions</a></li></ul>
 </nav><h2 id="gh-topic-3212-1">Identify the exact SANUS mount</h2>
 <p>Provide the model number or product link and indicate whether the mount is fixed, tilting or full-motion. Keep the supplied instructions and hardware together. Tell us whether the mount is new, partly assembled or previously installed, and identify any missing parts.</p>
 <h2 id="gh-topic-3212-2">Check TV compatibility</h2>

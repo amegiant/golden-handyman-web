@@ -49,13 +49,12 @@ export function photoAudit(page: SitePage) {
   const illustration = files.some(file => /service-illustration/i.test(file));
   const image = files.some(file =>
     !/spark|^inline-|^brand-\d+\.|logo|asm-b|commons|official|commercial|illustration/i.test(file));
-  const poster = page.body.includes("desk-motion-fallback");
   const priority = first.indexOf(slug(page.path));
   return {
     rank: priority < 0 ? 100 : priority + 1,
     status: image ? (illustration ? "Photo and drawing" : "Photo") :
-      illustration ? "Drawing" : poster ? "Poster" : "No project photo",
-    image, illustration, poster,
+      illustration ? "Drawing" : "No project photo",
+    image, illustration,
   };
 }
 

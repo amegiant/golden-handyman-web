@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png"
+      "https://golden-handyman.com/media/laundry-room-cabinet-pulls.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-050.png",
       "alt": "Amerock"
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-handle-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/laundry-room-cabinet-pulls.webp",
       "datePublished": "2026-10-09T06:25:59+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Handle Replacement in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-handle-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/laundry-room-cabinet-pulls.webp",
+      "contentUrl": "https://golden-handyman.com/media/laundry-room-cabinet-pulls.webp",
+      "width": 1000,
+      "height": 750
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2076"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Cabinet Handle Replacement</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Cabinet Handle Replacement in Denver</h1>
 <div class="gh-service-promise">Give your cabinets a simple hardware refresh.</div><p class="gh-service-summary">Cabinet knob and pull replacement in Denver, Centennial and Aurora. Refresh existing kitchen or bathroom cabinets with hardware that fits the mounting points, front thickness and space around each door or drawer.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Handle-Replacement-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-cabinet-handle-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2076-1">Cabinet handle options</a></li><li><a href="#gh-cabinet-handle-plan-title">Check the fit before ordering a full set</a></li><li><a href="#gh-topic-2076-3">Plan a cabinet hardware refresh in Denver</a></li><li><a href="#gh-cabinet-handle-brands-title">Choose the fit as carefully as the finish</a></li><li><a href="#gh-topic-2076-5">Cabinet handle replacement questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-cabinet-handle-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2076-1">Cabinet handle options</a></li><li><a href="#gh-cabinet-handle-plan-title">Check the fit before ordering a full set</a></li><li><a href="#gh-topic-2076-3">Plan a cabinet hardware refresh in Denver</a></li><li><a href="#gh-cabinet-handle-brands-title">Choose the fit as carefully as the finish</a></li><li><a href="#gh-topic-2076-5">Cabinet handle replacement questions</a></li></ul>
 </nav><h2 id="gh-topic-2076-1">Cabinet handle options</h2>
 <p>We fit the agreed hardware and review the front thickness, screw length and hole spacing. Changing several handles together can give a cabinet run a more consistent appearance.</p>
 <ul><li>Knob and pull replacement.</li><li>Kitchen, bathroom and other existing cabinets.</li><li>One piece or a coordinated set of hardware.</li></ul>

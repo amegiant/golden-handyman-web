@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-066.png",
       "alt": "First Alert"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/smoke-detector-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-20T15:30:27+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Smoke Detector Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/smoke-detector-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2675"> <div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Smoke Detector Installation</span></div> <div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HOME SAFETY</div><h1>Smoke Detector Installation in Denver</h1>
 <div class="gh-service-promise">Help with an important home-safety task.</div><p class="gh-service-summary">Tim Golden Hands helps install and replace smoke detectors in Denver. Send the model or a photo of your existing detector and tell us where it is located so we can review the work and access.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Smoke-Detector-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-smoke-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2675-1">Installation suited to your detector</a></li><li><a href="#gh-smoke-plan-title">What helps us review your Denver installation</a></li><li><a href="#gh-smoke-brands-title">Smoke alarm brands and compatibility</a></li><li><a href="#gh-topic-2675-4">Smoke detector installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-smoke-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2675-1">Installation suited to your detector</a></li><li><a href="#gh-smoke-plan-title">What helps us review your Denver installation</a></li><li><a href="#gh-smoke-brands-title">Smoke alarm brands and compatibility</a></li><li><a href="#gh-topic-2675-4">Smoke detector installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2675-1">Installation suited to your detector</h2>
 <p>The detector model, mounting location and ceiling height help define the job. We follow the product instructions and review the existing setup before replacement. Let us know whether the detector is battery powered or part of a wired or connected system; compatibility and the scope need review before work is agreed.</p>
 <ul><li>We install and replace household smoke detectors.</li><li>Model instructions and accessible placement reviewed before the work.</li><li>Battery replacement where the detector has a replaceable battery.</li></ul>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/gh-commercial-westelm-300x49.png",
       "alt": "West Elm"
@@ -165,7 +161,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/bed-frame-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg",
       "datePublished": "2026-10-24T04:55:45+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bed Frame Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
@@ -186,11 +182,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/bed-frame-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720,
-      "caption": "Illustration of bed frame assembly with the Golden Spark character"
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg",
+      "width": 768,
+      "height": 576
     },
     {
       "@type": "BreadcrumbList",
@@ -465,7 +460,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2762" data-assembly-candidate="ASM-S04"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Bed Frame Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Bed Frame Assembly in Denver</h1>
 <div class="gh-service-promise">From boxed components to an agreed room setup.</div><p class="gh-service-summary">Tim Golden Hands assembles bed frames and their agreed supplied components in Denver. Plan the work around the bed model, its storage features and the room where it will be used.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Bed-Frame-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-bed-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2762-1">The frame and the components in your order</a></li><li><a href="#gh-topic-2762-2">Fit the assembly into your room plan</a></li><li><a href="#gh-bed-planning-title">Check the complete bed, not just its mattress size</a></li><li><a href="#gh-bed-preparation-title">Prepare the room and keep the parts together</a></li><li><a href="#gh-bed-brands-title">Bed-frame brands and retailer assembly</a></li><li><a href="#gh-topic-2762-6">Bed Frame Assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-bed-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2762-1">The frame and the components in your order</a></li><li><a href="#gh-topic-2762-2">Fit the assembly into your room plan</a></li><li><a href="#gh-bed-planning-title">Check the complete bed, not just its mattress size</a></li><li><a href="#gh-bed-preparation-title">Prepare the room and keep the parts together</a></li><li><a href="#gh-bed-brands-title">Bed-frame brands and retailer assembly</a></li><li><a href="#gh-topic-2762-6">Bed Frame Assembly questions</a></li></ul>
 </nav><section><h2 id="gh-topic-2762-1">The frame and the components in your order</h2>
 <p>Send the product link and size, plus any drawers, headboard or storage components supplied with the frame. The model instructions determine the assembly; a storage bed should not be scoped from mattress size alone.</p>
 </section> <section><h2 id="gh-topic-2762-2">Fit the assembly into your room plan</h2>

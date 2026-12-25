@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/media/bathroom-vanity-in-progress.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-073.png",
       "alt": "IKEA"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/bathroom-vanity-in-progress.webp",
       "datePublished": "2026-10-09T06:15:14+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Planning a bathroom vanity replacement in Denver? Review cabinet fit, sink and top dimensions, existing connections and what to include in your estimate.",
@@ -165,10 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/vanity-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/bathroom-vanity-in-progress.webp",
+      "contentUrl": "https://golden-handyman.com/media/bathroom-vanity-in-progress.webp",
+      "width": 750,
+      "height": 1000
     },
     {
       "@type": "BreadcrumbList",
@@ -443,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2067"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Vanity Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31h48v12H8zM16 43v15m32-15v15M27 31V18a10 10 0 0 1 20 0v7h-7M12 18h8m-4-4v8"></path><rect x="13" y="43" width="38" height="15" rx="0"></rect><path d="M32 43v15M25 49h2m10 0h2"></path></svg></span><h1>Vanity Installation in Denver</h1>
 <div class="gh-service-promise">A new vanity, planned around your bathroom.</div><p class="gh-service-summary">Plan a vanity installation in your Denver bathroom with the selected cabinet, sink and top reviewed together. Share the model, dimensions and existing setup so fit, support and preparation can be agreed before work begins.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Vanity-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-vanity-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2067-1">Vanity Installation options</a></li><li><a href="#gh-vanity-prep">Plan the cabinet, sink and top together</a></li><li><a href="#gh-vanity-brands-title">Vanity brands and fit details</a></li><li><a href="#gh-topic-2067-4">Bathroom vanity installation</a></li><li><a href="#gh-topic-2067-5">Vanity Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-vanity-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2067-1">Vanity Installation options</a></li><li><a href="#gh-vanity-prep">Plan the cabinet, sink and top together</a></li><li><a href="#gh-vanity-brands-title">Vanity brands and fit details</a></li><li><a href="#gh-topic-2067-4">Bathroom vanity installation</a></li><li><a href="#gh-topic-2067-5">Vanity Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2067-1">Vanity Installation options</h2>
 <p>Tim Golden Hands assesses the existing space and the replacement unit before defining the installation. Wall-mounted and floor-standing designs have different support and access needs.</p>
 <ul><li>Compatible bathroom units.</li><li>Cabinet, sink and top components identified in the scope.</li><li>Faucet and drain work considered separately where needed.</li></ul>

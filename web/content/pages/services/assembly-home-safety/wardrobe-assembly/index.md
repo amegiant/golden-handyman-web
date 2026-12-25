@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -51,10 +51,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "alt": ""
@@ -131,7 +127,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/wardrobe-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-24T05:09:59+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Wardrobe Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
@@ -152,10 +148,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/wardrobe-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -406,7 +402,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-assembly-candidate="ASM-S18"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Wardrobe Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Wardrobe Assembly in Denver</h1>
 <p class="gh-service-summary">Tim Golden Hands assembles wardrobes with their final position, doors and supplied components in mind. Share the model and configuration so the quote reflects the furniture you ordered.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Wardrobe-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2768-1">More than a frame size</a></li><li><a href="#gh-topic-2768-2">Choose the right storage service</a></li><li><a href="#gh-wardrobe-planning-title">Plan how the wardrobe will open</a></li><li><a href="#gh-wardrobe-brands-title">Wardrobe brands and retailers we work with</a></li><li><a href="#gh-topic-2768-5">Wardrobe Assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2768-1">More than a frame size</a></li><li><a href="#gh-topic-2768-2">Choose the right storage service</a></li><li><a href="#gh-wardrobe-planning-title">Plan how the wardrobe will open</a></li><li><a href="#gh-wardrobe-brands-title">Wardrobe brands and retailers we work with</a></li><li><a href="#gh-topic-2768-5">Wardrobe Assembly questions</a></li></ul>
 </nav><section><h2 id="gh-topic-2768-1">More than a frame size</h2>
 <p>Include the number of wardrobes, door type and interior components. Shelves, drawers and different door arrangements change the work included in an order. Tell us where each unit will stand and whether any assembly has already been started.</p>
 </section> <section><h2 id="gh-topic-2768-2">Choose the right storage service</h2>

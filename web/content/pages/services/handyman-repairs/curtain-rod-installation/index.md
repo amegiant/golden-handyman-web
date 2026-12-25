@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6811-tim-golden-hands-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png",
-      "alt": "Golden Spark beside a window with curtains"
-    },
     {
       "src": "/wp-content/uploads/2026/11/IMG_6811-tim-golden-hands-v2-768x1024.jpg",
       "alt": "Curtains hanging from a wall-mounted rod"
@@ -161,7 +157,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/curtain-rod-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6811-tim-golden-hands-v2-768x1024.jpg",
       "datePublished": "2026-10-09T05:37:25+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Curtain rod installation in Denver and nearby for single or double rods. Share photos and rough measurements for an estimate.",
@@ -182,10 +178,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/curtain-rod-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6811-tim-golden-hands-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6811-tim-golden-hands-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -460,7 +456,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2008"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Curtain Rod Installation</span></div><div class="gh-curtain-hero-grid"><div class="gh-curtain-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10h54M11 10v47h17V15m25-5v47H36V15M17 16v35m5-35v35m19-35v35m6-35v35"></path><circle cx="5" cy="10" r="3"></circle><circle cx="59" cy="10" r="3"></circle></svg></span><h1>Curtain Rod Installation in Denver</h1>
 <div class="gh-service-promise">Frame your windows with a well-positioned curtain rod.</div><p class="gh-service-summary">Curtain rod installation in Denver, Centennial and Aurora. Plan single or double rods for one window or a coordinated group, with height, clearance and support suited to your curtains.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Curtain-Rod-Installation-clean-poster-v01.png" alt="Golden Spark beside a window with curtains" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div> </div></div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Curtain Rod Installation</h2> <p>A few quick details help us review your request. Choose “Not sure” wherever you need help.</p>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div> </div></div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Curtain Rod Installation</h2> <p>A few quick details help us review your request. Choose “Not sure” wherever you need help.</p>
 <p class="gh-photo-option">Have photos? <a href="/contact/#gh-request-section">Use the Contact form instead</a> and include the job and your ZIP code.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Curtain Rod Installation</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
 </div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
 </section> <section class="gh-shell gh-curtain-work-gallery" aria-labelledby="gh-curtain-work-gallery-title"><div class="gh-curtain-work-intro"><div class="gh-eyebrow">OUR PROJECTS</div><h2 id="gh-curtain-work-gallery-title">From our project gallery</h2>

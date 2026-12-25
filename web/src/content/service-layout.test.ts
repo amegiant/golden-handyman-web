@@ -90,6 +90,14 @@ it("uses reviewed photos for their actual service without implying a brand or ci
   expect(sources("/services/service-areas/centennial/gazebo-pergola-assembly/")).toEqual([]);
   expect(sources("/services/property-maintenance/office-shop-repairs/")).toHaveLength(2);
   expect(sources("/services/outdoor-repairs-installations/")).toHaveLength(4);
+  // Only a photo which names the brand itself stands on a brand page.
+  const samsung = "/media/tv-dark-feature-wall-web-portfolio-v2-768x1024.webp";
+  expect(sources("/tv-mounting-in-the-denver-area/samsung-tv-mounting/")).toEqual([samsung]);
+  for (const brand of ["sony-bravia-tv-mounting", "tcl-tv-mounting", "sanus-tv-mount-installation"]) {
+    expect(sources("/tv-mounting-in-the-denver-area/" + brand + "/")).toEqual([]);
+  }
+  expect(sources("/services/tv-entertainment-setup/cable-concealment-soundbar-installation/")).toHaveLength(2);
+  expect(sources(assembly + "sofa-assembly/")).toHaveLength(1);
 });
 
 it("shows the relevant view on each service and keeps detail shots out of the main gallery", () => {

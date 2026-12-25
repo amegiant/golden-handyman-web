@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-097.png",
       "alt": ""
@@ -141,7 +137,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:26:59+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Hinge Adjustment in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -162,10 +158,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -432,7 +428,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2078"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Cabinet Hinge Adjustment</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10h19v44H10ZM35 15h18v34H35ZM29 24h6m-6 16h6M15 21h8m-4-4v8M39 23h9m-5-4v8M16 44h7M40 41h8"></path></svg></span><h1>Cabinet Hinge Adjustment in Denver</h1>
 <div class="gh-service-promise">Help cabinet doors sit and close more evenly.</div><p class="gh-service-summary">Address rubbing, uneven gaps and closing problems on existing cabinet doors by reviewing the hinges and their adjustment range.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Hinge-Adjustment-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2078-1">Help for rubbing doors and uneven cabinet gaps</a></li><li><a href="#gh-cabinet-hinge-plan-title">Show how the door moves</a></li><li><a href="#gh-topic-2078-3">Identify the hinge hardware</a></li><li><a href="#gh-hinge-brands-title">Cabinet hinge brands we work with</a></li><li><a href="#gh-topic-2078-5">Cabinet hinge adjustment questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2078-1">Help for rubbing doors and uneven cabinet gaps</a></li><li><a href="#gh-cabinet-hinge-plan-title">Show how the door moves</a></li><li><a href="#gh-topic-2078-3">Identify the hinge hardware</a></li><li><a href="#gh-hinge-brands-title">Cabinet hinge brands we work with</a></li><li><a href="#gh-topic-2078-5">Cabinet hinge adjustment questions</a></li></ul>
 </nav> <h2 id="gh-topic-2078-1">Help for rubbing doors and uneven cabinet gaps</h2> <p>A cabinet door that rubs its neighbor, sits forward at one corner or leaves an uneven gap may need its hinges adjusted. Tim Golden Hands reviews how the door sits, the hinge design and the condition of its attachment points before agreeing on the work.</p> <ul> <li><strong>Rubbing or uneven spacing.</strong> Review the door’s position against the cabinet and adjacent doors.</li> <li><strong>A door that sits forward or does not close evenly.</strong> Check the available hinge adjustment and describe any separate soft-close problem.</li> <li><strong>One door or several cabinets.</strong> Include the number of affected doors so the request covers the whole area that needs attention.</li> </ul> <p>The available adjustment depends on the hardware and the cabinet around it. Broken hinges, damaged screw holes or a distorted door may require work beyond adjustment; those conditions need to be reviewed separately.</p> <section class="gh-cabinet-hinge-plan" aria-labelledby="gh-cabinet-hinge-plan-title"> <h2 id="gh-cabinet-hinge-plan-title">Show how the door moves</h2> <div class="gh-cabinet-hinge-plan-grid"> <div><h3>Closed view and the problem</h3>
 <p>A straight-on photo of the affected door and its neighbors helps show the gaps. Point out where it rubs, whether one corner sits forward, or whether a gap changes from top to bottom. A short video can help explain a closing problem.</p>
 </div> <div><h3>Hinges and attachment points</h3>

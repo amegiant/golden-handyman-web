@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -58,10 +58,6 @@
   ],
   "city": "Centennial",
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-092.png",
       "alt": ""
@@ -121,7 +117,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-11-22T10:23:12+00:00",
       "dateModified": "2026-12-19T22:15:43+00:00",
       "description": "Plan mantel and floating shelf installation in Centennial. Share your wall photo, shelf depth, brackets and fireplace model for a fit and mounting review.",
@@ -142,10 +138,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/mantel-floating-shelf-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -288,7 +284,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Mantel and Floating Shelf Installation in Centennial, CO</h1>
 <div class="gh-service-promise">Plan the whole wall before choosing the mounting height.</div><p class="gh-service-summary">A mantel, TV and pair of shelves can compete for the same space. Show us the entire wall and the products you want to use so we can review the layout together.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div id="gh-local-form-position-3791"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div></div></div></div><div id="gh-local-form-position-3791"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
 <ul>
 <li><a href="#gh-topic-3791-1">Choose the reference point</a></li>
 <li><a href="#gh-topic-3791-2">Check the mantel and fireplace together</a></li>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6843-768x1024.jpeg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/IMG_6844-768x1024.jpeg",
       "alt": "Toilet tank after fill valve replacement with a gray fill valve"
@@ -154,7 +150,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6843-768x1024.jpeg",
       "datePublished": "2026-10-09T06:08:41+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Running, refilling or loose toilet in Denver? Describe the issue or share a replacement model. We’ll review the fit, access and work needed for an estimate.",
@@ -175,10 +171,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-repair-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6843-768x1024.jpeg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6843-768x1024.jpeg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -453,7 +449,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2057"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Toilet Repair and Replacement</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="7" width="25" height="24" rx="3"></rect><path d="M12 31h43v6a18 18 0 0 1-18 17H24v5h27M16 31v11a12 12 0 0 0 10 12M17 15h7M31 54v5"></path></svg></span><h1>Toilet Repair &amp; Replacement in Denver</h1>
 <div class="gh-service-promise">Help your toilet work as it should.</div><p class="gh-service-summary">Get help with an agreed toilet repair or a compatible replacement in your Denver home. Describe the running, refilling or visible problem, or share the new model, so the fixture and existing setup can be reviewed first.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Toilet-Repair-Replacement-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-toilet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2057-1">Toilet Repair and Replacement options</a></li><li><a href="#gh-toilet-project-pair-title">Toilet Fill Valve Replacement</a></li><li><a href="#gh-toilet-planning-title">Start with the problem or the replacement model</a></li><li><a href="#gh-toilet-fit-title">Check the fit before buying</a></li><li><a href="#gh-toilet-brands-title">Toilet brands and model information</a></li><li><a href="#gh-topic-2057-7">Toilet Repair &amp; Replacement questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-toilet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2057-1">Toilet Repair and Replacement options</a></li><li><a href="#gh-toilet-project-pair-title">Toilet Fill Valve Replacement</a></li><li><a href="#gh-toilet-planning-title">Start with the problem or the replacement model</a></li><li><a href="#gh-toilet-fit-title">Check the fit before buying</a></li><li><a href="#gh-toilet-brands-title">Toilet brands and model information</a></li><li><a href="#gh-topic-2057-7">Toilet Repair &amp; Replacement questions</a></li></ul>
 </nav><p>Is the problem a clogged toilet rather than a running tank or a planned replacement? See <a href="/services/plumbing-fixtures/toilet-unclogging/">Toilet Unclogging</a> for a typical clog affecting one toilet.</p>
 <h2 id="gh-topic-2057-1">Toilet Repair and Replacement options</h2>
 <p>Tim Golden Hands assesses running, unexpected refilling, loose components and visible concerns before selecting the repair scope. Replacement is planned around the toilet, connections and surrounding floor.</p>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-d42000cf058ca3b1.webp",
       "alt": "Bestar"
@@ -141,7 +137,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/murphy-bed-assembly-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-10T01:25:53+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Murphy bed assembly and installation in Denver, Centennial and Aurora. Share your model and room details for a fit and attachment review.",
@@ -162,10 +158,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/murphy-bed-assembly-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -432,7 +428,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="murphy-bed-assembly-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Murphy Bed Assembly and Installation</span></div><div class="gh-murphy-hero-grid"><div class="gh-murphy-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="6" width="40" height="48" rx="2"></rect><path d="M18 12h28v18H18zM12 36h40l6 15H6l6-15ZM10 51v7m44-7v7M20 40h24"></path></svg></span><h1>Murphy Bed Assembly &amp; Installation in Denver</h1>
 <div class="gh-service-promise">A wall bed that makes the most of your room.</div><p class="gh-service-summary">Murphy bed assembly and installation in Denver, planned around your exact model, opening space and supporting structure. Send the product link and room details so we can review the fit and required attachment before confirming the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Murphy-Bed-Assembly-and-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-murphy-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2310-1">Murphy Bed Assembly and Installation options</a></li><li><a href="#gh-murphy-plan-title">Plan for the bed open as well as closed</a></li><li><a href="#gh-murphy-brands-title">Wall-bed and cabinet-bed brands</a></li><li><a href="#gh-topic-2310-4">Murphy Bed Assembly &amp; Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-murphy-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2310-1">Murphy Bed Assembly and Installation options</a></li><li><a href="#gh-murphy-plan-title">Plan for the bed open as well as closed</a></li><li><a href="#gh-murphy-brands-title">Wall-bed and cabinet-bed brands</a></li><li><a href="#gh-topic-2310-4">Murphy Bed Assembly &amp; Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2310-1">Murphy Bed Assembly and Installation options</h2>
 <p>We plan the bed around its opening space, mounting system and room layout. Suitable structural support is essential; ordinary hollow-wall anchors cannot replace the connection specified by the manufacturer.</p>
 <ul><li>Assembly of the agreed wall-bed system.</li><li>Required wall or floor attachment where the structure is suitable.</li><li>Associated shelves or desk components included by agreement.</li></ul>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -56,12 +56,7 @@
       "href": "/services/plumbing-fixtures/toilet-unclogging/"
     }
   ],
-  "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png",
-      "alt": "Spark using a plunger beside a toilet"
-    }
-  ],
+  "images": [],
   "styles": [
     "1e7d9e2f73c72056",
     "e65273b15de4ee54",
@@ -106,7 +101,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-unclogging/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-11-26T19:26:18+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Toilet unclogging in Denver for a typical blockage in one toilet. Tell us how it flushes and if other drains are affected.",
@@ -127,10 +122,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/toilet-unclogging/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -358,7 +353,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-toilet-unclogging"><section class="gh-view" data-page="toilet-unclogging"> <div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Toilet Unclogging</span></div> <div class="gh-unclogging-hero"><div><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Toilet Unclogging in the Denver Area</h1>
 <p class="gh-service-promise">Help with a clogged toilet.</p>
 <p class="gh-service-summary">Tim Golden Hands offers toilet unclogging for a typical blockage affecting one toilet. Describe what happens when it flushes and whether any other drains are affected so the scope can be reviewed before the visit.</p> <div class="gh-unclogging-price"><p><strong>Standard toilet unclogging: $180</strong> for a typical clog affecting one toilet.</p>
-<small>Multiple clogged drains or a suspected main-line blockage are not included in this service.</small></div> <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request Toilet Unclogging</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div> <div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Toilet-Unclogging-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Toilet-Unclogging-clean-poster-v01.png" alt="Spark using a plunger beside a toilet" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4156-1">A service for one clogged toilet</a></li><li><a href="#gh-topic-4156-2">What to include in your request</a></li><li><a href="#gh-topic-4156-3">Toilet unclogging questions</a></li><li><a href="#gh-topic-4156-4">Need a different toilet or drain service?</a></li><li><a href="#gh-topic-4156-5">Toilet Unclogging questions</a></li><li><a href="#gh-topic-4156-6">Related services</a></li></ul>
+<small>Multiple clogged drains or a suspected main-line blockage are not included in this service.</small></div> <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request Toilet Unclogging</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div> </div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-4156-1">A service for one clogged toilet</a></li><li><a href="#gh-topic-4156-2">What to include in your request</a></li><li><a href="#gh-topic-4156-3">Toilet unclogging questions</a></li><li><a href="#gh-topic-4156-4">Need a different toilet or drain service?</a></li><li><a href="#gh-topic-4156-5">Toilet Unclogging questions</a></li><li><a href="#gh-topic-4156-6">Related services</a></li></ul>
 </nav><h2 id="gh-topic-4156-1">A service for one clogged toilet</h2>
 <p>This service addresses a typical clog isolated to one toilet. It is separate from repairing a running tank, replacing a toilet or clearing a sink drain.</p>
 <p>If several drains are backing up at the same time, or you suspect a blockage in the main sewer line, that falls outside this service. Toilet unclogging is not offered here as an emergency or main-line service.</p> <h2 id="gh-topic-4156-2">What to include in your request</h2>

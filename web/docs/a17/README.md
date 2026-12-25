@@ -6,13 +6,13 @@
 
 | Template | Pages | Finding |
 | --- | ---: | --- |
-| Primary services | 98 | 15 contain a photo, 6 a drawing, with laminate and LVP in both groups. 52 more have only a poster, 26 have no project example. |
-| TV and TV brands | 6 | The TV landing page has project photos. The other five have a poster. |
-| City services | 10 | Posters. Use both the primary service path and the exact city in the CSV. |
+| Primary services | 98 | 15 contain a photo, 6 a drawing, with laminate and LVP in both groups. The other 78 have no project example in the import. |
+| TV and TV brands | 6 | The TV landing page has project photos. Samsung reuses the one which shows a Samsung screen. The other four have none. |
+| City services | 10 | No local photo yet. Use both the primary service path and the exact city in the CSV. |
 | Cities | 35 | 34 contain images, some reused. The original pictures are restored. Highlands Ranch lacks a project photo. |
 | Gallery | 1 | Twelve linked images. The original background is restored. Keep the mailbox number concealed. |
 
-The 88 posters across service templates overlap the photo and drawing counts. The rough export totals therefore do not form disjoint categories. Static mascots accompany services without project photos. Never infer a job location from a reused hero. The [restored photos](../a7/photos-needed.csv) have the owner's approval for their existing use. The original gallery background is back in place. Review the [mailbox exception](../../content/substitutions.json) and [remaining brand files](../a5/assets-needed.csv) separately. Keep masked numbers hidden. The mailbox example on the house number page warrants a separate, privacy-safe reshoot.
+The owner had the 88 drawn mascot posters removed on December 25, 2026. A service without a matching project photo shows the team photo, and the preview image and structured data of each page name a photo it shows. Never infer a job location from a reused hero. The [restored photos](../a7/photos-needed.csv) have the owner's approval for their existing use. The original gallery background is back in place. Review the [mailbox exception](../../content/substitutions.json) and [remaining brand files](../a5/assets-needed.csv) separately. Keep masked numbers hidden. The mailbox example on the house number page warrants a separate, privacy-safe reshoot.
 
 The owner desk at `/admin/` highlights primary services with fewer than three examples, using the initial 20 priorities for ordering. It also lists withheld items and approved local slots. Compare a page with the current CRM approvals before arranging a reshoot. Include the leak repair even though the toilet service already shows a valve replacement. For a weak image, flag the public page under Reshoot list and mark it done after review. This private list stores a path, status and revision time only. The checklist counts curated service examples and local completed uploads. It cannot see external approvals or judge whether two photos cover the same view. The lead panel shows counts, latest delivery and oldest pending age. Booking conflicts are excluded. No contacts, messages, tracking identifiers or lead photos appear.
 

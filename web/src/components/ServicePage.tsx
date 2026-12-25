@@ -115,9 +115,6 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
         <section className="service-scope">
           <h2>What’s included</h2>
           <ul>{brief.included.map(text => <li key={text}>{text}</li>)}</ul>
-          {!projects.length && data.poster && (
-            <div className="service-mascot" aria-hidden="true" dangerouslySetInnerHTML={{ __html: data.poster }} />
-          )}
         </section>
 
         <div className="service-work" id={data.photoAnchor}>

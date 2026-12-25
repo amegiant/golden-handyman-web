@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/media/white-patio-pergola.webp"
     ]
   },
   "twitter": {
@@ -51,10 +51,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-e0cc73780c1d4e9d.webp",
       "alt": "Sunjoy"
@@ -146,7 +142,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/white-patio-pergola.webp",
       "datePublished": "2026-10-24T07:54:36+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Send your gazebo or pergola kit model and a photo of the base. Tim Golden Hands reviews site access, parts and anchoring for assembly in Denver, CO.",
@@ -167,10 +163,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/gazebo-pergola-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/white-patio-pergola.webp",
+      "contentUrl": "https://golden-handyman.com/media/white-patio-pergola.webp",
+      "width": 1180,
+      "height": 975
     },
     {
       "@type": "BreadcrumbList",
@@ -445,7 +441,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2839"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Gazebo and Pergola Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Gazebo and Pergola Assembly in Denver</h1>
 <p class="gh-service-summary">Tim Golden Hands assembles customer-supplied gazebo and pergola kits in Denver. The kit, prepared site and anchoring requirements need to be reviewed together before the work is agreed.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Gazebo-Pergola-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-gazebo-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2839-1">Assembly for the kit you have chosen</a></li><li><a href="#gh-topic-2839-2">A suitable site comes first</a></li><li><a href="#gh-topic-2839-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2839-4">Help us plan your Denver kit assembly</a></li><li><a href="#gh-gazebo-brands-title">Gazebo and pergola kit brands</a></li><li><a href="#gh-topic-2839-6">Gazebo and pergola assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-gazebo-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2839-1">Assembly for the kit you have chosen</a></li><li><a href="#gh-topic-2839-2">A suitable site comes first</a></li><li><a href="#gh-topic-2839-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2839-4">Help us plan your Denver kit assembly</a></li><li><a href="#gh-gazebo-brands-title">Gazebo and pergola kit brands</a></li><li><a href="#gh-topic-2839-6">Gazebo and pergola assembly questions</a></li></ul>
 </nav><section id="scope-1"> <h2 id="gh-topic-2839-1">Assembly for the kit you have chosen</h2> <p>The manufacturer’s instructions determine the assembly sequence and support requirements for the kit and its supplied components. This service covers prefabricated-kit assembly, not custom design or construction of a new structure.</p> </section> <section id="scope-2"> <h2 id="gh-topic-2839-2">A suitable site comes first</h2> <p>Required anchoring depends on both the product and its supporting surface. A patio or paved area is not automatically a suitable mounting base, and there is no single anchoring method for every kit.</p> </section> <section id="estimate"> <h2 id="gh-topic-2839-3">Request an assembly estimate</h2> <p>Tell us which gazebo or pergola kit you want assembled. If you have a product link, it can help us begin the review; we’ll clarify the site and assembly requirements. <a href="#request-estimate">Request an estimate</a>.</p> </section> <section><h2 id="gh-topic-2839-4">Help us plan your Denver kit assembly</h2>
 <ul><li><strong>Kit:</strong> send the brand, model, dimensions and product link or assembly manual.</li><li><strong>Site:</strong> describe the supporting surface, available space and access from the delivery area. Photos of the proposed location help identify questions to resolve.</li><li><strong>Readiness:</strong> tell us whether all boxes have arrived, whether work has started, and whether base preparation or anchoring remains undecided.</li></ul>
 <p>Include your city or ZIP code. We review the kit and site details before agreeing the scope; sending a request does not reserve a date. Any unresolved support, base or attachment requirements must be settled before assembly begins.</p>

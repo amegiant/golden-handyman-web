@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-057.png",
       "alt": ""
@@ -161,7 +157,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/range-hood-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:31:24+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Range hood installation in Denver and nearby. We review clearance, ventilation and power. Send a photo and product details for an estimate.",
@@ -182,10 +178,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/range-hood-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2083"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Range Hood Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="6" width="16" height="22" rx="0"></rect><path d="M24 28 7 43h50L40 28M7 43v9h50v-9M16 48h9m15 0h8M32 57v4"></path></svg></span><h1>Range Hood Installation in Denver</h1>
 <div class="gh-service-promise">Fit your range hood to the kitchen you have.</div><p class="gh-service-summary">Install or replace a compatible range hood in your existing kitchen. We review the mounting area, required clearances, ventilation and power connection before agreeing on the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Range-Hood-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Range-Hood-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2083-1">Range hood installation and replacement</a></li><li><a href="#gh-hood-preparation-title">Three details that help us plan your installation</a></li><li><a href="#gh-hood-brands-title">Range hood brands we work with</a></li><li><a href="#gh-topic-2083-4">Range hood and kitchen hood installation</a></li><li><a href="#gh-topic-2083-5">Range Hood Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2083-1">Range hood installation and replacement</a></li><li><a href="#gh-hood-preparation-title">Three details that help us plan your installation</a></li><li><a href="#gh-hood-brands-title">Range hood brands we work with</a></li><li><a href="#gh-topic-2083-4">Range hood and kitchen hood installation</a></li><li><a href="#gh-topic-2083-5">Range Hood Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2083-1">Range hood installation and replacement</h2>
 <p>A good installation starts with a hood that fits the cooking area and the kitchen around it. We review the model, cabinet or wall mounting points and available connections together, whether you are replacing an existing hood or discussing a new installation in a suitable setup.</p>
 <p>Ducted and recirculating models have different requirements. The manufacturer’s instructions guide the mounting method, clearances and required parts; we discuss any mismatch with the existing kitchen before proceeding.</p>

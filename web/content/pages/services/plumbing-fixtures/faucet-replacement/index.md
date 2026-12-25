@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png"
+      "https://golden-handyman.com/media/pull-down-faucet-black-sink.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-061.png",
       "alt": "Delta"
@@ -145,7 +141,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/faucet-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/pull-down-faucet-black-sink.webp",
       "datePublished": "2026-10-09T06:07:46+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Faucet replacement in Denver, Centennial, Aurora and nearby. Replace a kitchen or bathroom sink faucet. Send photos for an estimate.",
@@ -166,10 +162,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/faucet-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/pull-down-faucet-black-sink.webp",
+      "contentUrl": "https://golden-handyman.com/media/pull-down-faucet-black-sink.webp",
+      "width": 1000,
+      "height": 750
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +440,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2055"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Faucet Replacement</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31h48v12H8zM16 43v15m32-15v15M27 31V18a10 10 0 0 1 20 0v7h-7M12 18h8m-4-4v8"></path></svg></span><h1>Faucet Replacement in Denver</h1>
 <div class="gh-service-promise">A faucet that fits your sink and daily use.</div><p class="gh-service-summary">Replace a kitchen or ordinary bathroom sink faucet in your Denver home with a model that fits the existing mounting arrangement. Share the fixture and access details so we can review the replacement before agreeing on the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Faucet-Replacement-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Faucet-Replacement-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-faucet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2055-1">Faucet Replacement options</a></li><li><a href="#gh-faucet-planning-title">Match the new faucet to the existing sink</a></li><li><a href="#gh-faucet-request-title">Details that help define the replacement</a></li><li><a href="#gh-faucet-brands-title">Kitchen and bathroom faucet brands</a></li><li><a href="#gh-topic-2055-5">Faucet replacement and installation</a></li><li><a href="#gh-topic-2055-6">Faucet Replacement questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-faucet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2055-1">Faucet Replacement options</a></li><li><a href="#gh-faucet-planning-title">Match the new faucet to the existing sink</a></li><li><a href="#gh-faucet-request-title">Details that help define the replacement</a></li><li><a href="#gh-faucet-brands-title">Kitchen and bathroom faucet brands</a></li><li><a href="#gh-topic-2055-5">Faucet replacement and installation</a></li><li><a href="#gh-topic-2055-6">Faucet Replacement questions</a></li></ul>
 </nav><h2 id="gh-topic-2055-1">Faucet Replacement options</h2>
 <p>Tim Golden Hands reviews the product, sink openings and accessible connections before replacing the agreed faucet. Sprayers or drain components can be considered as separate parts of the same project.</p>
 <ul><li>Kitchen sink faucets.</li><li>Ordinary bathroom sink faucets.</li><li>Compatible supplied accessories included by agreement.</li></ul>

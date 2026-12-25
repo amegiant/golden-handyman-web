@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-032.png",
       "alt": ""
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-weatherstripping-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:57:29+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door weatherstripping replacement in Denver, Centennial, Aurora and nearby. Replace worn or missing door seals. Send photos for an estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/door-weatherstripping-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2042"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Door Weatherstripping Replacement</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="34" height="52" rx="0"></rect><path d="M8 58h48M23 14h18v20H23zM41 41h1"></path><path d="M10 8v48M54 8v48M10 3h44M20 60h25"></path></svg></span><h1>Door Weatherstripping Replacement in Denver</h1>
 <div class="gh-service-promise">Replace worn door seals and close the gaps.</div><p class="gh-service-summary">Door weatherstripping replacement in Denver, Centennial and Aurora. Replace worn or missing seals with material matched to the existing door, gap and attachment.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Door-Weatherstripping-Replacement-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-weather-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2042-1">Door Weatherstripping Replacement options</a></li><li><a href="#gh-weatherstripping-plan-title">Locate the gap before choosing a seal</a></li><li><a href="#gh-weather-prep-title">Match the profile before replacing the strip</a></li><li><a href="#gh-weather-brands-title">Door-seal brands we work with</a></li><li><a href="#gh-topic-2042-5">Door weatherstripping replacement questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-weather-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2042-1">Door Weatherstripping Replacement options</a></li><li><a href="#gh-weatherstripping-plan-title">Locate the gap before choosing a seal</a></li><li><a href="#gh-weather-prep-title">Match the profile before replacing the strip</a></li><li><a href="#gh-weather-brands-title">Door-seal brands we work with</a></li><li><a href="#gh-topic-2042-5">Door weatherstripping replacement questions</a></li></ul>
 </nav><h2 id="gh-topic-2042-1">Door Weatherstripping Replacement options</h2>
 <p>A draft near a front or side door is easier to address when the affected section is identified first. Tim Golden Hands reviews the seal profile, how it attaches and how the door meets its frame before agreeing suitable replacement material.<br /><br />For Denver, Centennial and Aurora homes, describe whether the problem is a worn strip, a loose edge or a gap that remains when the door is latched. Closing and latching trouble may need adjustment before a new seal can fit properly. We focus the estimate on the door-seal sections that need attention.</p>
 <ul><li>Replacement of agreed door-seal sections.</li><li>Compatibility review for the existing attachment method.</li><li>Door alignment concerns considered alongside the seal.</li></ul>

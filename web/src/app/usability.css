@@ -103,6 +103,17 @@ html { scroll-padding-top: 110px; }
 .migrated[data-template="home"] .gh-view > :is(.gh-hero, .gh-home-services, .gh-service-shortcuts) { order: -2; }
 .migrated[data-template="home"] .gh-view > .gh-google-reviews { order: -1; }
 .migrated[data-template="home"] .gh-view > * { min-width: 0; }
+/* The owner asked for less empty space between the blocks. White blocks share one gap,
+   the grey, dark and gold ones keep more room at their edges. */
+.migrated[data-template="home"] .gh-site {
+  --block-gap: clamp(26px, 2.7vw, 38px);
+  --block-edge: clamp(40px, 4.2vw, 60px);
+}
+.migrated[data-template="home"] .gh-site .gh-section { padding-block: var(--block-edge); }
+.migrated[data-template="home"] .gh-site :is(.gh-google-reviews, .gh-home-projects, .home-guides) { padding-block: var(--block-gap); }
+.migrated[data-template="home"] .gh-site .home-promise { padding-top: var(--block-edge); }
+.migrated[data-template="home"] .gh-site .gh-home-coverage { padding-top: var(--block-gap); }
+.migrated[data-template="home"] .gh-site .tg-commercial { padding-bottom: var(--block-edge); }
 /* Commercial locations. The title and one continuous row of logos share a card,
    so the row reads as the answer to the title. */
 .migrated .gh-site .tg-commercial { padding: 8px 20px 72px; }

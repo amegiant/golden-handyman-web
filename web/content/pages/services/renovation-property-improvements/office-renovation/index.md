@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg",
       "alt": "Illustration of a refreshed office with painted walls, plank flooring and an interior door"
@@ -150,7 +146,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/office-renovation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-13T08:24:16+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office renovation in Denver, Centennial and Aurora: painting, flooring and doors. Free on-site estimates for projects of a day or more.",
@@ -171,10 +167,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/renovation-property-improvements/office-renovation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -449,7 +445,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh gh-renovation"><section class="gh-view" data-page="page-2607"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Office Renovation</span></div><div class="gh-office-hero-grid"><div class="gh-office-hero-copy"><div class="gh-eyebrow">DENVER RENOVATION &amp; PROPERTY IMPROVEMENTS</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 56V8h32v48M42 27h12v29M6 56h52M18 17h5m8 0h3m-16 10h5m8 0h3m-16 10h5m8 0h3M23 56V45h10v11"></path></svg></span><h1>Office Renovation in Denver</h1>
 <div class="gh-service-promise">Refresh the workspace, with the work planned around your business.</div><p class="gh-service-summary">Our Denver office renovation service brings agreed interior improvements into one clear project: wall preparation, painting, flooring and interior doors.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Office-Renovation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Office-Renovation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-office-request-slot"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2607-1">Office renovation with a defined scope</a></li><li><a href="#gh-topic-2607-2">What we can include</a></li><li><a href="#gh-topic-2607-3">Planning access and the work sequence</a></li><li><a href="#gh-renovation-prep">Define the improvements for each office room</a></li><li><a href="#gh-office-renovation-brands-title">Materials for office finish improvements</a></li><li><a href="#gh-topic-2607-6">Office renovation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div class="gh-shell gh-office-request-slot"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2607-1">Office renovation with a defined scope</a></li><li><a href="#gh-topic-2607-2">What we can include</a></li><li><a href="#gh-topic-2607-3">Planning access and the work sequence</a></li><li><a href="#gh-renovation-prep">Define the improvements for each office room</a></li><li><a href="#gh-office-renovation-brands-title">Materials for office finish improvements</a></li><li><a href="#gh-topic-2607-6">Office renovation questions</a></li></ul>
 </nav><figure class="gh-project-photo"><picture><source type="image/webp" srcset="/media/denver-interior-service-illustration-768x512.webp"></source><img src="/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg" alt="Illustration of a refreshed office with painted walls, plank flooring and an interior door" width="768" height="512" loading="lazy" decoding="async" /></picture></figure>
 <h2 id="gh-topic-2607-1">Office renovation with a defined scope</h2>
 <p>A tired office may need more than a coat of paint. Worn walls, damaged finishes and mismatched flooring can all affect how the space feels. We review the rooms and agree which improvements will make the difference you want.</p>

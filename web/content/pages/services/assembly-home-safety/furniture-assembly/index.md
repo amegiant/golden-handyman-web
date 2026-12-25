@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/media/desk-detail.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg",
       "alt": ""
@@ -195,7 +191,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/desk-detail.webp",
       "datePublished": "2026-10-09T05:18:18+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
@@ -216,10 +212,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/desk-detail.webp",
+      "contentUrl": "https://golden-handyman.com/media/desk-detail.webp",
+      "width": 1440,
+      "height": 675
     },
     {
       "@type": "BreadcrumbList",
@@ -486,7 +482,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1987"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Furniture Assembly</span></div><div class="gh-furniture-hero-grid"><div class="gh-furniture-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="27" width="46" height="22" rx="3"></rect><path d="M16 27V13h32v14M9 35h46M16 49v9m32-9v9"></path></svg></span><h1>Furniture Assembly in Denver</h1>
 <div class="gh-service-promise">From flat-packed boxes to furniture you can use.</div><p class="gh-service-summary">Furniture assembly for one item or a mixed list of beds, desks, storage pieces and seating in Denver. Share your product links and quantities so we can plan the agreed assembly around the room and access.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Furniture-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Furniture-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-furniture-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-1987-title">Furniture in real spaces</a></li><li><a href="#gh-topic-1987-2">Furniture assembly options</a></li><li><a href="#gh-furniture-picker-title">Choose the assembly service for your furniture</a></li><li><a href="#gh-furniture-planning-title">Plan the assembly around your furniture and room</a></li><li><a href="#gh-furniture-preparation-title">Before assembly begins</a></li><li><a href="#gh-topic-1987-7">Furniture Assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-furniture-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-1987-title">Furniture in real spaces</a></li><li><a href="#gh-topic-1987-2">Furniture assembly options</a></li><li><a href="#gh-furniture-picker-title">Choose the assembly service for your furniture</a></li><li><a href="#gh-furniture-planning-title">Plan the assembly around your furniture and room</a></li><li><a href="#gh-furniture-preparation-title">Before assembly begins</a></li><li><a href="#gh-topic-1987-7">Furniture Assembly questions</a></li></ul>
 </nav><figure><picture><source type="image/webp" srcset="/media/bed-assembly-tim-golden-hands-watermark-768x576.webp"></source><img src="/wp-content/uploads/2026/11/bed-assembly-tim-golden-hands-watermark-768x576.jpg" alt="" width="768" height="576" loading="lazy" decoding="async" /></picture></figure>
 <figure><picture><source type="image/webp" srcset="/media/IMG_6783-portfolio-v2-768x576.webp"></source><img src="/wp-content/uploads/2026/11/IMG_6783-portfolio-v2-768x576.jpg" alt="" width="768" height="576" loading="lazy" decoding="async" /></picture><figcaption>Furniture assembly in progress</figcaption></figure>
 <section class="gh-project-carousel" id="gh-project-carousel-1987" aria-labelledby="gh-project-carousel-1987-title"><h2 id="gh-project-carousel-1987-title">Furniture in real spaces</h2>

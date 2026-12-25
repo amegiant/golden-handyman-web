@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/media/wire-closet-shelves-and-rod.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/asm-b09-official-brand-logo.png",
       "alt": "ClosetMaid"
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/closet-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/wire-closet-shelves-and-rod.webp",
       "datePublished": "2026-10-24T05:52:39+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Closet System Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/closet-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/wire-closet-shelves-and-rod.webp",
+      "contentUrl": "https://golden-handyman.com/media/wire-closet-shelves-and-rod.webp",
+      "width": 750,
+      "height": 1000
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-assembly-candidate="ASM-S19" data-page="page-2778"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Closet System Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Closet System Installation in Denver</h1>
 <p class="gh-service-summary">Tim Golden Hands installs customer-supplied closet systems in Denver. We review the selected system, layout and supporting wall so installation is distinguished from room preparation or custom construction.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Closet-System-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Closet-System-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-closet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2778-1">Install the system you selected</a></li><li><a href="#gh-topic-2778-2">Keep preparation and custom work separate</a></li><li><a href="#gh-closet-plan-title">Check access, not just wall width</a></li><li><a href="#gh-closet-brands-title">Closet systems and assembly options</a></li><li><a href="#gh-topic-2778-5">Closet System Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-closet-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2778-1">Install the system you selected</a></li><li><a href="#gh-topic-2778-2">Keep preparation and custom work separate</a></li><li><a href="#gh-closet-plan-title">Check access, not just wall width</a></li><li><a href="#gh-closet-brands-title">Closet systems and assembly options</a></li><li><a href="#gh-topic-2778-5">Closet System Installation questions</a></li></ul>
 </nav><section><h2 id="gh-topic-2778-1">Install the system you selected</h2>
 <p>Send the product or brand, layout and complete order list. Describe the closet dimensions you know and the existing shelves, rods or fixtures. The supplied system and its instructions define what needs assembling and attaching.</p>
 </section> <section><h2 id="gh-topic-2778-2">Keep preparation and custom work separate</h2>

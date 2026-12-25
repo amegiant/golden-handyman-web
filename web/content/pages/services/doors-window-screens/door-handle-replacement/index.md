@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-098.png",
       "alt": ""
@@ -153,7 +149,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-handle-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:51:31+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door handle replacement in Denver, Centennial, Aurora and nearby. Replace compatible knobs and levers. Send photos for an estimate.",
@@ -174,10 +170,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/door-handle-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2032"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Door Handle Replacement</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="7" width="19" height="50" rx="4"></rect><circle cx="31" cy="29" r="9"></circle><path d="M31 25h23v7H31M30 47h3"></path></svg></span><h1>Door Handle Replacement in Denver</h1>
 <div class="gh-service-promise">Refresh the handle you reach for every day.</div><p class="gh-service-summary">Door handle replacement in Denver, Centennial and Aurora. Replace compatible knobs and levers on existing doors, with the right function and fit for each room.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Door-Handle-Replacement-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-handle-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2032-1">Door handle options</a></li><li><a href="#gh-door-handle-planning-title">Choose the function as well as the finish</a></li><li><a href="#gh-handle-prep-title">What to check before ordering replacement handles</a></li><li><a href="#gh-handle-brands-title">Door hardware brands we work with</a></li><li><a href="#gh-topic-2032-5">Door handle replacement questions</a></li><li><a href="#gh-topic-2032-6">Choose handles that fit the door and the room</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-handle-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2032-1">Door handle options</a></li><li><a href="#gh-door-handle-planning-title">Choose the function as well as the finish</a></li><li><a href="#gh-handle-prep-title">What to check before ordering replacement handles</a></li><li><a href="#gh-handle-brands-title">Door hardware brands we work with</a></li><li><a href="#gh-topic-2032-5">Door handle replacement questions</a></li><li><a href="#gh-topic-2032-6">Choose handles that fit the door and the room</a></li></ul>
 </nav><h2 id="gh-topic-2032-1">Door handle options</h2>
 <p>A worn knob, a loose lever or mismatched hardware across several rooms can make everyday doors harder to use or leave a room looking unfinished. Tim Golden Hands reviews the replacement against the existing openings, latch and strike arrangement.<br /><br />We discuss the function first, then the style and finish. A hallway handle does a different job from a bathroom privacy set or keyed-entry hardware. For homes in Denver, Centennial and Aurora, tell us whether the aim is replacing damaged hardware, changing from knobs to levers or coordinating a group of doors.</p>
 <ul><li>Knob and lever replacement.</li><li>One door or several matching handles.</li><li>Review of latch fit and door operation.</li></ul>

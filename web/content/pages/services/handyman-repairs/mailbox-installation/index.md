@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg",
       "alt": "Black curbside mailbox mounted on a black post beside a driveway"
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/mailbox-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg",
       "datePublished": "2026-10-09T04:57:10+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Mailbox installation in Denver and nearby for new or replacement boxes. Share photos and location for a mounting review and estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/mailbox-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -440,7 +436,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1973"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">Mailbox Installation in Denver</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 34V22a12 12 0 0 1 24 0v22H11ZM23 10h23a11 11 0 0 1 11 11v23H35M30 44v15M24 59h13M18 29h9M43 31V18h9"></path></svg></span><h1>Mailbox Installation in Denver</h1>
 <div class="gh-service-promise">A mailbox mounted where it belongs.</div><p class="gh-service-summary">Fit a new or replacement mailbox to a suitable support, with the location and mounting details agreed before work starts.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mailbox-Installation-clean-poster-v04.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mailbox-Installation-clean-poster-v04.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1973-1">A new mailbox with the mounting details planned</a></li><li><a href="#gh-topic-1973-2">What to include in your installation request</a></li><li><a href="#gh-topic-1973-3">Check placement and model instructions</a></li><li><a href="#gh-mailbox-brands-title">Mailbox brands we work with</a></li><li><a href="#gh-topic-1973-5">Mailbox installation, repair and replacement</a></li><li><a href="#gh-topic-1973-6">Mailbox installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1973-1">A new mailbox with the mounting details planned</a></li><li><a href="#gh-topic-1973-2">What to include in your installation request</a></li><li><a href="#gh-topic-1973-3">Check placement and model instructions</a></li><li><a href="#gh-mailbox-brands-title">Mailbox brands we work with</a></li><li><a href="#gh-topic-1973-5">Mailbox installation, repair and replacement</a></li><li><a href="#gh-topic-1973-6">Mailbox installation questions</a></li></ul>
 </nav> <h2 id="gh-topic-1973-1">A new mailbox with the mounting details planned</h2> <p>Whether you are replacing a worn mailbox or fitting a different style, the box, its support and its delivery position need to work together. Tim Golden Hands reviews the mailbox type and the condition of the wall, post or other support before agreeing on the installation.</p> <ul> <li><strong>Post-mounted mailboxes.</strong> Review the box, mounting hardware and condition of the supporting post.</li> <li><strong>Wall-mounted mailboxes.</strong> Check compatibility with the proposed surface and confirm the delivery location before the work starts.</li> <li><strong>A replacement on an existing support.</strong> Check that the new box and mounting arrangement are suitable for what is already there.</li> </ul> <p>Address numbers or a nameplate can be included by agreement. If you need separate numbers on the property, see <a href="/services/handyman-repairs/house-number-installation/">House Number Installation</a>.</p> <figure class="gh-service-visual"><picture><source type="image/webp" srcset="/media/gallery-6-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg" alt="Black curbside mailbox mounted on a black post beside a driveway" width="768" height="1024" loading="lazy" decoding="async" /></picture><figcaption>Mailbox installation in Aurora</figcaption></figure> <h2 id="gh-topic-1973-2">What to include in your installation request</h2> <div class="gh-mailbox-plan"> <div><h3>The mailbox and its hardware</h3>
 <p>Include the brand, model or product link if you have chosen a mailbox. Tell us whether the box, mounting bracket and any post or adapter are already on site.</p>
 </div> <div><h3>The support and existing location</h3>

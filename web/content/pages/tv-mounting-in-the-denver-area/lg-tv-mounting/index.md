@@ -56,10 +56,6 @@
     {
       "src": "/wp-content/uploads/2026/11/tv-lg-secondary-logo-commons.png",
       "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
     }
   ],
   "styles": [
@@ -429,7 +425,7 @@
 <p class="gh-service-promise">Plan the bracket, wall clearance and cable access around your exact LG model.</p>
 <p class="gh-service-summary">Send the full LG model number, screen size, product link and details of the mount you have or are considering. Tim Golden Hands can review your Denver-area mounting request using the instructions for the specific television and bracket.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full LG model number, bracket model or link, wall surface and preferred position. You can attach up to five photos to your request.</p>
-</div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3206-1">Match the bracket to the exact LG model</a></li><li><a href="#gh-topic-3206-2">OLED and flush-wall preparation</a></li><li><a href="#gh-topic-3206-3">Balance wall clearance and access</a></li><li><a href="#gh-topic-3206-4">Check the instructions for your television</a></li><li><a href="#gh-lg-site">Plan the viewing position and the mounting surface</a></li><li><a href="#gh-lg-faq">LG mounting questions</a></li></ul>
+</div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3206-1">Match the bracket to the exact LG model</a></li><li><a href="#gh-topic-3206-2">OLED and flush-wall preparation</a></li><li><a href="#gh-topic-3206-3">Balance wall clearance and access</a></li><li><a href="#gh-topic-3206-4">Check the instructions for your television</a></li><li><a href="#gh-lg-site">Plan the viewing position and the mounting surface</a></li><li><a href="#gh-lg-faq">LG mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3206-1">Match the bracket to the exact LG model</h2>
 <p>Provide the model numbers of both the TV and mount, plus photographs of any supplied screws, spacers and brackets. The television’s instructions and the mount’s specifications determine compatibility; the LG name and screen size alone are not enough.</p>
 <h2 id="gh-topic-3206-2">OLED and flush-wall preparation</h2>

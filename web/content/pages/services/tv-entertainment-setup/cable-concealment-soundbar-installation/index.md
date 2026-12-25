@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg"
     ]
   },
   "twitter": {
@@ -51,10 +51,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "alt": ""
@@ -146,7 +142,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/tv-entertainment-setup/cable-concealment-soundbar-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
       "datePublished": "2026-10-09T05:45:21+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cable Concealment and Soundbar Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -167,10 +163,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/tv-entertainment-setup/cable-concealment-soundbar-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "width": 768,
+      "height": 1019
     },
     {
       "@type": "BreadcrumbList",
@@ -445,7 +441,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2021"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a><span>/</span><span aria-current="page">Cable Concealment and Soundbar Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="7" width="48" height="29" rx="2"></rect><rect x="15" y="42" width="34" height="6" rx="3"></rect><path d="M32 36v6m0 6v12M27 51v9M37 51v9"></path></svg></span><h1>Cable Concealment &amp; Soundbar Installation in Denver</h1>
 <div class="gh-service-promise">A cleaner-looking TV and soundbar arrangement.</div><p class="gh-service-summary">Soundbar mounting and cable concealment in Denver, Centennial and Aurora. Plan the bracket, clearances and cable route for a tidy setup around your TV.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Cable-Concealment-Soundbar-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-cable-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2021-1">Cable Concealment and Soundbar Installation options</a></li><li><a href="#gh-cable-plan-title">Plan the soundbar position and cable route together</a></li><li><a href="#gh-cable-brands-title">Soundbar and mounting brands we work with</a></li><li><a href="#gh-topic-2021-4">Cable concealment and soundbar questions</a></li><li><a href="#gh-topic-2021-5">Bring the TV, soundbar and cables into one plan</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-cable-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2021-1">Cable Concealment and Soundbar Installation options</a></li><li><a href="#gh-cable-plan-title">Plan the soundbar position and cable route together</a></li><li><a href="#gh-cable-brands-title">Soundbar and mounting brands we work with</a></li><li><a href="#gh-topic-2021-4">Cable concealment and soundbar questions</a></li><li><a href="#gh-topic-2021-5">Bring the TV, soundbar and cables into one plan</a></li></ul>
 </nav><h2 id="gh-topic-2021-1">Cable Concealment and Soundbar Installation options</h2>
 <p>A tidy entertainment setup starts with where the equipment sits and how the cables reach it. Tim Golden Hands reviews the soundbar, bracket and cable route together, for an existing television or a planned TV installation.<br /><br />We discuss a wall-mounted soundbar or a compatible TV-mount accessory, then review the route to the other devices. The aim is an orderly arrangement with suitable support and accessible connections. Tell us which parts you already have and which choices still need discussion.</p>
 <ul><li>Compatible soundbar mounting.</li><li>Surface cable covers and assessed media-cable routes.</li><li>TV and soundbar work planned together when needed.</li></ul>

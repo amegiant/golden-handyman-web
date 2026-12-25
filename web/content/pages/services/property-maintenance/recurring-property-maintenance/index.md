@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png"
+      "https://golden-handyman.com/media/ceiling-vent-cover.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-6f611964307afcf4.webp",
       "alt": "Blum"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/ceiling-vent-cover.webp",
       "datePublished": "2026-10-09T06:42:06+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Request a one-time maintenance visit in Denver. Combine door adjustments, hardware fixes and wall patches with a prioritized list for your home or rental.",
@@ -165,10 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/property-maintenance/recurring-property-maintenance/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/ceiling-vent-cover.webp",
+      "contentUrl": "https://golden-handyman.com/media/ceiling-vent-cover.webp",
+      "width": 1000,
+      "height": 750
     },
     {
       "@type": "BreadcrumbList",
@@ -443,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2100"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/property-maintenance/">Property Maintenance</a><span>/</span><span aria-current="page">Individual Property Maintenance</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Individual Property Maintenance in Denver</h1>
 <div class="gh-service-promise">Take care of the repairs on your property list.</div><p class="gh-service-summary">Bring selected handyman tasks together for your Denver home or rental. Share the repair list, priorities and access details so the work can be reviewed and agreed for your property.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-property-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2100-1">Individual Property Maintenance options</a></li><li><a href="#gh-property-prep">Turn your home repair list into a clear request</a></li><li><a href="#gh-property-brands-title">Hardware and storage brands on your repair list</a></li><li><a href="#gh-topic-2100-4">Individual property maintenance</a></li><li><a href="#gh-topic-2100-5">Individual Property Maintenance questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-property-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2100-1">Individual Property Maintenance options</a></li><li><a href="#gh-property-prep">Turn your home repair list into a clear request</a></li><li><a href="#gh-property-brands-title">Hardware and storage brands on your repair list</a></li><li><a href="#gh-topic-2100-4">Individual property maintenance</a></li><li><a href="#gh-topic-2100-5">Individual Property Maintenance questions</a></li></ul>
 </nav><h2 id="gh-topic-2100-1">Individual Property Maintenance options</h2>
 <p>Tim Golden Hands helps define a visit around the work your property actually needs. Cabinet adjustments, small wall repairs and mounting tasks can be considered together, with materials and access arranged for the agreed job.</p>
 <ul><li>Individual visits for agreed handyman tasks, or a contract for regular maintenance.</li><li>Several compatible repairs considered in one estimate.</li><li>Home and rental requests, with a separate page for office and shop repairs.</li></ul>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-9cea4b6ca5dabc2c.webp",
       "alt": "Barrington Billiards"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/game-table-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-24T05:20:28+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Game Table Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/game-table-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2771"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Game Table Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Game Table Assembly in Denver</h1>
 <p class="gh-service-summary">A game table needs room for both assembly and play. Tim Golden Hands reviews the exact table, its construction and the route into the room before agreeing the assembly work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Game-Table-Assembly-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Game-Table-Assembly-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-game-table-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2771-1">Identify the table, not just the game</a></li><li><a href="#gh-topic-2771-2">Plan for the table and the playing space</a></li><li><a href="#gh-topic-2771-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2771-4">What to send for a Denver assembly estimate</a></li><li><a href="#gh-game-table-brands-title">Game table brands and assembly details</a></li><li><a href="#gh-topic-2771-6">Game table assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-game-table-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2771-1">Identify the table, not just the game</a></li><li><a href="#gh-topic-2771-2">Plan for the table and the playing space</a></li><li><a href="#gh-topic-2771-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2771-4">What to send for a Denver assembly estimate</a></li><li><a href="#gh-game-table-brands-title">Game table brands and assembly details</a></li><li><a href="#gh-topic-2771-6">Game table assembly questions</a></li></ul>
 </nav><section id="scope-1"> <h2 id="gh-topic-2771-1">Identify the table, not just the game</h2> <p>Pool, foosball, table-tennis and other game tables can have very different components and handling requirements. We review the exact model rather than treating similar-looking tables as the same job.</p> </section> <section id="scope-2"> <h2 id="gh-topic-2771-2">Plan for the table and the playing space</h2> <p>The table needs its model-specific playing space, not just enough room for its footprint. Stairs, difficult carrying and moving an assembled table are separate considerations, not automatic parts of kit assembly.</p> </section> <section id="estimate"> <h2 id="gh-topic-2771-3">Request an assembly estimate</h2> <p>Tell us which game table needs assembling. A product link is helpful if available; other game-room furniture can be discussed in the same request. <a href="#request-estimate">Request an estimate</a>.</p> </section> <section><h2 id="gh-topic-2771-4">What to send for a Denver assembly estimate</h2>
 <ul><li><strong>The exact table:</strong> brand, model, product link and whether the top is slate or another material, if known.</li><li><strong>What has arrived:</strong> number of boxes, missing or damaged parts, and whether assembly has already been started.</li><li><strong>The destination:</strong> your ZIP code, room size, stairs, narrow turns and where the boxes are now.</li></ul>
 <p>Keep the parts, fasteners and instructions together. Allow space to work around the table as well as the playing clearance in its manual. We will confirm what can be assessed from your details and whether an on-site review is needed; an estimate request does not book an appointment.</p>

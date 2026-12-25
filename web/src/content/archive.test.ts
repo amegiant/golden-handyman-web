@@ -71,6 +71,22 @@ it("shows the real team photo in the hero, on About and in both social previews"
   expect(digest(prefix + ".jpg")).toBe("6a53ebfb03941a4ad71fd116e7d72fdd66f4914d1a83589ba1a5cb6fcb071a0d");
 });
 
+it("has no drawn character left, and names a photo in the previews and structured data", () => {
+  const spark = /golden.?spark|desk-animation|desk-motion/i;
+  expect(readdirSync("public", { recursive: true }).filter(file => spark.test(String(file)))).toEqual([]);
+  expect(readFileSync("content/media.json", "utf8")).not.toMatch(spark);
+  for (const path of paths) {
+    const page = getPage(path)!;
+    // The imported theme CSS still names the old player. Service pages never load it.
+    expect(JSON.stringify({ ...page, css: "" }), path).not.toMatch(spark);
+    const previews = page.openGraph["og:image"] ?? [];
+    const main = page.schema.find(node => String(node["@id"]).endsWith("#primaryimage"));
+    if (main) expect(main.contentUrl, path).toBe(main.url);
+    if (page.kind === "service" && previews.length && !previews[0]!.includes("brand-logo")) expect(main?.url, path).toBe(previews[0]);
+    for (const url of previews) expect(existsSync(join("public", new URL(url).pathname)), path).toBe(true);
+  }
+});
+
 it("keeps the original Gallery background photo in its own section", () => {
   const name = "5C8DC75F-B053-4DF9-A93F-9E4BB48830C1.png";
   const $ = load(renderMarkdown(getPage("/gallery/")!.body));
@@ -118,7 +134,7 @@ it.each([
 it("resolves old and modern paths with no embedded EXIF, XMP or IPTC", { timeout: 60_000 }, async () => {
   const assets: AssetIndex = JSON.parse(readFileSync("content/media.json", "utf8"));
   const old = Object.keys(assets).filter(key => !key.startsWith("inline:") && !key.startsWith("https://"));
-  expect(old.length).toBeGreaterThanOrEqual(203);
+  expect(old.length).toBeGreaterThanOrEqual(133);
   for (const key of old) expect(assets[key]?.src).toBe(key);
   const files = new Set(Object.values(assets).flatMap(entry => [entry.src, entry.webp]));
   for (const path of files) {

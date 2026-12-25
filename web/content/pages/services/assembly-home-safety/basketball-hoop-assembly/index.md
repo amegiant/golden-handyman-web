@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-14d2822a5b024a8f.webp",
       "alt": "Lifetime"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/basketball-hoop-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-24T08:04:19+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Basketball hoop assembly in Denver, Centennial and Aurora. Share your model, assembly status and access for an estimate.",
@@ -165,11 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/basketball-hoop-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720,
-      "caption": "Illustration of a basketball hoop assembly with the Golden Spark character"
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2842"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Basketball Hoop Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Basketball Hoop Assembly in Denver</h1>
 <div class="gh-service-promise">Plan the assembly around your hoop and its location.</div><p class="gh-service-summary">Basketball hoop assembly in Denver for your selected model. Send the product link, current assembly status and access details so we can separate the assembly work from any site preparation or support requirements.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Basketball-Hoop-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-basketball-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2842-1">Start with the type of hoop</a></li><li><a href="#gh-topic-2842-2">Separate assembly from site and support work</a></li><li><a href="#gh-topic-2842-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2842-4">One clear request before the boxes are opened</a></li><li><a href="#gh-basketball-brands-title">Basketball hoop brands and model information</a></li><li><a href="#gh-topic-2842-6">Basketball hoop assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-basketball-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2842-1">Start with the type of hoop</a></li><li><a href="#gh-topic-2842-2">Separate assembly from site and support work</a></li><li><a href="#gh-topic-2842-3">Request an assembly estimate</a></li><li><a href="#gh-topic-2842-4">One clear request before the boxes are opened</a></li><li><a href="#gh-basketball-brands-title">Basketball hoop brands and model information</a></li><li><a href="#gh-topic-2842-6">Basketball hoop assembly questions</a></li></ul>
 </nav><section id="scope-1"> <h2 id="gh-topic-2842-1">Start with the type of hoop</h2> <p>A portable hoop, a wall-mounted model and an in-ground system create different requests. The product instructions establish which components need assembly and what the finished unit requires for support.</p> </section> <section id="scope-2"> <h2 id="gh-topic-2842-2">Separate assembly from site and support work</h2> <p>Excavation, concrete, structural work, wall fixing and filling a portable base are not assumed parts of the assembly request. Any additional work needs its availability and scope agreed separately.</p> </section> <section id="estimate"> <h2 id="gh-topic-2842-3">Request an assembly estimate</h2> <p>Tell us the model, where the boxes are now and where the hoop will stand. Mention narrow gates, stairs or limited access. We’ll review the details and explain what needs an on-site assessment before agreeing on the work. <a href="#request-estimate">Request an estimate</a>.</p> </section> <section class="gh-basketball-preparation"><h2 id="gh-topic-2842-4">One clear request before the boxes are opened</h2>
 <p>Keep the model number, manual and parts list together. For a portable hoop, include the base design and planned location. For a system with separate mounting or ground support, explain what is already installed and what remains to be arranged.</p>
 <p>Tell us about delivery access and available working space at your Denver-area property. A wide photo of the location and a close-up of the model label can help clarify the request; photos do not establish the condition of concealed supports.</p>

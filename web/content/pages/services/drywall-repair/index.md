@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-006.png",
       "alt": ""
@@ -158,7 +154,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/drywall-repair/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T03:48:42+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Get a drywall repair estimate for Denver or Golden. Send a photo of the hole or ceiling damage and choose patching, texture matching or a paint touch-up.",
@@ -179,10 +175,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/drywall-repair/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -451,7 +447,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1937"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Drywall Repair</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="50" height="48" rx="0"></rect><path d="m24 12 9 12-8 7 13 13-5 8M21 20h24v25H21zM17 24h4m24 0h4M17 40h4m24 0h4"></path></svg></span><h1>Drywall Repair in Denver</h1>
 <div class="gh-service-promise">From small wall patches to larger damaged areas, we agree on the repair and finish before work begins.</div><p class="gh-service-summary">Repair holes, dents and damaged wall areas in Denver, Centennial and Aurora. We review the damage and agree on patching, texture and any interior painting included in your estimate.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Drywall-Repair-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Drywall-Repair-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1937-1">Drywall repair with a clear finishing plan</a></li><li><a href="#gh-drywall-request-plan-title">What to include in your repair request</a></li><li><a href="#gh-drywall-stages-title">From patching to the agreed finish</a></li><li><a href="#gh-drywall-brands-title">Drywall material brands we work with</a></li><li><a href="#gh-topic-1937-5">Drywall patching and repair</a></li><li><a href="#gh-topic-1937-6">Drywall repair questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1937-1">Drywall repair with a clear finishing plan</a></li><li><a href="#gh-drywall-request-plan-title">What to include in your repair request</a></li><li><a href="#gh-drywall-stages-title">From patching to the agreed finish</a></li><li><a href="#gh-drywall-brands-title">Drywall material brands we work with</a></li><li><a href="#gh-topic-1937-5">Drywall patching and repair</a></li><li><a href="#gh-topic-1937-6">Drywall repair questions</a></li></ul>
 </nav><h2 id="gh-topic-1937-1">Drywall repair with a clear finishing plan</h2>
 <p>Old mounting holes, dents and larger damaged areas need more than the same quick fill. Tim Golden Hands reviews the wall condition and the extent of the damage, then helps define the repair and the finish you want.</p>
 <p>The scope can cover patching only, painting the repair or repainting a larger section when agreed. This keeps the estimate tied to the actual wall and avoids confusion about where patching ends and decorating begins.</p>

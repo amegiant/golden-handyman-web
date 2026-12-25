@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg",
       "alt": "Illustration of a refreshed office with painted walls, plank flooring and an interior door"
@@ -148,7 +144,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/wall-texture-finishing/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-13T08:25:04+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Wall Texture and Finishing in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -169,10 +165,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/renovation-property-improvements/wall-texture-finishing/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -447,7 +443,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh gh-renovation"><section class="gh-view" data-page="page-2609"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Wall Texture &amp; Finishing</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER RENOVATION &amp; PROPERTY IMPROVEMENTS</div><h1>Wall Texture &amp; Finishing in Denver</h1>
 <div class="gh-service-promise">Bring repaired and uneven-looking walls into the finish plan.</div><p class="gh-service-summary">We assess wall texture and finishing work for Denver interiors, from blending repaired areas to preparing agreed wall surfaces for a new look.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#form-field-name">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Wall-Texture-and-Finishing-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2609-1">Wall texture and finishing for interior improvements</a></li><li><a href="#gh-topic-2609-2">Work we can review</a></li><li><a href="#gh-topic-2609-3">Agree on the finish before the work</a></li><li><a href="#gh-wall-prep">Plan the texture and the repainting area together</a></li><li><a href="#gh-wall-texture-brands-title">Wall texture and preparation brands</a></li><li><a href="#gh-topic-2609-6">Wall texture questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#form-field-name">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2609-1">Wall texture and finishing for interior improvements</a></li><li><a href="#gh-topic-2609-2">Work we can review</a></li><li><a href="#gh-topic-2609-3">Agree on the finish before the work</a></li><li><a href="#gh-wall-prep">Plan the texture and the repainting area together</a></li><li><a href="#gh-wall-texture-brands-title">Wall texture and preparation brands</a></li><li><a href="#gh-topic-2609-6">Wall texture questions</a></li></ul>
 </nav><figure class="gh-project-photo"><picture><source type="image/webp" srcset="/media/denver-interior-service-illustration-768x512.webp"></source><img src="/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg" alt="Illustration of a refreshed office with painted walls, plank flooring and an interior door" width="768" height="512" loading="lazy" decoding="async" /></picture></figure>
 <h2 id="gh-topic-2609-1">Wall texture and finishing for interior improvements</h2>
 <p>A patched wall can look unfinished when its texture differs from the surrounding surface. Larger interior updates may also call for a different wall finish. We examine the current surface, discuss the desired appearance and define the preparation needed before work begins.</p>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-111.png",
       "alt": "Whirlpool"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg",
       "datePublished": "2026-10-20T15:35:38+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Over-the-range microwave installation in Denver and nearby. We review fit, power and ventilation. Send photos for an estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-5-web-768x576.jpg",
+      "width": 768,
+      "height": 576
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2681"> <div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Over-the-Range Microwave Installation</span></div> <div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA KITCHEN FITTINGS</div><h1>Over-the-Range Microwave Installation in Denver</h1>
 <div class="gh-service-promise">A better fit above your cooking area.</div><p class="gh-service-summary">Plan an over-the-range microwave installation in your Denver kitchen around the exact model, cabinet opening and existing power and ventilation. We review compatibility before agreeing on the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Over-the-Range-Microwave-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-microwave-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2681-1">Plan the replacement around your kitchen</a></li><li><a href="#gh-topic-2681-2">What to send for an installation estimate</a></li><li><a href="#gh-microwave-brands-title">Over-the-range microwave brands</a></li><li><a href="#gh-topic-2681-4">Microwave installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-microwave-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2681-1">Plan the replacement around your kitchen</a></li><li><a href="#gh-topic-2681-2">What to send for an installation estimate</a></li><li><a href="#gh-microwave-brands-title">Over-the-range microwave brands</a></li><li><a href="#gh-topic-2681-4">Microwave installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2681-1">Plan the replacement around your kitchen</h2>
 <p>We review the appliance instructions and existing setup before confirming the job. A compatible replacement may include removing the old unit and mounting the new one, with removal and disposal agreed in the estimate.</p>
 <ul><li>Model, dimensions and required clearances reviewed first.</li><li>Mounting requirements checked for the wall and upper cabinet.</li><li>Connection to an existing approved outlet, with power and ventilation checked against the model’s installation requirements.</li></ul>

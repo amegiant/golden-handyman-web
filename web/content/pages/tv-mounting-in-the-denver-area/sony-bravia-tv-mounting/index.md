@@ -56,10 +56,6 @@
     {
       "src": "/wp-content/uploads/2026/11/tv-sony-logo-commons.png",
       "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
     }
   ],
   "styles": [
@@ -429,7 +425,7 @@
 <p class="gh-service-promise">Check the BRAVIA model, mounting dimensions and required hardware together.</p>
 <p class="gh-service-summary">Send the full Sony BRAVIA model number, screen size and bracket model. Tim Golden Hands can review the model instructions, supplied hardware and wall conditions for your Denver-area mounting request.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full BRAVIA model, bracket model or link, wall surface and desired screen position. You can attach up to five photos to your request.</p>
-</div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3208-1">Use the model-specific mounting information</a></li><li><a href="#gh-topic-3208-2">Do not choose screws from the hole pattern alone</a></li><li><a href="#gh-topic-3208-3">Show the wall and intended position</a></li><li><a href="#gh-sony-plan">Plan the BRAVIA position beyond the screen size</a></li><li><a href="#gh-topic-3208-5">Estimate and request a review</a></li><li><a href="#gh-sony-faq">Sony BRAVIA mounting questions</a></li></ul>
+</div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3208-1">Use the model-specific mounting information</a></li><li><a href="#gh-topic-3208-2">Do not choose screws from the hole pattern alone</a></li><li><a href="#gh-topic-3208-3">Show the wall and intended position</a></li><li><a href="#gh-sony-plan">Plan the BRAVIA position beyond the screen size</a></li><li><a href="#gh-topic-3208-5">Estimate and request a review</a></li><li><a href="#gh-sony-faq">Sony BRAVIA mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3208-1">Use the model-specific mounting information</h2>
 <p>Sony’s mounting information lists compatible brackets, mounting-hole dimensions, screw details and weight for specific BRAVIA models. Find the exact model in the relevant table and keep its instruction manual available. A similar model name or screen size does not establish the same requirements.</p>
 <h2 id="gh-topic-3208-2">Do not choose screws from the hole pattern alone</h2>

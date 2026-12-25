@@ -56,10 +56,6 @@
     {
       "src": "/wp-content/uploads/2026/11/tv-samsung-wordmark-commons.png",
       "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
     }
   ],
   "styles": [
@@ -429,7 +425,7 @@
 <p class="gh-service-promise">Prepare the model, mount and connection details for your Samsung TV.</p>
 <p class="gh-service-summary">Send the full Samsung model number, screen size, product link and a photo of your mounting hardware. Tim Golden Hands can review the television, bracket and wall at your Denver-area property before confirming the mounting scope and price.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full Samsung TV model, bracket model or link, wall surface and any One Connect cable plans. You can attach up to five photos to your request.</p>
-</div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3199-1">Identify the TV and mounting hardware</a></li><li><a href="#gh-topic-3199-2">The Frame: check the generation and mounting arrangement</a></li><li><a href="#gh-topic-3199-3">Plan power and connection equipment</a></li><li><a href="#gh-topic-3199-4">Show the whole wall</a></li><li><a href="#gh-samsung-plan">Plan the screen, connection box and room together</a></li><li><a href="#gh-samsung-faq">Samsung mounting questions</a></li></ul>
+</div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3199-1">Identify the TV and mounting hardware</a></li><li><a href="#gh-topic-3199-2">The Frame: check the generation and mounting arrangement</a></li><li><a href="#gh-topic-3199-3">Plan power and connection equipment</a></li><li><a href="#gh-topic-3199-4">Show the whole wall</a></li><li><a href="#gh-samsung-plan">Plan the screen, connection box and room together</a></li><li><a href="#gh-samsung-faq">Samsung mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3199-1">Identify the TV and mounting hardware</h2>
 <p>Samsung televisions vary in mounting dimensions, weight and required hardware. Keep the instructions for your exact TV and bracket available. Send the model numbers and photos of the hardware rather than selecting a mount from the screen size or brand alone.</p>
 <h2 id="gh-topic-3199-2">The Frame: check the generation and mounting arrangement</h2>

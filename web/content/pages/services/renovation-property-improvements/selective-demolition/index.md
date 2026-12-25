@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-062.png",
       "alt": "DEWALT"
@@ -139,7 +135,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/renovation-property-improvements/selective-demolition/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-20T15:34:03+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Selective demolition in Denver and nearby for selected fixtures, built-ins or finishes. Share photos for a scope review and estimate.",
@@ -160,10 +156,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/renovation-property-improvements/selective-demolition/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -438,7 +434,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="service-demolition"> <div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Selective Demolition</span></div> <div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HOME IMPROVEMENTS</div><h1>Selective Demolition in Denver</h1>
 <div class="gh-service-promise">Make room for the next step of your renovation.</div><p class="gh-service-summary">Need selected fixtures, built-ins or finishes removed? Tell us what you have in mind. We’ll review whether the project fits our scope before discussing the work and pricing.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Selective-Demolition-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Selective-Demolition-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2679-1">Plan a controlled removal</a></li><li><a href="#gh-demo-prep">Define a small removal project before work starts</a></li><li><a href="#gh-selective-demo-brands-title">Relevant removal-tool brands</a></li><li><a href="#gh-topic-2679-4">Selective demolition services</a></li><li><a href="#gh-topic-2679-5">Selective demolition questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2679-1">Plan a controlled removal</a></li><li><a href="#gh-demo-prep">Define a small removal project before work starts</a></li><li><a href="#gh-selective-demo-brands-title">Relevant removal-tool brands</a></li><li><a href="#gh-topic-2679-4">Selective demolition services</a></li><li><a href="#gh-topic-2679-5">Selective demolition questions</a></li></ul>
 </nav><h2 id="gh-topic-2679-1">Plan a controlled removal</h2>
 <p>The first step is defining exactly what will be removed and what needs protection. Hidden wiring, plumbing, structural connections and the age of the materials can change what is possible.</p>
 <ul><li>Removal of selected nonstructural finishes and fixtures after reviewing the materials, site and permitted scope.</li><li>Access, surrounding surfaces and the agreed stopping point discussed first.</li><li>Debris handling and any follow-on repairs priced separately unless included in the estimate.</li></ul>

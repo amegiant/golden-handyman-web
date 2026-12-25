@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-7b867db9d875037a.webp",
       "alt": ""
@@ -153,7 +149,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/sticking-door-adjustment/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:47:09+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sticking door adjustment in Denver, Centennial and Aurora. We check rubbing and latching trouble. Send photos for an estimate.",
@@ -174,10 +170,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/sticking-door-adjustment/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2025"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Sticking Door Adjustment</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="34" height="52" rx="0"></rect><path d="M8 58h48M23 14h18v20H23zM41 41h1"></path><path d="M5 20v20m0-20 4 5m-4 15 4-5M54 18l5 5-5 5"></path></svg></span><h1>Sticking Door Adjustment in Denver</h1>
 <div class="gh-service-promise">Make an everyday door easier to open and close.</div><p class="gh-service-summary">Sticking door adjustment in Denver, Centennial and Aurora. We check rubbing, catching and latching trouble on existing doors before choosing a suitable fix.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Sticking-Door-Adjustment-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-sticking-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2025-1">Door adjustment options</a></li><li><a href="#gh-door-symptoms-title">Describe where the movement changes</a></li><li><a href="#gh-door-request-title">What to include in your adjustment request</a></li><li><a href="#gh-sticking-brands-title">Door brands we work with</a></li><li><a href="#gh-topic-2025-5">Sticking door adjustment questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-sticking-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2025-1">Door adjustment options</a></li><li><a href="#gh-door-symptoms-title">Describe where the movement changes</a></li><li><a href="#gh-door-request-title">What to include in your adjustment request</a></li><li><a href="#gh-sticking-brands-title">Door brands we work with</a></li><li><a href="#gh-topic-2025-5">Sticking door adjustment questions</a></li></ul>
 </nav><h2 id="gh-topic-2025-1">Door adjustment options</h2>
 <p>A bedroom door that scrapes the frame and a front door that needs a hard push to latch can feel like the same problem. The useful first step is finding where the movement changes.<br /><br />Tim Golden Hands checks the door’s movement, hinges, clearances and frame together. We discuss a suitable adjustment for the existing door and identify any damaged hardware or attachment area that needs a separate scope. For homes in Denver, Centennial and Aurora, tell us which door is affected and how the problem has changed; you do not need to diagnose it before requesting an estimate.</p>
 <ul><li>Existing doors that rub or catch.</li><li>Doors that need extra pressure to latch.</li><li>Review of hinges, clearances and visible attachment problems.</li></ul>

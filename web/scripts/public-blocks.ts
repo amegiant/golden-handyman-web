@@ -114,11 +114,8 @@ async function read(path: string) {
   assert.ok(!stdout.includes("PRIVATE-SAMPLE") && !stdout.includes(fixture));
   assert.ok(!stdout.includes(localPhoto.webp));
   const $ = load(stdout);
-  // The static mascot is decorative (aria-hidden). Check its presence separately
-  // from the customer-facing project photos and captions.
-  const posters = $("main .desk-motion-fallback").length;
   $("script, style, noscript, template, [hidden], [aria-hidden=true]").remove();
-  return { $, found, posters };
+  return { $, found };
 }
 
 async function layout() {
@@ -313,7 +310,6 @@ try {
   assert.ok(!general.found.includes("jobs"));
   const service = await read(pricePage);
   assert.ok(service.found.includes("price") && service.found.includes("photo"));
-  assert.equal(service.posters, 0);
   assert.equal(service.$(".service-work [data-service=Team]").length, 0);
   const direct = origin + service.$("[data-crm=photo] img").attr("src");
   const bytes = await fetch(direct);
@@ -331,7 +327,6 @@ try {
   assert.equal((await fetch(direct)).status, 404);
   const reverted = await read(pricePage);
   assert.equal(reverted.found.includes("photo"), false);
-  assert.equal(reverted.posters, 1);
   assert.equal(reverted.$(".service-work [data-service=Team] figcaption").text(), "Tim Golden Hands team, Denver");
   await slotCheck();
   await draftCheck();

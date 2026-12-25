@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-082.png",
       "alt": ""
@@ -150,7 +146,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/prefabricated-shed-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:21:22+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Prefabricated Shed Assembly in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -171,10 +167,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/prefabricated-shed-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -449,7 +445,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1993"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Prefabricated Shed Assembly</span></div><div class="gh-shed-hero-grid"><div class="gh-shed-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 27 32 6l26 21M11 23v35h42V23M24 58V33h16v25M17 27h30M32 34v24"></path></svg></span><h1>Prefabricated Shed Assembly in Denver</h1>
 <div class="gh-service-promise">Turn a shed kit into useful outdoor storage.</div><p class="gh-service-summary">Ready-made shed kit assembly in Denver, Centennial and Aurora. We review the model, prepared base and access, then agree on the assembly work and supplied accessories.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Prefabricated-Shed-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-shed-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1993-1">Ready-made shed assembly, matched to your kit</a></li><li><a href="#gh-shed-preparation-title">Three things to review before assembly</a></li><li><a href="#gh-shed-brands-title">Shed brands and retailers we work with</a></li><li><a href="#gh-topic-1993-4">Prefabricated shed assembly questions</a></li><li><a href="#gh-topic-1993-5">Plan your shed assembly</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-shed-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1993-1">Ready-made shed assembly, matched to your kit</a></li><li><a href="#gh-shed-preparation-title">Three things to review before assembly</a></li><li><a href="#gh-shed-brands-title">Shed brands and retailers we work with</a></li><li><a href="#gh-topic-1993-4">Prefabricated shed assembly questions</a></li><li><a href="#gh-topic-1993-5">Plan your shed assembly</a></li></ul>
 </nav><h2 id="gh-topic-1993-1">Ready-made shed assembly, matched to your kit</h2>
 <p>Tim Golden Hands assembles the agreed panels, doors, roof components and accessories according to the kit instructions. We review the exact model, base and available working space before assembly begins so the scope reflects the shed you have and the location where it will stand.</p>
 <p>The service is for a supplied prefabricated kit on a suitable prepared base. It does not automatically include site preparation or building a foundation. Defining those boundaries early helps avoid arriving with a complete kit but an unfinished installation area.</p>

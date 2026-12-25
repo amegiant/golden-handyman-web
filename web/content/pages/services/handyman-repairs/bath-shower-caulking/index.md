@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-019.png",
       "alt": "DAP"
@@ -141,7 +137,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/bath-shower-caulking/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:44:19+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Bath and Shower Caulking in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -162,10 +158,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/bath-shower-caulking/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -432,7 +428,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2019"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Bath and Shower Caulking</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v43h49M13 6v38h44M8 49l5-5M31 18l7-7 20 20-7 7ZM28 21l-8 13 13-7M40 40l-5 5"></path></svg></span><h1>Bath &amp; Shower Caulking in Denver</h1>
 <div class="gh-service-promise">Refresh worn caulk around your tub or shower.</div><p class="gh-service-summary">Bath and shower caulking in Denver for agreed joints with cracked, loose or missing sealant. Tell us which edges need attention and whether the area stays damp so we can review preparation, access and the time before water use.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Bath-Shower-Caulking-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-caulking-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2019-1">Bath and Shower Caulking options</a></li><li><a href="#gh-caulking-plan-title">Plan the joints and access</a></li><li><a href="#gh-caulking-brands-title">Bath and shower sealant brands</a></li><li><a href="#gh-topic-2019-4">Bath and shower caulking</a></li><li><a href="#gh-topic-2019-5">Bath &amp; Shower Caulking questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-caulking-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2019-1">Bath and Shower Caulking options</a></li><li><a href="#gh-caulking-plan-title">Plan the joints and access</a></li><li><a href="#gh-caulking-brands-title">Bath and shower sealant brands</a></li><li><a href="#gh-topic-2019-4">Bath and shower caulking</a></li><li><a href="#gh-topic-2019-5">Bath &amp; Shower Caulking questions</a></li></ul>
 </nav><h2 id="gh-topic-2019-1">Bath and Shower Caulking options</h2>
 <p>We review the joint condition and include the required old-caulk removal and surface preparation in the estimate. The sealant and finish need to suit the tub, shower and surrounding surfaces.</p>
 <ul><li>Caulk replacement at agreed bathtub and shower edges.</li><li>Preparation of the selected joints.</li><li>Sealant color and product discussed for the job.</li></ul>
