@@ -2,7 +2,10 @@
 const phone = "302-858-9771";
 const number = "+1" + phone.replace(/\D/g, "");
 const googleMaps = "https://www.google.com/maps?cid=8763453059152999722";
-const warranty = { maximum: "up to 180 days", duration: "30 to 180 days" } as const;
+// General pages name the longest guarantee. Service pages keep the terms for small jobs.
+const warranty = {
+  general: "up to 1 year", maximum: "up to 180 days", duration: "30 to 180 days", large: "180 days to 1 year",
+} as const;
 export const warrantyHeading = "Workmanship guarantee of " + warranty.maximum;
 
 export const business = {
@@ -22,7 +25,9 @@ export const business = {
   // Thumbtack and 147 on Yelp this makes 660 reviews. Update all of these together.
   ratings: { google: "4.9", taskrabbit: "4.9", thumbtack: "4.8", yelp: "4.7" },
   reviews: "600",
-  trust: ["10 years of experience", warrantyHeading, "Insured"],
+  // The owner named more than 8,000 clients on December 24, 2026.
+  clients: "8,000",
+  trust: ["10 years of experience", "Workmanship guarantee of " + warranty.general, "Insured"],
   warranty,
   phone,
   tel: `tel:${number}`,

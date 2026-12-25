@@ -152,7 +152,10 @@ export function placeIcons($: CheerioAPI, page: SitePage) {
     $(".gh-process-grid > article > span").each((i, el) => {
       $(el).addClass("round-icon").html(iconMarkup((["mail", "list-checks", "calendar-check"] as const)[i] ?? "calendar-check"));
     });
-    lead(".home-guides li", serviceIcon);
+    lead(".home-guides:not(.home-promise) li", serviceIcon);
+    $(".home-promise li").each((i, el) => {
+      $(el).prepend(round((["shield-check", "list-checks", "house"] as const)[i] ?? "list-checks"));
+    });
   }
   if (page.kind === "directory") lead(".gh-hub-group > ul a", serviceIcon);
   if (page.kind === "areas") {

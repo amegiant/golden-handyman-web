@@ -40,7 +40,7 @@ it("checks decoded HTML and structured units, even if a rate is hidden from view
     '<script type="application/ld+json">{"name":"per\\u0020hour"}</script>']) {
     expect(inspectPage("/", '<main id="main">' + fragment + "</main>").issues, fragment).toContain("time-based pricing");
   }
-  const llms = await guide().text();
+  const llms = await (await guide()).text();
   const publicPaths = [...paths, "/partners/"];
   expect(guideValid(llms, publicPaths)).toBe(true);
   expect(guideValid(llms + "\n$75/hr", publicPaths)).toBe(false);

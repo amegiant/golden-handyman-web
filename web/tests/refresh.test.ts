@@ -39,6 +39,7 @@ const examples: Record<string, (keyof typeof feedTags)[]> = {
   "/tv-mounting-in-the-denver-area/lg-tv-mounting/": ["reviews", "photos", "prices", "service-prices"],
   "/services/assembly-home-safety/": ["reviews"],
   "/about/": [],
+  "/warranty/": [],
   "/privacy/": [],
   "/terms/": [],
   "/contact/": [],
@@ -47,7 +48,9 @@ const examples: Record<string, (keyof typeof feedTags)[]> = {
 it.each(Object.keys(feedTags) as (keyof typeof feedTags)[])("expires %s and its prerendered readers without fetching", async feed => {
   expect((await send("feed=" + feed)).status).toBe(200);
   expect(revalidateTag).toHaveBeenCalledExactlyOnceWith(feedTags[feed], { expire: 0 });
-  const refreshed = vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
+  const calls = vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
+  expect(calls.includes("/llms.txt")).toBe(feed === "service-prices");
+  const refreshed = calls.filter(path => path !== "/llms.txt");
   expect(refreshed).toEqual(paths.filter(path => refreshed.includes(path)));
   for (const [path, feeds] of Object.entries(examples)) {
     expect(paths).toContain(path);

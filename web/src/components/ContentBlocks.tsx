@@ -47,7 +47,9 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   );
 }
 
-export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; compact?: boolean }) {
+type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string; extra?: string };
+
+export function Trust({ reviews, compact = false, guarantee = business.warranty.general, extra }: TrustProps) {
   const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   const live = !!reviews && reviews.count > 0;
   return (
@@ -59,8 +61,8 @@ export function Trust({ reviews, compact = false }: { reviews?: ReviewSummary; c
         <b>{business.reviews}+ reviews:</b> <b>{live ? reviews.rating.toFixed(1) : google}</b>&nbsp;Google&nbsp;· <b>{taskrabbit}</b>&nbsp;TaskRabbit&nbsp;·{" "}
         <b>{thumbtack}</b>&nbsp;Thumbtack&nbsp;· <b>{yelp}</b>&nbsp;Yelp
       </span>
-      {compact ? <span className="trust-facts">10 years&nbsp;· Guarantee {business.warranty.maximum}&nbsp;· Insured</span> :
-        business.trust.map(item => <span className="trust-fact" key={item}>{item}</span>)}
+      {compact ? <span className="trust-facts">10 years&nbsp;· Guarantee {guarantee}&nbsp;· Insured</span> :
+        [...business.trust, ...(extra ? [extra] : [])].map(item => <span className="trust-fact" key={item}>{item}</span>)}
     </p>
   );
 }

@@ -328,7 +328,7 @@
 </details>
 <details><summary>Does sending a request book an appointment?</summary><p>No. Submitting a request does not confirm a price or appointment. We clarify the details and agree on the scope, price and schedule before work begins.</p>
 </details>
-</div></div></section> <section class="gh-landing-section gh-landing-trust"> <div class="gh-shell"> <h2>Experience and workmanship</h2> <p>Tim brings 10 years of hands-on experience.</p> <p>We guarantee our workmanship for {{business.warrantyterm}}. We correct defects in our work at no additional charge. The guarantee does not cover failures of products or materials. Tim Golden Hands carries business liability insurance.</p> </div> </section> <section class="gh-city-main gh-city-extra"><div class="gh-shell"><h2>More Denver repair and installation services</h2>
+</div></div></section> <section class="gh-landing-section gh-landing-trust"> <div class="gh-shell"> <h2>Experience and workmanship</h2> <p>Tim brings 10 years of hands-on experience.</p> <p>We guarantee our workmanship for {{business.warrantygeneral}}, depending on the job. We correct defects in our work at no additional charge. The guarantee does not cover failures of products or materials. Tim Golden Hands carries business liability insurance.</p> </div> </section> <section class="gh-city-main gh-city-extra"><div class="gh-shell"><h2>More Denver repair and installation services</h2>
 <p>These guides cover additional work you can include with your repair list.</p>
 <ul class="gh-city-svc"><li><a href="/services/handyman-repairs/picture-hanging/">Picture Hanging</a><span>art, frames and gallery walls</span></li>
 <li><a href="/services/renovation-property-improvements/interior-door-installation/">Interior Door Installation</a><span>replacing interior doors</span></li>
@@ -347,6 +347,8 @@
 <details><summary>Which Denver neighborhoods do you cover?</summary><p>We cover Denver as a whole, from central neighborhoods to the edges of the city. Include your ZIP code with the request so we can confirm the visit.</p>
 </details>
 <details><summary>How is the price set for a Denver job?</summary><p>The price is confirmed after reviewing photos or an estimate visit and before any work begins. For a free on-site estimate for larger projects (a day or more), such as painting several rooms, mention the size of the project in your request.</p>
+</details>
+<details><summary>How long is your workmanship guarantee?</summary><p>It depends on the job: {{business.warrantyterm}} for small jobs and {{business.warrantylarge}} for large ones. Ask us for your job’s term.</p>
 </details>
 </div></section>
 <section class="gh-bottom-cta"> <div class="gh-shell"> <h2>Ready to discuss your jobs?</h2> <p class="gh-lead">Send your repair list and ZIP code. A request starts the conversation; it does not book an appointment.</p>

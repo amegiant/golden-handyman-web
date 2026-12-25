@@ -96,8 +96,8 @@ export function comparePage(reference: Page, status: number, current: PageConten
   const oldTerm = /30-day (?:workmanship guarantee|quality guarantee|guarantee on all services)/i;
   const changed = oldTerm.test(before.mainText);
   const warrantyIssue = oldTerm.test(current.mainText) || (changed && (
-    !current.mainText.includes(business.warranty.duration) ||
-    ((tv || path === "/about/") && !current.mainText.includes(business.warranty.maximum))));
+    !current.mainText.includes(path === "/about/" ? business.warranty.general : business.warranty.duration) ||
+    (tv && !current.mainText.includes(business.warranty.maximum))));
   if (warrantyIssue) failures.push("workmanship guarantee");
   const words = { before: count(before.mainText), after: count(current.mainText) };
   if (words.after < words.before) failures.push("words");

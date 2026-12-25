@@ -21,8 +21,11 @@ export const contactFields = {
   closed: business.hours.closed,
   warrantymax: business.warranty.maximum,
   warrantyterm: business.warranty.duration,
+  warrantygeneral: business.warranty.general,
+  warrantylarge: business.warranty.large,
   ...business.ratings,
   reviews: business.reviews,
+  clients: business.clients,
 };
 
 export function expandContacts(text: string) {
