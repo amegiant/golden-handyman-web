@@ -65,7 +65,7 @@ html { scroll-padding-top: 110px; }
 @media (max-height: 530px) and (min-width: 1025px) {
   .site-header { max-height: 100dvh; overflow: auto; }
 }
-.migrated .gh-site .trust {
+.migrated :is(.gh-site, .service-intro) .trust {
   display: flex;
   align-items: flex-start;
   flex-wrap: wrap;
@@ -74,7 +74,8 @@ html { scroll-padding-top: 110px; }
   font: 600 13px/1.45 var(--accent-font);
   color: #3e4944;
 }
-.migrated .gh-site .trust .trust-fact { display: inline-flex; align-items: baseline; gap: 6px; }
+.migrated :is(.gh-site, .service-intro) .trust .trust-fact { display: inline-flex; align-items: baseline; gap: 6px; }
+.trust-pair { display: inline-flex; flex-wrap: wrap; gap: inherit; }
 .trust-fact::before { content: "✓"; font: 900 14px/1 Arial,sans-serif; color: #705606; }
 /* The three public ratings take the first line, above the plain facts. */
 .trust .trust-ratings { display: block; flex-basis: 100%; }
@@ -369,7 +370,8 @@ html { scroll-padding-top: 110px; }
 .migrated :is(.gh-dark, .gh-bottom-cta) :focus-visible { outline-color: white; }
 @media (max-width: 760px) {
   .migrated .gh-site .gh-actions .gh-btn { padding-inline: 10px; font-size: 13px; }
-  .migrated .gh-site .trust { font-size: 12px; gap: 4px 11px; }
+  .migrated :is(.gh-site, .service-intro) .trust { font-size: 12px; gap: 4px 11px; }
+  .migrated :is(.gh-site, .service-intro) .trust > .trust-fact { flex-basis: 100%; }
   .migrated .gh-site .gh-service-request, .migrated .gh-service-request { width: calc(100% - 40px); }
   .migrated .estimate { padding: 18px; }
   .migrated .estimate .button { width: 100%; }

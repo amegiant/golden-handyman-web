@@ -12,7 +12,7 @@ import { usesServiceLayout } from "./types";
 
 it("preserves every question and links to existing services and cities across the whole catalog", () => {
   const known = new Set(paths);
-  expect(cityLinks).toHaveLength(35);
+  expect(cityLinks).toHaveLength(40);
   for (const { href, label } of cityLinks) expect(getPage(href)?.city, href).toBe(label);
   const pages = paths.map(path => getPage(path)!).filter(page => usesServiceLayout(page.kind));
   expect(pages).toHaveLength(123);

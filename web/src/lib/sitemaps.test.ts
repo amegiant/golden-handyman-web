@@ -12,7 +12,7 @@ it("lists every page once except the four post lists, and adds the partners cano
   expect(index.locations).toEqual(maps.map(file => business.origin + "/" + file));
   expect(robots().sitemap).toBe(business.origin + "/sitemap_index.xml");
   const all = [];
-  const counts = { "page-sitemap.xml": 169, "post-sitemap.xml": 10 };
+  const counts = { "page-sitemap.xml": 174, "post-sitemap.xml": 10 };
   for (const name of maps) {
     const response = sitemap(name);
     expect(response.headers.get("content-type")).toMatch(/^application\/xml/);
@@ -22,7 +22,7 @@ it("lists every page once except the four post lists, and adds the partners cano
     all.push(...child.locations);
   }
   const expected = [...paths, "/partners/"].filter(listed);
-  expect(expected).toHaveLength(179);
+  expect(expected).toHaveLength(184);
   expect(all.sort()).toEqual(expected.map(path => business.origin + path).sort());
 });
 

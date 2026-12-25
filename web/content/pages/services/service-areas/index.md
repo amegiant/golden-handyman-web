@@ -173,12 +173,12 @@
 <ul><li>Applewood</li><li>Aspen Park</li><li>Dakota Ridge</li><li>East Pleasant View</li><li>Evergreen</li><li>Fairmount</li><li>Genesee</li><li>Idledale</li><li>Indian Hills</li><li>Ken Caryl</li><li>Kittredge</li><li>West Pleasant View</li></ul>
 </section> <section class="gh-area-group"><h3>North metro</h3>
 <h4>Cities and towns</h4>
-<ul> <li><a href="/handyman-brighton/">Brighton</a></li> <li><a href="/handyman-broomfield/">Broomfield</a></li> <li><a href="/handyman-commerce-city/">Commerce City</a></li> <li><a href="/handyman-federal-heights/">Federal Heights</a></li> <li><a href="/handyman-northglenn/">Northglenn</a></li> <li><a href="/handyman-thornton/">Thornton</a></li> <li><a href="/handyman-westminster/">Westminster</a></li> </ul>
+<ul> <li><a href="/handyman-brighton/">Brighton</a></li> <li><a href="/handyman-broomfield/">Broomfield</a></li> <li><a href="/handyman-commerce-city/">Commerce City</a></li> <li><a href="/handyman-dacono/">Dacono</a></li> <li><a href="/handyman-federal-heights/">Federal Heights</a></li> <li><a href="/handyman-lochbuie/">Lochbuie</a></li> <li><a href="/handyman-northglenn/">Northglenn</a></li> <li><a href="/handyman-thornton/">Thornton</a></li> <li><a href="/handyman-westminster/">Westminster</a></li> </ul>
 <h4>Nearby communities</h4>
 <ul><li>Berkley</li><li>Derby</li><li>North Washington</li><li>Shaw Heights</li><li>Sherrelwood</li><li>Todd Creek</li><li>Twin Lakes</li><li>Welby</li></ul>
 </section> <section class="gh-area-group"><h3>Boulder area</h3>
 <h4>Cities and towns</h4>
-<ul> <li><a href="/handyman-boulder/">Boulder</a></li> <li><a href="/handyman-superior/">Superior</a></li> </ul>
+<ul> <li><a href="/handyman-boulder/">Boulder</a></li> <li><a href="/handyman-erie/">Erie</a></li> <li><a href="/handyman-lafayette/">Lafayette</a></li> <li><a href="/handyman-louisville/">Louisville</a></li> <li><a href="/handyman-superior/">Superior</a></li> </ul>
 </section> <section class="gh-area-group"><h3>South metro</h3>
 <h4>Cities and towns</h4>
 <ul> <li><a href="/handyman-bow-mar/">Bow Mar</a></li> <li><a href="/handyman-castle-pines/">Castle Pines</a></li> <li><a href="/handyman-castle-rock/">Castle Rock</a></li> <li><a href="/handyman-columbine-valley/">Columbine Valley</a></li> <li><a href="/handyman-englewood/">Englewood</a></li> <li><a href="/handyman-littleton/">Littleton</a></li> <li><a href="/handyman-lone-tree/">Lone Tree</a></li> <li><a href="/handyman-sheridan/">Sheridan</a></li> </ul>

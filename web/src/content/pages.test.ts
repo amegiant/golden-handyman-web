@@ -77,7 +77,7 @@ describe.each(paths)("%s", path => {
     expect(provider.telephone.replaceAll("-", "")).toBe(business.tel.slice(4));
     if (page.city) expect(provider.areaServed).toBeTruthy();
     else {
-      expect(provider.areaServed).toHaveLength(35);
+      expect(provider.areaServed).toHaveLength(40);
       expect(provider.areaServed[0]).toMatchObject({ "@type": "City", name: "Denver" });
     }
     const trail = find("BreadcrumbList").itemListElement;

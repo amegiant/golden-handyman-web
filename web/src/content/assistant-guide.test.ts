@@ -32,7 +32,7 @@ it("quotes the CRM amounts in the words the owner approved", () => {
     "guaranteed for 30 to 180 days on small jobs and 180 days to 1 year on large jobs",
     "- 10 years of experience, 8,000+ clients, insured.",
   ]) expect(text).toContain(line);
-  expect(text.match(/\/(?:handyman-(?!repairs)[a-z-]+|service-areas\/[a-z-]+)\/\)/g)).toHaveLength(35);
+  expect(text.match(/\/(?:handyman-(?!repairs)[a-z-]+|service-areas\/[a-z-]+)\/\)/g)).toHaveLength(40);
 });
 
 it("leaves out a price the CRM does not give", () => {

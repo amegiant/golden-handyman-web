@@ -16,13 +16,13 @@ const at = Date.parse("2025-04-01T01:00:00Z"); // Still March in Denver.
 
 afterEach(() => vi.unstubAllEnvs());
 
-it("maps the 46 original URLs to the same 35 city names and six regions as the public directory", () => {
+it("maps the 51 area URLs to the same 40 city names and six regions as the public directory", () => {
   const pages = paths.map(path => getPage(path)!);
   const coverage = pages.filter(isAreaPage);
-  expect(coverage).toHaveLength(46);
+  expect(coverage).toHaveLength(51);
   expect(coverage.filter(p => p.kind === "city-service")).toHaveLength(10);
   expect(coverage.filter(p => p.kind === "areas")).toHaveLength(1);
-  expect(cities).toHaveLength(35);
+  expect(cities).toHaveLength(40);
   expect(coverage.filter(p => p.kind === "city").map(p => p.city).sort()).toEqual([...cities].sort());
   const $ = load(getPage("/services/service-areas/")!.body);
   const source = Object.fromEntries($(".gh-area-group").toArray().map(el =>

@@ -55,8 +55,6 @@
 .service-actions .service-call:hover { background: #37443e; }
 .service-actions .booking-link { width: max-content; max-width: 100%; }
 .service-actions .booking-link span { font-size: 16px; }
-.service-intro .trust { font-size: 16px; font-weight: 600; line-height: 1.5; color: var(--ink); }
-.service-intro .trust-facts { display: block; margin-top: 4px; }
 .service-page .service-scope {
   position: relative;
   padding: clamp(22px, 2.2vw, 36px);
@@ -440,7 +438,6 @@
   .service-actions .service-call { flex: 1; }
   .service-actions .gh-request { flex: 2.5; white-space: nowrap; }
   .service-actions .booking-link { width: 100%; }
-  .service-intro .trust { margin-top: 12px; }
   .service-page .service-scope { padding: 18px; }
   .service-scope h2, .service-work-heading h2 { font-size: 22px; }
   .service-scope ul { gap: 9px; margin-top: 14px; }
