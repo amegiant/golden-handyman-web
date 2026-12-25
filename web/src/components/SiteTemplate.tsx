@@ -20,6 +20,8 @@ import { Reviews, SourceReviews, Trust } from "./ContentBlocks";
 import { requestOptions } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
 import { visibleQuestions } from "@/content/questions";
+import { placePrices, priceNote, repairPrice, servicePrice } from "@/content/service-prices";
+import { servicePrices } from "@/server/service-prices";
 import { BookingProvider } from "./RequestPaths";
 import { GalleryPage } from "./WorkGallery";
 
@@ -69,13 +71,16 @@ function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI
 export async function SiteTemplate({ page }: Props) {
   const unified = usesServiceLayout(page.kind);
   const service = isService(page.kind);
-  const [reviews, work, prices, pictures] = await Promise.all([
+  const [reviews, work, prices, pictures, amounts] = await Promise.all([
     readsReviews(page.kind) ? reviewSummary(fetch, page.city) : undefined,
     localWork(page),
     readsPrices(page.kind) ? offers(page.path) : [],
     projectPictures(page),
+    servicePrices(page),
   ]);
   const $ = prepareDocument(page);
+  // Before the questions are read, so the visible answer and the FAQ data agree.
+  if (service) placePrices($, page, amounts);
   const questions = visibleQuestions($);
   if (page.kind === "city") placePictures($, page, pictures);
   const hasReviews = reviews?.items.some(item => !page.city || !item.city || item.city === page.city);
@@ -87,7 +92,10 @@ export async function SiteTemplate({ page }: Props) {
     (intro.length ? intro : first).after('<div class="slot-local-projects"></div>');
   }
   const source = unified
-    ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work} />
+    ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work}
+      price={service ? servicePrice(page, amounts) : undefined}
+      repair={service ? repairPrice(page, amounts) : undefined}
+      priceNote={service ? priceNote(page, amounts) : undefined} />
     : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} /> :
       <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];
