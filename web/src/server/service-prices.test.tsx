@@ -9,8 +9,10 @@ import { pricePath, quotesFor, servicePrice } from "@/content/service-prices";
 import { isService } from "@/content/types";
 import { publicPrices } from "./service-prices";
 
+vi.mock("next/navigation", async original => ({ ...await original<object>(), useRouter: () => ({ push: vi.fn() }) }));
+
 const anchoring = "/services/assembly-home-safety/furniture-anti-tip-anchoring/";
-const row = (key: string, more = {}) => ({ key, fromCents: 2000, unit: "per item", averageCents: null, minimumCents: 14000, ...more });
+const row = (key: string, more = {}) => ({ key, fromCents: 2000, toCents: null, unit: "per item", averageCents: null, minimumCents: 14000, flat: false, ...more });
 const pages = paths.map(path => getPage(path)!).filter(page => isService(page.kind));
 const services = pages.filter(page => page.kind !== "city-service");
 
@@ -35,7 +37,7 @@ const words = (text: string) => text.replace(/\s+/g, " ").trim();
 
 it("shows the starting price as plain text and leaves the page as it was without one", async () => {
   const html = await render(anchoring, [row(anchoring)]);
-  expect(words(html(".service-price").text())).toBe("From $20 per item$140 minimum order");
+  expect(words(html(".service-price").text())).toBe("Tim Golden Hands in Denver: Furniture Anti-Tip Anchoring From $20 per item Minimum $140 per visit Every visit has a $140 minimum, even for one small job. You can combine several jobs in one visit.");
   html(".service-price").remove();
   const plain = await render(anchoring, null);
   expect(plain(".service-price")).toHaveLength(0);
@@ -44,14 +46,27 @@ it("shows the starting price as plain text and leaves the page as it was without
 
 it("adds an average only when the CRM has one and hides a minimum that says nothing new", async () => {
   const html = await render(anchoring, [row(anchoring, { fromCents: 18000, unit: null, averageCents: 26050 })]);
-  expect(words(html(".service-price").text())).toBe("From $180 Average $260.50 per job");
+  expect(words(html(".service-price").text())).toBe("Tim Golden Hands in Denver: Furniture Anti-Tip Anchoring From $180 Average $260.50 per job");
+});
+
+it("explains a replacement, a new installation and an estimate in words", async () => {
+  const disposal = "/services/plumbing-fixtures/garbage-disposal-installation/";
+  const one = (key: string, fromCents: number) => row(key, { fromCents, unit: null, minimumCents: null });
+  const full = await render(disposal, [one(disposal, 16500), one("disposal-repair", 14500), { ...one("disposal-new-installation", 25000), toCents: 40000 }]);
+  expect(words(full(".service-price").text())).toContain("Repair from $145 Replacement $165 flat price Replacing a disposal is a flat $165 when no new pipes are needed. A brand-new installation with all the piping is usually $250 to $400");
+  expect((await render(disposal, [one(disposal, 16500)]))(".service-price p")).toHaveLength(1);
+  const clog = "/services/plumbing-fixtures/toilet-unclogging/";
+  expect(words((await render(clog, [{ ...one(clog, 18000), flat: true }]))(".service-price").text())).toBe("Tim Golden Hands in Denver: Toilet Unclogging Flat price $180");
+  const office = await render("/services/property-maintenance/office-shop-repairs/", null);
+  expect(office(".service-price").text()).toContain("one clear flat price");
+  expect(office(".service-price").text()).not.toContain("$");
 });
 
 it("replaces the amounts in the text and in the FAQ data together", async () => {
   const path = "/tv-mounting-in-the-denver-area/tcl-tv-mounting/";
   const tv = "/tv-mounting-in-the-denver-area/";
   const html = await render(path, [row(tv, { fromCents: 12000, unit: "per TV", minimumCents: 15500 })]);
-  expect(html(".service-price b").text()).toBe("$120");
+  expect(html(".service-price b").first().text()).toBe("$120");
   const faq = html(".service-faq").text();
   expect(faq).toContain("$155");
   expect(html.html()).not.toContain("$140");
@@ -69,7 +84,7 @@ it("replaces the amounts in the text and in the FAQ data together", async () => 
 it("knows the source of every amount on every service page", () => {
   for (const page of pages) {
     const text = prepareDocument(page).root().text() + page.title + page.description;
-    const found = new Set(text.match(/\$\s?\d[\d,]*(?:\.\d+)?/g));
+    const found = new Set(text.match(/\$\s?\d+(?:,\d{3})*(?:\.\d+)?/g));
     const known = quotesFor(page.path).map(quote => quote.amount);
     for (const amount of found) expect(known, page.path).toContain(amount);
   }
@@ -88,7 +103,7 @@ it("gives brand and city pages the price of the service they describe", () => {
 
 it("drops doubtful rows, other wording and repeated pages", () => {
   expect(publicPrices(null)).toBeUndefined();
-  for (const bad of [{ fromCents: 0 }, { fromCents: 19.5 }, { unit: "per hour" }, { averageCents: 1 }, { minimumCents: "150" }, { note: "x" }]) {
+  for (const bad of [{ fromCents: 0 }, { fromCents: 19.5 }, { unit: "per hour" }, { averageCents: 1 }, { minimumCents: "150" }, { toCents: 1 }, { note: "x" }, { flat: null }, { flat: true, averageCents: 9000 }]) {
     expect(publicPrices({ items: [row(anchoring, bad)] })?.size, JSON.stringify(bad)).toBe(0);
   }
   expect(publicPrices({ items: [row(anchoring), row(anchoring)] })?.size).toBe(0);

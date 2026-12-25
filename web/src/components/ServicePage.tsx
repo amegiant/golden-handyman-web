@@ -18,7 +18,7 @@ import { BookingLink, BookingPanel } from "./RequestPaths";
 import { WorkGallery } from "./WorkGallery";
 import { LocalProjects } from "./LocalWork";
 
-type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork; price?: Price };
+type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork; price?: Price; repair?: Price; priceNote?: string };
 type Review = { text: string; rating: number; name: string; date: string; jobs: string[]; groups: string[] };
 const byLength = (googleReviews as Review[]).toSorted((a, b) => a.text.length - b.text.length);
 
@@ -85,7 +85,7 @@ function Areas({ page }: { page: SitePage }) {
   );
 }
 
-export function ServicePage({ page, data, pictures, reviews, work, price }: Props) {
+export function ServicePage({ page, data, pictures, reviews, work, price, repair, priceNote }: Props) {
   const brief = serviceBrief(page.path);
   const projects = portfolio(page, pictures);
   const quotes = reviewsFor(page.path);
@@ -97,7 +97,7 @@ export function ServicePage({ page, data, pictures, reviews, work, price }: Prop
         <header className="service-intro">
           <h1>{data.h1}</h1>
           <p>{brief.intro}</p>
-          {price && <ServicePrice price={price} />}
+          {(price || priceNote) && <ServicePrice name={name} city={page.city} price={price} repair={repair} note={priceNote} />}
           <div className="gh-actions service-actions">
             <a className="button service-call" href={business.tel} aria-label={"Call Now " + business.phone}>
               <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"

@@ -20,7 +20,7 @@ import { Reviews, SourceReviews, Trust } from "./ContentBlocks";
 import { requestOptions } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
 import { visibleQuestions } from "@/content/questions";
-import { placePrices, servicePrice } from "@/content/service-prices";
+import { placePrices, priceNote, repairPrice, servicePrice } from "@/content/service-prices";
 import { servicePrices } from "@/server/service-prices";
 import { BookingProvider } from "./RequestPaths";
 import { GalleryPage } from "./WorkGallery";
@@ -93,7 +93,9 @@ export async function SiteTemplate({ page }: Props) {
   }
   const source = unified
     ? <ServicePage page={page} data={serviceLayout($, page)} pictures={pictures} reviews={reviews} work={work}
-      price={service ? servicePrice(page, amounts) : undefined} />
+      price={service ? servicePrice(page, amounts) : undefined}
+      repair={service ? repairPrice(page, amounts) : undefined}
+      priceNote={service ? priceNote(page, amounts) : undefined} />
     : page.kind === "gallery" ? <GalleryPage page={page} pictures={pictures} /> :
       <PageContent $={$} page={page} reviews={reviews} prices={prices} work={work} />;
   const serviceId = page.schema.find(n => n["@type"] === "Service")?.["@id"];

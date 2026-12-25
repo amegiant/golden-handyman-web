@@ -33,7 +33,47 @@ export function servicePrice(page: Pick<SitePage, "path" | "kind">, prices?: Ser
   return prices?.get(pricePath(page, prices));
 }
 
-type Quote = { amount: string; from: string; field: "fromCents" | "minimumCents" };
+const plumbing = "/services/plumbing-fixtures/";
+const disposal = plumbing + "garbage-disposal-installation/";
+
+/** The disposal page covers two jobs, so its first line prices both. */
+export const repairPrice = (page: Pick<SitePage, "path">, prices?: ServicePrices) =>
+  page.path === disposal ? prices?.get("disposal-repair") : undefined;
+
+// Lines under the price that need more than one amount. Each appears only
+// when the CRM holds every amount it mentions.
+type Field = "fromCents" | "toCents" | "averageCents" | "minimumCents";
+const notes: Record<string, (amount: (key: string, field?: Field) => string) => string> = {
+  "/services/handyman-repairs/mirror-mounting/": amount => "Bathroom mirrors start at " + amount("bathroom-mirror") + ".",
+  [plumbing + "toilet-repair-replacement/"]: amount =>
+    "This is for a toilet repair. Toilet replacement starts at " + amount("toilet-replacement") +
+    " and averages " + amount("toilet-replacement", "averageCents") + ".",
+  [disposal]: amount =>
+    "Replacing a disposal is a flat " + amount(disposal) + " when no new pipes are needed. A brand-new installation with all the piping is usually " +
+    amount("disposal-new-installation") + " to " + amount("disposal-new-installation", "toCents") + ", materials included.",
+};
+
+// The scope decides these prices, so the page explains how one is set.
+const estimates: Record<string, string> = {
+  "/services/property-maintenance/office-shop-repairs/":
+    "We look at the work and give you an estimate, then one clear flat price for the whole job. We have completed many commercial jobs.",
+  "/services/renovation-property-improvements/office-renovation/":
+    "We look at the space and the work, then give you an estimate before anything starts.",
+};
+
+export function priceNote(page: Pick<SitePage, "path" | "kind">, prices?: ServicePrices) {
+  const path = pricePath(page, prices ?? new Map());
+  if (estimates[path]) return estimates[path];
+  let complete = true;
+  const text = notes[path]?.((key, field = "fromCents") => {
+    const cents = prices?.get(key)?.[field];
+    if (!cents) complete = false;
+    return cents ? money(cents) : "";
+  });
+  return complete ? text : undefined;
+}
+
+type Quote = { amount: string; from: string; field: Field };
 const own = (amount: string): Quote => ({ amount, from: "", field: "fromCents" });
 
 // Every amount that a service page quotes in its text. The amount in the file
@@ -50,7 +90,7 @@ export const quotes: Record<string, Quote[]> = {
 const minimum: Quote = { amount: "$140", from: "", field: "minimumCents" };
 export const quotesFor = (path: string) => quotes[path] ?? [minimum];
 
-const amounts = /\$\d[\d,]*(?:\.\d+)?/g;
+const amounts = /\$\d+(?:,\d{3})*(?:\.\d+)?/g;
 
 /** Put the current CRM amounts into the copy. Words, headings and links stay as written. */
 export function placePrices($: CheerioAPI, page: SitePage, prices?: ServicePrices) {

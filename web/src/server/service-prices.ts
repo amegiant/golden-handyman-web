@@ -13,14 +13,14 @@ export function publicPrices(raw: unknown): ServicePrices | undefined {
   const prices = new Map<string, ServicePrice>();
   const repeated = new Set<string>();
   for (const item of raw.items.slice(0, 500)) {
-    if (!record(item) || !only(item, ["key", "fromCents", "unit", "averageCents", "minimumCents"]) ||
+    if (!record(item) || !only(item, ["key", "fromCents", "toCents", "unit", "averageCents", "minimumCents", "flat"]) ||
         typeof item.key !== "string" || !/^(?:\/(?:[a-z0-9-]+\/)+|[a-z-]+)$/.test(item.key)) continue;
     const unit = item.unit === null ? null : priceUnits.find(name => name === item.unit);
-    const { key, fromCents, averageCents, minimumCents } = item;
-    if (unit === undefined || !cents(fromCents) || !optional(averageCents) || !optional(minimumCents) ||
-        (averageCents !== null && averageCents < fromCents)) continue;
+    const { key, fromCents, toCents, averageCents, minimumCents, flat } = item;
+    if (unit === undefined || !cents(fromCents) || !optional(toCents) || !optional(averageCents) || !optional(minimumCents) ||
+        typeof flat !== "boolean" || (toCents !== null && toCents < fromCents) || (averageCents !== null && (flat || averageCents < fromCents))) continue;
     if (prices.has(key)) repeated.add(key);
-    prices.set(key, { fromCents, unit, averageCents, minimumCents });
+    prices.set(key, { fromCents, toCents, unit, averageCents, minimumCents, flat });
   }
   for (const key of repeated) prices.delete(key);
   return prices;
