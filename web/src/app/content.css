@@ -351,6 +351,7 @@
 }
 .migrated .award-card img { width: 176px; }
 .migrated .award-card .award-text { color: #4a514d; font-size: 17px; }
+.migrated .award-card .award-text > * { display: block; text-wrap: balance; }
 .migrated .award-card .award-text b { font-size: 26px; font-weight: 700; line-height: 1.25; }
 .migrated .award-card .award-text b::after {
   content: "";

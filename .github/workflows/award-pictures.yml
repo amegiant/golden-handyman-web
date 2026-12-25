@@ -32,7 +32,7 @@ jobs:
           mkdirSync("shots");
           const browser = await chromium.launch();
           for (const [name, path] of [["home", "/"], ["louisville", "/handyman-louisville/"], ["centennial", "/services/service-areas/centennial/"], ["denver", "/handyman-denver/"], ["about", "/about/"]]) {
-            for (const width of [360, 393, 430, 1440]) {
+            for (const width of [393, 430, 440, 480, 820]) {
               const phone = width < 700;
               const page = await browser.newPage({ viewport: { width, height: phone ? 852 : 900 }, deviceScaleFactor: 1.5, reducedMotion: "reduce" });
               await page.goto("http://127.0.0.1:3100" + path, { waitUntil: "networkidle" });

@@ -18,7 +18,7 @@ for (const path of templatePaths) {
     await expect(main.locator("h1")).toHaveText(source.heading);
     const schema = JSON.parse((await main.locator('script[type="application/ld+json"]').textContent())!);
     expect(schema["@context"]).toBe("https://schema.org");
-    const pictures = main.locator("img");
+    const pictures = main.locator("img:not(.award img)");
     if (usesServiceLayout(source.kind) || source.kind === "gallery") {
       const examples = portfolio(source);
       const work = main.locator(".work-grid img");

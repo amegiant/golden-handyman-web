@@ -429,7 +429,7 @@ html { scroll-padding-top: 110px; }
 .awarded > .award { order: 2; margin-top: 6px; }
 .migrated[data-template="city"] .award-text { font-size: 15px; }
 .migrated[data-template="city"] .award-text b { font-size: 16px; }
-@media (max-width: 480px) {
+@media (max-width: 440px) {
   .migrated .gh-site .trust.awarded { --badge: 106px; display: block; position: relative; }
   .awarded::after { display: none; }
   .migrated .gh-site .trust.awarded > :is(.trust-fact, .trust-pair) { display: block; margin: 4px calc(var(--badge) + 6px) 0 0; }
