@@ -1,0 +1,95 @@
+import { load } from "cheerio";
+import { renderToStaticMarkup } from "react-dom/server";
+import { afterEach, expect, it, vi } from "vitest";
+import { SiteTemplate } from "@/components/SiteTemplate";
+import menu from "@/config/service-menu.json";
+import { prepareDocument } from "@/content/document";
+import { getPage, paths } from "@/content/pages";
+import { pricePath, quotesFor, servicePrice } from "@/content/service-prices";
+import { isService } from "@/content/types";
+import { publicPrices } from "./service-prices";
+
+const anchoring = "/services/assembly-home-safety/furniture-anti-tip-anchoring/";
+const row = (key: string, more = {}) => ({ key, fromCents: 2000, unit: "per item", averageCents: null, minimumCents: 14000, ...more });
+const pages = paths.map(path => getPage(path)!).filter(page => isService(page.kind));
+const services = pages.filter(page => page.kind !== "city-service");
+
+afterEach(() => {
+  vi.unstubAllEnvs();
+  vi.unstubAllGlobals();
+});
+
+async function render(path: string, items: unknown[] | null) {
+  vi.stubEnv("NODE_ENV", "development");
+  vi.stubEnv("SITE_ENV", "staging");
+  vi.stubEnv("CRM_PUBLIC_READS", "fixture");
+  vi.stubEnv("CRM_BASE_URL", "http://127.0.0.1:43210");
+  vi.stubEnv("CRM_SITE_TOKEN", "");
+  vi.stubGlobal("fetch", vi.fn(async (request: URL | string) => {
+    if (!String(request).endsWith("/service-prices") || !items) return new Response("", { status: 503 });
+    return Response.json({ items });
+  }));
+  return load(renderToStaticMarkup(await SiteTemplate({ page: getPage(path)! })));
+}
+const words = (text: string) => text.replace(/\s+/g, " ").trim();
+
+it("shows the starting price as plain text and leaves the page as it was without one", async () => {
+  const html = await render(anchoring, [row(anchoring)]);
+  expect(words(html(".service-price").text())).toBe("From $20 per item$140 minimum order");
+  html(".service-price").remove();
+  const plain = await render(anchoring, null);
+  expect(plain(".service-price")).toHaveLength(0);
+  expect(html("body").html()).toBe(plain("body").html());
+});
+
+it("adds an average only when the CRM has one and hides a minimum that says nothing new", async () => {
+  const html = await render(anchoring, [row(anchoring, { fromCents: 18000, unit: null, averageCents: 26050 })]);
+  expect(words(html(".service-price").text())).toBe("From $180 Average $260.50 per job");
+});
+
+it("replaces the amounts in the text and in the FAQ data together", async () => {
+  const path = "/tv-mounting-in-the-denver-area/tcl-tv-mounting/";
+  const tv = "/tv-mounting-in-the-denver-area/";
+  const html = await render(path, [row(tv, { fromCents: 12000, unit: "per TV", minimumCents: 15500 })]);
+  expect(html(".service-price b").text()).toBe("$120");
+  const faq = html(".service-faq").text();
+  expect(faq).toContain("$155");
+  expect(html.html()).not.toContain("$140");
+  expect(html('script[type="application/ld+json"]').text()).toContain("$155");
+  const lights = "/services/outdoor-repairs-installations/christmas-light-installation/";
+  const text = (await render(lights, [
+    row(lights, { fromCents: 375, unit: "per linear foot" }),
+    row("christmas-lights-two-story", { fromCents: 500, unit: "per linear foot", minimumCents: null }),
+  ])).html();
+  expect(text).toContain("$3.75 per linear foot");
+  expect(text).toContain("$5 on a two-story house");
+  expect(text).not.toMatch(/\$3\.50|\$4\.50/);
+});
+
+it("knows the source of every amount on every service page", () => {
+  for (const page of pages) {
+    const text = prepareDocument(page).root().text() + page.title + page.description;
+    const found = new Set(text.match(/\$\s?\d[\d,]*(?:\.\d+)?/g));
+    const known = quotesFor(page.path).map(quote => quote.amount);
+    for (const amount of found) expect(known, page.path).toContain(amount);
+  }
+});
+
+it("gives brand and city pages the price of the service they describe", () => {
+  const own = new Set(services.filter(page => pricePath(page, new Map()) === page.path).map(page => page.path));
+  expect(own.size).toBe(76);
+  const prices = publicPrices({ items: [...own].map(key => row(key)) })!;
+  expect(prices.size).toBe(76);
+  for (const page of pages) expect(servicePrice(page, prices), page.path).toBeDefined();
+  for (const { href } of menu.flatMap(group => group.links.slice(1))) {
+    if (href !== "/handyman-denver/") expect(services.some(page => page.path === href), href).toBe(true);
+  }
+});
+
+it("drops doubtful rows, other wording and repeated pages", () => {
+  expect(publicPrices(null)).toBeUndefined();
+  for (const bad of [{ fromCents: 0 }, { fromCents: 19.5 }, { unit: "per hour" }, { averageCents: 1 }, { minimumCents: "150" }, { note: "x" }]) {
+    expect(publicPrices({ items: [row(anchoring, bad)] })?.size, JSON.stringify(bad)).toBe(0);
+  }
+  expect(publicPrices({ items: [row(anchoring), row(anchoring)] })?.size).toBe(0);
+});

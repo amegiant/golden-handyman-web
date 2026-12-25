@@ -47,7 +47,7 @@ export async function bounded(response: Response, max: number) {
   return Buffer.concat(chunks);
 }
 
-export async function publicFeed(route: "jobs" | "reviews", city?: string, transport = fetch): Promise<unknown> {
+export async function publicFeed(route: "jobs" | "reviews" | "service-prices", city?: string, transport = fetch): Promise<unknown> {
   const connection = siteConnection();
   if (!connection) return;
   const url = new URL("/api/v1/site/" + route, connection.base);

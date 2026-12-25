@@ -68,6 +68,9 @@ const api = createServer((request, response) => {
     });
   }
   if (route === "/api/v1/site/prices") return send({ items: [{ path: pricePage, laborCents: 12345, visible: true }] });
+  if (route === "/api/v1/site/service-prices") return send({ items: [
+    { key: pricePage, fromCents: 12300, unit: null, averageCents: 21000, minimumCents: 15000 },
+  ] });
   if (route === "/api/v1/site/availability" && url.searchParams.get("days") === "14") {
     const startDate = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Denver",
       year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());

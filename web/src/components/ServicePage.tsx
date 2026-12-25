@@ -12,11 +12,13 @@ import googleReviews from "../../content/google-reviews.json";
 import { ReviewAuthor, ReviewRating, Reviews, Trust } from "./ContentBlocks";
 import { EstimateForm } from "./EstimateForm";
 import { Icon, RoundIcon } from "./Icon";
+import type { ServicePrice as Price } from "@/lib/service-price";
+import { ServicePrice } from "./ServicePrice";
 import { BookingLink, BookingPanel } from "./RequestPaths";
 import { WorkGallery } from "./WorkGallery";
 import { LocalProjects } from "./LocalWork";
 
-type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork };
+type Props = { page: SitePage; data: ReturnType<typeof serviceLayout>; pictures: VisiblePicture[]; reviews?: ReviewSummary; work?: LocalWork; price?: Price };
 type Review = { text: string; rating: number; name: string; date: string; jobs: string[]; groups: string[] };
 const byLength = (googleReviews as Review[]).toSorted((a, b) => a.text.length - b.text.length);
 
@@ -83,7 +85,7 @@ function Areas({ page }: { page: SitePage }) {
   );
 }
 
-export function ServicePage({ page, data, pictures, reviews, work }: Props) {
+export function ServicePage({ page, data, pictures, reviews, work, price }: Props) {
   const brief = serviceBrief(page.path);
   const projects = portfolio(page, pictures);
   const quotes = reviewsFor(page.path);
@@ -95,6 +97,7 @@ export function ServicePage({ page, data, pictures, reviews, work }: Props) {
         <header className="service-intro">
           <h1>{data.h1}</h1>
           <p>{brief.intro}</p>
+          {price && <ServicePrice price={price} />}
           <div className="gh-actions service-actions">
             <a className="button service-call" href={business.tel} aria-label={"Call Now " + business.phone}>
               <svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
