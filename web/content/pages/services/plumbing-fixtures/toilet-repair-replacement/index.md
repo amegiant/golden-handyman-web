@@ -116,7 +116,7 @@
     },
     {
       "question": "Does replacement include delivery or carrying the toilet?",
-      "answer": "No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $150, including carrying it out, loading and disposal. Standalone collection is not offered."
+      "answer": "No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $100, including carrying it out, loading and disposal. Standalone collection is not offered."
     },
     {
       "question": "Can you install a bidet attachment too?",
@@ -402,7 +402,7 @@
           "name": "Does replacement include delivery or carrying the toilet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $150, including carrying it out, loading and disposal. Standalone collection is not offered."
+            "text": "No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $100, including carrying it out, loading and disposal. Standalone collection is not offered."
           }
         },
         {
@@ -495,7 +495,7 @@
 <h3>How do I get an estimate?</h3>
 <p>Take the tank lid off and send a photo of the inside, plus one of the whole toilet. It all fits in the <a href="#request-estimate">form on this page</a>. If you prefer the phone, call {{business.phone}}.</p>
 </div><h3>Does replacement include delivery or carrying the toilet?</h3>
-<p>No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $150, including carrying it out, loading and disposal. Standalone collection is not offered.</p>
+<p>No. The new toilet must be on site beside the installation location before the visit. Removal steps and handling of the old fixture are clarified in the estimate. When we replace your toilet, we can take the old toilet away for an additional $100, including carrying it out, loading and disposal. Standalone collection is not offered.</p>
 <h3>Can you install a bidet attachment too?</h3>
 <p>Yes. An attachment is a separate service for compatible existing toilets. Floor repairs, damaged connections and surrounding finishes also need their own assessment.</p>
 <h3>Does a running toilet always need complete replacement?</h3>

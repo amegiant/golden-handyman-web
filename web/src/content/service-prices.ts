@@ -81,7 +81,7 @@ const own = (amount: string): Quote => ({ amount, from: "", field: "fromCents" }
 export const quotes: Record<string, Quote[]> = {
   "/services/plumbing-fixtures/toilet-unclogging/": [own("$180")],
   "/services/plumbing-fixtures/toilet-repair-replacement/": [
-    { amount: "$150", from: "old-toilet-haul-away", field: "fromCents" },
+    { amount: "$100", from: "old-toilet-haul-away", field: "fromCents" },
   ],
   "/services/outdoor-repairs-installations/christmas-light-installation/": [
     own("$3.50"), { amount: "$4.50", from: "christmas-lights-two-story", field: "fromCents" },

@@ -57,7 +57,8 @@ export async function publicFeed(route: "jobs" | "reviews" | "service-prices", c
       headers: connection.headers, redirect: "error", signal: AbortSignal.timeout(3000),
       ...(connection.fixture ? { cache: "no-store" } : {
         cache: "force-cache", next: {
-          revalidate: route === "reviews" ? 86_400 : 3600,
+          // The CRM does not call the site, so a changed price waits for this time only.
+          revalidate: route === "reviews" ? 86_400 : route === "service-prices" ? 300 : 3600,
           tags: [feedTags[route]],
         },
       }),
