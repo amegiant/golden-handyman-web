@@ -56,10 +56,6 @@
     {
       "src": "/wp-content/uploads/2026/11/tv-tcl-logo-commons.png",
       "alt": ""
-    },
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
     }
   ],
   "styles": [
@@ -429,7 +425,7 @@
 <p class="gh-service-promise">Confirm the model, VESA pattern, weight rating and mounting screws.</p>
 <p class="gh-service-summary">Send the exact TCL model number, screen size and the model of your wall mount. Tim Golden Hands can review the TV instructions, bracket specifications and installation area at your Denver-area property.</p>
 <div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request a mounting review</a></div><p class="gh-brand-request-note">Include the full TCL model number, bracket model or link, wall surface and desired position. You can attach up to five photos to your request.</p>
-</div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="lazy" decoding="async" class="desk-motion-fallback" /></picture></div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3210-1">Start with the model, not just the screen size</a></li><li><a href="#gh-topic-3210-2">Check the bracket and screw details</a></li><li><a href="#gh-topic-3210-3">Plan the viewing position and cable access</a></li><li><a href="#gh-tcl-plan">Choose the viewing setup before the mounting visit</a></li><li><a href="#gh-topic-3210-5">Review your mounting request</a></li><li><a href="#gh-tcl-faq">TCL mounting questions</a></li></ul>
+</div></div></div><div class="gh-shell gh-service-layout"><div class="gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3210-1">Start with the model, not just the screen size</a></li><li><a href="#gh-topic-3210-2">Check the bracket and screw details</a></li><li><a href="#gh-topic-3210-3">Plan the viewing position and cable access</a></li><li><a href="#gh-tcl-plan">Choose the viewing setup before the mounting visit</a></li><li><a href="#gh-topic-3210-5">Review your mounting request</a></li><li><a href="#gh-tcl-faq">TCL mounting questions</a></li></ul>
 </nav><h2 id="gh-topic-3210-1">Start with the model, not just the screen size</h2>
 <p>TCL’s mounting guidance explains how to check the VESA mounting-hole pattern, the TV’s weight and the mount’s rating. TVs with different screen sizes or model numbers can have different mounting requirements. Use the instructions for your specific television.</p>
 <h2 id="gh-topic-3210-2">Check the bracket and screw details</h2>

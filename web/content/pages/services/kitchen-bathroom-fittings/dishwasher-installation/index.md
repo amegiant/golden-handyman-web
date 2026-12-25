@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/media/dishwasher-under-wood-counter.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-054.png",
       "alt": "Bosch"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/dishwasher-under-wood-counter.webp",
       "datePublished": "2026-10-09T06:28:09+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/dishwasher-under-wood-counter.webp",
+      "contentUrl": "https://golden-handyman.com/media/dishwasher-under-wood-counter.webp",
+      "width": 1000,
+      "height": 750
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2080"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/kitchen-bathroom-fittings/">Kitchen &amp; Bathroom Fittings</a><span>/</span><span aria-current="page">Dishwasher Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="6" width="42" height="52" rx="3"></rect><path d="M11 18h42M17 12h14m12 0h4M17 26h30v25H17zM23 29v18m9-18v18m9-18v18M17 37h30"></path></svg></span><h1>Dishwasher Installation in Denver</h1>
 <div class="gh-service-promise">Get your new dishwasher fitted into the existing space.</div><p class="gh-service-summary">Replacing a dishwasher in your Denver home? Share the new model and the existing setup. We review the opening, mounting and available connections before agreeing on the installation.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Dishwasher-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Dishwasher-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-dishwasher-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2080-1">A dishwasher replacement planned around your kitchen</a></li><li><a href="#gh-topic-2080-2">What to include in your estimate request</a></li><li><a href="#gh-dishwasher-brands-title">Dishwasher brands and installation details</a></li><li><a href="#gh-topic-2080-4">Dishwasher installation and hookup</a></li><li><a href="#gh-topic-2080-5">Dishwasher Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-dishwasher-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2080-1">A dishwasher replacement planned around your kitchen</a></li><li><a href="#gh-topic-2080-2">What to include in your estimate request</a></li><li><a href="#gh-dishwasher-brands-title">Dishwasher brands and installation details</a></li><li><a href="#gh-topic-2080-4">Dishwasher installation and hookup</a></li><li><a href="#gh-topic-2080-5">Dishwasher Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2080-1">A dishwasher replacement planned around your kitchen</h2>
 <p>Tim Golden Hands assesses fit, mounting and visible water, drain and power connections before confirming installation. The new unit must already be in the kitchen for the visit.</p>
 <ul><li>Fitting a compatible appliance.</li><li>Review of the existing opening and supplied fittings.</li><li>Removal steps and any extra preparation agreed in the estimate.</li></ul>

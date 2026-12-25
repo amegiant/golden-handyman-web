@@ -57,11 +57,11 @@ it("maps all service, city, gallery and local-service URLs to matching projects"
   const catalog = readFileSync("docs/a17/photos.csv", "utf8").trim().split("\n").slice(1);
   expect(catalog.length).toBe(150);
   for (const line of catalog) {
-    const [kind, path, service, city, poster] = line.split(",");
+    const [kind, path, service, city] = line.split(",");
     const data = getPage(path!)!;
     const scope = photoScope(data)!;
-    expect([kind, service, city, poster], path).toEqual([
-      data.kind, scope.service ?? "", scope.city ?? "", photoAudit(data).poster ? "yes" : "no",
+    expect([kind, service, city], path).toEqual([
+      data.kind, scope.service ?? "", scope.city ?? "",
     ]);
     if (data.heading.includes("Furniture &") && data.kind === "service") expect(furnitureBrand(data.path)).toBe(true);
   }

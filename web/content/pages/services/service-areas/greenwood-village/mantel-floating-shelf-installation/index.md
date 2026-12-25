@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -58,10 +58,6 @@
   ],
   "city": "Greenwood Village",
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-092.png",
       "alt": ""
@@ -120,7 +116,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/service-areas/greenwood-village/mantel-floating-shelf-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-11-22T20:49:32+00:00",
       "dateModified": "2026-12-19T22:16:50+00:00",
       "description": "Plan floating shelves in a Greenwood Village home or office. Review shelf loads, brackets, wall finishes and fireplace mantel clearances before mounting.",
@@ -141,10 +137,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/service-areas/greenwood-village/mantel-floating-shelf-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -287,7 +283,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="greenwood-village-mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/greenwood-village/">Greenwood Village</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation in Greenwood Village</span></div><div class="gh-local-hero"><div><div class="gh-eyebrow">GREENWOOD VILLAGE HANDYMAN SERVICES</div><h1>Mantel &amp; Floating Shelf Installation in Greenwood Village</h1>
 <div class="gh-service-promise">A wall layout for your living room or workspace.</div><p class="gh-service-summary">Send the shelf or mantel model, wall dimensions and intended use. We install supplied products. Custom fabrication and changes to the fireplace are outside this service.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3955-1">Plan space around the shelf</a></li><li><a href="#gh-topic-3955-2">Send the product and support details</a></li><li><a href="#gh-topic-3955-3">For a mantel, identify the fireplace first</a></li><li><a href="#gh-topic-3955-4">Consider the entire wall layout</a></li><li><a href="#gh-topic-3955-5">Describe the existing condition and removal</a></li><li><a href="#gh-topic-3955-6">Mantel and floating shelf questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-3955-1">Plan space around the shelf</a></li><li><a href="#gh-topic-3955-2">Send the product and support details</a></li><li><a href="#gh-topic-3955-3">For a mantel, identify the fireplace first</a></li><li><a href="#gh-topic-3955-4">Consider the entire wall layout</a></li><li><a href="#gh-topic-3955-5">Describe the existing condition and removal</a></li><li><a href="#gh-topic-3955-6">Mantel and floating shelf questions</a></li></ul>
 </nav><div class="gh-combo-local"><h2 class="local-project-tip" id="gh-topic-3955-1">Plan space around the shelf</h2>
 <p>For a home office or reception area, measure the tallest item that will sit on the shelf. Leave enough space to lift it off. A full view of the wall helps us plan around outlets, screens and nearby cabinets.</p>
 <p>Send the product link, the planned height and width, and photos of the wall. For an office, include building access and the times the space is available.</p>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -56,12 +56,7 @@
       "href": "/services/outdoor-repairs-installations/small-debris-removal/"
     }
   ],
-  "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png",
-      "alt": ""
-    }
-  ],
+  "images": [],
   "styles": [
     "1e7d9e2f73c72056",
     "e65273b15de4ee54",
@@ -133,7 +128,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/small-debris-removal/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:39:33+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Small debris removal in Denver, Centennial and Aurora. Share the amount, materials and access photos for a scope review and estimate.",
@@ -154,10 +149,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/small-debris-removal/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -432,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2095"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">Small Debris Removal</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 20h38l-4 37H17zM8 20h48M23 12h18v8M24 29v19m8-19v19m8-19v19M9 10l-4 4M55 8l4 5"></path></svg></span><h1>Small Debris Removal in Denver</h1>
 <div class="gh-service-promise">Clear a small amount of debris with a clear plan.</div><p class="gh-service-summary">Request removal of an agreed small quantity of debris. We review the complete amount, materials and access with you before confirming the collection scope and price.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Small-Debris-Removal-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Small-Debris-Removal-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2095-1">Small debris removal with an agreed scope</a></li><li><a href="#gh-debris-preparation-title">Three details for a useful removal estimate</a></li><li><a href="#gh-debris-scope-title">Agree on the collection before work starts</a></li><li><a href="#gh-topic-2095-4">Small debris removal</a></li><li><a href="#gh-topic-2095-5">Small Debris Removal questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2095-1">Small debris removal with an agreed scope</a></li><li><a href="#gh-debris-preparation-title">Three details for a useful removal estimate</a></li><li><a href="#gh-debris-scope-title">Agree on the collection before work starts</a></li><li><a href="#gh-topic-2095-4">Small debris removal</a></li><li><a href="#gh-topic-2095-5">Small Debris Removal questions</a></li></ul>
 </nav><h2 id="gh-topic-2095-1">Small debris removal with an agreed scope</h2>
 <p>A small removal request works best when the full amount and contents are clear. Tim Golden Hands reviews what you want collected, where it is located and the route out of the property before agreeing on the work.</p>
 <p>You can request a limited collection on its own or ask about debris from an agreed repair project. Materials and handling needs are reviewed for each request, so include the whole pile rather than a sample of the items.</p>

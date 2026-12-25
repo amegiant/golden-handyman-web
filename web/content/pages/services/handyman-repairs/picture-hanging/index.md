@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg",
       "alt": "Two rows of framed concert posters on a gallery wall"
@@ -159,7 +155,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/picture-hanging/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg",
       "datePublished": "2026-10-09T05:29:02+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Picture hanging in Denver and nearby for framed art, canvases and grouped displays. Share photos and measurements for an estimate.",
@@ -180,10 +176,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/picture-hanging/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg",
+      "width": 768,
+      "height": 576
     },
     {
       "@type": "BreadcrumbList",
@@ -458,7 +454,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2002"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Picture Hanging</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="17" width="42" height="39" rx="0"></rect><path d="m15 17 17-12 17 12M18 24h28v25H18zM19 45l10-11 8 8 5-5 4 5"></path><circle cx="39" cy="29" r="3"></circle></svg></span><h1>Picture Hanging in Denver</h1>
 <div class="gh-service-promise">Put your artwork where the room comes together.</div><p class="gh-service-summary">Picture hanging in Denver, Centennial and Aurora for framed art, canvases and grouped wall displays. Plan the height, spacing and support around your pieces and the room.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Picture-Hanging-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Picture-Hanging-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-picture-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-2002-title">Picture hanging and wall display photos</a></li><li><a href="#gh-topic-2002-2">Picture Hanging options</a></li><li><a href="#gh-picture-hanging-plan-title">Prepare the pieces and the layout</a></li><li><a href="#gh-picture-brands-title">Frame and hanging-hardware brands we work with</a></li><li><a href="#gh-topic-2002-5">Picture hanging and art installation</a></li><li><a href="#gh-topic-2002-6">Picture hanging questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-picture-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-2002-title">Picture hanging and wall display photos</a></li><li><a href="#gh-topic-2002-2">Picture Hanging options</a></li><li><a href="#gh-picture-hanging-plan-title">Prepare the pieces and the layout</a></li><li><a href="#gh-picture-brands-title">Frame and hanging-hardware brands we work with</a></li><li><a href="#gh-topic-2002-5">Picture hanging and art installation</a></li><li><a href="#gh-topic-2002-6">Picture hanging questions</a></li></ul>
 </nav><section class="gh-project-carousel" id="gh-project-carousel-2002" aria-labelledby="gh-project-carousel-2002-title"><h2 id="gh-project-carousel-2002-title">Picture hanging and wall display photos</h2>
 <p class="gh-carousel-note">Select the photo to view the original full size.</p>
 <figure class="gh-poster-project"><a href="/wp-content/uploads/2026/11/IMG_7043.jpeg" aria-label="Open original photo: 16 framed concert posters"><span class="gh-poster-crop"><picture><source type="image/webp" srcset="/media/IMG_7043-768x576.webp"></source><img src="/wp-content/uploads/2026/11/IMG_7043-768x576.jpeg" alt="Two rows of framed concert posters on a gallery wall" width="768" height="576" loading="lazy" decoding="async" /></picture><span class="gh-poster-brand" aria-hidden="true">Tim Golden Hands</span></span></a><figcaption class="gh-project-caption">16 framed concert posters arranged in two rows.</figcaption></figure>

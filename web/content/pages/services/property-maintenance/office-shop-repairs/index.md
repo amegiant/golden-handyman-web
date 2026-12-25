@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-42ff1fe0db32a204.webp",
       "alt": "National Hardware"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-shop-repairs/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg",
       "datePublished": "2026-10-09T06:43:10+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office and shop repairs in Denver and nearby for walls, hardware and mounting. Share your task list and access details for an estimate.",
@@ -165,10 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/property-maintenance/office-shop-repairs/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -443,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2102"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/property-maintenance/">Property Maintenance</a><span>/</span><span aria-current="page">Office and Shop Repairs</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Office &amp; Shop Repairs in Denver</h1>
 <div class="gh-service-promise">Keep small repairs from piling up at work.</div><p class="gh-service-summary">Plan selected wall, hardware and mounting repairs for your Denver office or shop. Share the task list and access requirements so the work can be agreed around the space your business uses.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Office-and-Shop-Repairs-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-office-shop-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2102-1">Office and Shop Repairs options</a></li><li><a href="#gh-shop-prep">Organize a small repair list for your workplace</a></li><li><a href="#gh-office-shop-brands-title">Repair materials and workplace products</a></li><li><a href="#gh-topic-2102-4">Office and shop repairs</a></li><li><a href="#gh-topic-2102-5">Office &amp; Shop Repairs questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-office-shop-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2102-1">Office and Shop Repairs options</a></li><li><a href="#gh-shop-prep">Organize a small repair list for your workplace</a></li><li><a href="#gh-office-shop-brands-title">Repair materials and workplace products</a></li><li><a href="#gh-topic-2102-4">Office and shop repairs</a></li><li><a href="#gh-topic-2102-5">Office &amp; Shop Repairs questions</a></li></ul>
 </nav><h2 id="gh-topic-2102-1">Office and Shop Repairs options</h2>
 <p>We can consider wall damage, cabinet hardware and mounting tasks together. Tim Golden Hands helps define the priorities and materials so the repair work fits the area being used.</p>
 <ul><li>Selected repairs already covered by our handyman services.</li><li>Wall repairs, hardware adjustments and mounting requests.</li><li>Several areas considered in one agreed project.</li></ul>

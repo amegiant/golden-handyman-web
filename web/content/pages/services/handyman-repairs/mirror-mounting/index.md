@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png"
+      "https://golden-handyman.com/media/wide-mirror-over-sofa.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/ikea-logo-commons.png",
       "alt": ""
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/mirror-mounting/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/wide-mirror-over-sofa.webp",
       "datePublished": "2026-10-09T05:30:19+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Mirror mounting in Denver and nearby for wall and bathroom mirrors. Share photos and measurements for a wall review and estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/mirror-mounting/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/wide-mirror-over-sofa.webp",
+      "contentUrl": "https://golden-handyman.com/media/wide-mirror-over-sofa.webp",
+      "width": 1000,
+      "height": 750
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2004"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Mirror Mounting</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="32" rx="21" ry="27"></ellipse><ellipse cx="32" cy="32" rx="16" ry="22"></ellipse><path d="m24 34 17-17m-16 26 15-15"></path></svg></span><h1>Mirror Installation and Mounting in Denver</h1>
 <div class="gh-service-promise">A well-placed mirror, with mounting planned for your wall.</div><p class="gh-service-summary">Wall and bathroom mirror mounting in Denver, Centennial and Aurora. We review your mirror, its fittings and the wall, then agree on the height and orientation before installation.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mirror-Mounting-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mirror-Mounting-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2004-1">Wall and bathroom mirror mounting</a></li><li><a href="#gh-mirror-plan-title">Three views that help plan the mounting</a></li><li><a href="#gh-mirror-brands-title">Mirror brands and retailers we work with</a></li><li><a href="#gh-topic-2004-4">Mirror installation and mounting</a></li><li><a href="#gh-topic-2004-5">Mirror mounting questions</a></li><li><a href="#gh-topic-2004-6">Let’s plan your mirror’s new place</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2004-1">Wall and bathroom mirror mounting</a></li><li><a href="#gh-mirror-plan-title">Three views that help plan the mounting</a></li><li><a href="#gh-mirror-brands-title">Mirror brands and retailers we work with</a></li><li><a href="#gh-topic-2004-4">Mirror installation and mounting</a></li><li><a href="#gh-topic-2004-5">Mirror mounting questions</a></li><li><a href="#gh-topic-2004-6">Let’s plan your mirror’s new place</a></li></ul>
 </nav><h2 id="gh-topic-2004-1">Wall and bathroom mirror mounting</h2>
 <p>A mirror should sit where it works for the room and where it can be properly supported. Tim Golden Hands mounts complete wall mirrors with a plan suited to the piece, the supporting surface and the nearby fixtures.</p>
 <p>Before mounting, we discuss the height and orientation with you. Above a vanity, dresser or console, that means considering the furniture, trim, lights and available space as well as the mirror’s dimensions. The mirror’s weight, rear fittings and manufacturer’s instructions guide the mounting approach.</p>

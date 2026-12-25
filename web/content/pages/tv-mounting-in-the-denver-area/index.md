@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2-768x1024.jpg",
       "alt": "Wall-mounted television above an electric fireplace on a dark stone-look feature wall"
@@ -168,7 +164,7 @@
       "image": {
         "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
       "datePublished": "2026-10-09T03:48:04+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "TV mounting in Denver for one screen or several. Share your TV model, wall type and bracket details to request an estimate from Tim Golden Hands.",
@@ -189,10 +185,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/tv-mounting-in-the-denver-area/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "width": 768,
+      "height": 1019
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1925"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a><span>/</span><span aria-current="page">TV Mounting</span></div><div class="gh-tv-hero-grid"><div class="gh-tv-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="54" height="35" rx="3"></rect><path d="M25 53h14m-7-7v7M15 19h18M10 57h44"></path></svg></span><h1>TV Mounting Service in Denver</h1>
 <div class="gh-service-promise">TV mounting for your wall, screen and viewing position.</div><p class="gh-service-summary">We mount one TV or several using your own bracket or a compatible mount from us.</p>
 <p><strong>Business liability insurance · Workmanship guarantee of {{business.warrantymax}}</strong></p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><a class="gh-text-link" href="#gh-project-carousel-1925">See completed TV installations</a></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-TV-Mounting-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-TV-Mounting-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div>  <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-1925-title">Completed TV installations</a></li><li><a href="#tv-model-reference-title">TV model and mount compatibility</a></li><li><a href="#gh-topic-1925-4">Your TV setup</a></li><li><a href="#gh-tv-project-prep-title">Prepare your Denver TV mounting request</a></li><li><a href="#gh-topic-1925-8">TV mounting questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Request an estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div><a class="gh-text-link" href="#gh-project-carousel-1925">See completed TV installations</a></div></div></div>  <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-1925-title">Completed TV installations</a></li><li><a href="#tv-model-reference-title">TV model and mount compatibility</a></li><li><a href="#gh-topic-1925-4">Your TV setup</a></li><li><a href="#gh-tv-project-prep-title">Prepare your Denver TV mounting request</a></li><li><a href="#gh-topic-1925-8">TV mounting questions</a></li></ul>
 </nav><section class="gh-project-carousel" id="gh-project-carousel-1925" aria-labelledby="gh-project-carousel-1925-title"><h2 id="gh-project-carousel-1925-title">Completed TV installations</h2>
 <p class="gh-carousel-note">See a Denver feature-wall installation, an Englewood fireplace installation and a TV with shelving. Select a photo to view it full size.</p>
 <div class="gh-carousel-track" id="gh-project-carousel-1925-track" aria-label="Project photos; use left and right arrow keys"><figure class="gh-carousel-slide" aria-label="1 of 4"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2.jpg" aria-label="Open photo: TV mounted on a dark feature wall · Denver, October 9, 2026"><picture><source type="image/webp" srcset="/media/tv-dark-feature-wall-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/tv-dark-feature-wall-web-portfolio-v2-768x1024.jpg" alt="Wall-mounted television above an electric fireplace on a dark stone-look feature wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>TV mounted on a dark feature wall · Denver, October 9, 2026</figcaption></figure>

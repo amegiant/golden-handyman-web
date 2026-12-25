@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-090.png",
       "alt": ""
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/door-stop-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:55:58+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Door stop installation in Denver, Centennial, Aurora and nearby. Help keep doors clear of walls or furniture. Send photos for an estimate.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/door-stop-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -448,7 +444,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2039"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Door Stop Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v43h44M6 50h50M27 31v19M27 31h18v5H27M45 28v12M24 54h8"></path></svg></span><h1>Door Stop Installation in Denver</h1>
 <div class="gh-service-promise">Give your door a sensible stopping point.</div><p class="gh-service-summary">Door stop installation in Denver, Centennial and Aurora. Help keep an opening door clear of the wall, cabinet or furniture behind it with a suitably placed stop.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Door-Stop-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Door-Stop-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-stop-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2039-1">Door stop options</a></li><li><a href="#gh-door-stop-plan-title">Check what the door needs to clear</a></li><li><a href="#gh-stop-prep-title">Plan one door or a set of matching stops</a></li><li><a href="#gh-stop-brands-title">Door-stop brands we work with</a></li><li><a href="#gh-topic-2039-5">Door stop installation questions</a></li><li><a href="#gh-topic-2039-6">Give each door room to open without reaching the wall</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-stop-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2039-1">Door stop options</a></li><li><a href="#gh-door-stop-plan-title">Check what the door needs to clear</a></li><li><a href="#gh-stop-prep-title">Plan one door or a set of matching stops</a></li><li><a href="#gh-stop-brands-title">Door-stop brands we work with</a></li><li><a href="#gh-topic-2039-5">Door stop installation questions</a></li><li><a href="#gh-topic-2039-6">Give each door room to open without reaching the wall</a></li></ul>
 </nav><h2 id="gh-topic-2039-1">Door stop options</h2>
 <p>A handle hitting drywall, a door edge reaching a cabinet or a missing bumper can all point to a stopping-position problem. Tim Golden Hands reviews the full door swing before fitting a suitable stop.<br /><br />We consider the door’s travel, the parts that project behind it and the available mounting surface. The final location should leave useful opening space and avoid interfering with normal access. For Denver, Centennial and Aurora homes, we can discuss one replacement stop or several doors in the same request.</p>
 <ul><li>Wall, floor, baseboard or hinge-mounted products where suitable.</li><li>Replacement of an existing stop.</li><li>Several doors included in one agreed visit.</li></ul>

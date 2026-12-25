@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-038.png",
       "alt": "Safety 1st"
@@ -145,7 +141,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/cabinet-child-locks/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:26:42+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Cabinet Child Lock Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -166,10 +162,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/cabinet-child-locks/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +440,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1998"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Cabinet Child Locks</span></div><div class="gh-cabinetlocks-hero-grid"><div class="gh-cabinetlocks-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="9" width="48" height="47" rx="0"></rect><path d="M32 9v47M26 29v9m12-9v9M13 56v4m38-4v4"></path><rect x="23" y="25" width="18" height="12" rx="4"></rect><path d="M29 30h6"></path></svg></span><h1>Cabinet Child Lock Installation in Denver</h1>
 <div class="gh-service-promise">A little help making everyday storage safer.</div><p class="gh-service-summary">Get help fitting your chosen child locks to cabinet doors and drawers in your Denver-area home. We check the mounting surface, internal clearance and adult access before agreeing on installation.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Cabinet-Child-Locks-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-cabinetlocks-form-position"></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1998-1">Cabinet Child Locks options</a></li><li><a href="#gh-cabinet-locks-plan-title">Locks matched to the cabinet</a></li><li><a href="#gh-topic-1998-3">Plan the openings you want to secure</a></li><li><a href="#gh-child-locks-brands-title">Lock brands and product instructions</a></li><li><a href="#gh-topic-1998-5">Cabinet Child Locks questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-cabinetlocks-form-position"></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1998-1">Cabinet Child Locks options</a></li><li><a href="#gh-cabinet-locks-plan-title">Locks matched to the cabinet</a></li><li><a href="#gh-topic-1998-3">Plan the openings you want to secure</a></li><li><a href="#gh-child-locks-brands-title">Lock brands and product instructions</a></li><li><a href="#gh-topic-1998-5">Cabinet Child Locks questions</a></li></ul>
 </nav><h2 id="gh-topic-1998-1">Cabinet Child Locks options</h2>
 <p>We fit compatible cabinet locks according to their instructions, with attention to clearance, door movement and access for adults. A loose hinge or damaged cabinet can be assessed as a separate repair.</p>
 <ul><li>Locks for cabinet doors and drawers.</li><li>Adhesive or screw-mounted products, where suitable.</li><li>Several openings fitted during one agreed visit.</li></ul>

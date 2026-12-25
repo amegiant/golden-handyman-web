@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-037.png",
       "alt": "Sherwin-Williams"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-painting/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:45:38+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office painting in Denver, Centennial and Aurora. Share room photos and size. Free on-site estimates for larger projects (a day or more).",
@@ -165,10 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/property-maintenance/office-painting/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -443,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2106"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/property-maintenance/">Property Maintenance</a><span>/</span><span aria-current="page">Office Painting</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Office Painting in Denver</h1>
 <div class="gh-service-promise">Freshen the walls your team works around.</div><p class="gh-service-summary">Refresh agreed rooms, walls and finishes in your Denver office. Share the surfaces, condition and access requirements so preparation and painting can be planned for the space your team uses.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Office-Painting-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Office-Painting-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-office-painting-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2106-1">Office Painting options</a></li><li><a href="#gh-office-paint-prep">Plan the rooms, finish and access before painting</a></li><li><a href="#gh-office-painting-brands-title">Paint brands for agreed office surfaces</a></li><li><a href="#gh-topic-2106-4">Office painting</a></li><li><a href="#gh-topic-2106-5">Office Painting questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-office-painting-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2106-1">Office Painting options</a></li><li><a href="#gh-office-paint-prep">Plan the rooms, finish and access before painting</a></li><li><a href="#gh-office-painting-brands-title">Paint brands for agreed office surfaces</a></li><li><a href="#gh-topic-2106-4">Office painting</a></li><li><a href="#gh-topic-2106-5">Office Painting questions</a></li></ul>
 </nav><h2 id="gh-topic-2106-1">Office Painting options</h2>
 <p>Tim Golden Hands helps define the walls, colors and finish before work begins. Existing damage and mounted items are considered so the estimate includes the preparation you need.</p>
 <ul><li>Selected office walls or agreed rooms.</li><li>Ceilings within the service height limit.</li><li>Doors and trim included when specifically agreed.</li></ul>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/media/compact-white-crib.webp"
     ]
   },
   "twitter": {
@@ -51,10 +51,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-060.png",
       "alt": ""
@@ -130,7 +126,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/baby-furniture-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/compact-white-crib.webp",
       "datePublished": "2026-10-24T07:51:40+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Nursery and Baby Furniture Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
@@ -151,10 +147,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/baby-furniture-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/compact-white-crib.webp",
+      "contentUrl": "https://golden-handyman.com/media/compact-white-crib.webp",
+      "width": 750,
+      "height": 1000
     },
     {
       "@type": "BreadcrumbList",
@@ -405,7 +401,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-assembly-candidate="ASM-S02"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Baby Furniture Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Nursery and Baby Furniture Assembly in Denver</h1>
 <p class="gh-service-summary">Get help assembling the nursery furniture you have chosen. Tim Golden Hands reviews the exact crib, dresser or other nursery item and its instructions before confirming the work.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Baby-Furniture-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2836-1">Plan the nursery pieces together</a></li><li><a href="#gh-topic-2836-2">Correct instructions and hardware</a></li><li><a href="#gh-baby-brands-title">Baby furniture brands we work with</a></li><li><a href="#gh-topic-2836-4">Nursery and baby furniture assembly</a></li><li><a href="#gh-topic-2836-5">Baby Furniture Assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2836-1">Plan the nursery pieces together</a></li><li><a href="#gh-topic-2836-2">Correct instructions and hardware</a></li><li><a href="#gh-baby-brands-title">Baby furniture brands we work with</a></li><li><a href="#gh-topic-2836-4">Nursery and baby furniture assembly</a></li><li><a href="#gh-topic-2836-5">Baby Furniture Assembly questions</a></li></ul>
 </nav><section><h2 id="gh-topic-2836-1">Plan the nursery pieces together</h2>
 <p>A crib and dresser can be discussed in the same request. We define the assembly scope around the actual products rather than assume every nursery item is the same.</p>
 </section> <section><h2 id="gh-topic-2836-2">Correct instructions and hardware</h2>

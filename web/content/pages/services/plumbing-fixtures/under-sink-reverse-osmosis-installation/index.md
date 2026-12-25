@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-051.png",
       "alt": "APEC Water"
@@ -144,7 +140,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-10T01:28:10+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Under-Sink Reverse Osmosis Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -165,10 +161,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -443,7 +439,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="under-sink-reverse-osmosis-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Under-Sink Reverse Osmosis Installation</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17h44M32 17V9c0-6 12-6 12 0v3M16 17v5m16-5v5m16-5v5"></path><rect x="10" y="22" width="12" height="32" rx="4"></rect><rect x="26" y="22" width="12" height="32" rx="4"></rect><rect x="42" y="22" width="12" height="32" rx="4"></rect><path d="M13 29h6m10 0h6m10 0h6"></path></svg></span><h1>Under-Sink Reverse Osmosis Installation in Denver</h1>
 <div class="gh-service-promise">Make room for an under-sink drinking-water system.</div><p class="gh-service-summary">Plan an under-sink RO installation in your Denver kitchen around the selected model, usable cabinet space and suitable existing water, drain and faucet connections.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Under-Sink-Reverse-Osmosis-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-osmosis-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2316-1">Under-Sink Reverse Osmosis Installation options</a></li><li><a href="#gh-ro-prep">Plan the fit before the installation</a></li><li><a href="#gh-osmosis-brands-title">Under-sink RO brands and model requirements</a></li><li><a href="#gh-topic-2316-4">Under-Sink Reverse Osmosis Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-osmosis-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2316-1">Under-Sink Reverse Osmosis Installation options</a></li><li><a href="#gh-ro-prep">Plan the fit before the installation</a></li><li><a href="#gh-osmosis-brands-title">Under-sink RO brands and model requirements</a></li><li><a href="#gh-topic-2316-4">Under-Sink Reverse Osmosis Installation questions</a></li></ul>
 </nav><h2 id="gh-topic-2316-1">Under-Sink Reverse Osmosis Installation options</h2>
 <p>We review the model, cabinet space and existing setup before confirming the job. The arrangement needs room for installation and future filter changes, along with the connections required by the manufacturer.</p>
 <ul><li>Compatible tank or tankless RO systems.</li><li>Review of the drinking-water faucet position.</li><li>Model-specific startup and flushing requirements.</li></ul>

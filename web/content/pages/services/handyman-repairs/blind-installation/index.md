@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg",
       "alt": "Front view of a gray pleated window covering fitted inside a white opening"
@@ -157,7 +153,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/blind-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg",
       "datePublished": "2026-10-09T05:38:09+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Blind Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -178,10 +174,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/blind-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -456,7 +452,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2010"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/handyman-repairs/">Handyman Repairs</a><span>/</span><span aria-current="page">Blind Installation</span></div><div class="gh-blind-hero-grid"><div class="gh-blind-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="42" height="48" rx="0"></rect><path d="M10 16h42M10 24h42M10 32h42M10 40h42M10 48h42M57 12v34m-2 0h4"></path></svg></span><h1>Blind Installation in Denver</h1>
 <div class="gh-service-promise">Put your window coverings neatly in place.</div><p class="gh-service-summary">Blind installation in Denver, Centennial and Aurora, planned around your selected product and window opening. We review inside or outside mounting, bracket support and clearance before fitting.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Blind-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Blind-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div> </div></div><div id="gh-blind-form-position"></div> <div class="gh-shell gh-blind-work-photos"><h2 id="gh-topic-2010-1">Window covering installation from our projects</h2>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div> </div></div><div id="gh-blind-form-position"></div> <div class="gh-shell gh-blind-work-photos"><h2 id="gh-topic-2010-1">Window covering installation from our projects</h2>
 <p>Two views of an installed window covering from our project gallery.</p>
 <div><figure><picture><source type="image/webp" srcset="/media/IMG_6807-tim-golden-hands-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/IMG_6807-tim-golden-hands-v2-768x1024.jpg" alt="Front view of a gray pleated window covering fitted inside a white opening" width="768" height="1024" loading="lazy" decoding="async" /></picture></figure>
 <figure><picture><source type="image/webp" srcset="/media/IMG_6804-tim-golden-hands-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/IMG_6804-tim-golden-hands-v2-768x1024.jpg" alt="Angled view of a gray pleated window covering and its top mounting position" width="768" height="1024" loading="lazy" decoding="async" /></picture></figure>

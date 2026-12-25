@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -58,10 +58,6 @@
   ],
   "city": "Centennial",
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-6f611964307afcf4.webp",
       "alt": "Blum"
@@ -116,7 +112,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-11-22T10:18:24+00:00",
       "dateModified": "2026-12-19T22:15:37+00:00",
       "description": "Combine small home repairs in one Centennial maintenance request. List sticking doors, loose hardware, wall patches and priorities for a one-time visit.",
@@ -137,10 +133,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/recurring-property-maintenance/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -283,7 +279,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-recurring-property-maintenance"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Individual Property Maintenance in Centennial</span></div><div class="gh-centennial-motion-hero"><div class="gh-centennial-motion-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><h1>Home Maintenance and Small Repairs in Centennial, CO</h1>
 <div class="gh-service-promise">A one-time visit for the jobs on your list.</div><p class="gh-service-summary">Tell us what needs attention in your home or occupied rental. Send each task by room and identify what matters most. You can start with one visit, without a contract.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Individual-Property-Maintenance-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div></div></div></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
 <ul>
 <li><a href="#gh-topic-3785-1">Which tasks can share a visit?</a></li>
 <li><a href="#gh-topic-3785-2">Write a useful list by room</a></li>

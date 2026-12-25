@@ -39,7 +39,8 @@ FAQ text, and the real status code of missing pages.
 All six WebP derivatives use first-party media already published on the
 site. They have no EXIF. The home sample uses the wall-mounted television
 from the project gallery to avoid publishing the team photograph. Service
-illustrations use the original Golden Spark posters. The logo is unchanged.
+illustrations used the drawn mascot until December 25, 2026, when the owner
+had it removed. The logo is unchanged.
 The test form cannot send data. Review, price, rating and booking data
 remain absent without an authorized source. The temporary fixture data
 contains no customer reviews or personal contact details.

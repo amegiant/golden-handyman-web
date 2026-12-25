@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-098.png",
       "alt": ""
@@ -152,7 +148,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/deadbolt-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:52:34+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Mechanical deadbolt installation in Denver and nearby. Replace a lock or review a new location on your door. Send photos for an estimate.",
@@ -173,10 +169,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/deadbolt-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -451,7 +447,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2034"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Deadbolt Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="28" height="51" rx="4"></rect><circle cx="32" cy="24" r="10"></circle><path d="M32 21v9M46 24h12v8H46M29 46h6"></path></svg></span><h1>Deadbolt Installation in Denver</h1>
 <div class="gh-service-promise">A deadbolt fitted to your existing door.</div><p class="gh-service-summary">Mechanical deadbolt installation in Denver, Centennial and Aurora. Replace an existing lock or review an agreed new mounting location on your existing door.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Deadbolt-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Deadbolt-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-deadbolt-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2034-1">Deadbolt Installation options</a></li><li><a href="#gh-deadbolt-plan-title">Replacement lock or a new mounting location?</a></li><li><a href="#gh-deadbolt-brands-title">Mechanical deadbolt brands we work with</a></li><li><a href="#gh-topic-2034-4">Deadbolt installation</a></li><li><a href="#gh-topic-2034-5">Deadbolt installation questions</a></li><li><a href="#gh-topic-2034-6">Plan the lock and its fit together</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-deadbolt-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2034-1">Deadbolt Installation options</a></li><li><a href="#gh-deadbolt-plan-title">Replacement lock or a new mounting location?</a></li><li><a href="#gh-deadbolt-brands-title">Mechanical deadbolt brands we work with</a></li><li><a href="#gh-topic-2034-4">Deadbolt installation</a></li><li><a href="#gh-topic-2034-5">Deadbolt installation questions</a></li><li><a href="#gh-topic-2034-6">Plan the lock and its fit together</a></li></ul>
 </nav><h2 id="gh-topic-2034-1">Deadbolt Installation options</h2>
 <p>A replacement deadbolt needs to fit both the door and the frame. Tim Golden Hands reviews the chosen mechanical lock, existing openings and strike position together, whether the project is a direct replacement or a proposed new mounting location.<br /><br />For homes in Denver, Centennial and Aurora, describe how the door closes as well as which lock you want fitted. If it rubs, needs lifting or only locks when pushed firmly, the door’s fit may need a separate adjustment. We agree the hardware installation and any surrounding work before starting.</p>
 <ul><li>Replacement mechanical deadbolts.</li><li>New mounting locations after compatibility review.</li><li>Door adjustment or surrounding repairs estimated separately.</li></ul>

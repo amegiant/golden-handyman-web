@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/04-porch-from-steps-tim-golden-hands-v2-768x576.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/02-icicle-lights-and-tree-tim-golden-hands-v2-768x576.jpg",
       "alt": "Warm white icicle lights along a covered porch with an illuminated outdoor tree in Denver"
@@ -161,7 +157,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/christmas-light-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/04-porch-from-steps-tim-golden-hands-v2-768x576.jpg",
       "datePublished": "2026-10-20T15:32:08+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Christmas light installation in Denver with your own lights. Tell us about the display, location and access to request an estimate.",
@@ -182,10 +178,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/christmas-light-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/04-porch-from-steps-tim-golden-hands-v2-768x576.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/04-porch-from-steps-tim-golden-hands-v2-768x576.jpg",
+      "width": 768,
+      "height": 576
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="service-christmas"> <div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">Christmas Light Installation</span></div> <div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA SEASONAL SERVICES</div><h1>Christmas Light Installation in Denver</h1>
 <div class="gh-service-promise">Bring your holiday display together.</div><p class="gh-service-summary">Plan a seasonal display for your Denver home using the lights you already have. Share the location and access details so we can review the setup before scheduling.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Christmas-Light-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div>  <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-christmas-projects-title">Christmas lighting projects in Denver</a></li><li><a href="#gh-topic-2677-3">Start with the lights and the location</a></li><li><a href="#gh-topic-2677-4">What to include with your holiday lighting request</a></li><li><a href="#gh-christmas-brands-title">Seasonal lighting brands</a></li><li><a href="#gh-topic-2677-6">Christmas light installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="/contact/#gh-request-section">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div>  <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-christmas-projects-title">Christmas lighting projects in Denver</a></li><li><a href="#gh-topic-2677-3">Start with the lights and the location</a></li><li><a href="#gh-topic-2677-4">What to include with your holiday lighting request</a></li><li><a href="#gh-christmas-brands-title">Seasonal lighting brands</a></li><li><a href="#gh-topic-2677-6">Christmas light installation questions</a></li></ul>
 </nav><section id="gh-christmas-projects" aria-labelledby="gh-christmas-projects-title"><h2 id="gh-christmas-projects-title">Christmas lighting projects in Denver</h2>
 <div class="gh-holiday-grid"><figure><picture><source type="image/webp" srcset="/media/02-icicle-lights-and-tree-tim-golden-hands-v2-768x576.webp"></source><img src="/wp-content/uploads/2026/11/02-icicle-lights-and-tree-tim-golden-hands-v2-768x576.jpg" alt="Warm white icicle lights along a covered porch with an illuminated outdoor tree in Denver" width="768" height="576" loading="lazy" decoding="async" /></picture><figcaption>Porch icicle lights and an outdoor tree in Denver.</figcaption></figure>
 <figure><picture><source type="image/webp" srcset="/media/01-lit-evergreen-tim-golden-hands-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/01-lit-evergreen-tim-golden-hands-768x1024.jpg" alt="Outdoor evergreen tree wrapped in warm white Christmas lights in Denver" width="768" height="1024" loading="lazy" decoding="async" /></picture><figcaption>Christmas lights on an outdoor evergreen in Denver.</figcaption></figure>

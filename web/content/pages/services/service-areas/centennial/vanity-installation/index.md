@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -58,10 +58,6 @@
   ],
   "city": "Centennial",
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-073.png",
       "alt": "IKEA"
@@ -120,7 +116,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/service-areas/centennial/vanity-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-11-22T05:14:24+00:00",
       "dateModified": "2026-12-19T21:17:03+00:00",
       "description": "Replacing a bathroom vanity in Centennial? Check cabinet size, drawer clearance and removal options. Send a photo and model number for an estimate.",
@@ -141,10 +137,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/service-areas/centennial/vanity-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -295,7 +291,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="centennial-vanity"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/service-areas/">Service Areas</a><span>/</span><a href="/services/service-areas/centennial/">Centennial</a><span>/</span><span aria-current="page">Vanity Installation in Centennial</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">CENTENNIAL HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31h48v12H8zM16 43v15m32-15v15M27 31V18a10 10 0 0 1 20 0v7h-7M12 18h8m-4-4v8"></path><rect x="13" y="43" width="38" height="15" rx="0"></rect><path d="M32 43v15M25 49h2m10 0h2"></path></svg></span><h1>Bathroom Vanity Installation in Centennial, CO</h1>
 <div class="gh-service-promise">Will the new drawers clear the drain?</div><p class="gh-service-summary">Send the model you’re considering and a photo inside the old cabinet. We’ll review the fit, the existing connections and the parts of the replacement you want included.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Vanity-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Vanity-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div></div><div id="gh-centennial-vanity-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div></div></div></div><div id="gh-centennial-vanity-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong>
 <ul>
 <li><a href="#gh-topic-3553-1">Check the fit before ordering</a></li>
 <li><a href="#gh-topic-3553-2">Measure the whole opening</a></li>

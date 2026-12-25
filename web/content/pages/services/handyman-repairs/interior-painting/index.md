@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg",
       "alt": "Interior room with edges taped and a ladder ready for painting"
@@ -150,7 +146,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/interior-painting/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg",
       "datePublished": "2026-10-09T05:39:07+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Interior painting in Denver, Centennial and Aurora. Send photos. Free on-site estimates for larger projects (a day or more).",
@@ -171,10 +167,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/interior-painting/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg",
+      "width": 768,
+      "height": 960
     },
     {
       "@type": "BreadcrumbList",
@@ -449,7 +445,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh gh-renovation"><section class="gh-view" data-page="page-2012"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Interior Painting</span></div><div class="gh-painting-hero-grid"><div class="gh-painting-hero-copy"><div class="gh-eyebrow">DENVER RENOVATION &amp; PROPERTY IMPROVEMENTS</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="8" width="34" height="17" rx="3"></rect><path d="M43 16h10v16H28v10M24 42h8v15h-8z"></path></svg></span><h1>Interior Painting in Denver</h1>
 <div class="gh-service-promise">A fresh finish for one room or a larger interior refresh.</div><p class="gh-service-summary">We paint agreed interior surfaces in Denver homes, apartments and workspaces, with preparation, materials and the final finish defined before work starts.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Interior-Painting-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Interior-Painting-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-painting-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2012-1">Interior painting planned for the whole space</a></li><li><a href="#gh-topic-2012-2">Preparation and finish options</a></li><li><a href="#gh-topic-2012-3">From estimate to final walkthrough</a></li><li><a href="#gh-painting-brands-title">Interior paint brands</a></li><li><a href="#gh-topic-2012-5">Interior painting by a handyman painter</a></li><li><a href="#gh-topic-2012-6">Interior painting questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-painting-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2012-1">Interior painting planned for the whole space</a></li><li><a href="#gh-topic-2012-2">Preparation and finish options</a></li><li><a href="#gh-topic-2012-3">From estimate to final walkthrough</a></li><li><a href="#gh-painting-brands-title">Interior paint brands</a></li><li><a href="#gh-topic-2012-5">Interior painting by a handyman painter</a></li><li><a href="#gh-topic-2012-6">Interior painting questions</a></li></ul>
 </nav><figure class="gh-project-photo"><picture><source type="image/webp" srcset="/media/gallery-3-web-portfolio-v2-768x960.webp"></source><img src="/wp-content/uploads/2026/11/gallery-3-web-portfolio-v2-768x960.jpg" alt="Interior room with edges taped and a ladder ready for painting" width="768" height="960" loading="lazy" decoding="async" /></picture><figcaption>Interior painting preparation in Castle Rock</figcaption></figure>
 <h2 id="gh-topic-2012-1">Interior painting planned for the whole space</h2>
 <p>Good interior painting begins with a clear list of surfaces and their condition. We discuss walls, ceilings, trim and doors separately so the estimate reflects the work you actually want. One room, several rooms or an apartment refresh can each be planned as an agreed project.</p>

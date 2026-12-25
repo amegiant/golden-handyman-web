@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-093.png",
       "alt": ""
@@ -148,7 +144,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/doors-window-screens/window-screen-mesh-replacement/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:04:49+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Window Screen Mesh Replacement in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -169,10 +165,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/doors-window-screens/window-screen-mesh-replacement/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -447,7 +443,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2049"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/doors-window-screens/">Doors &amp; Window Screens</a><span>/</span><span aria-current="page">Window Screen Mesh Replacement</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="6" width="50" height="51" rx="0"></rect><rect x="13" y="12" width="38" height="39" rx="0"></rect><path d="M20 12v39m8-39v39m8-39v39m8-39v39M13 20h38m-38 8h38m-38 8h38m-38 8h38"></path></svg></span><h1>Window Screen Mesh Replacement in Denver</h1>
 <div class="gh-service-promise">Fresh mesh for the window screens you already have.</div><p class="gh-service-summary">Replace torn or loose window-screen mesh in Denver, Centennial and Aurora. Keep the existing frame when it is sound, intact and suitable for rescreening.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Window-Screen-Mesh-Replacement-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-screen-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2049-1">Window screen mesh options</a></li><li><a href="#gh-screen-plan-title">Choose mesh for the frame and the way you use the window</a></li><li><a href="#gh-screen-brands-title">Screening brands we work with</a></li><li><a href="#gh-topic-2049-4">Window screen mesh replacement questions</a></li><li><a href="#gh-topic-2049-5">Give your usable screens fresh mesh</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-screen-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2049-1">Window screen mesh options</a></li><li><a href="#gh-screen-plan-title">Choose mesh for the frame and the way you use the window</a></li><li><a href="#gh-screen-brands-title">Screening brands we work with</a></li><li><a href="#gh-topic-2049-4">Window screen mesh replacement questions</a></li><li><a href="#gh-topic-2049-5">Give your usable screens fresh mesh</a></li></ul>
 </nav><h2 id="gh-topic-2049-1">Window screen mesh options</h2>
 <p>A tear, loose edge or worn patch can make an otherwise usable window screen frustrating to live with. Tim Golden Hands reviews the mesh, frame and retaining edges together before agreeing a replacement.<br /><br />For Denver, Centennial and Aurora homes, we can discuss one damaged screen or several different sizes in the same request. Keeping a usable frame makes this a focused repair. Tell us about bent corners, missing parts or difficult access at the start so those issues are assessed separately.</p>
 <ul><li>New mesh for sound frames.</li><li>One screen or several sizes.</li><li>Material and access review for the agreed screens.</li></ul>

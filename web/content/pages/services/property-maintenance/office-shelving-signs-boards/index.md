@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-11-tim-golden-hands-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg",
       "alt": "Large whiteboard mounted on a light-colored office wall"
@@ -153,7 +149,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/property-maintenance/office-shelving-signs-boards/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-11-tim-golden-hands-v2-768x1024.jpg",
       "datePublished": "2026-10-09T06:44:21+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Office shelving, boards and non-illuminated signs in Denver and nearby. Share item details, wall photos and access for an estimate.",
@@ -174,10 +170,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/property-maintenance/office-shelving-signs-boards/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-11-tim-golden-hands-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-11-tim-golden-hands-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2104"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/property-maintenance/">Property Maintenance</a><span>/</span><span aria-current="page">Office Shelving, Signs and Boards</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Office Shelving, Signs &amp; Boards in Denver</h1>
 <div class="gh-service-promise">Put your workplace displays and storage in the right place.</div><p class="gh-service-summary">Mount supplied shelves, non-illuminated signs and boards in your Denver workplace. Plan the layout around the products, supporting wall and access to the work area.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Office-Shelving-Signs-and-Boards-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-office-shelving-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-2104-title">Office signs and boards project photos</a></li><li><a href="#gh-topic-2104-2">Office Shelving, Signs and Boards options</a></li><li><a href="#gh-office-shelf-prep">Plan the layout and support for your workplace</a></li><li><a href="#gh-office-shelving-brands-title">Boards and shelving brands</a></li><li><a href="#gh-topic-2104-5">Office shelving, signs and boards</a></li><li><a href="#gh-topic-2104-6">Office Shelving, Signs &amp; Boards questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-office-shelving-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-project-carousel-2104-title">Office signs and boards project photos</a></li><li><a href="#gh-topic-2104-2">Office Shelving, Signs and Boards options</a></li><li><a href="#gh-office-shelf-prep">Plan the layout and support for your workplace</a></li><li><a href="#gh-office-shelving-brands-title">Boards and shelving brands</a></li><li><a href="#gh-topic-2104-5">Office shelving, signs and boards</a></li><li><a href="#gh-topic-2104-6">Office Shelving, Signs &amp; Boards questions</a></li></ul>
 </nav><section class="gh-project-carousel" id="gh-project-carousel-2104" aria-labelledby="gh-project-carousel-2104-title"><h2 id="gh-project-carousel-2104-title">Office signs and boards project photos</h2>
 <p class="gh-carousel-note">2 project photos · Select a photo to view it full size.</p>
 <div class="gh-carousel-track" id="gh-project-carousel-2104-track" aria-label="Project photos; use left and right arrow keys"><figure class="gh-carousel-slide" aria-label="1 of 2"><a class="gh-carousel-frame" href="/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2.jpg" aria-label="Open photo: Whiteboard mounted on an office wall"><picture><source type="image/webp" srcset="/media/gallery-10-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-10-web-portfolio-v2-768x1024.jpg" alt="Large whiteboard mounted on a light-colored office wall" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>Whiteboard installation in Denver Tech Center</figcaption></figure>

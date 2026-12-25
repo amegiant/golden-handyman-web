@@ -50,7 +50,7 @@ report will also compare structured data and image descriptions.
 - All 201 original upload paths have local files. The About and Gallery
   background photos add three paths from the original stylesheets. `content/media.json`
   also maps 35 inline images to local WebP. The company logo retains its
-  original bytes. Golden Spark posters remain visible without video scripts.
+  original bytes. The drawn mascot posters were removed on December 25, 2026.
   Where the old video poster and its fallback image duplicated each other,
   the new document renders a single image with the fallback alt.
 - The owner confirmed the public team photo and the existing photos with

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/media/wooden-swing-set-assembly.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-35fbb22ff148f88d.webp",
       "alt": "Backyard Discovery"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/playset-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/wooden-swing-set-assembly.webp",
       "datePublished": "2026-10-24T08:06:33+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Playset assembly in Denver and nearby for selected kits. Share your product link and location for a scope review and estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/playset-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/wooden-swing-set-assembly.webp",
+      "contentUrl": "https://golden-handyman.com/media/wooden-swing-set-assembly.webp",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2845"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Playset Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Playset Assembly in Denver</h1>
 <p class="gh-service-summary">Tim Golden Hands assembles selected playset kits in Denver, with the product and suitable location reviewed together against the manufacturer’s requirements.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Playset-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Playset-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-playset-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2845-1">Review the kit and its condition</a></li><li><a href="#gh-topic-2845-2">Plan the location before assembly</a></li><li><a href="#gh-topic-2845-3">Request an assembly estimate</a></li><li><a href="#gh-playset-plan-title">Prepare the details, parts and location</a></li><li><a href="#gh-playset-brands-title">Playset brands and model information</a></li><li><a href="#gh-topic-2845-6">Questions about playset assembly</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-playset-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2845-1">Review the kit and its condition</a></li><li><a href="#gh-topic-2845-2">Plan the location before assembly</a></li><li><a href="#gh-topic-2845-3">Request an assembly estimate</a></li><li><a href="#gh-playset-plan-title">Prepare the details, parts and location</a></li><li><a href="#gh-playset-brands-title">Playset brands and model information</a></li><li><a href="#gh-topic-2845-6">Questions about playset assembly</a></li></ul>
 </nav><section id="scope-1"> <h2 id="gh-topic-2845-1">Review the kit and its condition</h2> <p>Playsets, swing sets and playhouses are assessed by the exact kit and condition. A used or partly assembled kit needs review; previous use does not establish that its wood or hardware is suitable for reassembly.</p> </section> <section id="scope-2"> <h2 id="gh-topic-2845-2">Plan the location before assembly</h2> <p>The site needs to meet the product’s placement and clearance requirements, including room around moving components. Ground leveling and other site preparation are outside the assembly request and need separate resolution.</p> </section> <section id="estimate"> <h2 id="gh-topic-2845-3">Request an assembly estimate</h2> <p>Send the kit model or product link, its current condition and the proposed location in Denver or the surrounding service area. Include access through gates, where the boxes are stored and whether instructions and all parts are available. We’ll review the details before confirming the work. <a href="#request-estimate">Request an estimate</a>.</p> </section> <section aria-labelledby="gh-playset-plan-title"><h2 id="gh-playset-plan-title">Prepare the details, parts and location</h2>
 <ol><li><strong>Identify every component.</strong> Include the model, swing beam, slides, playhouse or other supplied sections. Say whether the kit is boxed, partly assembled or previously used.</li><li><strong>Check the site against the manual.</strong> The finished footprint is not the whole space required. Review the model’s placement, clearance, anchoring and protective-surfacing requirements. Photos help describe the site but do not confirm that it is suitable.</li><li><strong>Plan access and keep the kit together.</strong> Note narrow gates, stairs or carrying distance. Keep the instructions, labeled hardware and packages available. Missing or damaged components need to be resolved before the affected work can proceed.</li></ol>
 <p>In Project details, describe your playset kit, model, assembly status, site and access. A request does not confirm a price or appointment.</p>

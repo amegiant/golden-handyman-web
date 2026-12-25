@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/media/herringbone-hall-floor.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg",
       "alt": "Illustration of a refreshed office with painted walls, plank flooring and an interior door"
@@ -179,7 +175,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/herringbone-hall-floor.webp",
       "datePublished": "2026-10-09T05:40:49+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor.",
@@ -200,10 +196,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/herringbone-hall-floor.webp",
+      "contentUrl": "https://golden-handyman.com/media/herringbone-hall-floor.webp",
+      "width": 1440,
+      "height": 1170
     },
     {
       "@type": "BreadcrumbList",
@@ -478,7 +474,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh gh-renovation"><section class="gh-view" data-page="page-2016"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Flooring Installation</span></div><div class="gh-flooring-hero-grid"><div class="gh-flooring-hero-copy"><div class="gh-eyebrow">DENVER RENOVATION &amp; PROPERTY IMPROVEMENTS</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12h50v42H7zM7 26h50M7 40h50M23 12v14m18-14v14M17 26v14m20-14v14M27 40v14m18-14v14"></path></svg></span><h1>Laminate and LVP Flooring Installation in Denver</h1>
 <div class="gh-service-promise">Laminate and LVP floors, planned around your rooms.</div><p class="gh-service-summary">Our Denver flooring installation service covers laminate and luxury vinyl plank in agreed areas after we review the prepared supporting floor and selected product.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Flooring-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Flooring-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-flooring-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-work-photos-title">Flooring project photos</a></li><li><a href="#gh-topic-2016-2">Flooring installation for an interior refresh</a></li><li><a href="#gh-topic-2016-3">What we review before installation</a></li><li><a href="#gh-topic-2016-4">Keep preparation and finishing clear</a></li><li><a href="#gh-flooring-brands-title">Laminate and LVP flooring brands</a></li><li><a href="#gh-topic-2016-7">Flooring installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-flooring-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-work-photos-title">Flooring project photos</a></li><li><a href="#gh-topic-2016-2">Flooring installation for an interior refresh</a></li><li><a href="#gh-topic-2016-3">What we review before installation</a></li><li><a href="#gh-topic-2016-4">Keep preparation and finishing clear</a></li><li><a href="#gh-flooring-brands-title">Laminate and LVP flooring brands</a></li><li><a href="#gh-topic-2016-7">Flooring installation questions</a></li></ul>
 </nav><figure class="gh-project-photo"><picture><source type="image/webp" srcset="/media/denver-interior-service-illustration-768x512.webp"></source><img src="/wp-content/uploads/2026/10/denver-interior-service-illustration-768x512.jpg" alt="Illustration of a refreshed office with painted walls, plank flooring and an interior door" width="768" height="512" loading="lazy" decoding="async" /></picture></figure>
 <section id="gh-work-photos" class="gh-work-photos" aria-labelledby="gh-work-photos-title"><h2 id="gh-work-photos-title">Flooring project photos</h2>
 <div class="gh-work-photo-grid"><figure><a href="/wp-content/uploads/2026/11/media-2695-portfolio-v2.jpg" rel="noopener"><picture><source type="image/webp" srcset="/media/media-2695-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/media-2695-portfolio-v2-768x1024.jpg" alt="Light-toned plank flooring extending through an interior doorway" width="768" height="1024" loading="lazy" decoding="async" /></picture></a><figcaption>Light-toned plank flooring through a doorway.</figcaption></figure>

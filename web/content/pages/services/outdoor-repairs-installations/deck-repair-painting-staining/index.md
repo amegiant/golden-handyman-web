@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/10/denver-outdoor-service-illustration-768x512.jpg",
       "alt": "Illustration of a wooden deck and painted fence"
@@ -146,7 +142,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:35:38+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
@@ -167,10 +163,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -437,7 +433,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh gh-renovation"><section class="gh-view" data-page="page-2091"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/renovation-property-improvements/">Renovation &amp; Property Improvements</a><span>/</span><span aria-current="page">Deck Repair &amp; Refinishing</span></div><div class="gh-deck-hero-grid"><div class="gh-deck-hero-copy"><div class="gh-eyebrow">DENVER RENOVATION &amp; PROPERTY IMPROVEMENTS</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 31h50v25H7zM7 43h50M22 31v12m21-12v12M31 43v13M10 31V9m44 22V9M10 16h44M21 16v15m11-15v15m11-15v15"></path></svg></span><h1>Deck Repair and Refinishing in Denver</h1>
 <div class="gh-service-promise">Repair worn areas and plan the next finish for your existing deck.</div><p class="gh-service-summary">We assess Denver deck repair and refinishing projects, combining agreed repairs with surface preparation, painting or staining where the material is suitable.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Deck-Repair-and-Refinishing-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-deck-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2091-1">Deck repair before a fresh finish</a></li><li><a href="#gh-topic-2091-2">Deck repair, painting and staining options</a></li><li><a href="#gh-topic-2091-3">What affects deck repair and staining cost?</a></li><li><a href="#gh-topic-2091-4">Plan around the surface and the weather</a></li><li><a href="#gh-topic-2091-5">Details that help us scope your Denver deck project</a></li><li><a href="#gh-topic-2091-8">Deck repair and staining questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-deck-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2091-1">Deck repair before a fresh finish</a></li><li><a href="#gh-topic-2091-2">Deck repair, painting and staining options</a></li><li><a href="#gh-topic-2091-3">What affects deck repair and staining cost?</a></li><li><a href="#gh-topic-2091-4">Plan around the surface and the weather</a></li><li><a href="#gh-topic-2091-5">Details that help us scope your Denver deck project</a></li><li><a href="#gh-topic-2091-8">Deck repair and staining questions</a></li></ul>
 </nav><figure class="gh-project-photo"><picture><source type="image/webp" srcset="/media/denver-outdoor-service-illustration-768x512.webp"></source><img src="/wp-content/uploads/2026/10/denver-outdoor-service-illustration-768x512.jpg" alt="Illustration of a wooden deck and painted fence" width="768" height="512" loading="lazy" decoding="async" /></picture></figure>
 <h2 id="gh-topic-2091-1">Deck repair before a fresh finish</h2>
 <p>A worn deck may need both repairs and a new coating. We assess the visible condition and separate those needs in the estimate. A paint or stain finish cannot repair damaged material underneath it.</p>

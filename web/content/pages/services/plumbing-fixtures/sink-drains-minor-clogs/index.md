@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-091.png",
       "alt": "Keeney"
@@ -145,7 +141,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/sink-drains-minor-clogs/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:14:01+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Sink drains and minor clogs in Denver and nearby. Describe slow drainage or a visible leak and share photos for an estimate.",
@@ -166,10 +162,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/plumbing-fixtures/sink-drains-minor-clogs/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +440,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2065"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/plumbing-fixtures/">Plumbing Fixtures</a><span>/</span><span aria-current="page">Sink Drains and Minor Clogs</span></div><div class="gh-plumbing-hero-grid"><div class="gh-plumbing-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9h48v11H8zM28 20v18a10 10 0 0 0 20 0V24h10M24 27h8M17 29l-5 5 5 5m-5-5h11M32 48v8"></path></svg></span><h1>Sink Drains &amp; Minor Clogs in Denver</h1>
 <div class="gh-service-promise">Help with a small sink-drain problem.</div><p class="gh-service-summary">Get help with a minor kitchen or bathroom sink-drain issue in Denver. Describe the affected fixture, slow drainage or visible leak so we can review the accessible parts and agree on a limited repair scope.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Sink-Drains-Minor-Clogs-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-drains-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2065-1">Sink drains and clogs</a></li><li><a href="#gh-drain-observations-title">Three details that help identify the right scope</a></li><li><a href="#gh-drain-preparation-title">Prepare the information and access</a></li><li><a href="#gh-drains-brands-title">Sink drain component brands</a></li><li><a href="#gh-topic-2065-5">Sink Drains &amp; Minor Clogs questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-drains-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2065-1">Sink drains and clogs</a></li><li><a href="#gh-drain-observations-title">Three details that help identify the right scope</a></li><li><a href="#gh-drain-preparation-title">Prepare the information and access</a></li><li><a href="#gh-drains-brands-title">Sink drain component brands</a></li><li><a href="#gh-topic-2065-5">Sink Drains &amp; Minor Clogs questions</a></li></ul>
 </nav><h2 id="gh-topic-2065-1">Sink drains and clogs</h2>
 <p>We consider slow drainage, standing water and visible connection leaks before defining the work. A problem affecting several fixtures may need a different service than a minor sink repair.</p>
 <ul><li>Selected minor sink-drain work.</li><li>Visible drain-component concerns.</li><li>Compatible replacement parts after assessment.</li></ul>

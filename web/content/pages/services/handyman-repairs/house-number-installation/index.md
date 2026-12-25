@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg",
       "alt": "Address numbers on a black curbside mailbox and post"
@@ -153,7 +149,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/house-number-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T04:56:47+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "House Number Installation in Denver, Centennial, Aurora and nearby. Send photos for an estimate.",
@@ -174,10 +170,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/handyman-repairs/house-number-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -444,7 +440,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1975"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">House Number Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="52" height="34" rx="5"></rect><path d="m15 25 5-4v19m-5 0h10M32 25c0-8 13-8 13 0 0 5-13 8-13 15h14M12 53h40"></path></svg></span><h1>House Number Installation in Denver</h1>
 <div class="gh-service-promise">Make your address easier to find.</div><p class="gh-service-summary">Install or replace house numbers on a suitable wall, post or mailbox, with a readable layout and mounting details matched to the product and surface.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-House-Number-Installation-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-House-Number-Installation-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1975-1">House number installation and replacement</a></li><li><a href="#gh-number-preparation-title">Plan the complete address before mounting</a></li><li><a href="#gh-number-brands-title">House number brands we work with</a></li><li><a href="#gh-topic-1975-4">House Number Installation questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1975-1">House number installation and replacement</a></li><li><a href="#gh-number-preparation-title">Plan the complete address before mounting</a></li><li><a href="#gh-number-brands-title">House number brands we work with</a></li><li><a href="#gh-topic-1975-4">House Number Installation questions</a></li></ul>
 </nav><figure class="gh-service-visual"><picture><source type="image/webp" srcset="/media/gallery-6-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-6-web-portfolio-v2-768x1024.jpg" alt="Address numbers on a black curbside mailbox and post" width="768" height="1024" loading="lazy" decoding="async" /></picture><figcaption>Mailbox with address numbers, from the Tim Golden Hands project gallery</figcaption></figure>
 <h2 id="gh-topic-1975-1">House number installation and replacement</h2>
 <p>We agree on the spacing, orientation and final position before mounting. The complete address should read well from the usual approach to the property, with hardware suited to the surface.</p>

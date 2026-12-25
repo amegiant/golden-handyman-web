@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg",
       "alt": "Home gym exercise station with an adjustable workout bench"
@@ -145,7 +141,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/gym-equipment-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg",
       "datePublished": "2026-10-10T01:26:42+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Gym equipment assembly in Denver and nearby for treadmills, bikes and home gyms. Share product links and quantities for an estimate.",
@@ -166,10 +162,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/gym-equipment-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg",
+      "width": 768,
+      "height": 1024
     },
     {
       "@type": "BreadcrumbList",
@@ -436,7 +432,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="gym-equipment-assembly"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Gym Equipment Assembly</span></div><div class="gh-gym-hero-grid"><div class="gh-gym-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 32h20M7 26v12m50-12v12"></path><rect x="11" y="17" width="11" height="30" rx="2"></rect><rect x="42" y="17" width="11" height="30" rx="2"></rect></svg></span><h1>Gym Equipment Assembly in Denver</h1>
 <div class="gh-service-promise">Build a workout space that is ready for your routine.</div><p class="gh-service-summary">Tim Golden Hands provides gym equipment assembly in Denver for treadmills, exercise bikes, ellipticals, rowing machines, benches and home gyms, subject to the model, access and available space.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Gym-Equipment-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-gym-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2312-1">Equipment assembly options</a></li><li><a href="#gh-gym-plan-title">Leave room to use the equipment</a></li><li><a href="#gh-gym-model-info">Use the instructions for your equipment model</a></li><li><a href="#gh-topic-2312-4">Gym Equipment Assembly questions</a></li><li><a href="#gh-topic-2312-5">Retailer and brand assembly</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-gym-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2312-1">Equipment assembly options</a></li><li><a href="#gh-gym-plan-title">Leave room to use the equipment</a></li><li><a href="#gh-gym-model-info">Use the instructions for your equipment model</a></li><li><a href="#gh-topic-2312-4">Gym Equipment Assembly questions</a></li><li><a href="#gh-topic-2312-5">Retailer and brand assembly</a></li></ul>
 </nav><figure class="gh-gym-photo"><picture><source type="image/webp" srcset="/media/gallery-7-web-portfolio-v2-768x1024.webp"></source><img src="/wp-content/uploads/2026/11/gallery-7-web-portfolio-v2-768x1024.jpg" alt="Home gym exercise station with an adjustable workout bench" width="768" height="1024" loading="lazy" decoding="async" /></picture><figcaption>Home gym assembly in Denver</figcaption></figure>
 <h2 id="gh-topic-2312-1">Equipment assembly options</h2>
 <p>We assemble the agreed equipment using its instructions and required clearances. Heavy products, anchoring and lifting help are considered before the visit so the setup suits the room.</p>

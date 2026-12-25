@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-4eed48aab0d6b5de.webp",
       "alt": "Springfree"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/trampoline-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:20:26+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Trampoline assembly in Denver and nearby, including the frame and supplied enclosure. Share kit details and location for an estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/trampoline-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1991"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Trampoline Assembly</span></div><div class="gh-trampoline-hero-grid"><div class="gh-trampoline-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="36" rx="25" ry="8"></ellipse><path d="M7 36V10m50 26V10M7 15h50M18 43v14m28-14v14M18 57h7m14 0h7M16 15v17m16-17v14m16-14v17"></path></svg></span><h1>Trampoline Assembly in Denver</h1>
 <div class="gh-service-promise">Less time sorting parts. More time enjoying the backyard.</div><p class="gh-service-summary">Trampoline assembly in Denver for your selected model, including the frame, jumping surface and supplied enclosure or padding. Share the kit details and proposed location so we can review the assembly and access.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Trampoline-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Trampoline-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-trampoline-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1991-1">Trampoline Assembly options</a></li><li><a href="#gh-trampoline-plan-title">Plan the assembly around the kit and backyard</a></li><li><a href="#gh-trampoline-brands-title">Trampoline brands and instructions</a></li><li><a href="#gh-topic-1991-4">Trampoline Assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-trampoline-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1991-1">Trampoline Assembly options</a></li><li><a href="#gh-trampoline-plan-title">Plan the assembly around the kit and backyard</a></li><li><a href="#gh-trampoline-brands-title">Trampoline brands and instructions</a></li><li><a href="#gh-topic-1991-4">Trampoline Assembly questions</a></li></ul>
 </nav><h2 id="gh-topic-1991-1">Trampoline Assembly options</h2>
 <p>We follow the manufacturer’s assembly instructions and review the proposed location and clearances. A suitable site matters as much as the assembled frame.</p>
 <ul><li>Trampoline frames and jumping surfaces.</li><li>Supplied enclosures and padding.</li><li>Ladders or anchoring accessories included by agreement.</li></ul>

@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
       "alt": "Mounted wood mantel below a television, with three floating shelves on each side"
@@ -153,7 +149,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
       "datePublished": "2026-10-10T01:28:59+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Plan a fireplace mantel, media wall or floating shelves in Denver. Send wall photos, dimensions, bracket details and the product instructions for an estimate.",
@@ -174,10 +170,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/tv-entertainment-setup/mantel-floating-shelf-installation/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg",
+      "width": 768,
+      "height": 1019
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="mantel-floating-shelf-installation"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/tv-entertainment-setup/">TV &amp; Entertainment Setup</a><span>/</span><span aria-current="page">Mantel &amp; Floating Shelf Installation</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15h50v6H7zM13 21v35m38-35v35M8 56h48M20 56V31h24v25"></path><path d="M31 48c-5-4-1-8 2-13 0 5 7 7 5 12-1 4-5 6-7 1Z"></path></svg></span><h1>Mantel &amp; Floating Shelf Installation in Denver</h1>
 <div class="gh-service-promise">Finish your media wall with a well-placed shelf or mantel.</div><p class="gh-service-summary">Mantel and floating shelf installation in Denver, Centennial and Aurora. Fit your supplied product to suitable support, with placement planned around its use and nearby fixtures.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Mantel-Floating-Shelf-Installation-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div id="gh-mantel-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-mantel-photo-title">A mantel and floating shelf installation in Denver</a></li><li><a href="#gh-topic-2318-2">Mantel &amp; Floating Shelf Installation options</a></li><li><a href="#gh-mantel-prep-title">Plan the shelf, support and location together</a></li><li><a href="#gh-mantel-brands-title">Mantel and floating shelf brands we work with</a></li><li><a href="#gh-topic-2318-5">Mantel and floating shelf installation questions</a></li><li><a href="#gh-topic-2318-6">Plan your mantel or floating shelf installation</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div id="gh-mantel-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-mantel-photo-title">A mantel and floating shelf installation in Denver</a></li><li><a href="#gh-topic-2318-2">Mantel &amp; Floating Shelf Installation options</a></li><li><a href="#gh-mantel-prep-title">Plan the shelf, support and location together</a></li><li><a href="#gh-mantel-brands-title">Mantel and floating shelf brands we work with</a></li><li><a href="#gh-topic-2318-5">Mantel and floating shelf installation questions</a></li><li><a href="#gh-topic-2318-6">Plan your mantel or floating shelf installation</a></li></ul>
 </nav><section id="gh-mantel-denver-project" class="gh-approved-work-gallery" aria-labelledby="gh-mantel-photo-title"><h2 id="gh-mantel-photo-title">A mantel and floating shelf installation in Denver</h2>
 <figure><picture><source type="image/webp" srcset="/media/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.webp"></source><img src="/wp-content/uploads/2026/11/denver-tv-mantel-floating-shelves-mounting-portfolio-v2-768x1019.jpg" alt="Mounted wood mantel below a television, with three floating shelves on each side" width="768" height="1019" loading="lazy" decoding="async" /></picture><figcaption>Mounting of the mantel and floating shelves in Denver, shown with the TV installation.</figcaption></figure>
 </section>

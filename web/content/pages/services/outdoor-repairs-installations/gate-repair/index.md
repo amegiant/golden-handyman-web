@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png",
-      "alt": ""
-    },
     {
       "src": "/media/brand-045.png",
       "alt": ""
@@ -149,7 +145,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/gate-repair/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:34:22+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Manual gate repair in Denver and nearby for dragging, sagging or latching trouble. Share photos for a review of hinges and supports.",
@@ -170,10 +166,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/gate-repair/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -440,7 +436,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-2089"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/outdoor-repairs-installations/">Outdoor Repairs &amp; Installations</a><span>/</span><span aria-current="page">Gate Repair</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><span class="gh-service-subject-icon" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8v50M57 8v50M13 18h38v35H13zM13 18l38 35M20 18v35m12-35v35m12-35v35M7 25h6m-6 20h6"></path><circle cx="46" cy="34" r="2"></circle></svg></span><h1>Manual Gate Repair in Denver</h1>
 <div class="gh-service-promise">Help your manual gate open, close and latch properly.</div><p class="gh-service-summary">Get dragging, sagging or latching trouble on an existing manual gate assessed, with the hinges, latch, gate frame and supports considered together. This service covers manual gate repair: dragging gates, latches, hinges and supports, not powered gate operators.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Gate-Repair-clean-poster-v02.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Gate-Repair-clean-poster-v02.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2089-1">Repair the cause of a gate that will not close properly</a></li><li><a href="#gh-gate-preparation-title">Help us understand the gate problem</a></li><li><a href="#gh-gate-brands-title">Gate and hardware brands we work with</a></li><li><a href="#gh-topic-2089-4">Manual gate repair</a></li><li><a href="#gh-topic-2089-5">Gate Repair questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div> <div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-2089-1">Repair the cause of a gate that will not close properly</a></li><li><a href="#gh-gate-preparation-title">Help us understand the gate problem</a></li><li><a href="#gh-gate-brands-title">Gate and hardware brands we work with</a></li><li><a href="#gh-topic-2089-4">Manual gate repair</a></li><li><a href="#gh-topic-2089-5">Gate Repair questions</a></li></ul>
 </nav><h2 id="gh-topic-2089-1">Repair the cause of a gate that will not close properly</h2>
 <p>A gate that drags or needs lifting to latch can have more than one cause. Loose fixings, worn hinges, movement in the frame or a damaged supporting post can all affect alignment. We assess those parts together before proposing the repair.</p>
 <p>The work is planned around your existing manual gate. We discuss whether adjustment, compatible replacement hardware or attention to damaged gate sections is appropriate for its condition.</p>

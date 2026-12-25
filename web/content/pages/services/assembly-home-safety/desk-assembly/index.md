@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/media/desk-detail.webp"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png",
-      "alt": "Golden Spark beside an assembled desk"
-    },
     {
       "src": "/wp-content/uploads/2026/11/desk-office-tim-golden-hands-v2-768x720.jpg",
       "alt": "Several wood-top desks with black metal frames and office chairs arranged in a room"
@@ -161,7 +157,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/desk-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/media/desk-detail.webp",
       "datePublished": "2026-10-24T04:58:54+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Desk Assembly in Denver, Centennial, Aurora and nearby. Send the product link for an estimate.",
@@ -182,10 +178,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/desk-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/media/desk-detail.webp",
+      "contentUrl": "https://golden-handyman.com/media/desk-detail.webp",
+      "width": 1440,
+      "height": 675
     },
     {
       "@type": "BreadcrumbList",
@@ -452,7 +448,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-assembly-candidate="ASM-S05"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Desk Assembly</span></div><div class="gh-desk-hero-grid"><div class="gh-desk-hero-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Desk Assembly in Denver</h1>
 <p class="gh-service-summary">From a home-office desk to several workstations, Tim Golden Hands helps assemble the furniture for the workspace you have planned. The models, components and layout shape the job.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Desk-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Desk-Assembly-clean-poster-v01.png" alt="Golden Spark beside an assembled desk" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div> </div></div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Desk Assembly</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Desk Assembly</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div> </div></div> <section id="request-estimate" class="gh-service-request" aria-labelledby="ghsr-heading"> <h2 id="ghsr-heading">Get an Estimate for Desk Assembly</h2> <p>A few quick details help us review your request.</p> <div class="slot-estimate"></div><details class="project-fields"><summary>Project information</summary> <p class="ghsr-service"><strong>Service:</strong> Desk Assembly</p> <div class="ghsr-questions"></div> <div class="ghsr-grid"> <div class="ghsr-field"><span>How should we reply?</span><ul><li>Phone call</li><li>Text message</li><li>Email</li></ul>
 </div> <div class="ghsr-field"><span>Phone number</span></div> <div class="ghsr-field"><span>City or ZIP code</span></div> <div class="ghsr-field"><span>Name (optional)</span></div> </div> <div class="ghsr-field"><span>Anything else? (optional)</span></div> <span>Send Request</span> <p class="ghsr-note">Submitting a request does not confirm a price or appointment. Prefer to talk? <a href="{{business.tel}}">Call {{business.phone}}</a>.</p> </details>
 </section> <section class="gh-shell desk-work-gallery" aria-labelledby="work-gallery-title"><div class="desk-work-intro"><div class="gh-eyebrow">OUR PROJECTS</div><h2 id="work-gallery-title">From our <br />project gallery</h2>
 <p>A real photo from our existing project gallery.</p>

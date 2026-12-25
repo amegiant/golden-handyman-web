@@ -1,0 +1,87 @@
+name: Checks and pictures without the mascot (temporary)
+on:
+  push:
+    branches: [no-mascot]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup
+        run: |
+          curl -fsSL https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz | sudo tar -xJ --strip-components=1 -C /usr/local
+          sudo corepack enable
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+      - run: pnpm lint
+      - run: pnpm typecheck
+        if: always()
+      - run: pnpm test
+        if: always()
+      - run: pnpm build
+        if: always()
+      - name: Pictures
+        if: always()
+        run: |
+          (LEAD_MODE=demo CRM_PUBLIC_READS=off LISTEN_HOST=127.0.0.1 node scripts/start.ts --port 3100 >/dev/null 2>&1 &)
+          sleep 8
+          mkdir -p shots
+          cat > shots.mjs <<'S'
+          import { chromium } from "@playwright/test";
+          import { readFileSync } from "node:fs";
+          const origin = "http://127.0.0.1:3100";
+          const browser = await chromium.launch();
+          const pages = {
+            drywall: "/services/drywall-repair/", disposal: "/services/plumbing-fixtures/garbage-disposal-installation/",
+            deadbolt: "/services/doors-window-screens/deadbolt-installation/", smoke: "/services/assembly-home-safety/smoke-detector-installation/",
+            centennial: "/services/service-areas/centennial/gazebo-pergola-assembly/", lg: "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
+            samsung: "/tv-mounting-in-the-denver-area/samsung-tv-mounting/", cable: "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
+            sofa: "/services/assembly-home-safety/sofa-assembly/", faucet: "/services/plumbing-fixtures/faucet-replacement/",
+          };
+          for (const [width, height] of [[393, 852], [820, 1100], [1440, 900]]) {
+            const page = await browser.newPage({ viewport: { width, height } });
+            for (const [name, path] of Object.entries(pages)) {
+              await page.goto(origin + path, { waitUntil: "networkidle" });
+              const top = page.locator(".service-top");
+              await top.screenshot({ path: `shots/${name}-${width}.jpg`, type: "jpeg", quality: 80 });
+            }
+            await page.close();
+          }
+          // Every page: no drawn character in the HTML and no picture which fails to load.
+          const paths = [...JSON.parse(readFileSync("content/paths.json", "utf8")), "/partners/"];
+          let images = 0, team = 0, work = 0; const bad = new Set(), seen = new Map();
+          for (const path of paths) {
+            const html = await (await fetch(origin + path)).text();
+            if (/golden.?spark|service-mascot|desk-motion/i.test(html)) bad.add("character " + path);
+            if (html.includes('class="service-page"')) html.includes('data-service="Team"') ? team++ : work++;
+            for (const [, url] of html.matchAll(/(?:src|srcset|srcSet|content|contentUrl|"url")(?:=|:)"((?:https:\/\/golden-handyman\.com)?\/(?:media|wp-content)\/[^" ]+)/g)) {
+              const file = url.replace("https://golden-handyman.com", "");
+              if (!seen.has(file)) seen.set(file, (await fetch(origin + file, { method: "HEAD" })).status);
+              if (seen.get(file) !== 200) bad.add(seen.get(file) + " " + file + " on " + path);
+              images++;
+            }
+          }
+          console.log(paths.length, "pages;", images, "picture links to", seen.size, "files; service pages with work photos", work, "with the team photo", team);
+          console.log("BAD", [...bad]);
+          await browser.close();
+          process.exitCode = bad.size ? 1 : 0;
+          S
+          node shots.mjs
+          pkill -f 'port 3100' || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shots
+          path: web/shots
+          retention-days: 3
+      - name: Browser tests
+        if: always()
+        run: pnpm exec playwright test e2e/templates.spec.ts e2e/public.spec.ts e2e/gallery.spec.ts e2e/usability.spec.ts e2e/seo.spec.ts

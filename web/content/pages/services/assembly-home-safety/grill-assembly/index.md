@@ -26,7 +26,7 @@
       "Tim Golden Hands"
     ],
     "og:image": [
-      "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png"
+      "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg"
     ]
   },
   "twitter": {
@@ -57,10 +57,6 @@
     }
   ],
   "images": [
-    {
-      "src": "/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png",
-      "alt": ""
-    },
     {
       "src": "/media/inline-48852a371a343529.webp",
       "alt": "Weber"
@@ -140,7 +136,7 @@
       "image": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/grill-assembly/#primaryimage"
       },
-      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png",
+      "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T05:19:25+00:00",
       "dateModified": "2026-12-23T18:00:00+00:00",
       "description": "Grill assembly in Denver and nearby for customer-supplied grills and carts. Share your model and assembly status for an estimate.",
@@ -161,10 +157,10 @@
       "@type": "ImageObject",
       "inLanguage": "en-US",
       "@id": "https://golden-handyman.com/services/assembly-home-safety/grill-assembly/#primaryimage",
-      "url": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png",
-      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png",
-      "width": 960,
-      "height": 720
+      "url": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "contentUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
+      "width": 1672,
+      "height": 941
     },
     {
       "@type": "BreadcrumbList",
@@ -431,7 +427,7 @@
 
 <div id="primary"> <div> <div> <div> <article class="entry"> <div class="entry-content-wrap"> <div class="entry-content"> <div class="gh-site gh-service-refresh"><section class="gh-view" data-page="page-1989"><div class="gh-shell gh-service-intro"><div class="gh-breadcrumb"><a href="/services/">All Services</a><span>/</span><a href="/services/assembly-home-safety/">Assembly &amp; Home Safety</a><span>/</span><span aria-current="page">Grill Assembly</span></div><div class="gh-local-motion-hero"><div class="gh-local-motion-copy"><div class="gh-eyebrow">DENVER AREA HANDYMAN SERVICES</div><h1>Grill Assembly Service in Denver</h1>
 <div class="gh-service-promise">Your grill, assembled for the outdoor space you enjoy.</div><p class="gh-service-summary">Tim Golden Hands assembles customer-supplied grills, carts and agreed accessories in Denver. Send the exact model and current assembly status so we can review the work before scheduling.</p>
-<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div><div class="desk-animation"><picture><source type="image/webp" srcset="/media/Golden-Spark-Grill-Assembly-clean-poster-v01.webp"></source><img src="/wp-content/uploads/2026/11/Golden-Spark-Grill-Assembly-clean-poster-v01.png" alt="" width="960" height="720" loading="eager" decoding="async" fetchpriority="high" class="desk-motion-fallback" /></picture></div></div></div><div id="gh-grill-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1989-1">Grill Assembly options</a></li><li><a href="#gh-topic-1989-2">What helps us estimate your Denver grill assembly</a></li><li><a href="#gh-grill-brands-title">Grill brands and model instructions</a></li><li><a href="#gh-topic-1989-4">Grill assembly service</a></li><li><a href="#gh-topic-1989-5">Grill assembly questions</a></li></ul>
+<div class="gh-actions"><a class="gh-btn gh-request" href="#request-estimate">Get an Estimate</a><a class="gh-btn gh-call" href="{{business.tel}}">Call Now <span>{{business.phone}}</span></a></div></div></div></div><div id="gh-grill-form-position"></div><div class="gh-shell gh-service-layout"><article class="gh-prose gh-service-content"><nav class="gh-page-contents" aria-label="On this page"><strong>On this page</strong><ul><li><a href="#gh-topic-1989-1">Grill Assembly options</a></li><li><a href="#gh-topic-1989-2">What helps us estimate your Denver grill assembly</a></li><li><a href="#gh-grill-brands-title">Grill brands and model instructions</a></li><li><a href="#gh-topic-1989-4">Grill assembly service</a></li><li><a href="#gh-topic-1989-5">Grill assembly questions</a></li></ul>
 </nav><h2 id="gh-topic-1989-1">Grill Assembly options</h2>
 <p>Tim Golden Hands assembles the selected grill according to its instructions. Side shelves, storage components and other supplied accessories can be included in the same estimate.</p>
 <ul><li>New boxed grills.</li><li>Selected unfinished assemblies after review.</li><li>Compatible carts, shelves and agreed accessories.</li></ul>

@@ -6,15 +6,6 @@
   aspect-ratio: 16 / 9;
   object-fit: cover;
 }
-.migrated .gh-site .desk-animation { display: block; max-width: 100%; min-width: 0; height: auto; }
-.migrated .gh-site .desk-animation img.desk-motion-fallback {
-  display: block !important;
-  width: 100%;
-  height: auto;
-  position: static;
-  opacity: 1;
-  object-fit: contain;
-}
 .migrated .illustration img { object-fit: contain !important; }
 .migrated .gh-site .trust { margin-top: 16px; }
 .migrated .brand-label { display: inline-block; max-width: 100%; font-weight: 700; line-height: 1.3; text-align: center; }

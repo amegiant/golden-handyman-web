@@ -167,6 +167,7 @@ const examples: Record<string, ProjectPhoto[]> = {
   "playset-assembly": [work.playset, work.climber],
   "overhead-garage-storage-rack-installation": [work.rack, work.rackView],
   "gym-equipment-assembly": [work.gym],
+  "sofa-assembly": [work.outdoor],
   "handyman-repairs": [work.hall, work.posters, work.curtains, work.paint, work.blind, work.decks],
   "blind-installation": [work.blind, work.shade],
   "curtain-rod-installation": [work.curtains, work.longRod, work.doubleRod, work.rod],
@@ -194,7 +195,10 @@ const examples: Record<string, ProjectPhoto[]> = {
   "office-shelving-signs-boards": [work.sign, work.board],
   "renovation-property-improvements": [work.hall, work.stairwell, work.threshold, work.paint, work.floor],
   "tv-entertainment-setup": [work.mantelTV, work.projector, work.darkTV, work.shelvesTV, work.whiteTV],
+  "cable-concealment-soundbar-installation": [work.mantelTV, work.darkTV],
   "mantel-floating-shelf-installation": [work.mantelTV, work.floatShelves],
+  // The screen in this photo names Samsung. The other brand pages have no photo of their own yet.
+  "samsung-tv-mounting": [work.darkTV],
   "tv-mounting-in-the-denver-area": [work.mantelTV, work.darkTV, work.whiteTV, work.shelvesTV],
 };
 
