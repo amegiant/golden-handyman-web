@@ -1,0 +1,53 @@
+name: Pictures and browser tests of the award badge (temporary)
+on:
+  push:
+    branches: [award-badge-pictures]
+permissions:
+  contents: read
+jobs:
+  pictures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: |
+          curl -fsSL https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz | sudo tar -xJ --strip-components=1 -C /usr/local
+          node -v
+          corepack pnpm@11.25.0 install --frozen-lockfile
+          corepack pnpm@11.25.0 exec playwright install --with-deps chromium
+          sudo corepack enable
+          pnpm build
+      - name: Pictures
+        run: |
+          (LEAD_MODE=demo CRM_PUBLIC_READS=off LISTEN_HOST=127.0.0.1 node scripts/start.ts --port 3100 >/dev/null 2>&1 &)
+          sleep 8
+          cat > shots.mjs <<'S'
+          import { chromium } from "@playwright/test";
+          import { mkdirSync, readFileSync } from "node:fs";
+          mkdirSync("shots");
+          const browser = await chromium.launch();
+          for (const [name, path] of [["home", "/"], ["louisville", "/handyman-louisville/"], ["centennial", "/services/service-areas/centennial/"], ["denver", "/handyman-denver/"], ["about", "/about/"]]) {
+            for (const width of [360, 393, 430, 1440]) {
+              const phone = width < 700;
+              const page = await browser.newPage({ viewport: { width, height: phone ? 852 : 900 }, deviceScaleFactor: 1.5, reducedMotion: "reduce" });
+              await page.goto("http://127.0.0.1:3100" + path, { waitUntil: "networkidle" });
+              await page.evaluate(() => document.fonts.ready);
+              if (name === "about") await page.locator(".award-card").evaluate(el => scrollTo(0, el.getBoundingClientRect().top + scrollY - 300));
+              await page.waitForTimeout(300);
+              const file = "shots/" + name + "-" + width + ".jpg";
+              await page.screenshot({ path: file, type: "jpeg", quality: 62 });
+              console.log("SHOT " + name + "-" + width + " " + readFileSync(file).toString("base64"));
+              await page.close();
+            }
+          }
+          await browser.close();
+          S
+          node shots.mjs
+          pkill -f 'port 3100' || true
+      - name: Browser tests
+        run: pnpm e2e
