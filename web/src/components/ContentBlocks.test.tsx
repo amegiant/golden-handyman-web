@@ -33,6 +33,18 @@ it("shows the review count and four ratings as plain text and prefers a live Goo
     .toEqual(["10 years of experience", "Guarantee up to 180 days", "Fair, clear prices", "Insured"]);
 });
 
+it("puts the award after the reviews and facts, and only where it is asked for", () => {
+  const html = renderToStaticMarkup(<Trust award />);
+  expect(html.indexOf("600+ reviews:")).toBeLessThan(html.indexOf("Insured"));
+  expect(html.indexOf("Insured")).toBeLessThan(html.indexOf('class="award"'));
+  expect(html).toContain(`href="${business.award.href}" target="_blank" rel="nofollow noopener"`);
+  expect(html).toContain('alt="Quality Business Awards 2026 winner badge for Tim Golden Hands" width="372" height="313"');
+  expect(html).toContain("Winner, Handyman, Centennial, CO");
+  // Only the address of the winner page says "best". The visible words don't.
+  expect(html.replace(business.award.href, "")).not.toMatch(/best|95%|Denver|rel="preload"/i);
+  expect(renderToStaticMarkup(<Trust compact />)).not.toContain("award");
+});
+
 it("only shows local items as local, falls back to general Google reviews, and ranks matching work first", () => {
   const local = renderToStaticMarkup(<Reviews page={city} reviews={reviews} />);
   expect(local).toContain("Reviews from Denver");

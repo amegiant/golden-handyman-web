@@ -28,6 +28,12 @@ export const business = {
   // The owner named more than 8,000 clients on December 24, 2026.
   clients: "8,000",
   trust: ["10 years of experience", "Workmanship guarantee of " + warranty.general, "Fair, clear prices", "Insured"],
+  // The owner's award. Its link carries nofollow, because the badge came with a paid package.
+  award: {
+    name: "Quality Business Awards 2026",
+    detail: "Winner, Handyman, Centennial, CO",
+    href: "https://qualitybusinessawards.com/2026/the-best-Handyman-in-Centennial-Colorado/Tim-golden-hands",
+  },
   warranty,
   phone,
   tel: `tel:${number}`,

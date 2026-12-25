@@ -1,5 +1,6 @@
 import { business } from "@/config/business";
 import type { ReviewSummary, SitePage } from "@/content/types";
+import { Award } from "./Award";
 import publicReviews from "../../content/google-reviews.json";
 
 export function ReviewRating({ rating }: { rating?: number }) {
@@ -47,15 +48,15 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   );
 }
 
-type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string };
+type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string; award?: boolean };
 
-export function Trust({ reviews, compact = false, guarantee = business.warranty.general }: TrustProps) {
+export function Trust({ reviews, compact = false, guarantee = business.warranty.general, award = false }: TrustProps) {
   const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   const live = !!reviews && reviews.count > 0;
   const [years, warranty, prices, insured] = business.trust;
   const fact = (text: string) => <span className="trust-fact">{text}</span>;
   return (
-    <p className="trust">
+    <p className={award ? "trust awarded" : "trust"}>
       <span className="trust-ratings" data-crm={live ? "rating" : undefined}>
         <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true">
           <path fill="currentColor" d="M10 1 12.9 6.9 19.5 7.8 14.7 12.4 15.9 19 10 15.9 4.1 19 5.3 12.4 .5 7.8 7.1 6.9Z" />
@@ -66,6 +67,7 @@ export function Trust({ reviews, compact = false, guarantee = business.warranty.
       {/* The owner's order: experience, the guarantee, then prices and insurance on one line. */}
       {fact(years)} {fact(compact ? "Guarantee " + guarantee : warranty)}{" "}
       <span className="trust-pair">{fact(prices)} {fact(insured)}</span>
+      {award && <Award />}
     </p>
   );
 }

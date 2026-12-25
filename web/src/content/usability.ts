@@ -50,6 +50,8 @@ export function prepareUsability($: CheerioAPI, page: SitePage) {
     estimate.text("Request an estimate");
     if (project) estimate.attr("href", "#request-estimate");
   }
+  // The award stands between the photo of the team and the people on it.
+  $(".gh-about-intro").after('<div class="slot-award"></div>');
 
   if (page.kind === "home") {
     // Retain the linked service name beneath each image. The image itself

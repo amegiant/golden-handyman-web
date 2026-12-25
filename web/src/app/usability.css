@@ -417,3 +417,31 @@ html { scroll-padding-top: 110px; }
   text-decoration-color: #a68500;
   text-underline-offset: 4px;
 }
+
+/* The award follows the reviews and facts: a row of its own with words, or on a phone
+   the badge alone, in the free space to the right of the facts. */
+.award { display: flex; align-items: center; gap: 18px; color: var(--ink); text-decoration: none; }
+.award img { flex: none; width: 120px; height: auto; }
+.award-text { min-width: 0; font: 400 14px/1.5 var(--accent-font); color: #525a56; }
+.award-text b { display: block; font-size: 15px; font-weight: 700; color: var(--ink); }
+.award:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.awarded::after { content: ""; flex-basis: 100%; order: 1; }
+.awarded > .award { order: 2; margin-top: 6px; }
+.migrated[data-template="city"] .award-text { font-size: 15px; }
+.migrated[data-template="city"] .award-text b { font-size: 16px; }
+@media (max-width: 440px) {
+  .migrated .gh-site .trust.awarded { --badge: 106px; display: block; position: relative; }
+  .awarded::after { display: none; }
+  .migrated .gh-site .trust.awarded > :is(.trust-fact, .trust-pair) { display: block; margin: 4px calc(var(--badge) + 6px) 0 0; }
+  .migrated .gh-site .trust.awarded .trust-fact { padding-left: 18px; }
+  .migrated .gh-site .trust.awarded .trust-fact::before { display: inline-block; width: 18px; margin-left: -18px; }
+  .migrated .gh-site .trust.awarded .trust-pair > .trust-fact { display: inline-block; margin-right: 8px; }
+  /* The long guarantee takes two lines beside the badge: "of up to 1 year" stays together. */
+  .migrated[data-template="home"] .gh-site .trust.awarded > .trust-fact { max-width: 198px; }
+  .migrated .gh-site .trust.awarded > .award { position: absolute; right: 0; bottom: 0; margin: 0; }
+  .awarded > .award img { width: var(--badge); }
+  .awarded .award-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+@media (max-width: 379px) {
+  .migrated .gh-site .trust.awarded { --badge: 92px; }
+}

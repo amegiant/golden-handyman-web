@@ -16,6 +16,7 @@ import { Breadcrumbs, SocialTags } from "./PageSeo";
 import { EstimateForm } from "./EstimateForm";
 import { LocalProjects } from "./LocalWork";
 import { isAreaPage, localWork, type LocalWork } from "@/server/local-work";
+import { Award } from "./Award";
 import { Reviews, SourceReviews, Trust } from "./ContentBlocks";
 import { requestOptions } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
@@ -30,7 +31,7 @@ type Props = { page: SitePage; reviews?: ReviewSummary; prices?: Offer[]; work?:
 // Render just the ancestors of interactive regions as React elements. The
 // sanitized public copy remains static HTML and works without hydration.
 function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI }) {
-  const slots = ".slot-local-projects, .slot-estimate, .slot-reviews, .slot-trust";
+  const slots = ".slot-local-projects, .slot-estimate, .slot-reviews, .slot-trust, .slot-award";
   const parents = new Set($(slots).parents().toArray());
   function render(node: AnyNode, key: number): ReactNode {
     if (node.type === "text") return node.data;
@@ -56,7 +57,10 @@ function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI
       </Fragment>
     );
     if (el.hasClass("slot-reviews")) return <SourceReviews key={key} reviews={reviews} />;
-    if (el.hasClass("slot-trust")) return <Trust key={key} reviews={reviews} compact={page.kind === "city"} />;
+    if (el.hasClass("slot-trust")) return (
+      <Trust key={key} reviews={reviews} compact={page.kind === "city"} award={page.kind === "city" || page.kind === "home"} />
+    );
+    if (el.hasClass("slot-award")) return <Award key={key} card />;
     const { class: className, ...attrs } = node.attribs;
     const props = { ...attrs, className, key };
     if (parents.has(node)) return createElement(node.name, props, node.children.map(render));
