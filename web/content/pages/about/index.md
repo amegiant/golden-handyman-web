@@ -50,6 +50,10 @@
     {
       "src": "/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "alt": "The Tim Golden Hands team beside the work van"
+    },
+    {
+      "src": "/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png",
+      "alt": "Tim, owner of Tim Golden Hands"
     }
   ],
   "styles": [
@@ -171,14 +175,36 @@
 <p>Tim looks at every request himself. Send a few photos, and he will reply by email.</p>
 <div class="gh-actions"><a class="button gh-request" href="/contact/#gh-request-section">Request an estimate</a><a class="button about-call" href="{{business.tel}}">Call {{business.phone}}</a></div>
 </div><div class="gh-about-team"><picture><source type="image/webp" srcset="/media/tim-golden-hands-hero-1672.webp"></source><img src="/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg" alt="The Tim Golden Hands team beside the work van" width="1672" height="941" loading="eager" decoding="async" fetchpriority="high" /></picture></div></section>
+<section class="gh-about-people" aria-labelledby="gh-meet-the-team"><div>
+<h2 id="gh-meet-the-team">Meet the team</h2>
+<article class="person-lead"><div class="person-photo"><picture><source type="image/webp" srcset="/media/DC2E50C9-0F3E-4958-A08D-2E69614840C3.webp"></source><img src="/wp-content/uploads/2024/12/DC2E50C9-0F3E-4958-A08D-2E69614840C3.png" alt="Tim, owner of Tim Golden Hands" width="1191" height="1033" loading="lazy" decoding="async" /></picture></div>
+<div class="person-text"><h3>Tim</h3>
+<p class="person-role">Owner and lead handyman</p>
+<p>Tim has been doing repairs for 10 years. He started Tim Golden Hands in New York, where it grew to a team of six, did a lot of commercial work and earned excellent ratings.</p>
+<p>Later he wanted a calmer pace of life. About two years ago he moved to Denver, in beautiful Colorado, and brought the company with him.</p>
+<p>Tim knows many kinds of work: walls, doors, plumbing fixtures, furniture, TVs, painting and office repairs. Over the years, he and his team have helped more than {{business.clients}} clients.</p>
+</div></article>
+<div class="person-grid">
+<article><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.500" width="15" height="6" rx="1.500"></rect><path d="M18 6.500h2.500v5.500H12v3"></path><rect x="10.200" y="15" width="3.600" height="6" rx="1"></rect></svg></span><h3>Alex</h3>
+<p class="person-role">Lead painter</p>
+<p>Alex has been painting professionally for 7 years. He takes his time with the prep, keeps the work area tidy and leaves clean, even lines.</p>
+<p>He moved to Colorado not long ago and is a valued part of our team.</p>
+</article>
+<article><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5.500h9.500c2 0 3.500 1 4.500 3-1.500-.7-3-.8-4.500-.5V10H5z"></path><path d="M8.500 10v10.500h3.500V10"></path></svg></span><h3>Vasil</h3>
+<p class="person-role">Handyman</p>
+<p>Vasil has years of experience in construction. With us he does all kinds of handyman work.</p>
+<p>He is friendly, careful in your home and always glad to help.</p>
+</article>
+</div>
+</div></section>
 <section class="gh-about-benefits" aria-labelledby="gh-topic-16-3"><div>
 <h2 id="gh-topic-16-3">What you can count on</h2>
 <ul>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5"></circle><path d="M9 13 7.5 21l4.5-2.500 4.500 2.500L15 13"></path></svg></span><h3>10 years of experience</h3>
 <p>Over {{business.clients}} satisfied clients in homes, rentals and offices.</p>
 </li>
-<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M16.500 7.700C15.700 6.500 14.100 5.700 12 5.700c-2.500 0-4.500 1.200-4.500 3.100 0 4.400 9.300 2 9.300 6.300 0 1.900-2.100 3.200-4.800 3.200-2.300 0-4.200-.9-5-2.400"></path></svg></span><h3>A price before we start</h3>
-<p>We agree on the work and the price first. You can pay for one project, or set up a contract for regular maintenance.</p>
+<li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M16.500 7.700C15.700 6.500 14.100 5.700 12 5.700c-2.500 0-4.500 1.200-4.500 3.100 0 4.400 9.300 2 9.300 6.300 0 1.900-2.100 3.200-4.800 3.200-2.300 0-4.200-.9-5-2.400"></path></svg></span><h3>Fair, clear prices</h3>
+<p>Our service pages show starting prices. You can pay for one project, or set up a contract for regular maintenance.</p>
 </li>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.500 2.700 2.700L16 9.500"></path></svg></span><h3>Work with a guarantee</h3>
 <p>We guarantee our workmanship for {{business.warrantygeneral}}, depending on the job.</p>

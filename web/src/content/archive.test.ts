@@ -54,10 +54,11 @@ it("shows the real team photo in the hero, on About and in both social previews"
   expect(photo.find("img").attr("src")).toBe(jpeg);
   const alt = "The Tim Golden Hands team beside the work van";
   expect(photo.find("img").attr("alt")).toBe(alt);
-  // About shows the same people in one photo and nobody alone.
+  // About shows the same people in one photo, then the owner in his own card.
   const about = getPage("/about/")!;
   const pictures = load(renderMarkdown(about.body))("img");
-  expect(pictures).toHaveLength(1);
+  expect(pictures).toHaveLength(2);
+  expect(pictures.last().attr("alt")).toBe("Tim, owner of Tim Golden Hands");
   expect(pictures.attr("src")).toBe(prefix + ".jpg");
   expect(pictures.attr("alt")).toBe(alt);
   for (const page of [home, about]) {
