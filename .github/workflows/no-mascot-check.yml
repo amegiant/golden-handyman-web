@@ -51,7 +51,27 @@ jobs:
             for (const [name, path] of Object.entries(pages)) {
               await page.goto(origin + path, { waitUntil: "networkidle" });
               const top = page.locator(".service-top");
-              await top.screenshot({ path: `shots/${name}-${width}.jpg`, type: "jpeg", quality: 80 });
+              await top.screenshot({ path: `shots/${name}-${width}.jpg`, type: "jpeg", quality: 60 });
+            }
+            await page.close();
+          }
+          // The home page before and after the smaller gaps, and two pages which must not change.
+          for (const width of [360, 393, 768, 1440]) for (const state of ["after", "before"]) {
+            const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: "reduce" });
+            const strip = () => page.evaluate(() => { for (const sheet of document.styleSheets) for (let i = sheet.cssRules.length - 1; i >= 0; i--)
+              if (/--block-(gap|edge)/.test(sheet.cssRules[i].cssText)) sheet.deleteRule(i); });
+            for (const [name, path] of [["home", "/"], ["service", "/services/drywall-repair/"], ["city", "/handyman-denver/"]]) {
+              await page.goto(origin + path, { waitUntil: "networkidle" });
+              if (state === "before") await strip();
+              console.log("HEIGHT", name, width, state, await page.evaluate(() => document.documentElement.scrollHeight),
+                "wide", await page.evaluate(() => document.documentElement.scrollWidth));
+              if (name !== "home") continue;
+              const blocks = await page.locator(".gh-view > *").evaluateAll(nodes => nodes.map(node => { const box = node.getBoundingClientRect(), css = getComputedStyle(node);
+                return [Math.round(box.top + scrollY), node.className.split(" ").slice(-1)[0], css.paddingTop, css.paddingBottom, css.marginTop, css.marginBottom].join(" "); }).sort((a, b) => parseInt(a) - parseInt(b)));
+              if (state === "after") console.log(blocks.join(" | "));
+              await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 500) { scrollTo(0, y); await new Promise(done => setTimeout(done, 60)); } scrollTo(0, 0); });
+              await page.waitForLoadState("networkidle");
+              await page.screenshot({ path: `shots/home-${width}-${state}.jpg`, type: "jpeg", quality: 50, fullPage: true });
             }
             await page.close();
           }
@@ -76,12 +96,10 @@ jobs:
           S
           node shots.mjs
           pkill -f 'port 3100' || true
-      - uses: actions/upload-artifact@v4
+      - name: Pictures as text
         if: always()
-        with:
-          name: shots
-          path: web/shots
-          retention-days: 3
+        run: |
+          for f in shots/*.jpg; do echo "PIC $(basename $f)"; base64 -w 4000 "$f" | sed 's/^/B64 /'; echo "END"; done
       - name: Browser tests
         if: always()
-        run: pnpm exec playwright test e2e/templates.spec.ts e2e/public.spec.ts e2e/gallery.spec.ts e2e/usability.spec.ts e2e/seo.spec.ts
+        run: pnpm exec playwright test e2e/templates.spec.ts e2e/public.spec.ts e2e/gallery.spec.ts e2e/usability.spec.ts e2e/seo.spec.ts e2e/commercial.spec.ts e2e/estimate-repair.spec.ts e2e/navigation.spec.ts
