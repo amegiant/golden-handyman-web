@@ -47,11 +47,13 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   );
 }
 
-type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string; extra?: string };
+type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string };
 
-export function Trust({ reviews, compact = false, guarantee = business.warranty.general, extra }: TrustProps) {
+export function Trust({ reviews, compact = false, guarantee = business.warranty.general }: TrustProps) {
   const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   const live = !!reviews && reviews.count > 0;
+  const [years, warranty, prices, insured] = business.trust;
+  const fact = (text: string) => <span className="trust-fact">{text}</span>;
   return (
     <p className="trust">
       <span className="trust-ratings" data-crm={live ? "rating" : undefined}>
@@ -61,8 +63,9 @@ export function Trust({ reviews, compact = false, guarantee = business.warranty.
         <b>{business.reviews}+ reviews:</b> <b>{live ? reviews.rating.toFixed(1) : google}</b>&nbsp;Google&nbsp;· <b>{taskrabbit}</b>&nbsp;TaskRabbit&nbsp;·{" "}
         <b>{thumbtack}</b>&nbsp;Thumbtack&nbsp;· <b>{yelp}</b>&nbsp;Yelp
       </span>
-      {compact ? <span className="trust-facts">10 years&nbsp;· Guarantee {guarantee}&nbsp;· Insured</span> :
-        [...business.trust, ...(extra ? [extra] : [])].map(item => <span className="trust-fact" key={item}>{item}</span>)}
+      {/* The owner's order: experience, the guarantee, then prices and insurance on one line. */}
+      {fact(years)} {fact(compact ? "Guarantee " + guarantee : warranty)}{" "}
+      <span className="trust-pair">{fact(prices)} {fact(insured)}</span>
     </p>
   );
 }

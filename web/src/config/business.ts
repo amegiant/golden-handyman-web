@@ -27,7 +27,7 @@ export const business = {
   reviews: "600",
   // The owner named more than 8,000 clients on December 24, 2026.
   clients: "8,000",
-  trust: ["10 years of experience", "Workmanship guarantee of " + warranty.general, "Insured"],
+  trust: ["10 years of experience", "Workmanship guarantee of " + warranty.general, "Fair, clear prices", "Insured"],
   warranty,
   phone,
   tel: `tel:${number}`,

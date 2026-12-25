@@ -56,8 +56,7 @@ function PageContent({ page, reviews, prices, work, $ }: Props & { $: CheerioAPI
       </Fragment>
     );
     if (el.hasClass("slot-reviews")) return <SourceReviews key={key} reviews={reviews} />;
-    if (el.hasClass("slot-trust")) return <Trust key={key} reviews={reviews} compact={page.kind === "city"}
-      extra={page.kind === "home" ? "Fair, clear prices" : undefined} />;
+    if (el.hasClass("slot-trust")) return <Trust key={key} reviews={reviews} compact={page.kind === "city"} />;
     const { class: className, ...attrs } = node.attribs;
     const props = { ...attrs, className, key };
     if (parents.has(node)) return createElement(node.name, props, node.children.map(render));

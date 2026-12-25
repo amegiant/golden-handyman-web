@@ -25,6 +25,12 @@ it("shows the review count and four ratings as plain text and prefers a live Goo
     expect(html).not.toMatch(/<a\b|data-crm/);
   }
   expect(renderToStaticMarkup(<Trust reviews={reviews} />)).toContain("<b>4.0</b>\u00a0Google");
+  const facts = (block: React.ReactElement) =>
+    [...renderToStaticMarkup(block).matchAll(/<span class="trust-fact">([^<]+)<\/span>/g)].map(match => match[1]);
+  expect(facts(<Trust />))
+    .toEqual(["10 years of experience", "Workmanship guarantee of up to 1 year", "Fair, clear prices", "Insured"]);
+  expect(facts(<Trust compact guarantee={business.warranty.maximum} />))
+    .toEqual(["10 years of experience", "Guarantee up to 180 days", "Fair, clear prices", "Insured"]);
 });
 
 it("only shows local items as local, falls back to general Google reviews, and ranks matching work first", () => {
