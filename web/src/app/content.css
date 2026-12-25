@@ -483,6 +483,9 @@ html:has(dialog.project-viewer[open]) { overflow: hidden; }
 .migrated .gh-site .home-guides a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #806409; }
 .migrated .gh-site .home-guides li a { font-size: 18px; font-weight: 650; line-height: 1.45; }
 .migrated .gh-site .home-guides p { font-size: 16px; line-height: 1.55; margin: 10px 0 0; }
+.migrated .gh-site .home-promise h3 { align-self: center; margin: 0; font-size: 20px; line-height: 1.3; }
+.migrated .gh-site .home-promise .home-promise-lead { font-size: 18px; }
+.migrated .gh-site .home-promise li a { font-size: inherit; white-space: nowrap; }
 @media (max-width: 760px) {
   .migrated .gh-site .home-guides ul { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }

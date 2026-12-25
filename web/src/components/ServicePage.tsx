@@ -109,7 +109,7 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
             <a className="button gh-request" href="#request-estimate">Request an estimate</a>
             {bookable && <div className="enhance" data-price-root><BookingLink /></div>}
           </div>
-          <Trust compact />
+          <Trust compact guarantee={business.warranty.maximum} />
         </header>
 
         <section className="service-scope">

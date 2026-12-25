@@ -60,7 +60,7 @@ it("requires a direct 301 to the exact origin and path", () => {
 });
 
 it("requires the approved guide, public robots groups and complete maps", async () => {
-  const text = await guide().text();
+  const text = await (await guide()).text();
   expect(guideValid(text, paths)).toBe(true);
   for (const path of paths.filter(path => getPage(path)?.kind === "city")) expect(text).toContain(business.origin + path);
   expect(guideValid(text.replaceAll(url, preview), paths)).toBe(false);

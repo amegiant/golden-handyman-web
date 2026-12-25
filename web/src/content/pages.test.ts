@@ -63,6 +63,9 @@ describe.each(paths)("%s", path => {
           "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer },
         })));
         expect(actual).toMatchObject({ ...original, mainEntity: expect.any(Array) });
+      } else if (types === "Service" && !page.city) {
+        // The imported nine cities gave way to every city with its own page.
+        expect(actual).toMatchObject({ ...original, areaServed: expect.any(Array) });
       } else expect(actual).toMatchObject(original);
       expect([actual["@type"]].flat()).toEqual(expect.arrayContaining([types].flat()));
     }
@@ -72,7 +75,11 @@ describe.each(paths)("%s", path => {
       address: { postalCode: business.address.zip },
     });
     expect(provider.telephone.replaceAll("-", "")).toBe(business.tel.slice(4));
-    expect(provider.areaServed).toBeTruthy();
+    if (page.city) expect(provider.areaServed).toBeTruthy();
+    else {
+      expect(provider.areaServed).toHaveLength(35);
+      expect(provider.areaServed[0]).toMatchObject({ "@type": "City", name: "Denver" });
+    }
     const trail = find("BreadcrumbList").itemListElement;
     expect(trail.length).toBeGreaterThan(0);
     for (const [i, crumb] of trail.entries()) {

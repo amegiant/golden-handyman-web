@@ -78,8 +78,8 @@ it("keeps all switches off, refuses unapproved ledger changes and protects the C
   }
 }, 15_000);
 
-it("keeps all 182 originals and can compose a future edit for each public template", () => {
-  expect(editorialPaths).toHaveLength(182);
+it("keeps all 183 originals and can compose a future edit for each public template", () => {
+  expect(editorialPaths).toHaveLength(183);
   let pairs = 0;
   for (const path of editorialPaths) {
     const base = editorSource(path);
@@ -117,7 +117,7 @@ it("keeps all 182 originals and can compose a future edit for each public templa
   }
   // Nine section overviews gained three questions each. Four redundant
   // variants of the same price question are now answered once.
-  expect(pairs).toBe(1345 + 9 * 3 - 4);
+  expect(pairs).toBe(1345 + 9 * 3 - 4 + 1);
 }, 55_000);
 
 it("keeps drafts private, rejects stale tabs and exports only minimal changes", async () => {

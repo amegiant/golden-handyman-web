@@ -175,13 +175,13 @@
 <h2 id="gh-topic-16-3">What you can count on</h2>
 <ul>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="5"></circle><path d="M9 13 7.5 21l4.5-2.500 4.500 2.500L15 13"></path></svg></span><h3>10 years of experience</h3>
-<p>Over 3,500 satisfied clients in homes, rentals and offices.</p>
+<p>Over {{business.clients}} satisfied clients in homes, rentals and offices.</p>
 </li>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"></path><path d="M16.500 7.700C15.700 6.500 14.100 5.700 12 5.700c-2.500 0-4.500 1.200-4.500 3.100 0 4.400 9.300 2 9.300 6.300 0 1.900-2.100 3.200-4.800 3.200-2.300 0-4.200-.9-5-2.400"></path></svg></span><h3>A price before we start</h3>
 <p>We agree on the work and the price first. You can pay for one project, or set up a contract for regular maintenance.</p>
 </li>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="m8 12.500 2.700 2.700L16 9.500"></path></svg></span><h3>Work with a guarantee</h3>
-<p>We guarantee our workmanship for {{business.warrantyterm}}, depending on the job.</p>
+<p>We guarantee our workmanship for {{business.warrantygeneral}}, depending on the job.</p>
 </li>
 <li><span class="about-icon"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.500c0 4.500 3 7.700 7 9.500 4-1.800 7-5 7-9.500V6z"></path><path d="m9 12 2.200 2.200L15 10.300"></path></svg></span><h3>Insured</h3>
 <p>We carry business liability insurance.</p>

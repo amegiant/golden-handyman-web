@@ -16,7 +16,7 @@ it("shows ten years on About and keeps the client count, insurance and hours", (
   expect(about).toContain("Tim Golden Hands is a handyman company in Denver.");
   expect(about).not.toMatch(/\bthree\b/i);
   expect(about).not.toMatch(/\b(?:7|seven) years of experience\b/i);
-  expect(about).toContain("Over 3,500 satisfied clients");
+  expect(about).toContain("Over 8,000 satisfied clients");
   expect(about).toContain("We carry business liability insurance.");
   // The policy covers the business, never the customer's own property.
   expect(about).not.toMatch(/property is (?:fully )?insured/i);
@@ -34,15 +34,18 @@ it.each([["/privacy/", 3], ["/terms/", 2]] as const)(
   },
 );
 
-it("distinguishes the maximum guarantee from the coverage range and other deadlines", () => {
-  expect(business.trust).toContain("Workmanship guarantee of up to 180 days");
+it("names the longest guarantee on general pages, both terms in the Denver FAQ and the small-job term on service pages", () => {
+  expect(business.trust).toContain("Workmanship guarantee of up to 1 year");
   const coverage = paths.filter(path => {
     const source = expandContacts(getPage(path)!.body);
     expect(source, path).not.toMatch(/30-day (workmanship |quality )?guarantee/i);
     return source.includes("30 to 180 days");
   });
+  // 19 store pages, TV, the Denver FAQ and the warranty page.
   expect(coverage).toHaveLength(22);
-  for (const path of ["/about/", "/tv-mounting-in-the-denver-area/"]) expect(copy(path)).toContain("30 to 180 days");
+  for (const path of ["/about/", "/handyman-denver/"]) expect(copy(path)).toContain("for up to 1 year, depending on the job.");
+  expect(copy("/handyman-denver/")).toContain("30 to 180 days for small jobs and 180 days to 1 year for large ones");
+  expect(copy("/tv-mounting-in-the-denver-area/")).toContain("30 to 180 days");
   expect(copy("/tv-mounting-in-the-denver-area/")).toContain("up to 180 days");
   expect(copy("/privacy/")).toContain("normally within 30 days");
 });

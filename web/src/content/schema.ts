@@ -3,11 +3,18 @@ import { business } from "@/config/business";
 import type { Question, SitePage } from "./types";
 import { prepareDocument } from "./document";
 import { visibleQuestions } from "./questions";
+import { serviceCities } from "./service-cities";
 
 type Node = Record<string, unknown>;
 type SiteGraph = { "@context": "https://schema.org"; "@graph": Node[] };
 
-function provider(area: string) {
+// The owner asked on December 24, 2026 to name every city with its own page,
+// Denver first. A city page keeps its own city.
+const cities = serviceCities.toSorted((a, b) => Number(b.city === "Denver") - Number(a.city === "Denver")).map(({ city }) => ({
+  "@type": "City" as const, name: city, containedInPlace: { "@type": "State" as const, name: "Colorado" },
+}));
+
+function provider(area: string | typeof cities) {
   const { legalName, address, tel, origin, hours, profiles } = business;
   return {
     "@type": "HomeAndConstructionBusiness",
@@ -32,17 +39,18 @@ function provider(area: string) {
 // Keep imported IDs and historical metadata. Build the public FAQ from the
 // rendered body so a stale plugin-only claim cannot turn into a public answer.
 export function pageGraph(page: SitePage, questions = visibleQuestions(prepareDocument(page))): SiteGraph {
-  const local = provider(page.city ?? business.address.city);
+  const local = provider(page.city ?? cities);
   const service = page.schema.find(node => node["@type"] === "Service");
   const providerId = (service?.provider as Node | undefined)?.["@id"];
   const hasLocal = page.schema.some(node => node["@id"] === local["@id"]);
   const usesLocal = hasLocal || providerId === local["@id"];
-  const details = { ...local, areaServed: service?.areaServed ?? local.areaServed };
+  const details = { ...local, areaServed: page.city ? service?.areaServed ?? local.areaServed : local.areaServed };
   const graph: Node[] = page.schema.filter(node => node["@type"] !== "FAQPage").map(node => {
     if (node["@id"] === local["@id"]) return { ...details, ...node };
     if (!usesLocal && node["@type"] === "Organization") {
       return { ...details, ...node, "@type": ["Organization", local["@type"]] };
     }
+    if (node["@type"] === "Service" && !page.city) return { ...node, areaServed: cities };
     if (node["@type"] === "Service" && page.city && !node.description) {
       return { ...node, description: page.description };
     }
@@ -80,7 +88,7 @@ export function pageGraph(page: SitePage, questions = visibleQuestions(prepareDo
 export function auxiliaryGraph(path: string, name: string, description?: string,
   faq: Question[] = [], modified?: string): SiteGraph {
   const url = business.origin + path;
-  const local = provider(business.address.city);
+  const local = provider(cities);
   return {
     "@context": "https://schema.org",
     "@graph": [

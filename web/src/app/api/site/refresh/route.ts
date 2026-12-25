@@ -23,5 +23,7 @@ export async function POST(request: Request) {
   const name = feed as keyof typeof feedTags;
   revalidateTag(feedTags[name], { expire: 0 });
   for (const path of refreshPages(name)) revalidatePath(path);
+  // The guide for AI assistants quotes the same prices.
+  if (name === "service-prices") revalidatePath("/llms.txt");
   return privateReply(200, "OK");
 }

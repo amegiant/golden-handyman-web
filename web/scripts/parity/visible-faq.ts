@@ -74,7 +74,8 @@ if (import.meta.main) {
   if (!source || !destination || !(rel.startsWith(".." + sep) || isAbsolute(rel))) {
     throw new Error("Pass a private response directory outside the checkout and a new report filename");
   }
-  const paths: string[] = JSON.parse(await readFile("content/paths.json", "utf8"));
+  const paths: string[] = JSON.parse(await readFile("content/paths.json", "utf8"))
+    .filter((path: string) => path !== "/warranty/");
   if (new Set(paths).size !== 181 || paths.length !== 181) throw new Error("Review the source URL list first");
   const pages = [];
   for (const path of paths) {

@@ -18,6 +18,7 @@ export const templatePaths = [
   "/category/bathroom-repairs/",
   "/privacy/",
   "/terms/",
+  "/warranty/",
   "/services/assembly-home-safety/article-furniture-assembly/",
   "/services/assembly-home-safety/baby-furniture-assembly/",
   "/services/assembly-home-safety/furniture-assembly/",
