@@ -61,3 +61,25 @@ test("About shows the whole team beside the text, and below it on narrow screens
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
   }
 });
+
+test("About introduces the owner with his photo and the others in even cards", async ({ page }) => {
+  await page.goto("/about/");
+  const team = page.locator(".gh-about-people");
+  const lead = team.locator(".person-lead");
+  const others = team.locator(".person-grid article");
+  await expect(team.getByRole("heading", { level: 3 })).toHaveText(["Tim", "Alex", "Vasil"]);
+  await expect(others).toHaveCount(2);
+  await lead.scrollIntoViewIfNeeded();
+  const sizes = page.viewportSize()!.width < 768 ? [320, 390, 767] : [768, 1024, 1440];
+  for (const width of sizes) {
+    await page.setViewportSize({ width, height: 844 });
+    const card = (await lead.boundingBox())!;
+    const photo = (await lead.locator("img").boundingBox())!;
+    expect(photo.x).toBeGreaterThanOrEqual(card.x);
+    expect(photo.y + photo.height).toBeLessThanOrEqual(card.y + card.height + 1);
+    const boxes = await others.evaluateAll(nodes => nodes.map(el => el.getBoundingClientRect().toJSON()));
+    if (width < 768) expect(boxes[1].top).toBeGreaterThan(boxes[0].bottom);
+    else expect(boxes[1].height).toBeCloseTo(boxes[0].height, 0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width);
+  }
+});

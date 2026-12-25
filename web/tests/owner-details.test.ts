@@ -26,6 +26,16 @@ it("shows ten years on About and keeps the client count, insurance and hours", (
   expect(copy("/privacy/")).toContain("up to 7 years");
 });
 
+it("introduces each person on About by name and role, in the order the owner gave", () => {
+  const $ = load(renderMarkdown(getPage("/about/")!.body));
+  const people = $(".gh-about-people article").toArray().map(el => [$(el).find("h3").text(), $(el).find(".person-role").text()]);
+  expect(people).toEqual([["Tim", "Owner and lead handyman"], ["Alex", "Lead painter"], ["Vasil", "Handyman"]]);
+  const about = copy("/about/");
+  expect(about).toContain("helped more than 8,000 clients");
+  expect(about).toContain("painting professionally for 7 years");
+  expect(about).not.toMatch(/agree on the (?:work and the )?price/i);
+});
+
 it.each([["/privacy/", 3], ["/terms/", 2]] as const)(
   "uses the approved company inbox at every contact on %s",
   (path, count) => {
