@@ -13,7 +13,7 @@ for (const path of ["scripts/start.ts", "scripts/lead-worker.ts", "content/paths
   "next.config.ts", "public", "src/server/leads", "src/lib/lead-contact.ts"]) {
   assert.throws(() => accessSync(path, constants.W_OK), { code: "EACCES" });
 }
-for (const path of [".next/cache", ".next/server/app"]) accessSync(path, constants.W_OK);
+for (const path of [".next/cache", ".next/server/app", ".next/server/route-cache"]) accessSync(path, constants.W_OK);
 for (const name of [".env", ".env.local", ".git", "docs", "inventory", "reports", "node_modules/vitest",
   "node_modules/@playwright/test", "scripts/prepare-publication.ts", "page-review.json", "/run/secrets/proxy_ca"]) assert.equal(existsSync(name), false, name);
 // The worker runs directly from the runtime filesystem, outside the Next.js
