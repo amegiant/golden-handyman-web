@@ -79,6 +79,7 @@ const own = (amount: string): Quote => ({ amount, from: "", field: "fromCents" }
 // Every amount that a service page quotes in its text. The amount in the file
 // stays as the value to show while the CRM has none or cannot be read.
 export const quotes: Record<string, Quote[]> = {
+  [disposal]: [own("$165"), { amount: "$145", from: "disposal-repair", field: "fromCents" }],
   "/services/plumbing-fixtures/toilet-unclogging/": [own("$180")],
   "/services/plumbing-fixtures/toilet-repair-replacement/": [
     { amount: "$100", from: "old-toilet-haul-away", field: "fromCents" },

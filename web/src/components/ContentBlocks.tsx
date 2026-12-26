@@ -48,9 +48,9 @@ export function SourceReviews({ reviews }: { reviews?: ReviewSummary }) {
   );
 }
 
-type TrustProps = { reviews?: ReviewSummary; compact?: boolean; guarantee?: string; award?: boolean };
+type TrustProps = { reviews?: ReviewSummary; compact?: boolean; award?: boolean };
 
-export function Trust({ reviews, compact = false, guarantee = business.warranty.general, award = false }: TrustProps) {
+export function Trust({ reviews, compact = false, award = false }: TrustProps) {
   const { google, taskrabbit, thumbtack, yelp } = business.ratings;
   const live = !!reviews && reviews.count > 0;
   const [years, warranty, prices, insured] = business.trust;
@@ -65,7 +65,7 @@ export function Trust({ reviews, compact = false, guarantee = business.warranty.
         <b>{thumbtack}</b>&nbsp;Thumbtack&nbsp;· <b>{yelp}</b>&nbsp;Yelp
       </span>
       {/* The owner's order: experience, the guarantee, then prices and insurance on one line. */}
-      {fact(years)} {fact(compact ? "Guarantee " + guarantee : warranty)}{" "}
+      {fact(years)} {fact(compact ? "Guarantee " + business.warranty.general : warranty)}{" "}
       <span className="trust-pair">{fact(prices)} {fact(insured)}</span>
       {award && <Award />}
     </p>

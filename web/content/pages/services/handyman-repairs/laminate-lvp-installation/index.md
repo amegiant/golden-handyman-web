@@ -158,6 +158,22 @@
     {
       "question": "What should I send before the estimate?",
       "answer": "Choose Laminate or Luxury vinyl plank in the form, then add room sizes, the selected product, existing floor condition and your city or ZIP code. Mention furniture, doorways, adjoining flooring and any rooms that need to remain accessible. Optional photos can be shared through the linked contact form."
+    },
+    {
+      "question": "Do you remove the old floor?",
+      "answer": "Old floor removal is not part of this service. Tell us if the old floor is still in place, so we can plan around it."
+    },
+    {
+      "question": "Can you install a herringbone pattern?",
+      "answer": "Yes. You can see a herringbone floor in the photos on this page. Send the product link and the room size so we can price it."
+    },
+    {
+      "question": "Do you install baseboards and transition strips too?",
+      "answer": "Yes, when they are included in the estimate. Tell us how many doorways and rooms there are."
+    },
+    {
+      "question": "Can I use the other rooms while you work?",
+      "answer": "Tell us which rooms you need, and we agree on the order of work before we start."
     }
   ],
   "schema": [
@@ -177,7 +193,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/media/herringbone-hall-floor.webp",
       "datePublished": "2026-10-09T05:40:49+00:00",
-      "dateModified": "2026-12-23T18:00:00+00:00",
+      "dateModified": "2026-12-26T09:00:00+00:00",
       "description": "Laminate and luxury vinyl plank installation in Denver. Plan room transitions, baseboards and door clearance, then request an estimate for a prepared floor.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/handyman-repairs/laminate-lvp-installation/#breadcrumb"
@@ -465,6 +481,38 @@
             "@type": "Answer",
             "text": "Choose Laminate or Luxury vinyl plank in the form, then add room sizes, the selected product, existing floor condition and your city or ZIP code. Mention furniture, doorways, adjoining flooring and any rooms that need to remain accessible. Optional photos can be shared through the linked contact form."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you remove the old floor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Old floor removal is not part of this service. Tell us if the old floor is still in place, so we can plan around it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you install a herringbone pattern?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can see a herringbone floor in the photos on this page. Send the product link and the room size so we can price it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you install baseboards and transition strips too?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when they are included in the estimate. Tell us how many doorways and rooms there are."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the other rooms while you work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell us which rooms you need, and we agree on the order of work before we start."
+          }
         }
       ]
     }
@@ -502,6 +550,9 @@
 <p>The existing floor matters. Mention if the old flooring is still in place, if the floor feels uneven or soft, and if there are transitions to other rooms, stairs or doorways. We review these details with your photos before agreeing on the scope.</p>
 <p>We install laminate and LVP flooring in Denver and the surrounding metro area. See <a href="/services/service-areas/">all service areas</a> or send your ZIP code with your request.</p>
 </section>
+<section class="gh-job-steps"><h2 id="how-the-job-goes">How a flooring installation goes</h2>
+<ol><li>You send the room sizes, the product link and photos of the current floor and doorways.</li><li>We check the floor underneath and the product’s instructions. Leveling or repairs are priced separately and done first.</li><li>We agree on the price, the rooms and the schedule.</li><li>We lay the planks and cut them to fit the walls, corners and door frames.</li><li>We install transition strips and baseboards if they are in your estimate.</li></ol>
+</section>
 <h2 id="gh-topic-2016-7">Flooring installation questions</h2>
 <div class="gh-added-faq"><h3>How much does Laminate and LVP Flooring Installation cost in Denver?</h3>
 <p>Square footage is the start, but the floor underneath, the doorways and the furniture also count. We confirm the price after we have seen photos or visited.</p>
@@ -523,6 +574,14 @@
 <p>New planks do not repair an unsuitable supporting floor or the cause of dampness. Tell us about soft spots, movement, uneven areas or water history before work is agreed. Any necessary investigation, repairs or leveling must be assessed separately and completed before installation.</p>
 <h3>What should I send before the estimate?</h3>
 <p>Specify laminate or luxury vinyl plank in Project details. Add room sizes, the selected product, existing floor condition and your city or ZIP code. Mention furniture, doorways, adjoining flooring and any rooms that need to remain accessible. Optional photos can be shared through the linked contact form.</p>
+<h3>Do you remove the old floor?</h3>
+<p>Old floor removal is not part of this service. Tell us if the old floor is still in place, so we can plan around it.</p>
+<h3>Can you install a herringbone pattern?</h3>
+<p>Yes. You can see a herringbone floor in the photos on this page. Send the product link and the room size so we can price it.</p>
+<h3>Do you install baseboards and transition strips too?</h3>
+<p>Yes, when they are included in the estimate. Tell us how many doorways and rooms there are.</p>
+<h3>Can I use the other rooms while you work?</h3>
+<p>Tell us which rooms you need, and we agree on the order of work before we start.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

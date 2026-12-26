@@ -125,6 +125,22 @@
     {
       "question": "Can you refinish a composite deck or cover an unknown old coating?",
       "answer": "Share the material and any manufacturer or coating information first. Composite products and existing finishes have their own restrictions; painting or staining is not automatically suitable. We review compatibility before including a finish in the estimate rather than treating every deck as bare wood."
+    },
+    {
+      "question": "Do you repair the boards before staining?",
+      "answer": "Yes. Loose or damaged boards are repaired first, and then we choose a finish that suits the wood."
+    },
+    {
+      "question": "Can you do only the steps or the railings?",
+      "answer": "Yes. We can work on selected areas. Send a photo of the whole deck and a close-up of the parts you want done."
+    },
+    {
+      "question": "What happens if the weather is bad?",
+      "answer": "Paint and stain need dry time and the right conditions, so the schedule can move. We plan the order of work with you before we start."
+    },
+    {
+      "question": "What should I clear off the deck?",
+      "answer": "Tell us about furniture, planters and plants close to the deck. We agree on what needs to be moved or protected before the work starts."
     }
   ],
   "schema": [
@@ -144,7 +160,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:35:38+00:00",
-      "dateModified": "2026-12-23T18:00:00+00:00",
+      "dateModified": "2026-12-26T09:00:00+00:00",
       "description": "Request deck repair or staining in Denver and Golden. Compare board replacement, surface preparation, sanding and finish options for your existing deck.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/outdoor-repairs-installations/deck-repair-painting-staining/#breadcrumb"
@@ -424,6 +440,38 @@
             "@type": "Answer",
             "text": "Share the material and any manufacturer or coating information first. Composite products and existing finishes have their own restrictions; painting or staining is not automatically suitable. We review compatibility before including a finish in the estimate rather than treating every deck as bare wood."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you repair the boards before staining?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Loose or damaged boards are repaired first, and then we choose a finish that suits the wood."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you do only the steps or the railings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can work on selected areas. Send a photo of the whole deck and a close-up of the parts you want done."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the weather is bad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paint and stain need dry time and the right conditions, so the schedule can move. We plan the order of work with you before we start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I clear off the deck?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell us about furniture, planters and plants close to the deck. We agree on what needs to be moved or protected before the work starts."
+          }
         }
       ]
     }
@@ -460,6 +508,9 @@
 <p>Deck maintenance is easier when small problems are caught early. Loose or raised boards, wobbly railings, worn steps and spots where water sits are worth mentioning in your request, so the repair and the refinishing can be planned in the right order. Repair comes first, and the finish is chosen for the condition of the wood.</p>
 <p>We help with deck repair, staining and restoration in Denver and nearby cities, including <a href="/handyman-golden/">Golden</a> and <a href="/services/service-areas/centennial/">Centennial</a>. Include your ZIP code, the approximate size of the deck and whether it is wood or composite, and we review the scope before agreeing on the work.</p>
 </section>
+<section class="gh-job-steps"><h2 id="how-the-job-goes">How a deck project goes</h2>
+<ol><li>We look at the boards, steps, railings and the old finish.</li><li>You get an estimate that shows the repairs and the finish separately, with materials and cleanup agreed.</li><li>Repairs come first. Paint or stain can’t fix damaged wood.</li><li>We wash or sand the surface, depending on the wood and the old coating.</li><li>We paint or stain when the weather fits the product’s instructions.</li><li>We go over the finished areas with you and tell you when the deck is ready to use.</li></ol>
+</section>
 <h2 id="gh-topic-2091-8">Deck repair and staining questions</h2>
 <h3>Should I request painting or staining?</h3>
 <p>Tell us whether you want visible wood grain or a more opaque appearance, and identify the current coating if you can. The deck material, existing finish and selected product determine which option is suitable. We confirm compatibility and preparation before including a finish in the work.</p>
@@ -483,6 +534,14 @@
 <p>That depends on the selected coating, the surface and the conditions during application and drying. We discuss access and follow the product instructions for foot traffic and furniture. Dry to the touch is not the same as ready for normal use; we do not promise a fixed return-to-use time before the product and conditions are known.</p>
 <h3>Can you refinish a composite deck or cover an unknown old coating?</h3>
 <p>Share the material and any manufacturer or coating information first. Composite products and existing finishes have their own restrictions; painting or staining is not automatically suitable. We review compatibility before including a finish in the estimate rather than treating every deck as bare wood.</p>
+<h3>Do you repair the boards before staining?</h3>
+<p>Yes. Loose or damaged boards are repaired first, and then we choose a finish that suits the wood.</p>
+<h3>Can you do only the steps or the railings?</h3>
+<p>Yes. We can work on selected areas. Send a photo of the whole deck and a close-up of the parts you want done.</p>
+<h3>What happens if the weather is bad?</h3>
+<p>Paint and stain need dry time and the right conditions, so the schedule can move. We plan the order of work with you before we start.</p>
+<h3>What should I clear off the deck?</h3>
+<p>Tell us about furniture, planters and plants close to the deck. We agree on what needs to be moved or protected before the work starts.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

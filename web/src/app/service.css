@@ -206,7 +206,28 @@
 .service-steps p { max-width: 32ch; line-height: 1.5; color: #505c56; }
 .service-tip .round-icon { margin-bottom: 14px; }
 .service-tip p { line-height: 1.65; max-width: 68ch; }
-.service-tip, .service-faq {
+.service-job ol { display: grid; gap: 18px; padding: 0; margin: 0; list-style: none; counter-reset: job; }
+.service-job li {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.service-job li::before {
+  counter-increment: job;
+  content: counter(job);
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff0ae;
+  color: var(--ink);
+  font: 700 17px/1 var(--accent-font);
+}
+.service-tip, .service-job, .service-faq {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
   gap: var(--service-gap);
@@ -403,7 +424,7 @@
 .area-chips details[open] { flex-basis: 100%; }
 .area-chips details .area-chips { margin-top: 10px; }
 @media (max-width: 939px) {
-  .service-top, .service-request-inner, .service-tip, .service-faq { grid-template-columns: minmax(0, 1fr); }
+  .service-top, .service-request-inner, .service-tip, .service-job, .service-faq { grid-template-columns: minmax(0, 1fr); }
   .service-top { gap: 24px; }
   .service-intro h1 { max-width: 23ch; }
   .service-work:has(.work-grid[data-count="1"]) { width: min(100%, 510px); }
@@ -412,7 +433,7 @@
   .service-request-inner { gap: 24px; }
   .service-intro > p:first-of-type { max-width: 54ch; }
   .service-body > section > h2 { margin-bottom: 20px; }
-  .service-tip, .service-faq { gap: 0; }
+  .service-tip, .service-job, .service-faq { gap: 0; }
   .service-faq details:first-child summary { padding-top: 10px; }
   .service-quotes, .service-steps ol { grid-template-columns: minmax(0, 1fr); }
   .service-steps p { max-width: none; }
@@ -445,7 +466,7 @@
   .migrated .service-request .estimate { padding: 18px; }
   .service-page .sentence-break { display: block; content: ""; margin-bottom: 9px; }
   .service-page .clause-break { display: none; }
-  .service-faq summary, .service-quotes blockquote { font-size: 16px; }
+  .service-faq summary, .service-quotes blockquote, .service-job li { font-size: 16px; }
   .service-faq details p { padding-right: 0; }
   .service-related a { font-size: 16px; padding: 18px; }
   .service-related > div { gap: 10px; }

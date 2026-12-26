@@ -55,6 +55,11 @@ it("explains a replacement, a new installation and an estimate in words", async 
   const full = await render(disposal, [one(disposal, 16500), one("disposal-repair", 14500), { ...one("disposal-new-installation", 25000), toCents: 40000 }]);
   expect(words(full(".service-price").text())).toContain("Repair from $145 Replacement $165 flat price Replacing a disposal is a flat $165 when no new pipes are needed. A brand-new installation with all the piping is usually $250 to $400");
   expect((await render(disposal, [one(disposal, 16500)]))(".service-price p")).toHaveLength(1);
+  const raised = await render(disposal, [one(disposal, 17000), one("disposal-repair", 15000)]);
+  expect(words(raised(".service-job").text())).toContain("Replacing a disposal is a flat $170");
+  for (const text of [raised(".service-faq").text(), raised('script[type="application/ld+json"]').text()]) {
+    expect(text).toContain("Repairs start at $150, and a replacement is a flat $170");
+  }
   const clog = "/services/plumbing-fixtures/toilet-unclogging/";
   expect(words((await render(clog, [{ ...one(clog, 18000), flat: true }]))(".service-price").text())).toBe("Tim Golden Hands in Denver: Toilet Unclogging Flat price $180");
   const office = await render("/services/property-maintenance/office-shop-repairs/", null);

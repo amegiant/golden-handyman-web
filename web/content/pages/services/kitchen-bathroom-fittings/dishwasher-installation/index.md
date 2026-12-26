@@ -119,6 +119,22 @@
     {
       "question": "Is this an appliance repair service?",
       "answer": "This page covers fitting a replacement or compatible new dishwasher, not diagnosing or repairing its internal parts. Tell us if the problem is a leak, error code or failure to run so the request can be distinguished from an installation."
+    },
+    {
+      "question": "Does the new dishwasher need to be delivered before the visit?",
+      "answer": "Yes. It should be in the kitchen when we come."
+    },
+    {
+      "question": "My floor was raised after the old dishwasher went in. Can you still replace it?",
+      "answer": "We need to look at that first. Send the new model and a photo of the opening and the floor."
+    },
+    {
+      "question": "What if my dishwasher drains through a garbage disposal?",
+      "answer": "Mention it in your request, and we check that connection before we confirm the work."
+    },
+    {
+      "question": "Can you replace the garbage disposal on the same visit?",
+      "answer": "Yes. Put both in one request so we can plan and price them together."
     }
   ],
   "schema": [
@@ -138,7 +154,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/media/dishwasher-under-wood-counter.webp",
       "datePublished": "2026-10-09T06:28:09+00:00",
-      "dateModified": "2026-12-23T18:00:00+00:00",
+      "dateModified": "2026-12-26T09:00:00+00:00",
       "description": "Replacing a dishwasher in Denver? Share the model, cabinet opening and existing connections for a fit review. Ask about old-unit removal with the installation.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/kitchen-bathroom-fittings/dishwasher-installation/#breadcrumb"
@@ -418,6 +434,38 @@
             "@type": "Answer",
             "text": "This page covers fitting a replacement or compatible new dishwasher, not diagnosing or repairing its internal parts. Tell us if the problem is a leak, error code or failure to run so the request can be distinguished from an installation."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the new dishwasher need to be delivered before the visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It should be in the kitchen when we come."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My floor was raised after the old dishwasher went in. Can you still replace it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We need to look at that first. Send the new model and a photo of the opening and the floor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my dishwasher drains through a garbage disposal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mention it in your request, and we check that connection before we confirm the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you replace the garbage disposal on the same visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Put both in one request so we can plan and price them together."
+          }
         }
       ]
     }
@@ -443,6 +491,9 @@
 <p>Mention if the dishwasher drains through a garbage disposal and whether the new unit is already on site. Electrical and plumbing changes that need a specialist are reviewed separately.</p>
 <p>We install dishwashers in Denver and the surrounding metro area.</p>
 </section>
+<section class="gh-job-steps"><h2 id="how-the-job-goes">How a dishwasher installation goes</h2>
+<ol><li>You send the new model and photos of the opening, the connections and the floor.</li><li>We check the size of the opening, the water, the drain and the existing power.</li><li>We agree on the price and on what happens with the old dishwasher.</li><li>The new dishwasher is already in your kitchen on the day of the visit.</li><li>We fit it, connect it and secure it in place.</li><li>We do the startup test and the leak check we agreed on.</li></ol>
+</section>
 <h2 id="gh-topic-2080-5">Dishwasher Installation questions</h2>
 <h3>What should I confirm about checks after installation?</h3>
 <p>Before booking, agree on the model-specific startup test and a check for visible leaks at the connections worked on. Keep the appliance installation instructions available. Existing leaks, faulty shutoffs or appliance faults need separate review and are not automatically covered by installation.</p>
@@ -466,6 +517,14 @@
 <p>For a new installation, describe the opening and existing connections. This starts a review. It does not include creating new plumbing, wiring, an outlet or a cabinet opening. Any required alterations must be identified before an installation is confirmed.</p>
 <h3>Is this an appliance repair service?</h3>
 <p>This page covers fitting a replacement or compatible new dishwasher, not diagnosing or repairing its internal parts. Tell us if the problem is a leak, error code or failure to run so the request can be distinguished from an installation.</p>
+<h3>Does the new dishwasher need to be delivered before the visit?</h3>
+<p>Yes. It should be in the kitchen when we come.</p>
+<h3>My floor was raised after the old dishwasher went in. Can you still replace it?</h3>
+<p>We need to look at that first. Send the new model and a photo of the opening and the floor.</p>
+<h3>What if my dishwasher drains through a garbage disposal?</h3>
+<p>Mention it in your request, and we check that connection before we confirm the work.</p>
+<h3>Can you replace the garbage disposal on the same visit?</h3>
+<p>Yes. Put both in one request so we can plan and price them together.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
