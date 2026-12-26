@@ -47,7 +47,7 @@ export async function bounded(response: Response, max: number) {
   return Buffer.concat(chunks);
 }
 
-export async function publicFeed(route: "jobs" | "reviews" | "service-prices", city?: string, transport = fetch): Promise<unknown> {
+export async function publicFeed(route: "jobs" | "reviews" | "service-prices" | "pages", city?: string, transport = fetch): Promise<unknown> {
   const connection = siteConnection();
   if (!connection) return;
   const url = new URL("/api/v1/site/" + route, connection.base);
@@ -58,12 +58,12 @@ export async function publicFeed(route: "jobs" | "reviews" | "service-prices", c
       ...(connection.fixture ? { cache: "no-store" } : {
         cache: "force-cache", next: {
           // The CRM does not call the site, so a changed price waits for this time only.
-          revalidate: route === "reviews" ? 86_400 : route === "service-prices" ? 300 : 3600,
+          revalidate: route === "reviews" ? 86_400 : route === "service-prices" || route === "pages" ? 300 : 3600,
           tags: [feedTags[route]],
         },
       }),
     });
-    const bytes = await bounded(response, limit);
+    const bytes = await bounded(response, route === "pages" ? 4 * limit : limit);
     if (bytes) return JSON.parse(bytes.toString("utf8"));
   } catch {
     // A failed optional read must never interrupt the original page.

@@ -1,4 +1,5 @@
-import { getPage, pageMetadata, paths } from "@/content/pages";
+import { pageMetadata, paths } from "@/content/pages";
+import { livePage } from "@/server/page-edits";
 import { SiteTemplate } from "@/components/SiteTemplate";
 import { notFound } from "next/navigation";
 
@@ -16,11 +17,11 @@ async function requestPath(params: PageProps<"/[...slug]">["params"]) {
 }
 
 export async function generateMetadata({ params }: PageProps<"/[...slug]">) {
-  return pageMetadata(await requestPath(params));
+  return pageMetadata(await livePage(await requestPath(params)));
 }
 
 export default async function ContentPage({ params }: PageProps<"/[...slug]">) {
-  const page = getPage(await requestPath(params));
+  const page = await livePage(await requestPath(params));
   if (!page) notFound();
   return <SiteTemplate page={page} />;
 }

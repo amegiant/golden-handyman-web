@@ -1,3 +1,5 @@
+import { editedText, type PageEdits } from "./page-edits.ts";
+
 // Short introductions and scope summaries for the existing service pages.
 // Local versions keep their own city-specific heading, body and questions.
 export type ServiceBrief = {
@@ -513,8 +515,13 @@ const localBriefs: Record<string, ServiceBrief> = {
   },
 };
 
-export function serviceBrief(path: string): ServiceBrief {
+export function serviceBrief(path: string, edits?: PageEdits): ServiceBrief {
   const brief = localBriefs[path] ?? briefs[path.split("/").at(-2)!];
   if (!brief) throw new Error("Missing service introduction for " + path);
-  return brief;
+  if (!edits) return brief;
+  const { intro, included, estimate } = brief;
+  return {
+    intro: editedText(intro, edits), included: included.map(text => editedText(text, edits)),
+    ...(estimate ? { estimate: { ...estimate, prompt: editedText(estimate.prompt, edits) } } : {}),
+  };
 }

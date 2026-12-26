@@ -1,5 +1,20 @@
 # A18 · Private drafts and reviewed publication
 
+## Edits from the CRM
+
+The owner edits pages in the CRM (Website: texts and photos). The files in `content/` stay the source of every page.
+A published edit names the text that it replaces, and `src/content/page-edits.ts` puts it in while the page is drawn,
+so no build is needed. An edit whose original text is gone from the file is left out.
+
+- `GET /api/page-copy` lists the pages, or the lines, questions and photos of one page. All of it is public already.
+- `scripts/start.ts` asks the CRM for changes every 20 seconds and draws only the changed pages again.
+  If the CRM does not answer, the pages stay as they are.
+- `/preview/` shows a draft inside the CRM only, for a key that changes with every save.
+- `/media/photo/<checksum>.webp` serves the photos that the owner uploaded in the CRM.
+- Before changing a line in `content/`, look whether the page has edits: `live` in `/api/page-copy?path=…` is not null.
+
+The rest of this page describes the earlier file-based editor. It stays off.
+
 Editing and publication are **disabled**. Keep them disabled at cutover. Wait at least two to three weeks after switching the domain, check stability and obtain Tim's separate decision. Automatic related links remain independently disabled. This change creates no user account, secret, publication, live service or automation.
 
 ## What changes and when

@@ -4,7 +4,7 @@ import type { feedTags } from "./feed-tags";
 import { isAreaPage } from "./local-work";
 import { photoScope } from "./photos/catalog";
 
-type Feed = keyof typeof feedTags;
+type Feed = Exclude<keyof typeof feedTags, "pages">;
 let consumers: Record<Feed, string[]> | undefined;
 
 // The build has no CRM credentials. Before the first runtime render the page
