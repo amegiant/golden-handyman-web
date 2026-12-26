@@ -47,10 +47,20 @@ export async function draftPage(path: string, key: string, transport = fetch) {
   if (edits?.path === path) return withEdits(page, edits);
 }
 
+// A photo never changes under its id. Keep the last few, so visitors do not
+// make the CRM read them again.
+const photos = new Map<string, Buffer>();
+
 export async function editedPhotoBytes(id: string, transport = fetch) {
   if (!/^[a-f0-9]{64}$/.test(id)) return;
+  const kept = photos.get(id);
+  if (kept) return kept;
   const raw = await privateRead("page-photos/" + id, transport, 1024 * 1024);
-  if (record(raw) && typeof raw.webp === "string") return Buffer.from(raw.webp, "base64");
+  if (!record(raw) || typeof raw.webp !== "string") return;
+  const bytes = Buffer.from(raw.webp, "base64");
+  if (photos.size >= 40) photos.delete(photos.keys().next().value!);
+  photos.set(id, bytes);
+  return bytes;
 }
 
 // What this process last showed. A new process has not told its page cache

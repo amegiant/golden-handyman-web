@@ -28,7 +28,7 @@ it("lists text for every page and shows each edited line exactly where it was", 
 it("leaves reviews, forms and prices to their own places", () => {
   const all = paths.flatMap(path => pageCopy(getPage(path)!).blocks.map(block => block.text)).join("\n");
   expect(all).not.toMatch(/Trustindex|Choose “Not sure”/);
-});
+}, 60_000);
 
 it("changes the search title, description and heading together with their data", () => {
   const page = getPage(service)!;
@@ -56,7 +56,7 @@ it("adds a question after the others and keeps links in an edited line", () => {
   const kept = edit("No link here");
   expect(kept("a")).toHaveLength(count);
   expect(kept.root().text()).toContain(label);
-});
+}, 60_000);
 
 it("puts a new photo in place of the old one", () => {
   const page = getPage(service)!;

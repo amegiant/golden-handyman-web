@@ -70,7 +70,7 @@ it("draws again only the pages whose published edits changed", async () => {
     return vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
   };
   answer(item("/about/", "a1"), item("/contact/", "c1"));
-  expect(await refreshed()).toEqual(["/about/", "/contact/", "/sitemap_index.xml", "/page-sitemap.xml"]);
+  expect(await refreshed()).toEqual(["/about/", "/contact/", "/sitemap_index.xml/", "/page-sitemap.xml/"]);
   expect(revalidateTag).toHaveBeenCalledExactlyOnceWith("site-pages", { expire: 0 });
   answer(item("/about/", "a1"), item("/contact/", "c1"));
   expect(await refreshed()).toEqual([]);
@@ -78,7 +78,7 @@ it("draws again only the pages whose published edits changed", async () => {
   vi.mocked(fetch).mockResolvedValueOnce(new Response(null, { status: 503 }));
   expect(await refreshed()).toEqual([]);
   answer(item("/contact/", "c2"));
-  expect(await refreshed()).toEqual(["/contact/", "/about/", "/sitemap_index.xml", "/page-sitemap.xml"]);
+  expect(await refreshed()).toEqual(["/contact/", "/about/", "/sitemap_index.xml/", "/page-sitemap.xml/"]);
 });
 
 it("leaves both caches alone on unauthorized and malformed requests", async () => {

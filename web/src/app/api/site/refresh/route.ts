@@ -28,7 +28,7 @@ export async function POST(request: Request) {
     const changed = await changedPages();
     if (changed.length) revalidateTag(feedTags.pages, { expire: 0 });
     for (const path of changed) revalidatePath(path);
-    for (const file of new Set(["sitemap_index.xml", ...changed.map(mapFor)])) if (changed.length) revalidatePath("/" + file);
+    if (changed.length) for (const file of new Set(["sitemap_index.xml", ...changed.map(mapFor)])) revalidatePath("/" + file + "/");
     return privateReply(200, "OK");
   }
   revalidateTag(feedTags[name], { expire: 0 });
