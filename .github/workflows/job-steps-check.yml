@@ -1,0 +1,81 @@
+name: Checks and pictures of the job steps (temporary)
+on:
+  push:
+    branches: [job-steps-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup
+        run: |
+          curl -fsSL https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz | sudo tar -xJ --strip-components=1 -C /usr/local
+          sudo corepack enable
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+      - run: pnpm lint
+      - run: pnpm typecheck
+        if: always()
+      - run: pnpm test
+        if: always()
+      - run: pnpm build
+        if: always()
+      - name: Pictures
+        if: always()
+        run: |
+          (LEAD_MODE=demo CRM_PUBLIC_READS=off LISTEN_HOST=127.0.0.1 node scripts/start.ts --port 3100 >/dev/null 2>&1 &)
+          sleep 8
+          mkdir -p shots
+          cat > shots.mjs <<'S'
+          import { chromium } from "@playwright/test";
+          import { readFileSync } from "node:fs";
+          const origin = "http://127.0.0.1:3100";
+          const browser = await chromium.launch();
+          const pages = {
+            deck: "/services/outdoor-repairs-installations/deck-repair-painting-staining/", furniture: "/services/assembly-home-safety/furniture-assembly/",
+            disposal: "/services/plumbing-fixtures/garbage-disposal-installation/", dishwasher: "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+            floor: "/services/handyman-repairs/laminate-lvp-installation/",
+          };
+          for (const [width, height] of [[390, 844], [1440, 900]]) {
+            const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
+            for (const [name, path] of Object.entries(pages)) {
+              await page.goto(origin + path, { waitUntil: "networkidle" });
+              await page.locator(".service-intro").screenshot({ path: `shots/${name}-${width}-top.jpg`, type: "jpeg", quality: 60 });
+              const last = page.locator(".service-faq details").nth(-4);
+              await last.locator("summary").click();
+              const from = await page.locator(".service-steps").boundingBox(), to = await page.locator(".service-faq").boundingBox();
+              const top = from.y + await page.evaluate(() => scrollY), bottom = to.y + to.height + await page.evaluate(() => scrollY);
+              await page.screenshot({ path: `shots/${name}-${width}.jpg`, type: "jpeg", quality: 60, fullPage: true, clip: { x: 0, y: top, width, height: bottom - top } });
+              console.log("WIDE", name, width, await page.evaluate(() => document.documentElement.scrollWidth));
+            }
+            await page.close();
+          }
+          const paths = JSON.parse(readFileSync("content/paths.json", "utf8"));
+          let badge = 0; const bad = [], days = [];
+          for (const path of paths) {
+            const html = await (await fetch(origin + path)).text();
+            if (html.includes('class="service-page"')) html.includes('<span class="trust-fact">Guarantee up to 1 year</span>') ? badge++ : bad.push(path);
+            const count = html.replace(/<script[\s\S]*?<\/script>/g, "").split("up to 180 days").length - 1;
+            if (count) days.push(path + " " + count);
+          }
+          console.log("BADGE", badge, "BAD", bad, "180 DAYS", days);
+          await browser.close();
+          process.exitCode = bad.length || badge !== 123 ? 1 : 0;
+          S
+          node shots.mjs
+          pkill -f 'port 3100' || true
+      - name: Pictures as text
+        if: always()
+        run: |
+          for f in shots/*.jpg; do echo "PIC $(basename $f)"; base64 -w 4000 "$f" | sed 's/^/B64 /'; echo "END"; done
+      - name: Browser tests
+        if: always()
+        run: pnpm exec playwright test
