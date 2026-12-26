@@ -3,6 +3,8 @@ import { revalidatePath, revalidateTag } from "next/cache";
 import { privateReply } from "@/server/admin/access";
 import { bounded, siteConnection } from "@/server/site-api";
 import { feedTags } from "@/server/feed-tags";
+import { changedPages } from "@/server/page-edits";
+import { mapFor } from "@/lib/sitemaps";
 import { refreshPages } from "@/server/refresh-pages";
 
 export const runtime = "nodejs";
@@ -21,6 +23,14 @@ export async function POST(request: Request) {
     if (!empty) return privateReply(400);
   }
   const name = feed as keyof typeof feedTags;
+  if (name === "pages") {
+    // start.ts asks twice a minute. Only a page whose edits changed is drawn again.
+    const changed = await changedPages();
+    if (changed.length) revalidateTag(feedTags.pages, { expire: 0 });
+    for (const path of changed) revalidatePath(path);
+    if (changed.length) for (const file of new Set(["sitemap_index.xml", ...changed.map(mapFor)])) revalidatePath("/" + file + "/");
+    return privateReply(200, "OK");
+  }
   revalidateTag(feedTags[name], { expire: 0 });
   for (const path of refreshPages(name)) revalidatePath(path);
   // The guide for AI assistants quotes the same prices.

@@ -1,5 +1,6 @@
 import type { SitePage } from "./types";
 import type { VisiblePicture } from "@/server/photos/image";
+import { photoAddress, type PageEdits } from "./page-edits.ts";
 
 export type ProjectPhoto = {
   src: string;
@@ -8,7 +9,7 @@ export type ProjectPhoto = {
   alt: string;
   position?: string;
   id?: string;
-  source?: VisiblePicture["source"];
+  source?: VisiblePicture["source"] | "edit";
 };
 
 function shot(file: string, category: string, caption: string, alt: string, position?: string, id?: string): ProjectPhoto {
@@ -213,12 +214,20 @@ export function projectCategory(service: string, label: string) {
   return first && photos.every(p => p.category === first.category) ? first.category : label;
 }
 
-export function portfolio(page: Pick<SitePage, "path" | "kind">, approved: VisiblePicture[] = []): ProjectPhoto[] {
+/** The owner's own photo in place of one on this page. */
+export function editedPhoto(photo: ProjectPhoto, edits?: PageEdits): ProjectPhoto {
+  const change = edits?.photos.find(({ was }) => was === photo.src);
+  if (!change) return photo;
+  const { id, category } = photo;
+  return { id, category, src: photoAddress(change.id), alt: change.alt, caption: change.alt, source: "edit" };
+}
+
+export function portfolio(page: Pick<SitePage, "path" | "kind" | "edits">, approved: VisiblePicture[] = []): ProjectPhoto[] {
   const gallery = page.kind === "gallery";
   const slug = page.path.split("/").at(-2)!;
   const originals = gallery ? projectOriginals.filter(item => !serviceOnly.has(item)) :
     page.kind === "city-service" ? [] : examples[slug] ?? [];
   const fresh = approved.map(item => ({ ...item, category: item.category ?? "Recent work" }));
-  const photos = [...fresh, ...originals];
+  const photos = [...fresh, ...originals].map(photo => editedPhoto(photo, page.edits));
   return gallery ? photos : photos.slice(0, 6);
 }

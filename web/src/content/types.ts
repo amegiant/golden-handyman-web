@@ -28,6 +28,8 @@ export interface SitePage {
   css: string;
   body: string;
   published?: string;
+  /** Published in the CRM without a new build. */
+  edits?: import("./page-edits").PageEdits;
   editorial?: { h1: string | null; faq: Question[]; modified: string };
 }
 

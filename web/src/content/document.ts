@@ -8,6 +8,7 @@ import { prepareUsability } from "./usability.ts";
 import { placeIcons } from "./icons.ts";
 import { compact, questionFields, visibleQuestions } from "./questions.ts";
 import { EditorialError } from "./revisions.ts";
+import { applyEdits } from "./page-edits.ts";
 
 // Only plain text is editable. Keep the targets and labels of existing
 // anchors and never parse an editor field as markup.
@@ -118,6 +119,7 @@ export function prepareDocument(page: SitePage) {
   $('a[href^="https://"]').each((_, el) => {
     if (!el.attribs.href!.startsWith(business.origin + "/")) $(el).attr({ target: "_blank", rel: "noopener noreferrer" });
   });
+  if (page.edits) applyEdits($, page.edits);
   if (page.editorial) renderEdits($, page.editorial);
   placeIcons($, page);
   return $;

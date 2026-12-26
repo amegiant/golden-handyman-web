@@ -26,9 +26,9 @@ describe.each(paths)("%s", path => {
   const page = getPage(path)!;
   it("resolves internal navigation, media and metadata", () => {
     expect(page.path).toMatch(/^\/(?:[^/]+\/)*$/);
-    expect(pageMetadata(path).title).toBe(page.title);
-    expect(pageMetadata(path).alternates?.canonical).toBe(page.canonical);
-    expect(pageMetadata(path).robots).toBe(page.robots);
+    expect(pageMetadata(getPage(path)).title).toBe(page.title);
+    expect(pageMetadata(getPage(path)).alternates?.canonical).toBe(page.canonical);
+    expect(pageMetadata(getPage(path)).robots).toBe(page.robots);
     for (const link of page.crumbs) {
       expect(getPage(link.href), link.href).toBeDefined();
     }

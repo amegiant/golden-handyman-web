@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { business } from "@/config/business";
-import { portfolio, team } from "@/content/portfolio";
+import { editedPhoto, portfolio, team } from "@/content/portfolio";
 import { serviceBrief } from "@/content/service-briefs";
 import { type serviceLayout, cityLinks, locationGuides } from "@/content/service-layout";
 import { questionIcon, serviceIcon } from "@/content/icons";
@@ -86,7 +86,7 @@ function Areas({ page }: { page: SitePage }) {
 }
 
 export function ServicePage({ page, data, pictures, reviews, work, price, repair, priceNote }: Props) {
-  const brief = serviceBrief(page.path);
+  const brief = serviceBrief(page.path, page.edits);
   const projects = portfolio(page, pictures);
   const quotes = reviewsFor(page.path);
   const bookable = isService(page.kind);
@@ -122,7 +122,7 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
             {projects.length ? <h2 id={data.photo?.id}>{data.photo?.text ?? "Our work"}</h2> : <h2>Our team</h2>}
             <Link href="/gallery/" prefetch={false}>{projects.length ? "Gallery" : "All projects"} <Arrow /></Link>
           </div>
-          <WorkGallery photos={projects.length ? projects : [team]} />
+          <WorkGallery photos={projects.length ? projects : [editedPhoto(team, page.edits)]} />
         </div>
       </div>
 

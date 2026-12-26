@@ -73,10 +73,20 @@ const server = createServer(async (req, res) => {
 });
 server.listen(port, hostname, () => console.log("Ready in production mode on port " + port));
 
+// The owner publishes page edits in the CRM. Nothing outside can reach the
+// refresh route, so this server asks for changes itself.
+const refreshSecret = process.env.SITE_REFRESH_SECRET ?? "";
+const checkEdits = process.env.CRM_PUBLIC_READS === "enabled" && refreshSecret.length >= 32 ? setInterval(() => {
+  void fetch("http://127.0.0.1:" + port + "/api/site/refresh?feed=pages", {
+    method: "POST", headers: { "x-site-refresh": refreshSecret }, signal: AbortSignal.timeout(10_000),
+  }).then(response => response.body?.cancel()).catch(() => undefined);
+}, 20_000) : undefined;
+
 let closing = false;
 async function close() {
   if (closing) return;
   closing = true;
+  clearInterval(checkEdits);
   await new Promise<void>(resolve => server.close(() => resolve()));
   await new Promise<void>(resolve => renderer.close(() => resolve()));
   await app.close();

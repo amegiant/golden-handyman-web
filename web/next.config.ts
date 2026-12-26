@@ -21,8 +21,17 @@ const config: NextConfig = {
         { key: "Cache-Control", value: "private, no-store" },
       ],
     }));
-    if (process.env.SITE_ENV === "production") return privateRoutes;
-    return [...privateRoutes, {
+    // Only the CRM may show an unpublished page, inside its own window.
+    const preview = {
+      source: "/preview/:path*", headers: [
+        { key: "X-Robots-Tag", value: "noindex" },
+        { key: "Content-Security-Policy", value: "frame-ancestors https://crm.golden-handyman.com" },
+        { key: "Referrer-Policy", value: "no-referrer" },
+        { key: "Cache-Control", value: "private, no-store" },
+      ],
+    };
+    if (process.env.SITE_ENV === "production") return [...privateRoutes, preview];
+    return [...privateRoutes, preview, {
       source: "/:path*",
       headers: [{ key: "X-Robots-Tag", value: "noindex" }],
     }];
