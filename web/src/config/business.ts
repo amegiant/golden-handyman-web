@@ -2,7 +2,8 @@
 const phone = "302-858-9771";
 const number = "+1" + phone.replace(/\D/g, "");
 const googleMaps = "https://www.google.com/maps?cid=8763453059152999722";
-// General pages name the longest guarantee. Service pages keep the terms for small jobs.
+// The owner chose the longest guarantee for the facts block of every page on December 26, 2026.
+// Answers name the terms for small and large jobs.
 const warranty = {
   general: "up to 1 year", maximum: "up to 180 days", duration: "30 to 180 days", large: "180 days to 1 year",
 } as const;

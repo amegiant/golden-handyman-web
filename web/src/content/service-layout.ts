@@ -166,6 +166,17 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
       paragraph.remove();
     }
   }
+  // The steps of this job stand in the open, under the general three.
+  let job: { id?: string; title: string; steps: string[] } | undefined;
+  const block = $(".gh-job-steps").first();
+  if (block.length) {
+    const title = block.find("h2").first();
+    job = {
+      id: title.attr("id"), title: compact(title.text()),
+      steps: block.find("li").toArray().map(item => compact($(item).text())),
+    };
+    block.remove();
+  }
   splitLongCopy($);
   const questions = questionFields($).map(({ prompt, paragraph, question }) => {
     const row = { question, id: prompt.attr("id"), html: paragraph.html() ?? "" };
@@ -236,5 +247,5 @@ export function serviceLayout($: CheerioAPI, page: SitePage) {
     const node = $(el);
     if (!node.attr("id") && !compact(node.text()) && !node.find("img,svg,[id]").length) node.remove();
   }
-  return { h1, links, review, form, photo, photoAnchor, faq, questions, tip, notes: $.root().html() ?? "" };
+  return { h1, links, review, form, photo, photoAnchor, faq, questions, tip, job, notes: $.root().html() ?? "" };
 }

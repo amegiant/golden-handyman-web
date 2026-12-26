@@ -174,6 +174,22 @@
     {
       "question": "Can one request cover furniture from different stores?",
       "answer": "Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
+    },
+    {
+      "question": "Do all the boxes need to be there before the visit?",
+      "answer": "Yes. One product can come in several boxes, and a missing one can stop the build."
+    },
+    {
+      "question": "Can you put furniture back together after a move?",
+      "answer": "Yes. Send photos and tell us if the rails, supports and bolts are all there."
+    },
+    {
+      "question": "What if I lost the instructions?",
+      "answer": "Send a photo of the model label or of the piece itself. That helps us identify it before we agree on the work."
+    },
+    {
+      "question": "Do you assemble office furniture?",
+      "answer": "Yes. We assemble desks, chairs and storage at homes and offices. Tell us about building access and the number of pieces."
     }
   ],
   "schema": [
@@ -193,7 +209,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/media/desk-detail.webp",
       "datePublished": "2026-10-09T05:18:18+00:00",
-      "dateModified": "2026-12-23T18:00:00+00:00",
+      "dateModified": "2026-12-26T09:00:00+00:00",
       "description": "Flat-pack furniture assembly in Denver for beds, desks, storage and patio sets. Send product links, quantities and access details for a project estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/assembly-home-safety/furniture-assembly/#breadcrumb"
@@ -473,6 +489,38 @@
             "@type": "Answer",
             "text": "Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Do all the boxes need to be there before the visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. One product can come in several boxes, and a missing one can stop the build."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you put furniture back together after a move?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send photos and tell us if the rails, supports and bolts are all there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I lost the instructions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send a photo of the model label or of the piece itself. That helps us identify it before we agree on the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you assemble office furniture?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We assemble desks, chairs and storage at homes and offices. Tell us about building access and the number of pieces."
+          }
         }
       ]
     }
@@ -516,6 +564,9 @@
 <p>Tell us if the item should be anchored to the wall or if there are stairs or tight doorways. Several pieces can be listed in one request.</p>
 <p>We assemble furniture in Denver and the surrounding metro area. Include your ZIP code with your request.</p>
 </section>
+<section class="gh-job-steps"><h2 id="how-the-job-goes">How furniture assembly goes</h2>
+<ol><li>You send the product links, the number of pieces and the rooms they go in.</li><li>We give you one price for the whole list before we start.</li><li>Before the visit, you check that every box has arrived.</li><li>We build each piece with its own instructions and hardware. Large pieces are planned around the spot where they will stand.</li><li>If you asked for wall anchoring, we do it as agreed in the estimate.</li><li>At the end we check the doors and drawers and put the empty boxes in one place.</li></ol>
+</section>
 <h2 id="gh-topic-1987-7">Furniture Assembly questions</h2>
 <h3>Does assembly include moving furniture or removing packaging?</h3>
 <p>Tell us whether boxes need moving to another room or floor, whether existing furniture must be moved, and what you want done with the packaging. These tasks are not assumed to be included in assembly; list them before the scope and price are agreed.</p>
@@ -539,6 +590,14 @@
 <p>Anti-tip anchoring is a separate part of the scope to discuss. Tell us which furniture needs securing, its final position and whether the supplied kit is available. Follow the product’s anchoring instructions; a fully assembled item may still need to be secured before use.</p>
 <h3>Can one request cover furniture from different stores?</h3>
 <p>Yes. List each product or model link, quantity and assembly condition in Project details. Include where the boxes are and where each finished item will go. The products and access determine the work and timing; we will agree on the scope before arranging a visit.</p>
+<h3>Do all the boxes need to be there before the visit?</h3>
+<p>Yes. One product can come in several boxes, and a missing one can stop the build.</p>
+<h3>Can you put furniture back together after a move?</h3>
+<p>Yes. Send photos and tell us if the rails, supports and bolts are all there.</p>
+<h3>What if I lost the instructions?</h3>
+<p>Send a photo of the model label or of the piece itself. That helps us identify it before we agree on the work.</p>
+<h3>Do you assemble office furniture?</h3>
+<p>Yes. We assemble desks, chairs and storage at homes and offices. Tell us about building access and the number of pieces.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>

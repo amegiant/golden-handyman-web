@@ -109,7 +109,7 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
             <a className="button gh-request" href="#request-estimate">Request an estimate</a>
             {bookable && <div className="enhance" data-price-root><BookingLink /></div>}
           </div>
-          <Trust compact guarantee={business.warranty.maximum} />
+          <Trust compact />
         </header>
 
         <section className="service-scope">
@@ -151,6 +151,13 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
           <h2>How it works</h2>
           <ol>{steps.map(([icon, title, copy]) => <li key={title}><RoundIcon name={icon} /><h3>{title}</h3><p>{copy}</p></li>)}</ol>
         </section>
+
+        {data.job && (
+          <section className="service-job" aria-labelledby={data.job.id}>
+            <h2 id={data.job.id}>{data.job.title}</h2>
+            <ol>{data.job.steps.map(text => <li key={text}>{text}</li>)}</ol>
+          </section>
+        )}
 
         <section className="service-faq" aria-label="Frequently asked questions">
           <h2 id={data.faq?.id}>{data.faq?.text ?? "Frequently asked questions"}</h2>

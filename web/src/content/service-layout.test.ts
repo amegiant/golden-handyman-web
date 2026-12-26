@@ -45,6 +45,26 @@ it("preserves every question and links to existing services and cities across th
   }
 }, 60_000);
 
+it("shows the steps of the job in the open on the five pages which have them", () => {
+  const found = paths.flatMap(path => {
+    const page = getPage(path)!;
+    if (!usesServiceLayout(page.kind)) return [];
+    const { job, notes, questions } = serviceLayout(prepareDocument(page), page);
+    if (!job) return [];
+    expect(job.id, path).toBe("how-the-job-goes");
+    expect(notes, path).not.toContain(job.title);
+    expect(notes, path).not.toContain(job.steps[0]);
+    return [[path.split("/").at(-2), job.title, job.steps.length, questions.at(-4)!.question]];
+  });
+  expect(found.toSorted()).toEqual([
+    ["deck-repair-painting-staining", "How a deck project goes", 6, "Do you repair the boards before staining?"],
+    ["dishwasher-installation", "How a dishwasher installation goes", 6, "Does the new dishwasher need to be delivered before the visit?"],
+    ["furniture-assembly", "How furniture assembly goes", 6, "Do all the boxes need to be there before the visit?"],
+    ["garbage-disposal-installation", "How a disposal replacement goes", 6, "My disposal hums or leaks. Should I repair or replace it?"],
+    ["laminate-lvp-installation", "How a flooring installation goes", 5, "Do you remove the old floor?"],
+  ]);
+}, 15_000);
+
 it("keeps the approved team image distinct from genuine service and city work", () => {
   expect(team.src).toBe("/media/tim-golden-hands-hero-1672-1024x576.webp");
   expect(team.caption).toBe("Tim Golden Hands team, Denver");

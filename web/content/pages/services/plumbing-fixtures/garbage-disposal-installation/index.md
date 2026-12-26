@@ -124,6 +124,22 @@
     {
       "question": "Is this a disposal repair or a drain-clearing service?",
       "answer": "This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation."
+    },
+    {
+      "question": "My disposal hums or leaks. Should I repair or replace it?",
+      "answer": "It depends on the cause. Send the model and tell us what it does. Repairs start at $145, and a replacement is a flat $165 when no new pipes are needed."
+    },
+    {
+      "question": "Should I take the old disposal out before you come?",
+      "answer": "No, leave it connected. Just empty the cabinet under the sink and keep the new unit and its parts together."
+    },
+    {
+      "question": "What if my dishwasher drains through the disposal?",
+      "answer": "Tell us in your request. We check that connection together with the new model."
+    },
+    {
+      "question": "Can you install an air switch on the countertop?",
+      "answer": "We have done this together with a disposal replacement in Centennial. Tell us if you already have a switch. New outlets and wiring are not included."
     }
   ],
   "schema": [
@@ -143,7 +159,7 @@
       },
       "thumbnailUrl": "https://golden-handyman.com/wp-content/uploads/2026/12/tim-golden-hands-hero-1672.jpg",
       "datePublished": "2026-10-09T06:11:57+00:00",
-      "dateModified": "2026-12-23T18:00:00+00:00",
+      "dateModified": "2026-12-26T09:00:00+00:00",
       "description": "Replacing a garbage disposal in Denver or adding one for the first time? Send the model and an under-sink photo for a fit review and estimate.",
       "breadcrumb": {
         "@id": "https://golden-handyman.com/services/plumbing-fixtures/garbage-disposal-installation/#breadcrumb"
@@ -431,6 +447,38 @@
             "@type": "Answer",
             "text": "This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "My disposal hums or leaks. Should I repair or replace it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the cause. Send the model and tell us what it does. Repairs start at $145, and a replacement is a flat $165 when no new pipes are needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I take the old disposal out before you come?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, leave it connected. Just empty the cabinet under the sink and keep the new unit and its parts together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if my dishwasher drains through the disposal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tell us in your request. We check that connection together with the new model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you install an air switch on the countertop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We have done this together with a disposal replacement in Centennial. Tell us if you already have a switch. New outlets and wiring are not included."
+          }
         }
       ]
     }
@@ -476,6 +524,9 @@
 <p>A new installation, where there has never been a disposal, needs a review of the sink opening, the space below, the drainage and the existing power. Wiring, new outlets and circuit changes are outside the offered scope, and we tell you if the location is not ready.</p>
 <p>We install and replace garbage disposals in Denver and nearby cities such as <a href="/handyman-golden/">Golden</a>. Include your ZIP code and we review the setup before confirming the work.</p>
 </section>
+<section class="gh-job-steps"><h2 id="how-the-job-goes">How a disposal replacement goes</h2>
+<ol><li>You send the old and new models and a photo of the space under the sink.</li><li>We check the sink mount, the space, the drain, the dishwasher connection and the existing power.</li><li>You get the price before we start. Replacing a disposal is a flat $165 when no new pipes are needed.</li><li>We take out the old unit if that is part of the estimate, and fit the new one.</li><li>We connect it to the drain and to the existing power.</li><li>We run the water and check for leaks.</li></ol>
+</section>
 <h2 id="gh-topic-2061-8">Garbage disposal installation and replacement questions</h2>
 <div class="gh-added-faq"><h3>How much does Garbage Disposal Installation cost in Denver?</h3>
 <p>Replacing an old unit with one that fits the same mount is the simple case. A first-time installation needs a look at the drain and the power. We confirm the price before we start.</p>
@@ -499,6 +550,14 @@
 <p>Mention the new installation in Project details. We first review the sink opening, space, drainage and existing power. A new location is not automatically ready for a disposal; new wiring, outlets or circuits and replacement of main water or sewer lines are outside this service.</p>
 <h3>Is this a disposal repair or a drain-clearing service?</h3>
 <p>This page covers installation or replacement of an agreed compatible unit. Describe any humming, leakage or slow drainage, but do not assume that a new disposal will resolve those symptoms. A minor sink drain problem can be reviewed separately; a main sewer blockage is not included in disposal installation.</p>
+<h3>My disposal hums or leaks. Should I repair or replace it?</h3>
+<p>It depends on the cause. Send the model and tell us what it does. Repairs start at $145, and a replacement is a flat $165 when no new pipes are needed.</p>
+<h3>Should I take the old disposal out before you come?</h3>
+<p>No, leave it connected. Just empty the cabinet under the sink and keep the new unit and its parts together.</p>
+<h3>What if my dishwasher drains through the disposal?</h3>
+<p>Tell us in your request. We check that connection together with the new model.</p>
+<h3>Can you install an air switch on the countertop?</h3>
+<p>We have done this together with a disposal replacement in Centennial. Tell us if you already have a switch. New outlets and wiring are not included.</p>
 <section id="gh-google-reviews" class="gh-google-reviews gh-google-reviews-service" aria-labelledby="gh-google-reviews-title"><h2 id="gh-google-reviews-title">What our customers say on Google</h2>
 <div class="slot-reviews"></div> <p class="gh-google-reviews-link"><a href="https://www.google.com/maps" rel="noopener noreferrer">See all reviews on Google <span aria-hidden="true">↗</span></a></p>
 </section>
