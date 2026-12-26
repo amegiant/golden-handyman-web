@@ -118,7 +118,8 @@ it("keeps all 188 originals and can compose a future edit for each public templa
   // Nine section overviews gained three questions each. Four redundant
   // variants of the same price question are now answered once.
   // The five city pages added on December 25, 2026 answer three questions each.
-  expect(pairs).toBe(1345 + 9 * 3 - 4 + 1 + 5 * 3);
+  // Five service pages gained four questions each on December 26, 2026.
+  expect(pairs).toBe(1345 + 9 * 3 - 4 + 1 + 5 * 3 + 5 * 4);
 }, 55_000);
 
 it("keeps drafts private, rejects stale tabs and exports only minimal changes", async () => {
