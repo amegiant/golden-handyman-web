@@ -40,8 +40,7 @@ export function getPage(path: string) {
   return editedPage(parseDocument(readFileSync(file, "utf8"), path), publications);
 }
 
-export function pageMetadata(path: string): Metadata {
-  const page = getPage(path);
+export function pageMetadata(page?: SitePage): Metadata {
   if (!page) return {};
   return {
     title: page.title,

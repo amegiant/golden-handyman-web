@@ -45,7 +45,7 @@ const examples: Record<string, (keyof typeof feedTags)[]> = {
   "/contact/": [],
 };
 
-it.each(Object.keys(feedTags) as (keyof typeof feedTags)[])("expires %s and its prerendered readers without fetching", async feed => {
+it.each(Object.keys(feedTags).filter(feed => feed !== "pages") as (keyof typeof feedTags)[])("expires %s and its prerendered readers without fetching", async feed => {
   expect((await send("feed=" + feed)).status).toBe(200);
   expect(revalidateTag).toHaveBeenCalledExactlyOnceWith(feedTags[feed], { expire: 0 });
   const calls = vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
@@ -57,6 +57,28 @@ it.each(Object.keys(feedTags) as (keyof typeof feedTags)[])("expires %s and its 
     expect(refreshed.includes(path), path).toBe(feeds.includes(feed));
   }
   expect(fetch).not.toHaveBeenCalled();
+});
+
+it("draws again only the pages whose published edits changed", async () => {
+  const item = (path: string, version: string) => ({
+    path, version, modified: "2026-12-26T09:00:00.000Z", title: "Edited", description: null, texts: [], faq: [], photos: [],
+  });
+  const answer = (...items: unknown[]) => vi.mocked(fetch).mockResolvedValueOnce(Response.json({ items }));
+  const refreshed = async () => {
+    vi.mocked(revalidatePath).mockClear();
+    expect((await send("feed=pages")).status).toBe(200);
+    return vi.mocked(revalidatePath).mock.calls.map(([path]) => path);
+  };
+  answer(item("/about/", "a1"), item("/contact/", "c1"));
+  expect(await refreshed()).toEqual(["/about/", "/contact/", "/sitemap_index.xml", "/page-sitemap.xml"]);
+  expect(revalidateTag).toHaveBeenCalledExactlyOnceWith("site-pages", { expire: 0 });
+  answer(item("/about/", "a1"), item("/contact/", "c1"));
+  expect(await refreshed()).toEqual([]);
+  // The CRM does not answer: the edits stay on the site.
+  vi.mocked(fetch).mockResolvedValueOnce(new Response(null, { status: 503 }));
+  expect(await refreshed()).toEqual([]);
+  answer(item("/contact/", "c2"));
+  expect(await refreshed()).toEqual(["/contact/", "/about/", "/sitemap_index.xml", "/page-sitemap.xml"]);
 });
 
 it("leaves both caches alone on unauthorized and malformed requests", async () => {
