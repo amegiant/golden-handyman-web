@@ -3,7 +3,7 @@ import { load } from "cheerio";
 import { prepareDocument } from "./document";
 import { getPage, paths } from "./pages";
 import { pageCopy } from "./page-copy";
-import { pageEdits, withEdits, type PageEdits } from "./page-edits";
+import { applyEdits, pageEdits, withEdits, type PageEdits } from "./page-edits";
 import { visibleQuestions } from "./questions";
 
 const base: PageEdits = {
@@ -57,6 +57,25 @@ it("adds a question after the others and keeps links in an edited line", () => {
   expect(kept("a")).toHaveLength(count);
   expect(kept.root().text()).toContain(label);
 }, 60_000);
+
+it("keeps bold words bold when only a part of them changes", () => {
+  const was = "Insured · Guarantee up to 180 days, see terms.";
+  const html = (now: string) => {
+    const $ = load('<p><strong>Insured · Guarantee up to <em>180 days</em></strong>, see <a href="/terms/">terms</a>.</p>', null, false);
+    applyEdits($, { ...base, texts: [{ was, now }] });
+    return $.html();
+  };
+  expect(html("Insured · Guarantee up to 1 year, see terms."))
+    .toBe('<p><strong>Insured · Guarantee up to <em>1 year</em></strong>, see <a href="/terms/">terms</a>.</p>');
+  expect(html("Bonded · Guarantee up to 180 days, see terms."))
+    .toBe('<p><strong>Bonded · Guarantee up to <em>180 days</em></strong>, see <a href="/terms/">terms</a>.</p>');
+  // Words outside the bold part stay plain, and a link is never reworded.
+  expect(html("Insured · Guarantee up to 180 days, read terms."))
+    .toBe('<p><strong>Insured · Guarantee up to <em>180 days</em></strong>, read <a href="/terms/">terms</a>.</p>');
+  expect(html("Insured · Guarantee up to 180 days, see rules.")).toContain('see <a href="/terms/">terms</a>.');
+  // A line written anew has no words to keep.
+  expect(html("New words before terms.")).toBe('<p>New words before <a href="/terms/">terms</a>.</p>');
+});
 
 it("puts a new photo in place of the old one", () => {
   const page = getPage(service)!;
