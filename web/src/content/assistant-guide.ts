@@ -1,6 +1,6 @@
 import { business } from "@/config/business";
 import groups from "@/config/service-menu.json";
-import { money, type ServicePrices } from "@/lib/service-price";
+import { withAmounts, type ServicePrices } from "@/lib/service-price";
 import { serviceCities } from "./service-cities";
 
 const link = (name: string, path: string) => "- [" + name + "](" + business.origin + path + ")";
@@ -26,16 +26,6 @@ const priceLines: ((amount: Amount) => string)[] = [
 ];
 const minimumLine = (amount: Amount) => "Labor only unless noted. The minimum for a visit is " +
   amount("/services/handyman-repairs/picture-hanging/", "minimumCents") + ", and several small tasks can be combined in one visit.";
-
-function withAmounts(line: (amount: Amount) => string, prices?: ServicePrices) {
-  let complete = true;
-  const text = line((key, field = "fromCents") => {
-    const cents = prices?.get(key)?.[field];
-    if (!cents) complete = false;
-    return cents ? money(cents) : "";
-  });
-  return complete ? text : undefined;
-}
 
 /** The plain-text guide for AI assistants at /llms.txt. The owner approved its words on December 24, 2026. */
 export function assistantGuide(prices?: ServicePrices) {

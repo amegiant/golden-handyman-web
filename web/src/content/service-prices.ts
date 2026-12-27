@@ -1,6 +1,5 @@
 import type { CheerioAPI } from "cheerio";
-import type { ServicePrice, ServicePrices } from "../lib/service-price.ts";
-import { money } from "../lib/service-price.ts";
+import { money, withAmounts, type PriceField, type ServicePrice, type ServicePrices } from "../lib/service-price.ts";
 import type { SitePage } from "./types";
 
 const assembly = "/services/assembly-home-safety/";
@@ -42,8 +41,7 @@ export const repairPrice = (page: Pick<SitePage, "path">, prices?: ServicePrices
 
 // Lines under the price that need more than one amount. Each appears only
 // when the CRM holds every amount it mentions.
-type Field = "fromCents" | "toCents" | "averageCents" | "minimumCents";
-const notes: Record<string, (amount: (key: string, field?: Field) => string) => string> = {
+const notes: Record<string, (amount: (key: string, field?: PriceField) => string) => string> = {
   "/services/handyman-repairs/mirror-mounting/": amount => "Bathroom mirrors start at " + amount("bathroom-mirror") + ".",
   [plumbing + "toilet-repair-replacement/"]: amount =>
     "This is for a toilet repair. Toilet replacement starts at " + amount("toilet-replacement") +
@@ -64,16 +62,11 @@ const estimates: Record<string, string> = {
 export function priceNote(page: Pick<SitePage, "path" | "kind">, prices?: ServicePrices) {
   const path = pricePath(page, prices ?? new Map());
   if (estimates[path]) return estimates[path];
-  let complete = true;
-  const text = notes[path]?.((key, field = "fromCents") => {
-    const cents = prices?.get(key)?.[field];
-    if (!cents) complete = false;
-    return cents ? money(cents) : "";
-  });
-  return complete ? text : undefined;
+  const note = notes[path];
+  return note ? withAmounts(note, prices) : undefined;
 }
 
-type Quote = { amount: string; from: string; field: Field };
+type Quote = { amount: string; from: string; field: PriceField };
 const own = (amount: string): Quote => ({ amount, from: "", field: "fromCents" });
 
 // Every amount that a service page quotes in its text. The amount in the file

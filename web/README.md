@@ -1,5 +1,7 @@
 # Golden Handyman web
 
+[Code map and CRM connections](../docs/CODE-MAP.md) (in Russian).
+
 Run from `web/` using Node.js 24.5+ and pnpm 11.25.0. Use
 `pnpm install --frozen-lockfile` and `pnpm dev` for local development.
 After `pnpm build`, run `pnpm start` to include the public page optimizations.
