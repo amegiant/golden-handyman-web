@@ -4,8 +4,8 @@
 
 Compare the local captures for [an estimate](forms/estimate-390.png),
 [a booking request](forms/booking-390.png) and [a partnership request](../a12/partners-390.png).
-All three require email. A phone number is optional, and only a valid
-number enables replies by call or SMS. The captures use a simulated
+All three require email. A phone number is optional. The forms send
+Email as the reply preference. The captures use a simulated
 calendar and local form configuration. No form was submitted.
 
 The default is off. A disabled or incomplete installation returns HTTP 503 for submissions. No credentials, external messages or CRM calls are needed for these checks.
@@ -23,10 +23,9 @@ The automated checks include a file-backed SQLite restart, two workers claiming 
 ## Contact fields for website requests
 
 Every estimate, time request and partner inquiry requires one valid email
-address. A US phone number is optional. Email is the default reply preference.
-Call and SMS become available with a valid number and reset to Email if the
-number is cleared. The selected preference is saved with the request.
-Choosing it does not trigger a message.
+address. A US phone number is optional. The forms send a hidden `reply=Email`
+field even when a phone number is provided. The API also accepts Call or SMS
+with a valid phone number. Saving a preference does not trigger a message.
 
 Use `email`, optional `phone` and `reply` (Email, Call or SMS) with
 `POST /api/lead`. A phone alone or a previous `contact` field cannot replace
@@ -36,8 +35,8 @@ existing CRM endpoints. The demo accepts only `@example.invalid` plus an
 optional sample number such as 303-555-0101.
 
 Run `pnpm exec playwright test e2e/lead.spec.ts e2e/partners.spec.ts e2e/booking.spec.ts`
-after building. Test email alone, an invalid email and a phone cleared
-after selecting a call. Keep real contact information out of test runs.
+after building. Test email alone, an invalid email and an optional number
+entered and then cleared. Keep real contact information out of test runs.
 
 ## Receipt and retry contract
 
@@ -45,7 +44,7 @@ after selecting a call. Keep real contact information out of test runs.
 2. `POST /api/lead` accepts multipart data or JSON without files. The server checks origin, request size, proxy IP rate, hidden field, elapsed time, contact type, ZIP and message. The allowed marketing fields are `utmSource`, `utmMedium`, `utmCampaign`, `utmContent`, `utmTerm`, `gclid`, `fbclid` and `partnerCode`. Page paths must be local. The referrer is an origin without credentials, path or query.
 3. Accept up to five JPEG, PNG or WebP photos. Each compressed file is limited to 2 MiB. Verify actual media type and decoded dimensions, reject animated input and re-encode without original names, embedded metadata or coordinates. Pixel content still requires a human privacy check before any later publication.
 4. Store the validated payload and photos in one synchronous SQLite transaction before calling CRM. An exact retry reuses the existing row. Conflicting details under the same reference return 409. A failed local write must never lead to the thank-you screen.
-5. Send the server-side intake request with `source=WEBSITE`, stable `externalRef`, original receipt time and an idempotency header. The response must include a valid job receipt. Persist that receipt before uploading photos using a second stable idempotency header. A photo retry resumes from this checkpoint.
+5. Send the server-side intake request with `source=WEBSITE` for estimates and booking requests or `source=REFERRAL` for partner applications, stable `externalRef`, original receipt time and an idempotency header. The response must include a valid job receipt. Persist that receipt before uploading photos using a second stable idempotency header. A photo retry resumes from this checkpoint.
 6. HTTP 201 or 200 means delivery succeeded. HTTP 202 means a request is saved for retry. The browser receives no internal identifier, upstream error, contact record or credential. A request never implies a confirmed visit.
 
 ## Operation after separate authorization
