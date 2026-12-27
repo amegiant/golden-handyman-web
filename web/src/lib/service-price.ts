@@ -22,6 +22,20 @@ export type ServicePrices = ReadonlyMap<string, ServicePrice>;
 
 export const money = laborPrice;
 
+export type PriceField = "fromCents" | "toCents" | "averageCents" | "minimumCents";
+type Amount = (key: string, field?: PriceField) => string;
+
+// Omit a price line unless every amount in it is available.
+export function withAmounts(line: (amount: Amount) => string, prices?: ServicePrices) {
+  let complete = true;
+  const text = line((key, field = "fromCents") => {
+    const cents = prices?.get(key)?.[field];
+    if (!cents) complete = false;
+    return cents ? money(cents) : "";
+  });
+  return complete ? text : undefined;
+}
+
 // A minimum order says something new only while it is above the starting price.
 export function shownMinimum({ fromCents, minimumCents }: ServicePrice) {
   return minimumCents && minimumCents > fromCents ? minimumCents : null;
