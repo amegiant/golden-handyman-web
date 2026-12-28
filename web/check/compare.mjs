@@ -15,4 +15,4 @@ for (const path of Object.keys(a)) {
   console.log("ANSWER | " + path + " | " + y.faq[i]?.[0] + " | " + added);
 }
 console.log("Pages", Object.keys(a).length, "changed", changed, "problems", bad);
-process.exit(bad ? 1 : 0);
+process.exit(bad || changed ? 1 : 0);

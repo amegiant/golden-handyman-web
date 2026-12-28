@@ -6,7 +6,7 @@ import menu from "@/config/service-menu.json";
 import { prepareDocument } from "@/content/document";
 import { getPage, paths } from "@/content/pages";
 import { visibleQuestions } from "@/content/questions";
-import { answerPrice, pricePath, quotesFor, servicePrice } from "@/content/service-prices";
+import { answerPrice, approvedAnswers, pricePath, quotesFor, servicePrice } from "@/content/service-prices";
 import { isService } from "@/content/types";
 import { publicPrices } from "./service-prices";
 
@@ -17,7 +17,10 @@ const row = (key: string, more = {}) => ({ key, fromCents: 2000, toCents: null, 
 const pages = paths.map(path => getPage(path)!).filter(page => isService(page.kind));
 const services = pages.filter(page => page.kind !== "city-service");
 
+const approved = [...approvedAnswers];
 afterEach(() => {
+  approvedAnswers.clear();
+  for (const path of approved) approvedAnswers.add(path);
   vi.unstubAllEnvs();
   vi.unstubAllGlobals();
 });
@@ -37,6 +40,7 @@ async function render(path: string, items: unknown[] | null) {
 const words = (text: string) => text.replace(/\s+/g, " ").trim();
 
 it("shows the starting price as plain text and leaves the page as it was without one", async () => {
+  approvedAnswers.add(anchoring);
   const html = await render(anchoring, [row(anchoring)]);
   expect(words(html(".service-price").text())).toBe("Tim Golden Hands in Denver: Furniture Anti-Tip Anchoring From $20 per item Minimum $140 per visit Every visit has a $140 minimum, even for one small job. You can combine several jobs in one visit.");
   html(".service-price").remove();
@@ -136,6 +140,7 @@ it("opens the answer about the cost with the current price and keeps the rest of
     };
   };
   for (const [path, items, sentence] of cases) {
+    approvedAnswers.add(path);
     const plain = answers(await render(path, null));
     const priced = answers(await render(path, items));
     const index = plain.data.findIndex((_: string, i: number) => priced.data[i] !== plain.data[i]);
@@ -148,6 +153,7 @@ it("opens the answer about the cost with the current price and keeps the rest of
 it("adds one sentence to one answer on every other page and none to the pages which keep theirs", () => {
   const own = services.filter(page => pricePath(page, new Map()) === page.path).map(page => page.path);
   const prices = publicPrices({ items: [...own, "toilet-replacement", "disposal-repair"].map(key => row(key)) })!;
+  for (const page of services) approvedAnswers.add(page.path);
   const same: string[] = [];
   for (const page of services) {
     const before = visibleQuestions(prepareDocument(page));
@@ -169,6 +175,18 @@ it("adds one sentence to one answer on every other page and none to the pages wh
     answerPrice($, page, prices);
     expect(visibleQuestions($), page.path).toEqual(visibleQuestions(prepareDocument(page)));
   }
+});
+
+it("names the price only on the pages which the owner approved", () => {
+  const prices = publicPrices({ items: [...services.map(page => pricePath(page, new Map())), "toilet-replacement", "disposal-repair"]
+    .filter((key, i, keys) => keys.indexOf(key) === i).map(key => row(key)) })!;
+  const changed = pages.filter(page => {
+    const $ = prepareDocument(page);
+    answerPrice($, page, prices);
+    return JSON.stringify(visibleQuestions($)) !== JSON.stringify(visibleQuestions(prepareDocument(page)));
+  }).map(page => page.path);
+  expect(changed.toSorted()).toEqual(approved.toSorted());
+  expect(approved).not.toContain("/services/assembly-home-safety/overhead-garage-storage-rack-installation/");
 });
 
 it("knows the source of every amount on every service page", () => {
