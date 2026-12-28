@@ -6,7 +6,7 @@ import menu from "@/config/service-menu.json";
 import { prepareDocument } from "@/content/document";
 import { getPage, paths } from "@/content/pages";
 import { visibleQuestions } from "@/content/questions";
-import { answerPrice, approvedAnswers, pricePath, quotesFor, servicePrice } from "@/content/service-prices";
+import { answerPrice, approvedAnswers, namesDenver, pricePath, quotesFor, servicePrice } from "@/content/service-prices";
 import { isService } from "@/content/types";
 import { publicPrices } from "./service-prices";
 
@@ -102,7 +102,7 @@ it("opens the answer about the cost with the current price and keeps the rest of
   const one = (key: string, dollars: number, more = {}) => row(key, { fromCents: dollars * 100, unit: null, ...more });
   const home = "/services/assembly-home-safety/";
   const cases: [string, unknown[], string][] = [
-    [home + "desk-assembly/", [one(home + "desk-assembly/", 100)], "Desk assembly starts at $100, with a $140 minimum per visit. "],
+    [home + "desk-assembly/", [one(home + "desk-assembly/", 100)], "Desk assembly in Denver starts at $100, with a $140 minimum per visit. "],
     [home + "wardrobe-assembly/", [one(home + "wardrobe-assembly/", 150, { averageCents: 25000 })], "Wardrobe assembly starts at $150. "],
     [home + "ikea-pax-assembly/", [one(home + "ikea-pax-assembly/", 170, { unit: "per wardrobe" })], "IKEA PAX assembly starts at $170 per wardrobe. "],
     [home + "bobs-furniture-assembly/", [one(home + "furniture-assembly/", 60, { unit: "per item" })],
@@ -111,7 +111,7 @@ it("opens the answer about the cost with the current price and keeps the rest of
     ["/services/handyman-repairs/mailbox-installation/", [one("/services/handyman-repairs/mailbox-installation/", 150)],
       "Mailbox installation starts at $150. "],
     ["/services/outdoor-repairs-installations/fence-repair/", [one("/services/outdoor-repairs-installations/fence-repair/", 150)],
-      "Fence repair starts at $150. "],
+      "Fence repair in Denver starts at $150. "],
     ["/services/handyman-repairs/laminate-lvp-installation/",
       [one("/services/handyman-repairs/laminate-lvp-installation/", 3, { unit: "per sq. ft." })],
       "Laminate and LVP flooring installation starts at $3 per square foot, with a $140 minimum per visit. "],
@@ -119,14 +119,14 @@ it("opens the answer about the cost with the current price and keeps the rest of
       [one("/services/plumbing-fixtures/sink-drains-minor-clogs/", 150, { flat: true, minimumCents: null })],
       "Clearing a minor sink clog is a flat $150. "],
     ["/tv-mounting-in-the-denver-area/", [one("/tv-mounting-in-the-denver-area/", 120, { unit: "per TV" })],
-      "TV mounting is priced from $120 per TV. "],
+      "TV mounting in Denver is priced from $120 per TV. "],
     ["/services/outdoor-repairs-installations/christmas-light-installation/",
       [one("/services/outdoor-repairs-installations/christmas-light-installation/", 3.5, { unit: "per linear foot" })],
       "Christmas light installation has a $140 minimum per visit. "],
     [toilet, [one(toilet, 100, { minimumCents: null }), one("toilet-replacement", 180)],
       "Toilet repair starts at $100, and toilet replacement starts at $180. "],
     [disposal, [one(disposal, 165), one("disposal-repair", 145)],
-      "Replacing a garbage disposal is a flat $165 when no new pipes are needed, and a repair starts at $145. "],
+      "Replacing a garbage disposal in Denver is a flat $165 when no new pipes are needed, and a repair starts at $145. "],
     // Without an amount that the sentence needs, the answer stays as it was.
     [toilet, [one(toilet, 100)], ""],
     [disposal, [one(disposal, 165)], ""],
@@ -186,6 +186,7 @@ it("names the price only on the pages which the owner approved", () => {
     return JSON.stringify(visibleQuestions($)) !== JSON.stringify(visibleQuestions(prepareDocument(page)));
   }).map(page => page.path);
   expect(changed.toSorted()).toEqual(approved.toSorted());
+  expect([...namesDenver].filter(path => !approvedAnswers.has(path))).toEqual([]);
   expect(approved).not.toContain("/services/assembly-home-safety/overhead-garage-storage-rack-installation/");
 });
 

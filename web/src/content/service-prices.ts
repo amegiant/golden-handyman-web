@@ -132,8 +132,11 @@ export const approvedAnswers = new Set<string>([
   "/services/assembly-home-safety/closetmaid-installation/",
   "/services/assembly-home-safety/costco-furniture-assembly/",
   "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/",
+  "/services/assembly-home-safety/desk-assembly/",
   "/services/assembly-home-safety/dicks-sporting-goods-assembly/",
   "/services/assembly-home-safety/dresser-assembly/",
+  "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+  "/services/assembly-home-safety/furniture-assembly/",
   "/services/assembly-home-safety/game-table-assembly/",
   "/services/assembly-home-safety/gazebo-pergola-assembly/",
   "/services/assembly-home-safety/grill-assembly/",
@@ -142,10 +145,14 @@ export const approvedAnswers = new Set<string>([
   "/services/assembly-home-safety/ikea-pax-assembly/",
   "/services/assembly-home-safety/lowes-assembly/",
   "/services/assembly-home-safety/macys-furniture-assembly/",
+  "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+  "/services/assembly-home-safety/office-depot-furniture-assembly/",
   "/services/assembly-home-safety/playset-assembly/",
   "/services/assembly-home-safety/pottery-barn-furniture-assembly/",
+  "/services/assembly-home-safety/prefabricated-shed-assembly/",
   "/services/assembly-home-safety/sams-club-assembly/",
   "/services/assembly-home-safety/sauder-furniture-assembly/",
+  "/services/assembly-home-safety/smoke-detector-installation/",
   "/services/assembly-home-safety/sofa-assembly/",
   "/services/assembly-home-safety/sunjoy-gazebo-assembly/",
   "/services/assembly-home-safety/target-furniture-assembly/",
@@ -155,28 +162,42 @@ export const approvedAnswers = new Set<string>([
   "/services/assembly-home-safety/wayfair-furniture-assembly/",
   "/services/assembly-home-safety/weber-grill-assembly/",
   "/services/assembly-home-safety/west-elm-furniture-assembly/",
+  "/services/doors-window-screens/deadbolt-installation/",
   "/services/doors-window-screens/door-closer-installation/",
   "/services/doors-window-screens/door-handle-replacement/",
   "/services/doors-window-screens/door-hinge-replacement/",
   "/services/doors-window-screens/door-stop-installation/",
+  "/services/doors-window-screens/door-weatherstripping-replacement/",
   "/services/doors-window-screens/sticking-door-adjustment/",
   "/services/doors-window-screens/window-screen-mesh-replacement/",
   "/services/drywall-repair/",
   "/services/handyman-repairs/baseboard-installation/",
+  "/services/handyman-repairs/bath-shower-caulking/",
   "/services/handyman-repairs/blind-installation/",
+  "/services/handyman-repairs/curtain-rod-installation/",
   "/services/handyman-repairs/house-number-installation/",
+  "/services/handyman-repairs/interior-painting/",
   "/services/handyman-repairs/laminate-lvp-installation/",
   "/services/handyman-repairs/mailbox-installation/",
   "/services/handyman-repairs/mirror-mounting/",
+  "/services/handyman-repairs/picture-hanging/",
+  "/services/handyman-repairs/shelf-installation/",
   "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/",
   "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/",
   "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/",
+  "/services/kitchen-bathroom-fittings/dishwasher-installation/",
   "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/",
   "/services/kitchen-bathroom-fittings/range-hood-installation/",
   "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/",
   "/services/outdoor-repairs-installations/christmas-light-installation/",
   "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
+  "/services/outdoor-repairs-installations/fence-repair/",
+  "/services/outdoor-repairs-installations/gate-repair/",
+  "/services/outdoor-repairs-installations/small-debris-removal/",
   "/services/plumbing-fixtures/bidet-attachment-installation/",
+  "/services/plumbing-fixtures/faucet-replacement/",
+  "/services/plumbing-fixtures/garbage-disposal-installation/",
+  "/services/plumbing-fixtures/showerhead-replacement/",
   "/services/plumbing-fixtures/sink-drains-minor-clogs/",
   "/services/plumbing-fixtures/toilet-repair-replacement/",
   "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/",
@@ -191,11 +212,38 @@ export const approvedAnswers = new Set<string>([
   "/services/renovation-property-improvements/wall-texture-finishing/",
   "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
   "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
+  "/tv-mounting-in-the-denver-area/",
   "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
   "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
   "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
   "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
   "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
+]);
+
+// On these pages the sentence names the city too: "Desk assembly in Denver starts at $100".
+export const namesDenver = new Set<string>([
+  "/services/assembly-home-safety/desk-assembly/",
+  "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+  "/services/assembly-home-safety/furniture-assembly/",
+  "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+  "/services/assembly-home-safety/office-depot-furniture-assembly/",
+  "/services/assembly-home-safety/prefabricated-shed-assembly/",
+  "/services/assembly-home-safety/smoke-detector-installation/",
+  "/services/doors-window-screens/deadbolt-installation/",
+  "/services/doors-window-screens/door-weatherstripping-replacement/",
+  "/services/handyman-repairs/bath-shower-caulking/",
+  "/services/handyman-repairs/curtain-rod-installation/",
+  "/services/handyman-repairs/interior-painting/",
+  "/services/handyman-repairs/picture-hanging/",
+  "/services/handyman-repairs/shelf-installation/",
+  "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+  "/services/outdoor-repairs-installations/fence-repair/",
+  "/services/outdoor-repairs-installations/gate-repair/",
+  "/services/outdoor-repairs-installations/small-debris-removal/",
+  "/services/plumbing-fixtures/faucet-replacement/",
+  "/services/plumbing-fixtures/garbage-disposal-installation/",
+  "/services/plumbing-fixtures/showerhead-replacement/",
+  "/tv-mounting-in-the-denver-area/",
 ]);
 
 // ChatGPT already names the garage rack page, so the owner keeps its answer.
@@ -256,6 +304,8 @@ export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string,
     (minimum ? ", with a " + money(minimum) + " minimum per visit" : "") + ".";
 }
 
+const inDenver = (sentence: string) => sentence.replace(/ (starts? at|is priced from|is a flat|has a) /, " in Denver $1 ");
+
 /** Call after placePrices, which reads the amounts of the file as names for the current ones. */
 export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrices) {
   if (!approvedAnswers.has(page.path)) return;
@@ -263,7 +313,7 @@ export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrice
     const name = costQuestion.exec(question)?.[1];
     if (!name) continue;
     const sentence = priceAnswer(page, name, prices);
-    if (sentence) paragraph.prepend(sentence + " ");
+    if (sentence) paragraph.prepend((namesDenver.has(page.path) ? inDenver(sentence) : sentence) + " ");
     return;
   }
 }
