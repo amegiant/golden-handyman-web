@@ -57,8 +57,9 @@ move when the font arrives.
   `content/updates.json`. The sitemap publishes it as `lastmod`.
 - The answer to "How much does ... cost in Denver?" opens with a sentence that
   holds the starting price and the visit minimum from the CRM price list.
-  `priceAnswer` in `src/content/service-prices.ts` writes it and names the pages
-  that keep their own answer. Without a price the answer stays as in the file.
+  Only the pages in `approvedAnswers` in `src/content/service-prices.ts` have it.
+  The owner approves each page separately. `priceAnswer` writes it. Without a
+  price the answer stays as in the file.
 - `src/lib/indexing.ts` names the pages kept out of search results and sitemaps.
 - `content/google-reviews.json` keeps real Google reviews word for word, with
   the first name, the first letter of the last name and the month. The
