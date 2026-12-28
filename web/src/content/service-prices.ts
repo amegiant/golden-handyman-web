@@ -114,6 +114,11 @@ export function placePrices($: CheerioAPI, page: SitePage, prices?: ServicePrice
 // file stays whole after that sentence, and the amounts come only from the CRM.
 const costQuestion = /^How much (?:does|will) (.+?) (?:cost in Denver|in Denver cost|cost)\?$/;
 
+// The owner approves every page separately (December 27, 2026). The sentence shows
+// only on the pages in this list. Add an address after his yes to that page, and
+// its date in content/updates.json.
+export const approvedAnswers = new Set<string>();
+
 // ChatGPT already names the garage rack page, so the owner keeps its answer.
 // The unclogging answer opens with its flat price.
 const keptAnswers = new Set([
@@ -174,6 +179,7 @@ export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string,
 
 /** Call after placePrices, which reads the amounts of the file as names for the current ones. */
 export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrices) {
+  if (!approvedAnswers.has(page.path)) return;
   for (const { question, paragraph } of questionFields($)) {
     const name = costQuestion.exec(question)?.[1];
     if (!name) continue;
