@@ -1,0 +1,715 @@
+{
+"items": [
+{
+"key": "/services/assembly-home-safety/furniture-assembly/",
+"fromCents": 6000,
+"toCents": null,
+"unit": "per item",
+"averageCents": 15000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/bed-frame-assembly/",
+"fromCents": 8000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/desk-assembly/",
+"fromCents": 10000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/dresser-assembly/",
+"fromCents": 10000,
+"toCents": null,
+"unit": null,
+"averageCents": 23000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/wardrobe-assembly/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 25000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/sofa-assembly/",
+"fromCents": 10000,
+"toCents": null,
+"unit": null,
+"averageCents": 14500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/baby-furniture-assembly/",
+"fromCents": 9000,
+"toCents": null,
+"unit": "per item",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+"fromCents": 40000,
+"toCents": null,
+"unit": null,
+"averageCents": 80000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/ikea-pax-assembly/",
+"fromCents": 17000,
+"toCents": null,
+"unit": "per wardrobe",
+"averageCents": 17000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/closet-installation/",
+"fromCents": 20000,
+"toCents": null,
+"unit": null,
+"averageCents": 52000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/overhead-garage-storage-rack-installation/",
+"fromCents": 15000,
+"toCents": null,
+"unit": "per rack",
+"averageCents": 17500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/gym-equipment-assembly/",
+"fromCents": 11000,
+"toCents": null,
+"unit": "per item",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/game-table-assembly/",
+"fromCents": 12500,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/grill-assembly/",
+"fromCents": 8500,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/trampoline-assembly/",
+"fromCents": 19500,
+"toCents": null,
+"unit": null,
+"averageCents": 45000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/gazebo-pergola-assembly/",
+"fromCents": 35000,
+"toCents": null,
+"unit": null,
+"averageCents": 78000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/playset-assembly/",
+"fromCents": 30000,
+"toCents": null,
+"unit": null,
+"averageCents": 60000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/prefabricated-shed-assembly/",
+"fromCents": 30000,
+"toCents": null,
+"unit": null,
+"averageCents": 57500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/basketball-hoop-assembly/",
+"fromCents": 13500,
+"toCents": null,
+"unit": null,
+"averageCents": 22000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+"fromCents": 2000,
+"toCents": null,
+"unit": "per item",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/cabinet-child-locks/",
+"fromCents": 1000,
+"toCents": null,
+"unit": "per lock",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/assembly-home-safety/smoke-detector-installation/",
+"fromCents": 2500,
+"toCents": null,
+"unit": "per detector",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/tv-mounting-in-the-denver-area/",
+"fromCents": 12000,
+"toCents": null,
+"unit": "per TV",
+"averageCents": 16500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
+"fromCents": 4000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
+"fromCents": 5000,
+"toCents": null,
+"unit": "per shelf",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/shelf-installation/",
+"fromCents": 1500,
+"toCents": null,
+"unit": "per shelf",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/picture-hanging/",
+"fromCents": 1000,
+"toCents": 4000,
+"unit": "per picture",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/mirror-mounting/",
+"fromCents": 1000,
+"toCents": 4000,
+"unit": "per mirror",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "bathroom-mirror",
+"fromCents": 4000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/curtain-rod-installation/",
+"fromCents": 3000,
+"toCents": 6000,
+"unit": "per window",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/blind-installation/",
+"fromCents": 2500,
+"toCents": null,
+"unit": "per window",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/drywall-repair/",
+"fromCents": 7500,
+"toCents": null,
+"unit": "per small patch",
+"averageCents": 32000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/interior-painting/",
+"fromCents": 30000,
+"toCents": null,
+"unit": "per room",
+"averageCents": 67500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/baseboard-installation/",
+"fromCents": 400,
+"toCents": null,
+"unit": "per linear foot",
+"averageCents": 25700,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/laminate-lvp-installation/",
+"fromCents": 300,
+"toCents": null,
+"unit": "per sq. ft.",
+"averageCents": 67500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/bath-shower-caulking/",
+"fromCents": 10000,
+"toCents": null,
+"unit": null,
+"averageCents": 16500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/sticking-door-adjustment/",
+"fromCents": 5000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/door-hinge-replacement/",
+"fromCents": 3000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/door-handle-replacement/",
+"fromCents": 3000,
+"toCents": null,
+"unit": "per handle",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/deadbolt-installation/",
+"fromCents": 2500,
+"toCents": null,
+"unit": "per lock",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/door-closer-installation/",
+"fromCents": 6000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/door-stop-installation/",
+"fromCents": 2000,
+"toCents": null,
+"unit": "per stop",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/door-weatherstripping-replacement/",
+"fromCents": 4000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/doors-window-screens/window-screen-mesh-replacement/",
+"fromCents": 4000,
+"toCents": null,
+"unit": "per screen",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/faucet-replacement/",
+"fromCents": 11000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 15000,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/toilet-repair-replacement/",
+"fromCents": 10000,
+"toCents": null,
+"unit": null,
+"averageCents": 15000,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "toilet-replacement",
+"fromCents": 18000,
+"toCents": null,
+"unit": null,
+"averageCents": 22000,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/toilet-unclogging/",
+"fromCents": 18000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": null,
+"flat": true
+},
+{
+"key": "/services/plumbing-fixtures/garbage-disposal-installation/",
+"fromCents": 16500,
+"toCents": null,
+"unit": null,
+"averageCents": 16500,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "disposal-repair",
+"fromCents": 14500,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "disposal-new-installation",
+"fromCents": 25000,
+"toCents": 40000,
+"unit": null,
+"averageCents": null,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/showerhead-replacement/",
+"fromCents": 2000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 15000,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/sink-drains-minor-clogs/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": null,
+"flat": true
+},
+{
+"key": "/services/plumbing-fixtures/vanity-installation/",
+"fromCents": 25000,
+"toCents": null,
+"unit": null,
+"averageCents": 40000,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/bidet-attachment-installation/",
+"fromCents": 8000,
+"toCents": null,
+"unit": null,
+"averageCents": 15000,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 18500,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/",
+"fromCents": 1000,
+"toCents": null,
+"unit": "per item",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/",
+"fromCents": 2000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/",
+"fromCents": 1000,
+"toCents": null,
+"unit": "per handle",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/",
+"fromCents": 3000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+"fromCents": 18000,
+"toCents": null,
+"unit": null,
+"averageCents": 21000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/range-hood-installation/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 18500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 18000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/outdoor-repairs-installations/christmas-light-installation/",
+"fromCents": 350,
+"toCents": null,
+"unit": "per linear foot",
+"averageCents": 50000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "christmas-lights-two-story",
+"fromCents": 450,
+"toCents": null,
+"unit": "per linear foot",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/outdoor-repairs-installations/fence-repair/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 35000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/outdoor-repairs-installations/gate-repair/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 16500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
+"fromCents": 50000,
+"toCents": null,
+"unit": null,
+"averageCents": 120000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/mailbox-installation/",
+"fromCents": 15000,
+"toCents": null,
+"unit": null,
+"averageCents": 17500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/handyman-repairs/house-number-installation/",
+"fromCents": 14000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/outdoor-repairs-installations/small-debris-removal/",
+"fromCents": 14000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/property-maintenance/rental-turnover-repairs/",
+"fromCents": 20000,
+"toCents": null,
+"unit": "per unit",
+"averageCents": 35000,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/property-maintenance/recurring-property-maintenance/",
+"fromCents": 25000,
+"toCents": null,
+"unit": "per month",
+"averageCents": null,
+"minimumCents": null,
+"flat": false
+},
+{
+"key": "/services/property-maintenance/office-shelving-signs-boards/",
+"fromCents": 2000,
+"toCents": null,
+"unit": "per item",
+"averageCents": 26500,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/property-maintenance/office-painting/",
+"fromCents": 200,
+"toCents": null,
+"unit": "per sq. ft.",
+"averageCents": 72800,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/renovation-property-improvements/wall-texture-finishing/",
+"fromCents": 200,
+"toCents": null,
+"unit": "per sq. ft.",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/renovation-property-improvements/interior-door-installation/",
+"fromCents": 25000,
+"toCents": null,
+"unit": "per door",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/renovation-property-improvements/fence-painting/",
+"fromCents": 35000,
+"toCents": null,
+"unit": null,
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+},
+{
+"key": "/services/renovation-property-improvements/selective-demolition/",
+"fromCents": 50000,
+"toCents": null,
+"unit": "per room",
+"averageCents": null,
+"minimumCents": 14000,
+"flat": false
+}
+]
+}
