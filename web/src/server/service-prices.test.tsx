@@ -42,8 +42,11 @@ it("shows the starting price as plain text and leaves the page as it was without
   html(".service-price").remove();
   const plain = await render(anchoring, null);
   expect(plain(".service-price")).toHaveLength(0);
+  // A sentence in front of a long answer also gets the line break of long copy.
   const sentence = "Furniture anti-tip anchoring starts at $20 per item, with a $140 minimum per visit. ";
   expect(html("body").html()).toContain(sentence);
+  html("br").remove();
+  plain("br").remove();
   expect(html("body").html()!.replaceAll(sentence, "")).toBe(plain("body").html());
 });
 
@@ -101,6 +104,10 @@ it("opens the answer about the cost with the current price and keeps the rest of
     [home + "bobs-furniture-assembly/", [one(home + "furniture-assembly/", 60, { unit: "per item" })],
       "Bob’s furniture assembly starts at $60 per item, with a $140 minimum per visit. "],
     [home + "pottery-barn-furniture-assembly/", [one(home + "furniture-assembly/", 150)], "Pottery Barn furniture assembly starts at $150. "],
+    ["/services/handyman-repairs/mailbox-installation/", [one("/services/handyman-repairs/mailbox-installation/", 150)],
+      "Mailbox installation starts at $150. "],
+    ["/services/outdoor-repairs-installations/fence-repair/", [one("/services/outdoor-repairs-installations/fence-repair/", 150)],
+      "Fence repair starts at $150. "],
     ["/services/handyman-repairs/laminate-lvp-installation/",
       [one("/services/handyman-repairs/laminate-lvp-installation/", 3, { unit: "per sq. ft." })],
       "Laminate and LVP flooring installation starts at $3 per square foot, with a $140 minimum per visit. "],

@@ -112,7 +112,7 @@ export function placePrices($: CheerioAPI, page: SitePage, prices?: ServicePrice
 // The owner asked on December 27, 2026 to name the starting price and the visit
 // minimum in the answer to "How much does ... cost in Denver?". The answer in the
 // file stays whole after that sentence, and the amounts come only from the CRM.
-const costQuestion = /^How much does (.+?) (?:cost in Denver|in Denver cost)\?$/;
+const costQuestion = /^How much (?:does|will) (.+?) (?:cost in Denver|in Denver cost|cost)\?$/;
 
 // ChatGPT already names the garage rack page, so the owner keeps its answer.
 // The unclogging answer opens with its flat price.
@@ -126,6 +126,8 @@ const pricedJobs: Record<string, string> = {
   [assembly + "lowes-assembly/"]: "Lowe’s furniture assembly",
   [assembly + "sams-club-assembly/"]: "Sam’s Club furniture assembly",
   [assembly + "grill-assembly/"]: "Grill assembly",
+  // The fence page asks "How much will the repair cost?"
+  "/services/outdoor-repairs-installations/fence-repair/": "Fence repair",
   "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/": "Soundbar installation",
   [plumbing + "sink-drains-minor-clogs/"]: "Clearing a minor sink clog",
   "/services/property-maintenance/office-shelving-signs-boards/": "Mounting office shelving, signs and boards",
@@ -137,9 +139,9 @@ const brandNames = /^(?:Academy Sports|Crate and Barrel|DICK.S Sporting Goods|Of
 // "Bed Frame Assembly" reads "Bed frame assembly" inside a sentence. Brands and
 // words with several capitals, such as TV or LVP, stay as they are.
 function sentenceName(name: string) {
-  const start = brandNames.exec(name)?.[0] ?? name.slice(0, 1);
-  return start + name.slice(start.length).replace(/\p{L}+/gu, (word, at: number) =>
-    /\p{Lu}.*\p{Lu}/u.test(at ? word : start + word) ? word : word.toLowerCase());
+  const start = brandNames.exec(name)?.[0] ?? name.slice(0, 1).toUpperCase();
+  return (start + name.slice(start.length).replace(/\p{L}+/gu, (word, at: number) =>
+    /\p{Lu}.*\p{Lu}/u.test(at ? word : start + word) ? word : word.toLowerCase())).replaceAll("'", "’");
 }
 
 /** The sentence with the current price, or nothing while the CRM lacks an amount it needs. */
