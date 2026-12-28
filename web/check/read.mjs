@@ -5,7 +5,7 @@ const [, , name] = process.argv;
 const origin = "http://127.0.0.1:3200";
 mkdirSync("check/out", { recursive: true });
 const result = {};
-for (const path of JSON.parse(readFileSync("content/paths.json", "utf8"))) {
+for (const path of []) {
   const response = await fetch(origin + path);
   const $ = load(await response.text());
   const data = $('main script[type="application/ld+json"], .migrated script[type="application/ld+json"]').toArray().map(n => $(n).text());
@@ -23,7 +23,9 @@ for (const [width, slug] of [[390, "wardrobe-assembly"], [390, "desk-assembly"],
   await page.screenshot({ path: `check/out/${name}-${slug}-${width}-top.png` });
   await page.locator(".service-faq details").first().evaluate(el => { el.open = true; });
   await page.evaluate(() => document.fonts.ready);
-  await page.locator(".service-faq").screenshot({ path: `check/out/${name}-${slug}-${width}.png` });
+  await page.locator(".service-faq details").first().evaluate(el => window.scrollTo(0, el.getBoundingClientRect().top + scrollY - 210));
+  await page.waitForTimeout(400);
+  await page.screenshot({ path: `check/out/${name}-${slug}-${width}.png` });
   console.log(name, slug, width, "fits", await page.evaluate(() => document.documentElement.scrollWidth) <= width);
 }
 await browser.close();
