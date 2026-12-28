@@ -69,9 +69,34 @@ function textBlocks($: CheerioAPI): Cheerio<Element>[] {
 export const linkLabels = ($: CheerioAPI, el: Cheerio<Element>) =>
   el.find("a").toArray().map(node => compact($(node).text())).filter(Boolean);
 
+/** The changed words when they all stand inside one marked part, such as bold. */
+function changeInside($: CheerioAPI, el: Cheerio<Element>, text: string) {
+  const old = compact(el.text());
+  const most = Math.min(old.length, text.length);
+  let start = 0;
+  while (start < most && old[start] === text[start]) start++;
+  let end = 0;
+  while (end < most - start && old.at(-1 - end) === text.at(-1 - end)) end++;
+  let from = 0;
+  for (const node of el.children().toArray()) {
+    const label = compact($(node).text());
+    const at = label ? old.indexOf(label, from) : -1;
+    if (at < 0) continue;
+    from = at + label.length;
+    if (at <= start && from >= old.length - end && node.name !== "a")
+      return { part: $(node), text: text.slice(at, text.length - (old.length - from)) };
+  }
+}
+
 // Links keep their address and label. Bold words stay bold while they are
-// still there. Text from an editor is never read as markup.
-function replaceText($: CheerioAPI, el: Cheerio<Element>, text: string) {
+// still there, also when a part of them changes. Text from an editor is never
+// read as markup.
+function replaceText($: CheerioAPI, el: Cheerio<Element>, text: string): boolean {
+  const inside = changeInside($, el, text);
+  if (inside && compact(inside.text) === inside.text && inside.text) {
+    if (!replaceText($, inside.part, inside.text)) return false;
+    if (compact(el.text()) === text) return true;
+  }
   const content: AnyNode[] = [];
   let rest = text;
   for (const child of el.contents().toArray()) {
