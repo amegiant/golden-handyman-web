@@ -117,7 +117,108 @@ const costQuestion = /^How much (?:does|will) (.+?) (?:cost in Denver|in Denver 
 // The owner approves every page separately (December 27, 2026). The sentence shows
 // only on the pages in this list. Add an address after his yes to that page, and
 // its date in content/updates.json.
-export const approvedAnswers = new Set<string>();
+export const approvedAnswers = new Set<string>([
+  "/services/assembly-home-safety/academy-sports-assembly/",
+  "/services/assembly-home-safety/amazon-furniture-assembly/",
+  "/services/assembly-home-safety/article-furniture-assembly/",
+  "/services/assembly-home-safety/ashley-furniture-assembly/",
+  "/services/assembly-home-safety/baby-furniture-assembly/",
+  "/services/assembly-home-safety/basketball-hoop-assembly/",
+  "/services/assembly-home-safety/bed-frame-assembly/",
+  "/services/assembly-home-safety/bobs-furniture-assembly/",
+  "/services/assembly-home-safety/bush-furniture-assembly/",
+  "/services/assembly-home-safety/cabinet-child-locks/",
+  "/services/assembly-home-safety/closet-installation/",
+  "/services/assembly-home-safety/closetmaid-installation/",
+  "/services/assembly-home-safety/costco-furniture-assembly/",
+  "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/",
+  "/services/assembly-home-safety/desk-assembly/",
+  "/services/assembly-home-safety/dicks-sporting-goods-assembly/",
+  "/services/assembly-home-safety/dresser-assembly/",
+  "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
+  "/services/assembly-home-safety/furniture-assembly/",
+  "/services/assembly-home-safety/game-table-assembly/",
+  "/services/assembly-home-safety/gazebo-pergola-assembly/",
+  "/services/assembly-home-safety/grill-assembly/",
+  "/services/assembly-home-safety/gym-equipment-assembly/",
+  "/services/assembly-home-safety/ikea-furniture-assembly/",
+  "/services/assembly-home-safety/ikea-pax-assembly/",
+  "/services/assembly-home-safety/lowes-assembly/",
+  "/services/assembly-home-safety/macys-furniture-assembly/",
+  "/services/assembly-home-safety/murphy-bed-assembly-installation/",
+  "/services/assembly-home-safety/office-depot-furniture-assembly/",
+  "/services/assembly-home-safety/playset-assembly/",
+  "/services/assembly-home-safety/pottery-barn-furniture-assembly/",
+  "/services/assembly-home-safety/prefabricated-shed-assembly/",
+  "/services/assembly-home-safety/sams-club-assembly/",
+  "/services/assembly-home-safety/sauder-furniture-assembly/",
+  "/services/assembly-home-safety/smoke-detector-installation/",
+  "/services/assembly-home-safety/sofa-assembly/",
+  "/services/assembly-home-safety/sunjoy-gazebo-assembly/",
+  "/services/assembly-home-safety/target-furniture-assembly/",
+  "/services/assembly-home-safety/trampoline-assembly/",
+  "/services/assembly-home-safety/walmart-furniture-assembly/",
+  "/services/assembly-home-safety/wardrobe-assembly/",
+  "/services/assembly-home-safety/wayfair-furniture-assembly/",
+  "/services/assembly-home-safety/weber-grill-assembly/",
+  "/services/assembly-home-safety/west-elm-furniture-assembly/",
+  "/services/doors-window-screens/deadbolt-installation/",
+  "/services/doors-window-screens/door-closer-installation/",
+  "/services/doors-window-screens/door-handle-replacement/",
+  "/services/doors-window-screens/door-hinge-replacement/",
+  "/services/doors-window-screens/door-stop-installation/",
+  "/services/doors-window-screens/door-weatherstripping-replacement/",
+  "/services/doors-window-screens/sticking-door-adjustment/",
+  "/services/doors-window-screens/window-screen-mesh-replacement/",
+  "/services/drywall-repair/",
+  "/services/handyman-repairs/baseboard-installation/",
+  "/services/handyman-repairs/bath-shower-caulking/",
+  "/services/handyman-repairs/blind-installation/",
+  "/services/handyman-repairs/curtain-rod-installation/",
+  "/services/handyman-repairs/house-number-installation/",
+  "/services/handyman-repairs/interior-painting/",
+  "/services/handyman-repairs/laminate-lvp-installation/",
+  "/services/handyman-repairs/mailbox-installation/",
+  "/services/handyman-repairs/mirror-mounting/",
+  "/services/handyman-repairs/picture-hanging/",
+  "/services/handyman-repairs/shelf-installation/",
+  "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/",
+  "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/",
+  "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/",
+  "/services/kitchen-bathroom-fittings/dishwasher-installation/",
+  "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/",
+  "/services/kitchen-bathroom-fittings/range-hood-installation/",
+  "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/",
+  "/services/outdoor-repairs-installations/christmas-light-installation/",
+  "/services/outdoor-repairs-installations/deck-repair-painting-staining/",
+  "/services/outdoor-repairs-installations/fence-repair/",
+  "/services/outdoor-repairs-installations/gate-repair/",
+  "/services/outdoor-repairs-installations/small-debris-removal/",
+  "/services/plumbing-fixtures/bidet-attachment-installation/",
+  "/services/plumbing-fixtures/faucet-replacement/",
+  "/services/plumbing-fixtures/garbage-disposal-installation/",
+  "/services/plumbing-fixtures/showerhead-replacement/",
+  "/services/plumbing-fixtures/sink-drains-minor-clogs/",
+  "/services/plumbing-fixtures/toilet-repair-replacement/",
+  "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/",
+  "/services/plumbing-fixtures/vanity-installation/",
+  "/services/property-maintenance/office-painting/",
+  "/services/property-maintenance/office-shelving-signs-boards/",
+  "/services/property-maintenance/recurring-property-maintenance/",
+  "/services/property-maintenance/rental-turnover-repairs/",
+  "/services/renovation-property-improvements/fence-painting/",
+  "/services/renovation-property-improvements/interior-door-installation/",
+  "/services/renovation-property-improvements/selective-demolition/",
+  "/services/renovation-property-improvements/wall-texture-finishing/",
+  "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/",
+  "/services/tv-entertainment-setup/mantel-floating-shelf-installation/",
+  "/tv-mounting-in-the-denver-area/",
+  "/tv-mounting-in-the-denver-area/lg-tv-mounting/",
+  "/tv-mounting-in-the-denver-area/samsung-tv-mounting/",
+  "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/",
+  "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/",
+  "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
+]);
 
 // ChatGPT already names the garage rack page, so the owner keeps its answer.
 // The unclogging answer opens with its flat price.
@@ -172,10 +273,17 @@ export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string,
   const job = pricedJobs[path] ?? sentenceName(name);
   const unit = price.unit ? " " + price.unit.replace("sq. ft.", "square foot") : "";
   if (price.flat) return job + " is a flat " + from + unit + ".";
-  if (path.startsWith(tv)) return job + " is priced from " + from + unit + ".";
+  // The owner names the price of a TV installation without "per TV".
+  if (path.startsWith(tv)) return job.replace("TV mounting", "TV installation") + " is priced from " + from + ".";
   return job + (job.endsWith("repairs") ? " start at " : " starts at ") + from + unit +
     (minimum ? ", with a " + money(minimum) + " minimum per visit" : "") + ".";
 }
+
+// The owner asked to name the company: "At Tim Golden Hands, desk assembly starts at
+// $100". Names and words with several capitals keep their first letter.
+const properStart = /^(?:Academy|Amazon|Article|Ashley|Bob’s|Bush|Christmas|Costco|Crate|Lowe’s|Macy’s|Murphy|Office Depot|Pottery Barn|Sam’s|Samsung|Sauder|Sony|Sunjoy|Target|Walmart|Wayfair|Weber|West Elm) |^\S*\p{Lu}\S*\p{Lu}/u;
+const byCompany = (sentence: string) => "At Tim Golden Hands, " +
+  (properStart.test(sentence) ? sentence : sentence.slice(0, 1).toLowerCase() + sentence.slice(1));
 
 /** Call after placePrices, which reads the amounts of the file as names for the current ones. */
 export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrices) {
@@ -184,7 +292,7 @@ export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrice
     const name = costQuestion.exec(question)?.[1];
     if (!name) continue;
     const sentence = priceAnswer(page, name, prices);
-    if (sentence) paragraph.prepend(sentence + " ");
+    if (sentence) paragraph.prepend(byCompany(sentence) + " ");
     return;
   }
 }

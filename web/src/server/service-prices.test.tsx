@@ -47,7 +47,7 @@ it("shows the starting price as plain text and leaves the page as it was without
   const plain = await render(anchoring, null);
   expect(plain(".service-price")).toHaveLength(0);
   // A sentence in front of a long answer also gets the line break of long copy.
-  const sentence = "Furniture anti-tip anchoring starts at $20 per item, with a $140 minimum per visit. ";
+  const sentence = "At Tim Golden Hands, furniture anti-tip anchoring starts at $20 per item, with a $140 minimum per visit. ";
   expect(html("body").html()).toContain(sentence);
   html("br").remove();
   plain("br").remove();
@@ -102,31 +102,33 @@ it("opens the answer about the cost with the current price and keeps the rest of
   const one = (key: string, dollars: number, more = {}) => row(key, { fromCents: dollars * 100, unit: null, ...more });
   const home = "/services/assembly-home-safety/";
   const cases: [string, unknown[], string][] = [
-    [home + "desk-assembly/", [one(home + "desk-assembly/", 100)], "Desk assembly starts at $100, with a $140 minimum per visit. "],
-    [home + "wardrobe-assembly/", [one(home + "wardrobe-assembly/", 150, { averageCents: 25000 })], "Wardrobe assembly starts at $150. "],
-    [home + "ikea-pax-assembly/", [one(home + "ikea-pax-assembly/", 170, { unit: "per wardrobe" })], "IKEA PAX assembly starts at $170 per wardrobe. "],
+    [home + "desk-assembly/", [one(home + "desk-assembly/", 100)], "At Tim Golden Hands, desk assembly starts at $100, with a $140 minimum per visit. "],
+    [home + "wardrobe-assembly/", [one(home + "wardrobe-assembly/", 150, { averageCents: 25000 })], "At Tim Golden Hands, wardrobe assembly starts at $150. "],
+    [home + "ikea-pax-assembly/", [one(home + "ikea-pax-assembly/", 170, { unit: "per wardrobe" })], "At Tim Golden Hands, IKEA PAX assembly starts at $170 per wardrobe. "],
     [home + "bobs-furniture-assembly/", [one(home + "furniture-assembly/", 60, { unit: "per item" })],
-      "Bob’s furniture assembly starts at $60 per item, with a $140 minimum per visit. "],
-    [home + "pottery-barn-furniture-assembly/", [one(home + "furniture-assembly/", 150)], "Pottery Barn furniture assembly starts at $150. "],
+      "At Tim Golden Hands, Bob’s furniture assembly starts at $60 per item, with a $140 minimum per visit. "],
+    [home + "pottery-barn-furniture-assembly/", [one(home + "furniture-assembly/", 150)], "At Tim Golden Hands, Pottery Barn furniture assembly starts at $150. "],
     ["/services/handyman-repairs/mailbox-installation/", [one("/services/handyman-repairs/mailbox-installation/", 150)],
-      "Mailbox installation starts at $150. "],
+      "At Tim Golden Hands, mailbox installation starts at $150. "],
     ["/services/outdoor-repairs-installations/fence-repair/", [one("/services/outdoor-repairs-installations/fence-repair/", 150)],
-      "Fence repair starts at $150. "],
+      "At Tim Golden Hands, fence repair starts at $150. "],
     ["/services/handyman-repairs/laminate-lvp-installation/",
       [one("/services/handyman-repairs/laminate-lvp-installation/", 3, { unit: "per sq. ft." })],
-      "Laminate and LVP flooring installation starts at $3 per square foot, with a $140 minimum per visit. "],
+      "At Tim Golden Hands, laminate and LVP flooring installation starts at $3 per square foot, with a $140 minimum per visit. "],
     ["/services/plumbing-fixtures/sink-drains-minor-clogs/",
       [one("/services/plumbing-fixtures/sink-drains-minor-clogs/", 150, { flat: true, minimumCents: null })],
-      "Clearing a minor sink clog is a flat $150. "],
+      "At Tim Golden Hands, clearing a minor sink clog is a flat $150. "],
     ["/tv-mounting-in-the-denver-area/", [one("/tv-mounting-in-the-denver-area/", 120, { unit: "per TV" })],
-      "TV mounting is priced from $120 per TV. "],
+      "At Tim Golden Hands, TV installation is priced from $120. "],
+    ["/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/", [one("/tv-mounting-in-the-denver-area/", 120, { unit: "per TV" })],
+      "At Tim Golden Hands, Sony BRAVIA TV installation is priced from $120. "],
     ["/services/outdoor-repairs-installations/christmas-light-installation/",
       [one("/services/outdoor-repairs-installations/christmas-light-installation/", 3.5, { unit: "per linear foot" })],
-      "Christmas light installation has a $140 minimum per visit. "],
+      "At Tim Golden Hands, Christmas light installation has a $140 minimum per visit. "],
     [toilet, [one(toilet, 100, { minimumCents: null }), one("toilet-replacement", 180)],
-      "Toilet repair starts at $100, and toilet replacement starts at $180. "],
+      "At Tim Golden Hands, toilet repair starts at $100, and toilet replacement starts at $180. "],
     [disposal, [one(disposal, 165), one("disposal-repair", 145)],
-      "Replacing a garbage disposal is a flat $165 when no new pipes are needed, and a repair starts at $145. "],
+      "At Tim Golden Hands, replacing a garbage disposal is a flat $165 when no new pipes are needed, and a repair starts at $145. "],
     // Without an amount that the sentence needs, the answer stays as it was.
     [toilet, [one(toilet, 100)], ""],
     [disposal, [one(disposal, 165)], ""],
@@ -163,7 +165,7 @@ it("adds one sentence to one answer on every other page and none to the pages wh
     if (!changed.length) same.push(page.path);
     else {
       expect(changed, page.path).toHaveLength(1);
-      expect(changed[0]!.answer, page.path).toMatch(/^[A-Z][^.$]*\$(?:20|140)\b[^.]*\. \S/);
+      expect(changed[0]!.answer, page.path).toMatch(/^At Tim Golden Hands, [^.$]*\$(?:20|140)\b[^.]*\. \S/);
     }
   }
   expect(same.toSorted()).toEqual([
