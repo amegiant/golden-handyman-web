@@ -220,32 +220,6 @@ export const approvedAnswers = new Set<string>([
   "/tv-mounting-in-the-denver-area/tcl-tv-mounting/",
 ]);
 
-// On these pages the sentence names the city too: "Desk assembly in Denver starts at $100".
-export const namesDenver = new Set<string>([
-  "/services/assembly-home-safety/desk-assembly/",
-  "/services/assembly-home-safety/furniture-anti-tip-anchoring/",
-  "/services/assembly-home-safety/furniture-assembly/",
-  "/services/assembly-home-safety/murphy-bed-assembly-installation/",
-  "/services/assembly-home-safety/office-depot-furniture-assembly/",
-  "/services/assembly-home-safety/prefabricated-shed-assembly/",
-  "/services/assembly-home-safety/smoke-detector-installation/",
-  "/services/doors-window-screens/deadbolt-installation/",
-  "/services/doors-window-screens/door-weatherstripping-replacement/",
-  "/services/handyman-repairs/bath-shower-caulking/",
-  "/services/handyman-repairs/curtain-rod-installation/",
-  "/services/handyman-repairs/interior-painting/",
-  "/services/handyman-repairs/picture-hanging/",
-  "/services/handyman-repairs/shelf-installation/",
-  "/services/kitchen-bathroom-fittings/dishwasher-installation/",
-  "/services/outdoor-repairs-installations/fence-repair/",
-  "/services/outdoor-repairs-installations/gate-repair/",
-  "/services/outdoor-repairs-installations/small-debris-removal/",
-  "/services/plumbing-fixtures/faucet-replacement/",
-  "/services/plumbing-fixtures/garbage-disposal-installation/",
-  "/services/plumbing-fixtures/showerhead-replacement/",
-  "/tv-mounting-in-the-denver-area/",
-]);
-
 // ChatGPT already names the garage rack page, so the owner keeps its answer.
 // The unclogging answer opens with its flat price.
 const keptAnswers = new Set([
@@ -304,7 +278,11 @@ export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string,
     (minimum ? ", with a " + money(minimum) + " minimum per visit" : "") + ".";
 }
 
-const inDenver = (sentence: string) => sentence.replace(/ (starts? at|is priced from|is a flat|has a) /, " in Denver $1 ");
+// The owner asked to name the company: "At Tim Golden Hands, desk assembly starts at
+// $100". Names and words with several capitals keep their first letter.
+const properStart = /^(?:Academy|Amazon|Article|Ashley|Bob’s|Bush|Christmas|Costco|Crate|Lowe’s|Macy’s|Murphy|Office Depot|Pottery Barn|Sam’s|Samsung|Sauder|Sony|Sunjoy|Target|Walmart|Wayfair|Weber|West Elm) |^\S*\p{Lu}\S*\p{Lu}/u;
+const byCompany = (sentence: string) => "At Tim Golden Hands, " +
+  (properStart.test(sentence) ? sentence : sentence.slice(0, 1).toLowerCase() + sentence.slice(1));
 
 /** Call after placePrices, which reads the amounts of the file as names for the current ones. */
 export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrices) {
@@ -313,7 +291,7 @@ export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrice
     const name = costQuestion.exec(question)?.[1];
     if (!name) continue;
     const sentence = priceAnswer(page, name, prices);
-    if (sentence) paragraph.prepend((namesDenver.has(page.path) ? inDenver(sentence) : sentence) + " ");
+    if (sentence) paragraph.prepend(byCompany(sentence) + " ");
     return;
   }
 }
