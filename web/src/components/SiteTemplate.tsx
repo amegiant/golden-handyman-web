@@ -21,7 +21,7 @@ import { Reviews, SourceReviews, Trust } from "./ContentBlocks";
 import { requestOptions } from "@/lib/request-options";
 import { reviewSummary } from "@/server/reviews";
 import { visibleQuestions } from "@/content/questions";
-import { placePrices, priceNote, repairPrice, servicePrice } from "@/content/service-prices";
+import { answerPrice, placePrices, priceNote, repairPrice, servicePrice } from "@/content/service-prices";
 import { servicePrices } from "@/server/service-prices";
 import { BookingProvider } from "./RequestPaths";
 import { GalleryPage } from "./WorkGallery";
@@ -84,7 +84,10 @@ export async function SiteTemplate({ page }: Props) {
   ]);
   const $ = prepareDocument(page);
   // Before the questions are read, so the visible answer and the FAQ data agree.
-  if (service) placePrices($, page, amounts);
+  if (service) {
+    placePrices($, page, amounts);
+    answerPrice($, page, amounts);
+  }
   const questions = visibleQuestions($);
   if (page.kind === "city") placePictures($, page, pictures);
   const hasReviews = reviews?.items.some(item => !page.city || !item.city || item.city === page.city);

@@ -5,7 +5,8 @@ import { SiteTemplate } from "@/components/SiteTemplate";
 import menu from "@/config/service-menu.json";
 import { prepareDocument } from "@/content/document";
 import { getPage, paths } from "@/content/pages";
-import { pricePath, quotesFor, servicePrice } from "@/content/service-prices";
+import { visibleQuestions } from "@/content/questions";
+import { answerPrice, pricePath, quotesFor, servicePrice } from "@/content/service-prices";
 import { isService } from "@/content/types";
 import { publicPrices } from "./service-prices";
 
@@ -41,7 +42,12 @@ it("shows the starting price as plain text and leaves the page as it was without
   html(".service-price").remove();
   const plain = await render(anchoring, null);
   expect(plain(".service-price")).toHaveLength(0);
-  expect(html("body").html()).toBe(plain("body").html());
+  // A sentence in front of a long answer also gets the line break of long copy.
+  const sentence = "Furniture anti-tip anchoring starts at $20 per item, with a $140 minimum per visit. ";
+  expect(html("body").html()).toContain(sentence);
+  html("br").remove();
+  plain("br").remove();
+  expect(html("body").html()!.replaceAll(sentence, "")).toBe(plain("body").html());
 });
 
 it("adds an average only when the CRM has one and hides a minimum that says nothing new", async () => {
@@ -84,6 +90,85 @@ it("replaces the amounts in the text and in the FAQ data together", async () => 
   expect(text).toContain("$3.75 per linear foot");
   expect(text).toContain("$5 on a two-story house");
   expect(text).not.toMatch(/\$3\.50|\$4\.50/);
+});
+
+it("opens the answer about the cost with the current price and keeps the rest of the page", async () => {
+  const toilet = "/services/plumbing-fixtures/toilet-repair-replacement/";
+  const disposal = "/services/plumbing-fixtures/garbage-disposal-installation/";
+  const one = (key: string, dollars: number, more = {}) => row(key, { fromCents: dollars * 100, unit: null, ...more });
+  const home = "/services/assembly-home-safety/";
+  const cases: [string, unknown[], string][] = [
+    [home + "desk-assembly/", [one(home + "desk-assembly/", 100)], "Desk assembly starts at $100, with a $140 minimum per visit. "],
+    [home + "wardrobe-assembly/", [one(home + "wardrobe-assembly/", 150, { averageCents: 25000 })], "Wardrobe assembly starts at $150. "],
+    [home + "ikea-pax-assembly/", [one(home + "ikea-pax-assembly/", 170, { unit: "per wardrobe" })], "IKEA PAX assembly starts at $170 per wardrobe. "],
+    [home + "bobs-furniture-assembly/", [one(home + "furniture-assembly/", 60, { unit: "per item" })],
+      "Bob’s furniture assembly starts at $60 per item, with a $140 minimum per visit. "],
+    [home + "pottery-barn-furniture-assembly/", [one(home + "furniture-assembly/", 150)], "Pottery Barn furniture assembly starts at $150. "],
+    ["/services/handyman-repairs/mailbox-installation/", [one("/services/handyman-repairs/mailbox-installation/", 150)],
+      "Mailbox installation starts at $150. "],
+    ["/services/outdoor-repairs-installations/fence-repair/", [one("/services/outdoor-repairs-installations/fence-repair/", 150)],
+      "Fence repair starts at $150. "],
+    ["/services/handyman-repairs/laminate-lvp-installation/",
+      [one("/services/handyman-repairs/laminate-lvp-installation/", 3, { unit: "per sq. ft." })],
+      "Laminate and LVP flooring installation starts at $3 per square foot, with a $140 minimum per visit. "],
+    ["/services/plumbing-fixtures/sink-drains-minor-clogs/",
+      [one("/services/plumbing-fixtures/sink-drains-minor-clogs/", 150, { flat: true, minimumCents: null })],
+      "Clearing a minor sink clog is a flat $150. "],
+    ["/tv-mounting-in-the-denver-area/", [one("/tv-mounting-in-the-denver-area/", 120, { unit: "per TV" })],
+      "TV mounting is priced from $120 per TV. "],
+    ["/services/outdoor-repairs-installations/christmas-light-installation/",
+      [one("/services/outdoor-repairs-installations/christmas-light-installation/", 3.5, { unit: "per linear foot" })],
+      "Christmas light installation has a $140 minimum per visit. "],
+    [toilet, [one(toilet, 100, { minimumCents: null }), one("toilet-replacement", 180)],
+      "Toilet repair starts at $100, and toilet replacement starts at $180. "],
+    [disposal, [one(disposal, 165), one("disposal-repair", 145)],
+      "Replacing a garbage disposal is a flat $165 when no new pipes are needed, and a repair starts at $145. "],
+    // Without an amount that the sentence needs, the answer stays as it was.
+    [toilet, [one(toilet, 100)], ""],
+    [disposal, [one(disposal, 165)], ""],
+  ];
+  const answers = (html: Awaited<ReturnType<typeof render>>) => {
+    const graph = JSON.parse(html('script[type="application/ld+json"]').first().text());
+    const faq = graph["@graph"].find((node: { "@type": string }) => node["@type"] === "FAQPage").mainEntity;
+    return {
+      visible: html(".service-faq details p").toArray().map(node => words(html(node).text())),
+      data: faq.map((item: { acceptedAnswer: { text: string } }) => words(item.acceptedAnswer.text)),
+    };
+  };
+  for (const [path, items, sentence] of cases) {
+    const plain = answers(await render(path, null));
+    const priced = answers(await render(path, items));
+    const index = plain.data.findIndex((_: string, i: number) => priced.data[i] !== plain.data[i]);
+    expect(priced.data, path).toEqual(plain.data.map((text: string, i: number) => sentence && i === index ? sentence + text : text));
+    expect(index >= 0, path).toBe(!!sentence);
+    expect(priced.visible, path).toEqual(priced.data);
+  }
+}, 30_000);
+
+it("adds one sentence to one answer on every other page and none to the pages which keep theirs", () => {
+  const own = services.filter(page => pricePath(page, new Map()) === page.path).map(page => page.path);
+  const prices = publicPrices({ items: [...own, "toilet-replacement", "disposal-repair"].map(key => row(key)) })!;
+  const same: string[] = [];
+  for (const page of services) {
+    const before = visibleQuestions(prepareDocument(page));
+    const $ = prepareDocument(page);
+    answerPrice($, page, prices);
+    const changed = visibleQuestions($).filter(({ answer }, i) => answer !== before[i]!.answer);
+    if (!changed.length) same.push(page.path);
+    else {
+      expect(changed, page.path).toHaveLength(1);
+      expect(changed[0]!.answer, page.path).toMatch(/^[A-Z][^.$]*\$(?:20|140)\b[^.]*\. \S/);
+    }
+  }
+  expect(same.toSorted()).toEqual([
+    "/services/assembly-home-safety/overhead-garage-storage-rack-installation/",
+    "/services/plumbing-fixtures/toilet-unclogging/",
+  ]);
+  for (const page of pages.filter(page => page.kind === "city-service")) {
+    const $ = prepareDocument(page);
+    answerPrice($, page, prices);
+    expect(visibleQuestions($), page.path).toEqual(visibleQuestions(prepareDocument(page)));
+  }
 });
 
 it("knows the source of every amount on every service page", () => {

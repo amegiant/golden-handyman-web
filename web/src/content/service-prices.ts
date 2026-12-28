@@ -1,6 +1,7 @@
 import type { CheerioAPI } from "cheerio";
 import type { ServicePrice, ServicePrices } from "../lib/service-price.ts";
-import { money } from "../lib/service-price.ts";
+import { money, shownMinimum } from "../lib/service-price.ts";
+import { questionFields } from "./questions.ts";
 import type { SitePage } from "./types";
 
 const assembly = "/services/assembly-home-safety/";
@@ -106,4 +107,78 @@ export function placePrices($: CheerioAPI, page: SitePage, prices?: ServicePrice
     if (node.type !== "text" || !node.data.includes("$")) return;
     node.data = node.data.replace(amounts, amount => values.get(amount) ?? amount);
   });
+}
+
+// The owner asked on December 27, 2026 to name the starting price and the visit
+// minimum in the answer to "How much does ... cost in Denver?". The answer in the
+// file stays whole after that sentence, and the amounts come only from the CRM.
+const costQuestion = /^How much (?:does|will) (.+?) (?:cost in Denver|in Denver cost|cost)\?$/;
+
+// ChatGPT already names the garage rack page, so the owner keeps its answer.
+// The unclogging answer opens with its flat price.
+const keptAnswers = new Set([
+  assembly + "overhead-garage-storage-rack-installation/", plumbing + "toilet-unclogging/",
+]);
+
+// The price covers a part of what the question names.
+const pricedJobs: Record<string, string> = {
+  [assembly + "costco-furniture-assembly/"]: "Costco furniture assembly",
+  [assembly + "lowes-assembly/"]: "Lowe’s furniture assembly",
+  [assembly + "sams-club-assembly/"]: "Sam’s Club furniture assembly",
+  [assembly + "grill-assembly/"]: "Grill assembly",
+  // The fence page asks "How much will the repair cost?"
+  "/services/outdoor-repairs-installations/fence-repair/": "Fence repair",
+  "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/": "Soundbar installation",
+  [plumbing + "sink-drains-minor-clogs/"]: "Clearing a minor sink clog",
+  "/services/property-maintenance/office-shelving-signs-boards/": "Mounting office shelving, signs and boards",
+  "/services/property-maintenance/recurring-property-maintenance/": "Regular property maintenance",
+};
+
+const brandNames = /^(?:Academy Sports|Crate and Barrel|DICK.S Sporting Goods|Office Depot|Pottery Barn|Sam.s Club|West Elm)\b/;
+
+// "Bed Frame Assembly" reads "Bed frame assembly" inside a sentence. Brands and
+// words with several capitals, such as TV or LVP, stay as they are.
+function sentenceName(name: string) {
+  const start = brandNames.exec(name)?.[0] ?? name.slice(0, 1).toUpperCase();
+  return (start + name.slice(start.length).replace(/\p{L}+/gu, (word, at: number) =>
+    /\p{Lu}.*\p{Lu}/u.test(at ? word : start + word) ? word : word.toLowerCase())).replaceAll("'", "’");
+}
+
+/** The sentence with the current price, or nothing while the CRM lacks an amount it needs. */
+export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string, prices?: ServicePrices) {
+  const { path } = page;
+  const price = servicePrice(page, prices);
+  if (!price || keptAnswers.has(path)) return;
+  const from = money(price.fromCents);
+  const minimum = shownMinimum(price);
+  if (path === disposal) {
+    const repair = repairPrice(page, prices);
+    return repair && "Replacing a garbage disposal is a flat " + from + " when no new pipes are needed, and a repair starts at " +
+      money(repair.fromCents) + ".";
+  }
+  if (path === plumbing + "toilet-repair-replacement/") {
+    const replacement = prices?.get("toilet-replacement");
+    return replacement && "Toilet repair starts at " + from + ", and toilet replacement starts at " + money(replacement.fromCents) + ".";
+  }
+  // This answer goes on with the price per foot, and the TV answers with the minimum.
+  if (path.endsWith("/christmas-light-installation/")) {
+    return minimum ? "Christmas light installation has a " + money(minimum) + " minimum per visit." : undefined;
+  }
+  const job = pricedJobs[path] ?? sentenceName(name);
+  const unit = price.unit ? " " + price.unit.replace("sq. ft.", "square foot") : "";
+  if (price.flat) return job + " is a flat " + from + unit + ".";
+  if (path.startsWith(tv)) return job + " is priced from " + from + unit + ".";
+  return job + (job.endsWith("repairs") ? " start at " : " starts at ") + from + unit +
+    (minimum ? ", with a " + money(minimum) + " minimum per visit" : "") + ".";
+}
+
+/** Call after placePrices, which reads the amounts of the file as names for the current ones. */
+export function answerPrice($: CheerioAPI, page: SitePage, prices?: ServicePrices) {
+  for (const { question, paragraph } of questionFields($)) {
+    const name = costQuestion.exec(question)?.[1];
+    if (!name) continue;
+    const sentence = priceAnswer(page, name, prices);
+    if (sentence) paragraph.prepend(sentence + " ");
+    return;
+  }
 }
