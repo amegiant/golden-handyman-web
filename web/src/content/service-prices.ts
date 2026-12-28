@@ -235,6 +235,7 @@ const pricedJobs: Record<string, string> = {
   // The fence page asks "How much will the repair cost?"
   "/services/outdoor-repairs-installations/fence-repair/": "Fence repair",
   "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/": "Soundbar installation",
+  [tv]: "TV installation",
   [plumbing + "sink-drains-minor-clogs/"]: "Clearing a minor sink clog",
   "/services/property-maintenance/office-shelving-signs-boards/": "Mounting office shelving, signs and boards",
   "/services/property-maintenance/recurring-property-maintenance/": "Regular property maintenance",
