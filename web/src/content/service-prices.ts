@@ -235,7 +235,6 @@ const pricedJobs: Record<string, string> = {
   // The fence page asks "How much will the repair cost?"
   "/services/outdoor-repairs-installations/fence-repair/": "Fence repair",
   "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/": "Soundbar installation",
-  [tv]: "TV installation",
   [plumbing + "sink-drains-minor-clogs/"]: "Clearing a minor sink clog",
   "/services/property-maintenance/office-shelving-signs-boards/": "Mounting office shelving, signs and boards",
   "/services/property-maintenance/recurring-property-maintenance/": "Regular property maintenance",
@@ -274,7 +273,8 @@ export function priceAnswer(page: Pick<SitePage, "path" | "kind">, name: string,
   const job = pricedJobs[path] ?? sentenceName(name);
   const unit = price.unit ? " " + price.unit.replace("sq. ft.", "square foot") : "";
   if (price.flat) return job + " is a flat " + from + unit + ".";
-  if (path.startsWith(tv)) return job + " is priced from " + from + unit + ".";
+  // The owner names the price of a TV installation without "per TV".
+  if (path.startsWith(tv)) return job.replace("TV mounting", "TV installation") + " is priced from " + from + ".";
   return job + (job.endsWith("repairs") ? " start at " : " starts at ") + from + unit +
     (minimum ? ", with a " + money(minimum) + " minimum per visit" : "") + ".";
 }
