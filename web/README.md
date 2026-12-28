@@ -56,7 +56,8 @@ move when the font arrives.
 - After changing the text, title or description of a page, set its date in
   `content/updates.json`. The sitemap publishes it as `lastmod`.
 - The answer to "How much does ... cost in Denver?" opens with a sentence that
-  names the company and holds the starting price and the visit minimum from the CRM price list.
+  names the company and holds the starting price and the visit minimum from the
+  CRM price list.
   Only the pages in `approvedAnswers` in `src/content/service-prices.ts` have it.
   The owner approves each page separately. `priceAnswer` writes it. Without a
   price the answer stays as in the file.

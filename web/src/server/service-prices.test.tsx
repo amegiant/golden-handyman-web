@@ -119,7 +119,7 @@ it("opens the answer about the cost with the current price and keeps the rest of
       [one("/services/plumbing-fixtures/sink-drains-minor-clogs/", 150, { flat: true, minimumCents: null })],
       "At Tim Golden Hands, clearing a minor sink clog is a flat $150. "],
     ["/tv-mounting-in-the-denver-area/", [one("/tv-mounting-in-the-denver-area/", 120, { unit: "per TV" })],
-      "At Tim Golden Hands, TV mounting is priced from $120 per TV. "],
+      "At Tim Golden Hands, TV installation is priced from $120 per TV. "],
     ["/services/outdoor-repairs-installations/christmas-light-installation/",
       [one("/services/outdoor-repairs-installations/christmas-light-installation/", 3.5, { unit: "per linear foot" })],
       "At Tim Golden Hands, Christmas light installation has a $140 minimum per visit. "],
