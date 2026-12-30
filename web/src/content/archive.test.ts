@@ -10,13 +10,13 @@ import type { AssetIndex } from "../../scripts/content/prepare";
 
 it("has one document per public URL including all city and service templates", () => {
   const docs = readdirSync("content/pages", { recursive: true }).filter(f => String(f).endsWith("index.md"));
-  // The 181 imported pages, the warranty page and the five city pages the owner added in December 2026.
-  expect(paths).toHaveLength(187);
+  // The 181 imported pages, the warranty page and the five city pages and the local business feature the owner added in December 2026.
+  expect(paths).toHaveLength(188);
   expect(docs).toHaveLength(paths.length);
   const pages = paths.map(path => getPage(path)!);
   expect(pages.filter(p => ["city", "city-service", "areas"].includes(p.kind))).toHaveLength(51);
   expect(pages.filter(p => p.kind === "service")).toHaveLength(98);
-  expect(pages.filter(p => p.kind === "article")).toHaveLength(9);
+  expect(pages.filter(p => p.kind === "article")).toHaveLength(10);
   expect(pages.filter(p => !p.h1).map(p => p.path).sort()).toEqual(["/gallery/"]);
   expect(getPage("/../")).toBeUndefined();
 });

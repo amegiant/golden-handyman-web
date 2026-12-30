@@ -117,7 +117,10 @@ export function prepareDocument(page: SitePage) {
   }
   // Makers' instructions and reviews open beside this site. The visitor keeps the page and the form.
   $('a[href^="https://"]').each((_, el) => {
-    if (!el.attribs.href!.startsWith(business.origin + "/")) $(el).attr({ target: "_blank", rel: "noopener noreferrer" });
+    if (!el.attribs.href!.startsWith(business.origin + "/")) {
+      const qualified = (el.attribs.rel ?? "").split(/\s+/).filter(value => ["nofollow", "sponsored", "ugc"].includes(value));
+      $(el).attr({ target: "_blank", rel: ["noopener", "noreferrer", ...new Set(qualified)].join(" ") });
+    }
   });
   if (page.edits) applyEdits($, page.edits);
   if (page.editorial) renderEdits($, page.editorial);

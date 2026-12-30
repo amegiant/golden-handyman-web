@@ -17,6 +17,7 @@ import { auxiliaryGraph, pageGraph } from "@/content/schema";
 import { editingAvailable, latestDraft, reviewFile, saveDraft } from "@/server/admin/editor";
 import { withStore } from "@/server/admin/storage";
 import { mapFor, maps, sitemap } from "@/lib/sitemaps";
+import { listed } from "@/lib/indexing";
 import { prepareRecord } from "../scripts/prepare-publication";
 import { faqMatches } from "../scripts/parity/structured";
 
@@ -71,15 +72,15 @@ it("keeps all switches off, refuses unapproved ledger changes and protects the C
   expect(readFileSync("content/publications.json", "utf8").trim()).toBe("[]");
   for (const name of maps) {
     const dates = (await sitemap(name).text()).match(/<lastmod>/g) ?? [];
-    expect(dates).toHaveLength(Object.keys(updates).filter(path => mapFor(path) === name).length);
+    expect(dates).toHaveLength(Object.keys(updates).filter(path => listed(path) && mapFor(path) === name).length);
   }
   for (const [path, date] of [["/absent/", "2026-12-21T00:00:00.000Z"], ["/", "2026-12-21"]] as const) {
     expect(() => publicationTimes([], false, { [path]: date })).toThrow(/update date/);
   }
 }, 15_000);
 
-it("keeps all 188 originals and can compose a future edit for each public template", () => {
-  expect(editorialPaths).toHaveLength(188);
+it("keeps all 189 documents and can compose a future edit for each public template", () => {
+  expect(editorialPaths).toHaveLength(189);
   let pairs = 0;
   for (const path of editorialPaths) {
     const base = editorSource(path);
