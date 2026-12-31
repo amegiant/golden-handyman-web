@@ -1,0 +1,36 @@
+name: Checks of the home texts (temporary)
+on:
+  push:
+    branches: [home-denver-area-check]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [lint, test, browser]
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Setup
+        run: |
+          curl -fsSL https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz | sudo tar -xJ --strip-components=1 -C /usr/local
+          sudo corepack enable
+          pnpm install --frozen-lockfile
+      - if: matrix.part == 'lint'
+        run: pnpm exec eslint src tests e2e --max-warnings=0 && pnpm typecheck
+      - if: matrix.part == 'test'
+        run: pnpm test
+      - if: matrix.part == 'browser'
+        run: |
+          pnpm exec playwright install --with-deps chromium
+          pnpm build
+          pnpm exec playwright test e2e/public.spec.ts e2e/seo.spec.ts e2e/usability.spec.ts e2e/commercial.spec.ts e2e/award.spec.ts e2e/navigation.spec.ts
