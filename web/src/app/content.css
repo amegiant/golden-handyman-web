@@ -216,6 +216,8 @@
   .migrated .gh-about-intro { grid-template-columns: minmax(0, 1fr); }
   .migrated .gh-about-team { aspect-ratio: 2 / 1; }
 }
+/* The line about the company stands apart from the lines about the area. */
+.migrated .gh-home-coverage p + p + p { margin-top: 16px; }
 /* Nine service groups in three even rows, and one short list on a phone. */
 .migrated .gh-home-services .gh-section-heading { margin-bottom: 32px; }
 .migrated .gh-home-services .gh-category-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
