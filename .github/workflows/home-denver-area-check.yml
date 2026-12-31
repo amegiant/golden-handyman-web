@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [home]
+        part: [old, new]
     defaults:
       run:
         working-directory: web
@@ -34,25 +34,8 @@ jobs:
           pnpm exec playwright install --with-deps chromium
           pnpm build
           pnpm exec playwright test e2e/public.spec.ts e2e/seo.spec.ts e2e/usability.spec.ts e2e/commercial.spec.ts e2e/award.spec.ts e2e/navigation.spec.ts
-      - if: matrix.part == 'home'
-        env:
-          SITE_ENV: production
-          LEAD_MODE: "off"
-          CRM_PUBLIC_READS: "off"
-          SITE_PHOTOS: "off"
-          ANALYTICS_MODE: "off"
-          LISTEN_HOST: 127.0.0.1
-          PORT: "3000"
-        run: |
+      - run: |
           pnpm exec playwright install --with-deps chromium
-          go() {
-            pnpm build > /tmp/build.log 2>&1 || { tail -30 /tmp/build.log; exit 1; }
-            (cat Dockerfile | tail -25) || true
-            pnpm exec next start --hostname 127.0.0.1 --port 3000 > /tmp/web.log 2>&1 &
-            for i in $(seq 40); do curl -fsS -o /dev/null http://127.0.0.1:3000/ && break; sleep 1; done
-            node check/home.mjs || tail -30 /tmp/web.log
-            pkill -f next || true; sleep 2
-          }
-          echo AFTER; go
-          git checkout -q e19fdfb -- content src
-          echo BEFORE; go
+          if [ "${{ matrix.part }}" = old ]; then git checkout -q e19fdfb -- content src; fi
+          pnpm build > /tmp/build.log 2>&1 || { tail -30 /tmp/build.log; exit 1; }
+          pnpm exec playwright test e2e/commercial.spec.ts -g "moves continuously" --repeat-each=8 --retries=0
