@@ -1,10 +1,6 @@
 import { chromium } from "@playwright/test";
-const browser = await chromium.launch();
-for (const path of ["/", "/services/assembly-home-safety/ikea-furniture-assembly/", "/blog/"]) {
-  const page = await browser.newPage({ viewport: { width: 1440, height: 900 } }), open = new Map(); const t = performance.now();
-  page.on("request", r => open.set(r, r.url())); for (const e of ["requestfinished", "requestfailed"]) page.on(e, r => { open.delete(r); if (e === "requestfailed") console.log("LOOK failed", r.url().slice(0, 120), r.failure()?.errorText); });
-  await page.goto("https://golden-handyman.com" + path, { waitUntil: "domcontentloaded" });
-  const loaded = await page.waitForLoadState("load", { timeout: 12000 }).then(() => "load after " + Math.round(performance.now() - t) + " ms", () => "no load in 12 s");
-  console.log("LOOK", path, loaded, "waiting for", [...open.values()].map(u => u.slice(0, 120)).join(" ")); await page.close();
-}
-await browser.close();
+import list from "../content/service-reviews.json" with { type: "json" };
+const browser = await chromium.launch(), context = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
+const queue = Object.keys(list.pages).slice(0, 40), times = [];
+await Promise.all(Array.from({ length: 4 }, async () => { const page = await context.newPage(); for (let p; p = queue.shift();) { const t = performance.now(); await page.goto("https://golden-handyman.com" + p, { waitUntil: "load", timeout: 15000 }).catch(e => console.log("LOOK", p, e.message.slice(0, 60))); times.push(Math.round(performance.now() - t)); } }));
+times.sort((a, b) => a - b); console.log("LOOK load of 40 pages, 4 at once: median", times[20], "slowest", times.at(-1)); await browser.close();
