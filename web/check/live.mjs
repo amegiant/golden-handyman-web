@@ -7,17 +7,17 @@ const out = (file, data) => console.log(`PIC ${file}\n` + data.toString("base64"
 const pages = [...Object.keys(list.pages), ...kept], extra = ["/", "/services/", "/contact/", "/2026/12/30/local-resource-for-homeowners-castle-rock-insurance/"];
 const shots = ["/tv-mounting-in-the-denver-area/", "/services/kitchen-bathroom-fittings/dishwasher-installation/", "/services/assembly-home-safety/ikea-furniture-assembly/"];
 let bad = 0, n = 0;
-for (const [w, h] of [[390, 844], [1440, 900]]) {
+for (const [w, h] of process.argv[2] === "phone" ? [[390, 844]] : [[1440, 900]]) {
   const context = await browser.newContext({ viewport: { width: w, height: h }, reducedMotion: "reduce" });
   const queue = [...pages, ...extra];
-  await Promise.all(Array.from({ length: 4 }, async () => {
+  await Promise.all(Array.from({ length: 5 }, async () => {
     const page = await context.newPage(); let errors = [];
     page.on("pageerror", e => errors.push("error " + e.message.slice(0, 100)));
     page.on("response", r => { if (r.status() >= 400 && r.url().startsWith(base)) errors.push(r.status() + " " + r.url()); });
     page.on("request", r => { if (/yelp\./.test(r.url())) errors.push("yelp " + r.url()); });
     for (let path; path = queue.shift();) {
       errors = []; n++;
-      const r = await page.goto(base + path, { waitUntil: "load", timeout: 45000 }).catch(e => ({ status: () => "no answer " + e.message.slice(0, 60) }));
+      const r = await page.goto(base + path, { waitUntil: "domcontentloaded", timeout: 20000 }).catch(e => ({ status: () => "no answer " + e.message.slice(0, 60) }));
       const reviews = page.locator(".service-reviews");
       if (await reviews.count()) await reviews.scrollIntoViewIfNeeded();
       const g = await page.evaluate(() => ({
@@ -30,6 +30,7 @@ for (const [w, h] of [[390, 844], [1440, 900]]) {
       const want = list.pages[path]?.reviews.map(k => list.reviews[k].name).join();
       const wrong = [r.status() !== 200 && "status " + r.status(), g.wide > 0 && "wide " + g.wide, g.h1 !== 1 && "h1 " + g.h1, g.yelp && "yelp", g.cut && "cut " + g.cut, !g.phone && "no phone",
         want && g.names.join() !== want && "names " + g.names.join(), kept.includes(path) && !g.old && "not the earlier block", ...errors].filter(Boolean);
+      if (n % 20 === 0) console.log("done", n, Math.round(performance.now() / 1000) + " s");
       if (wrong.length) { bad++; console.log("BAD", w, path, wrong.join(" | ")); }
       if (shots.includes(path)) out(`live-${path.split("/").at(-2)}-${w}.jpg`, await reviews.screenshot({ style: ".site-header, .mobile-actions { visibility: hidden !important }", type: "jpeg", quality: 88 }));
     }
