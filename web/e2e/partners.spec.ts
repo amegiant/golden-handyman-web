@@ -3,7 +3,7 @@ import { observeNavigation, layer as captured } from "./measurement";
 import { business } from "../src/config/business";
 import { parseSitemap } from "../scripts/inventory/parse";
 
-test("finds the partners page in navigation and XML with a useful unpopulated state", async ({ page, request }, info) => {
+test("finds the partners page in navigation and XML with the approved GlassPro listing", async ({ page, request }, info) => {
   const sitemap = parseSitemap(await (await request.get("/page-sitemap.xml")).text());
   expect(sitemap.locations.filter(url => url === business.origin + "/partners/")).toHaveLength(1);
   await page.goto("/");
@@ -13,9 +13,13 @@ test("finds the partners page in navigation and XML with a useful unpopulated st
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Our partners");
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", business.origin + "/partners/");
   await expect(page.getByRole("form", { name: "Send partnership request" })).toBeVisible();
-  if (!await page.locator(".partner-list li").count()) {
-    await expect(page.getByText("We’d like to hear from you.")).toBeVisible();
-  }
+  const card = page.locator(".partner-list li");
+  await expect(card).toHaveCount(1);
+  await expect(card.getByRole("heading", { name: "GlassPro" })).toBeVisible();
+  await expect(card).toContainText("Window & gutter cleaning");
+  const link = card.getByRole("link", { name: "Get a quote from GlassPro" });
+  await expect(link).toHaveAttribute("href", "https://glassprocleaning.com/");
+  await expect(link).toHaveAttribute("rel", /sponsored nofollow/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 

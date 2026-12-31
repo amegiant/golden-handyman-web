@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "GlassPro",
+    "description": "Window & gutter cleaning. A family-owned company serving the Denver area and southern suburbs. Request a quote for window or gutter cleaning online.",
+    "url": "https://glassprocleaning.com/",
+    "approved": true,
+    "quoteLink": true,
+    "reciprocal": true
+  }
+]

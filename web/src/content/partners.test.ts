@@ -24,6 +24,15 @@ it("supports an empty directory and requires independent listing and logo approv
   ]);
 });
 
+it("renders the approved GlassPro quote and qualifies reciprocal links without using a logo", () => {
+  expect(publicPartners()).toEqual([{
+    name: "GlassPro",
+    description: "Window & gutter cleaning. A family-owned company serving the Denver area and southern suburbs. Request a quote for window or gutter cleaning online.",
+    href: "https://glassprocleaning.com/", logo: undefined, quoteLink: true, reciprocal: true,
+  }]);
+  expect(publicPartners([{ ...entry, quoteLink: "true", reciprocal: "true" }], () => false)[0]).not.toHaveProperty("reciprocal");
+});
+
 it("keeps only a valid referral for 30 days without extending on ordinary visits", () => {
   const now = 1000;
   const expiry = now + 30 * 86_400_000;

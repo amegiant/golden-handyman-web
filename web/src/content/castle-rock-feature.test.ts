@@ -12,7 +12,7 @@ it("publishes the partner-supplied article with disclosure, qualified exact link
   expect($(".entry-content").text()).toContain("Local business collaboration:");
   expect($(".entry-content h2").map((_, el) => $(el).text()).get()).toEqual(["Why we’re highlighting Castle Rock Insurance", "A question worth asking after a remodel"]);
   const links = $(".entry-content a").toArray();
-  expect(links.map(a => a.attribs.href)).toEqual(["https://castlerockinsurance.com/business-insurance/", "https://castlerockinsurance.com/"]);
+  expect(links.map(a => a.attribs.href)).toEqual(["https://castlerockinsurance.com/business-insurance/", "https://castlerockinsurance.com/home-insurance/"]);
   for (const a of links) expect((a.attribs.rel ?? "").split(" ")).toEqual(expect.arrayContaining(["sponsored", "nofollow", "noopener", "noreferrer"]));
   for (const list of ["/blog/", "/category/blog/"]) {
     const listDoc = prepareDocument(getPage(list)!);
