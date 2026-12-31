@@ -30,7 +30,10 @@ export default function Partners() {
                 {partner.logo && <Image src={partner.logo} width={184} height={80} alt="" unoptimized />}
                 <h2>{partner.name}</h2>
                 <p>{partner.description}</p>
-                <a href={partner.href} target="_blank" rel="external noreferrer">Visit {partner.name} <span aria-hidden="true">↗</span></a>
+                <a href={partner.href} target="_blank" rel={partner.reciprocal ? "external noreferrer sponsored nofollow" : "external noreferrer"}
+                  aria-label={partner.quoteLink ? `Get a quote from ${partner.name}` : undefined}>
+                  {partner.quoteLink ? "Get a quote" : `Visit ${partner.name}`} <span aria-hidden="true">↗</span>
+                </a>
               </li>
             ))}
           </ul>

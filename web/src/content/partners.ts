@@ -2,7 +2,7 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import input from "../../content/partners.json";
 
-export type Partner = { name: string; description: string; href: string; logo?: string };
+export type Partner = { name: string; description: string; href: string; logo?: string; quoteLink?: true; reciprocal?: true };
 
 export function publicPartners(rows: unknown = input, exists = existsSync): Partner[] {
   if (!Array.isArray(rows)) return [];
@@ -18,7 +18,10 @@ export function publicPartners(rows: unknown = input, exists = existsSync): Part
     const logo = row.logoApproved === true && typeof row.logo === "string" &&
       /^\/media\/partners\/[a-z0-9_-]+\.(?:avif|webp|png|jpe?g)$/.test(row.logo) &&
       exists(join(process.cwd(), "public", row.logo)) ? row.logo : undefined;
-    partners.push({ name: row.name.trim(), description: row.description.trim(), href: url.href, logo });
+    partners.push({ name: row.name.trim(), description: row.description.trim(), href: url.href, logo,
+      ...(row.quoteLink === true ? { quoteLink: true as const } : {}),
+      ...(row.reciprocal === true ? { reciprocal: true as const } : {}),
+    });
   }
   return partners;
 }
