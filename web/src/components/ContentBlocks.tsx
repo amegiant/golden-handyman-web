@@ -22,6 +22,7 @@ export function ReviewRating({ rating }: { rating?: number }) {
 // Google shows who wrote each review and when. The site shows the same, with the last name shortened.
 export function ReviewAuthor({ name, date }: { name: string; date?: string }) {
   if (!date) return <><b>{name}</b> on Google</>;
+  if (date.length === 4) return <><b>{name}</b> on Google, <time dateTime={date}>{date}</time></>;
   const month = new Date(date + "-15T12:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
   return <><b>{name}</b> on Google, <time dateTime={date}>{month}</time></>;
 }
