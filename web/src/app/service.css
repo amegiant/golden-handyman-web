@@ -277,6 +277,30 @@
 .service-quotes figcaption { margin-top: auto; font-size: 16px; color: #505c56; }
 .service-quotes .review-rating { display: flex; align-items: center; gap: 10px; font-weight: 700; }
 .service-quotes .review-rating svg { flex: none; width: 116px; height: 20px; color: #f4ac00; }
+.review-note { margin: -8px 0 20px; font-size: 18px; color: #505c56; }
+.service-quotes blockquote { white-space: pre-line; }
+.review-link {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #806409;
+  text-underline-offset: 4px;
+}
+.review-about { display: block; margin-top: 4px; color: #505c56; }
+/* Yelp draws its card as wide as this box, so the box itself has no padding. The owner approved cards of 360 to 390 px. */
+.yelp-card { width: 100%; max-width: 390px; }
+.yelp-card iframe { display: block; max-width: 100%; }
+.yelp-review:not(:has(iframe)) {
+  display: block;
+  padding: clamp(22px, 2.2vw, 32px);
+  background: var(--paper);
+  border-radius: 12px;
+  line-height: 1.6;
+}
 .service-reviews summary {
   width: fit-content;
   padding: 10px 24px;
@@ -468,6 +492,7 @@
   .service-page .clause-break { display: none; }
   .service-faq summary, .service-quotes blockquote, .service-job li { font-size: 16px; }
   .service-faq details p { padding-right: 0; }
+  .review-note { font-size: 16px; }
   .service-related a { font-size: 16px; padding: 18px; }
   .service-related > div { gap: 10px; }
   .service-body .service-more { padding-inline: 0; }
@@ -477,6 +502,7 @@
   .service-more .service-notes :is(ul,ol) { padding-left: 20px; }
 }
 @media (max-width: 430px) {
+  .yelp-card { width: calc(100% + 40px); max-width: none; margin-inline: -20px; }
   .service-page .clause-break { display: block; margin-bottom: 4px; }
 }
 @media (max-width: 356px) {

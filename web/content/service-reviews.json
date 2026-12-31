@@ -1,0 +1,393 @@
+{
+  "watched": "new",
+  "reviews": {
+    "eric-c": {
+      "source": "google",
+      "name": "Eric C.",
+      "rating": 5,
+      "text": "Showed up quickly, worked fast to stop my leaky toilet. He took care to keep my house clean and was congenial. The price was great for expedited service.",
+      "date": "2026-07"
+    },
+    "john-g": {
+      "source": "google",
+      "name": "John G.",
+      "rating": 5,
+      "text": "Tim came out to change batteries in our smoke detectors. Two of them are on 9 ft ceilings and I am not comfortable climbing ladders. One of our smoke detectors needed to be replaced and he actually went and picked one up and installed it after hours! Tim is very easy to work with and he's honest. I will call him again!",
+      "date": "2026-12"
+    },
+    "kelly-pearce": {
+      "source": "google",
+      "name": "Kelly P.",
+      "rating": 5,
+      "text": "Tim came out to fix some plumbing at our place which we are renting. Not sure how our landlord that lives out of state found him but I am grateful they found Tim. He was amazing. So personable!! He worked quickly and cleaned up everything.\nIf you need a handyman, I would definitely recommend Tim Golden Hands. I have expressed to our landlord that we most definitely want Tim back if any more repairs are needed while we are renting!!",
+      "date": "2026-12"
+    },
+    "kevin-r": {
+      "source": "google",
+      "name": "Kevin R.",
+      "rating": 5,
+      "text": "In a world where it’s impossible to find the combination of responsive, detail oriented, fair pricing and quality work, Tim defies this. We use him at person homes and commercial projects and he’s great. Would (and have) recommended him to everyone I know.",
+      "date": "2025-09"
+    },
+    "maya": {
+      "source": "google",
+      "name": "Maya",
+      "rating": 5,
+      "text": "Hung 2 TVs and did a wonderful job! We will be asking him back for many other things!",
+      "date": "2026-01"
+    },
+    "rachel-namoff": {
+      "source": "google",
+      "name": "Rachel N.",
+      "rating": 5,
+      "text": "Amazing service provider. He replaced a faucet and shower head very quickly. Extremely thorough and found another leak and replaced additional pipes. Highly recommend and will use again for any future home repair needs."
+    },
+    "sean-maley": {
+      "source": "google",
+      "name": "Sean M.",
+      "rating": 5,
+      "text": "Tim came the same day to fix a leaky toilet. He gave fair and extremely competitive pricing, and did an EXCELLENT job. We have saved his number as the only Handyman we will be calling in the future. He is also very nice and communicative. Thanks, Tim!",
+      "date": "2026-12"
+    },
+    "sergiu-r": {
+      "source": "google",
+      "name": "Sergiu R.",
+      "rating": 5,
+      "text": "I was hesitant at first, but Tim golden hands arrived right on time and stayed on schedule for every appointment. Their reliability gave me peace of mind while the handyman took care of a faucet repair and mounted my TV without any hiccups. I’ll definitely call them again for any handyman services I need.",
+      "date": "2026-02"
+    },
+    "sheri-k": {
+      "source": "google",
+      "name": "Sheri K.",
+      "rating": 5,
+      "text": "I had a few small projects - shower drip, bathroom faucet replacement and shelf installation - all work was completed to my satisfaction in an efficient, high quality manner. Pricing was very reasonable! In addition, he clearly explained what the issues were, what repairs were needed and he's super nice/friendly!! The next time I need handyman services I'll be contacting him. He's knowledgeable and professional. It's obvious he has the skills to complete much bigger projects than what I had. I highly recommend him for any home improvement needs.",
+      "date": "2026-01"
+    },
+    "valentyn-m": {
+      "source": "google",
+      "name": "Valentyn M.",
+      "rating": 5,
+      "text": "I had a great experience with Tim Golden Hands. Tim completed a full room renovation including floor…",
+      "date": "2026-02",
+      "about": "room renovation"
+    },
+    "valerie-g": {
+      "source": "google",
+      "name": "Valerie G.",
+      "rating": 5,
+      "text": "I had a great experience working with Tim on setting up a playset. He was extremely professional and had great attention to detail. I’ll definitely be contacting him for our next job!",
+      "date": "2025-10"
+    },
+    "vladyslav-p": {
+      "source": "google",
+      "name": "Vladyslav P.",
+      "rating": 5,
+      "text": "Tim did an excellent job. He repaired the walls perfectly, hung the pictures straight and securely using a laser level, and replaced the garbage disposal without any issues. He came fully prepared with his own vacuum and kept everything clean during and after the work. Everything was done professionally and on time. He also provided a 30-day warranty on all the work. Communication was easy and clear. I’d definitely hire him again and recommend him.",
+      "date": "2026-01"
+    },
+    "aresh-bakau-w": {
+      "source": "yelp",
+      "name": "Aresh Bakau W.",
+      "date": "2021-05",
+      "id": "14RAxKGYP8rm_S00r0i1YQ",
+      "author": "YW2vrXTrOUZa_v6kC4Yh9A",
+      "length": 348
+    },
+    "brittany-j": {
+      "source": "yelp",
+      "name": "Brittany J.",
+      "date": "2020-09",
+      "id": "ZEGIZdcutv5UU0jmKivnMw",
+      "author": "X9mtBY5B63ovbQVHvt-GZw",
+      "length": 314
+    },
+    "debra-f": {
+      "source": "yelp",
+      "name": "Debra F.",
+      "date": "2022-07",
+      "id": "zBCji6ypGihzDtRRn0s5rw",
+      "author": "DDENgcAP6bHIHjuEthduvQ",
+      "length": 284
+    },
+    "debra-w": {
+      "source": "yelp",
+      "name": "Debra W.",
+      "date": "2025-05",
+      "id": "pK3UokiQmlO54qHKpDaNFA",
+      "author": "8ooT27xIsMwEtNyRKiRu3w",
+      "length": 200
+    },
+    "jamie-f": {
+      "source": "yelp",
+      "name": "Jamie F.",
+      "date": "2023-04",
+      "id": "E2hgGMH4P7AA2tPnndctFA",
+      "author": "1PeEBJe-d95z_yGhvVBj1A",
+      "length": 164
+    },
+    "jill-w": {
+      "source": "yelp",
+      "name": "Jill W.",
+      "date": "2024-07",
+      "id": "A_j-7xkwpxI034Es5-2jtA",
+      "author": "2_sJfGPvB4_DcblKpTapdw",
+      "length": 269
+    },
+    "johanna-s": {
+      "source": "yelp",
+      "name": "Johanna S.",
+      "date": "2021-04",
+      "id": "_SzNk6Pc2oIgTNHPk0wiJQ",
+      "author": "rEmsdpjZrHFo8tsbuN1aZA",
+      "length": 307
+    },
+    "justin-w": {
+      "source": "yelp",
+      "name": "Justin W.",
+      "date": "2019-06",
+      "id": "6oMADh2vvqryq531kqrRwQ",
+      "author": "CfAByCcXk8YNgi8stH2K1w",
+      "length": 337
+    },
+    "ken-k": {
+      "source": "yelp",
+      "name": "Ken K.",
+      "date": "2021-09",
+      "id": "BWxmjXOoLXns46ZiSMIeHQ",
+      "author": "9YvLl5v_YD15lW7e6_nhpQ",
+      "length": 123
+    },
+    "kiran-n": {
+      "source": "yelp",
+      "name": "Kiran N.",
+      "date": "2021-09",
+      "id": "7N-pADxRaPC5VxG1-NJ8gQ",
+      "author": "avMuzKX0MhU9S70ZJaMarA",
+      "length": 221
+    },
+    "latef-x": {
+      "source": "yelp",
+      "name": "Latef X.",
+      "date": "2021-04",
+      "id": "SPp7MUq8VsIFBMxtKiJ7HA",
+      "author": "vJi9eh8aeqqJLfWcMFVGXg",
+      "length": 537
+    },
+    "lauren-l": {
+      "source": "yelp",
+      "name": "Lauren L.",
+      "date": "2021-05",
+      "id": "K42-SOE74DXgiw8qgxd1HA",
+      "author": "G6dF3AjhiqxtFYeHEsKl1w",
+      "length": 486
+    },
+    "lauren-m": {
+      "source": "yelp",
+      "name": "Lauren M.",
+      "date": "2021-09",
+      "id": "cCE36Fw8a0Dw-Dc8K_-w6g",
+      "author": "e04DtnH4wg77gw93OfBbwQ",
+      "length": 294
+    },
+    "michael-b": {
+      "source": "yelp",
+      "name": "Michael B.",
+      "date": "2021-10",
+      "id": "jkPojE7eqoCtFUeCfjycfQ",
+      "author": "dfzPzThPfUUPkCaoPtESfA",
+      "length": 168
+    },
+    "nancy-c": {
+      "source": "yelp",
+      "name": "Nancy C.",
+      "date": "2020-06",
+      "id": "VtVUYMcg1U8d4ZMmX-mGGA",
+      "author": "LW8IzRTAWqYOcxWBQ-XOsw",
+      "length": 264
+    },
+    "navin-r": {
+      "source": "yelp",
+      "name": "Navin R.",
+      "date": "2022-12",
+      "id": "J-l_4NRU-HS_IAQvHpg5Dw",
+      "author": "yVMNYphp04wM1WJEAlfx7A",
+      "length": 300
+    },
+    "paolo-v": {
+      "source": "yelp",
+      "name": "Paolo V.",
+      "date": "2022-07",
+      "id": "7ZJXuqieecpGQ4aWAQ6dlw",
+      "author": "tl-nV26hf9eJnnpUUC74kQ",
+      "length": 285
+    },
+    "phylicia-h": {
+      "source": "yelp",
+      "name": "Phylicia H.",
+      "date": "2020-10",
+      "id": "daC-WLgXa8ZzrI46xhVZNw",
+      "author": "EThkZ6_QrOLZ9nNIA_lg7A",
+      "length": 128
+    },
+    "rochelle-g": {
+      "source": "yelp",
+      "name": "Rochelle G.",
+      "date": "2022-11",
+      "id": "HbSpKQL8jIplHEoxRT9xSQ",
+      "author": "rCAcsVpprkpTQ-132E2yng",
+      "length": 137
+    },
+    "salman-s": {
+      "source": "yelp",
+      "name": "Salman S.",
+      "date": "2020-08",
+      "id": "FzssMjDdncf5SGH8uNqkBA",
+      "author": "F0hTjDVOj1aNDwqCZPda5g",
+      "length": 161
+    },
+    "samuel-m": {
+      "source": "yelp",
+      "name": "Samuel M.",
+      "date": "2023-06",
+      "id": "KCXrj4Bz1Usr-SXNlRK59Q",
+      "author": "Q8YZtPn0RfoW-t_Zs9oRAA",
+      "length": 95
+    },
+    "sara-c": {
+      "source": "yelp",
+      "name": "Sara C.",
+      "date": "2020-10",
+      "id": "mTpv86jo2ieT8en0CofM_Q",
+      "author": "Ffi8kFMyNhOJfpIrLcvpZw",
+      "length": 326
+    },
+    "sherry-m": {
+      "source": "yelp",
+      "name": "Sherry M.",
+      "date": "2026-11",
+      "id": "C3DXLGBSSCuOdQS76GdCkg",
+      "author": "0uDo52KzBCNu7ufHhNFDdg",
+      "length": 262
+    },
+    "susan-l": {
+      "source": "yelp",
+      "name": "Susan L.",
+      "date": "2025-12",
+      "id": "5Zah-C5IRyQEe_Yi19Zt8A",
+      "author": "8TP3IAIsxcBm_IiDTJ43xQ",
+      "length": 99
+    },
+    "taylor-w": {
+      "source": "yelp",
+      "name": "Taylor W.",
+      "date": "2020-04",
+      "id": "aLU992vJ5pYnPRiGJmxZ-A",
+      "author": "DKhVqGNtlVZQmS3GQKnj1g",
+      "length": 473
+    }
+  },
+  "pages": {
+    "/services/assembly-home-safety/academy-sports-assembly/": { "reviews": ["salman-s"], "about": "exercise equipment assembly" },
+    "/services/assembly-home-safety/amazon-furniture-assembly/": { "reviews": ["samuel-m"] },
+    "/services/assembly-home-safety/article-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/ashley-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/baby-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/basketball-hoop-assembly/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/assembly-home-safety/bed-frame-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/bobs-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/bush-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/cabinet-child-locks/": { "reviews": ["kevin-r", "paolo-v", "lauren-m"], "general": true },
+    "/services/assembly-home-safety/closet-installation/": { "reviews": ["kiran-n", "aresh-bakau-w"] },
+    "/services/assembly-home-safety/closetmaid-installation/": { "reviews": ["aresh-bakau-w"], "about": "closet installation" },
+    "/services/assembly-home-safety/costco-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/crate-and-barrel-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/desk-assembly/": { "reviews": ["jill-w"], "watched": true },
+    "/services/assembly-home-safety/dicks-sporting-goods-assembly/": { "reviews": ["salman-s"], "about": "exercise equipment assembly" },
+    "/services/assembly-home-safety/dresser-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/furniture-assembly/": { "reviews": ["sherry-m", "debra-w", "jill-w"], "watched": true },
+    "/services/assembly-home-safety/game-table-assembly/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/assembly-home-safety/gazebo-pergola-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/assembly-home-safety/grill-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/assembly-home-safety/gym-equipment-assembly/": { "reviews": ["salman-s"] },
+    "/services/assembly-home-safety/ikea-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/ikea-pax-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/lowes-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/macys-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/playset-assembly/": { "reviews": ["valerie-g"] },
+    "/services/assembly-home-safety/pottery-barn-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/sams-club-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/sauder-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/smoke-detector-installation/": { "reviews": ["john-g"], "watched": true },
+    "/services/assembly-home-safety/sofa-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/sunjoy-gazebo-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/assembly-home-safety/target-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/trampoline-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/assembly-home-safety/walmart-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/wardrobe-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/assembly-home-safety/wayfair-furniture-assembly/": { "reviews": ["sherry-m"] },
+    "/services/assembly-home-safety/weber-grill-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/assembly-home-safety/west-elm-furniture-assembly/": { "reviews": ["debra-w", "jill-w"], "about": "furniture assembly" },
+    "/services/doors-window-screens/door-closer-installation/": { "reviews": ["kevin-r", "paolo-v", "lauren-m"], "general": true },
+    "/services/doors-window-screens/door-handle-replacement/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/doors-window-screens/door-hinge-replacement/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/doors-window-screens/door-stop-installation/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/doors-window-screens/sticking-door-adjustment/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/doors-window-screens/window-screen-mesh-replacement/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/drywall-repair/": { "reviews": ["vladyslav-p", "valentyn-m"] },
+    "/services/handyman-repairs/baseboard-installation/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/handyman-repairs/blind-installation/": { "reviews": ["samuel-m", "johanna-s"] },
+    "/services/handyman-repairs/curtain-rod-installation/": { "reviews": ["kiran-n", "johanna-s", "brittany-j"], "watched": true },
+    "/services/handyman-repairs/house-number-installation/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/handyman-repairs/laminate-lvp-installation/": { "reviews": ["valentyn-m"], "about": "flooring work" },
+    "/services/handyman-repairs/mailbox-installation/": { "reviews": ["kevin-r", "paolo-v", "lauren-m"], "general": true },
+    "/services/handyman-repairs/mirror-mounting/": { "reviews": ["debra-f", "lauren-l"] },
+    "/services/handyman-repairs/picture-hanging/": { "reviews": ["vladyslav-p", "debra-f", "lauren-l"], "watched": true },
+    "/services/handyman-repairs/shelf-installation/": { "reviews": ["sheri-k", "lauren-l"], "watched": true },
+    "/services/kitchen-bathroom-fittings/bathroom-accessory-mounting/": { "reviews": ["ken-k"] },
+    "/services/kitchen-bathroom-fittings/cabinet-handle-replacement/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/kitchen-bathroom-fittings/cabinet-hinge-adjustment/": { "reviews": ["nancy-c", "justin-w"] },
+    "/services/kitchen-bathroom-fittings/dishwasher-installation/": { "reviews": ["sara-c"], "watched": true },
+    "/services/kitchen-bathroom-fittings/over-the-range-microwave-installation/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/kitchen-bathroom-fittings/range-hood-installation/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/kitchen-bathroom-fittings/shower-curtain-rod-installation/": { "reviews": ["michael-b"] },
+    "/services/outdoor-repairs-installations/christmas-light-installation/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/outdoor-repairs-installations/deck-repair-painting-staining/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/plumbing-fixtures/bidet-attachment-installation/": { "reviews": ["kelly-pearce"], "about": "our plumbing work" },
+    "/services/plumbing-fixtures/faucet-replacement/": { "reviews": ["sergiu-r", "sheri-k", "rachel-namoff"], "watched": true },
+    "/services/plumbing-fixtures/garbage-disposal-installation/": { "reviews": ["vladyslav-p", "justin-w"], "watched": true },
+    "/services/plumbing-fixtures/showerhead-replacement/": { "reviews": ["rachel-namoff"], "watched": true },
+    "/services/plumbing-fixtures/sink-drains-minor-clogs/": { "reviews": ["latef-x", "phylicia-h"] },
+    "/services/plumbing-fixtures/toilet-repair-replacement/": { "reviews": ["eric-c", "sean-maley", "rochelle-g"] },
+    "/services/plumbing-fixtures/toilet-unclogging/": { "reviews": ["taylor-w"] },
+    "/services/plumbing-fixtures/under-sink-reverse-osmosis-installation/": { "reviews": ["kelly-pearce"], "about": "our plumbing work" },
+    "/services/plumbing-fixtures/vanity-installation/": { "reviews": ["kelly-pearce"], "about": "our plumbing work" },
+    "/services/property-maintenance/office-painting/": { "reviews": ["valentyn-m"], "about": "room renovation" },
+    "/services/property-maintenance/office-shelving-signs-boards/": { "reviews": ["sheri-k", "lauren-l"], "about": "shelf installation" },
+    "/services/property-maintenance/office-shop-repairs/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/property-maintenance/recurring-property-maintenance/": { "reviews": ["jamie-f"], "about": "rental repairs" },
+    "/services/property-maintenance/rental-turnover-repairs/": { "reviews": ["jamie-f"], "about": "rental repairs" },
+    "/services/renovation-property-improvements/fence-painting/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/renovation-property-improvements/interior-door-installation/": { "reviews": ["valentyn-m"], "about": "room renovation" },
+    "/services/renovation-property-improvements/office-renovation/": { "reviews": ["kevin-r", "paolo-v", "lauren-m"], "general": true },
+    "/services/renovation-property-improvements/selective-demolition/": { "reviews": ["susan-l", "paolo-v", "lauren-m"], "general": true },
+    "/services/renovation-property-improvements/wall-texture-finishing/": { "reviews": ["kevin-r", "susan-l", "paolo-v"], "general": true },
+    "/services/service-areas/centennial/deck-repair-painting-staining/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/service-areas/centennial/drywall-repair/": { "reviews": ["vladyslav-p", "valentyn-m"] },
+    "/services/service-areas/centennial/gazebo-pergola-assembly/": { "reviews": ["debra-f"], "about": "outdoor furniture assembly" },
+    "/services/service-areas/centennial/laminate-lvp-installation/": { "reviews": ["valentyn-m"], "about": "flooring work" },
+    "/services/service-areas/centennial/mantel-floating-shelf-installation/": { "reviews": ["sheri-k", "lauren-l"], "about": "shelf installation" },
+    "/services/service-areas/centennial/recurring-property-maintenance/": { "reviews": ["jamie-f"], "about": "rental repairs" },
+    "/services/service-areas/centennial/rental-turnover-repairs/": { "reviews": ["jamie-f"], "about": "rental repairs" },
+    "/services/service-areas/centennial/selective-demolition/": { "reviews": ["kevin-r", "susan-l", "lauren-m"], "general": true },
+    "/services/service-areas/centennial/vanity-installation/": { "reviews": ["kelly-pearce"], "about": "our plumbing work" },
+    "/services/service-areas/greenwood-village/mantel-floating-shelf-installation/": { "reviews": ["sheri-k", "lauren-l"], "about": "shelf installation" },
+    "/services/tv-entertainment-setup/cable-concealment-soundbar-installation/": { "reviews": ["navin-r"] },
+    "/services/tv-entertainment-setup/mantel-floating-shelf-installation/": { "reviews": ["sheri-k", "lauren-l"], "about": "shelf installation" },
+    "/tv-mounting-in-the-denver-area/": { "reviews": ["maya", "navin-r", "michael-b"], "watched": true },
+    "/tv-mounting-in-the-denver-area/lg-tv-mounting/": { "reviews": ["sergiu-r", "navin-r"], "about": "TV mounting" },
+    "/tv-mounting-in-the-denver-area/samsung-tv-mounting/": { "reviews": ["maya", "michael-b"], "about": "TV mounting" },
+    "/tv-mounting-in-the-denver-area/sanus-tv-mount-installation/": { "reviews": ["sergiu-r", "michael-b"], "about": "TV mounting" },
+    "/tv-mounting-in-the-denver-area/sony-bravia-tv-mounting/": { "reviews": ["maya", "navin-r"], "about": "TV mounting" },
+    "/tv-mounting-in-the-denver-area/tcl-tv-mounting/": { "reviews": ["maya", "sergiu-r"], "about": "TV mounting" }
+  }
+}
