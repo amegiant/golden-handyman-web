@@ -1,0 +1,21 @@
+name: Look at the live service pages (temporary)
+on:
+  push:
+    branches: [service-reviews-check]
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - name: Setup
+        run: |
+          curl -fsSL https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz | sudo tar -xJ --strip-components=1 -C /usr/local
+          sudo corepack enable
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+      - run: node check/live.mjs
