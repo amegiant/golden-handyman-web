@@ -10,8 +10,10 @@ import type { LocalWork } from "@/server/local-work";
 import type { VisiblePicture } from "@/server/photos/image";
 import googleReviews from "../../content/google-reviews.json";
 import { ReviewAuthor, ReviewRating, Reviews, Trust } from "./ContentBlocks";
+import { chosenReviews } from "@/content/service-reviews";
 import { EstimateForm } from "./EstimateForm";
 import { Icon, RoundIcon } from "./Icon";
+import { ServiceReviews } from "./ServiceReviews";
 import type { ServicePrice as Price } from "@/lib/service-price";
 import { ServicePrice } from "./ServicePrice";
 import { BookingLink, BookingPanel } from "./RequestPaths";
@@ -89,6 +91,7 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
   const brief = serviceBrief(page.path, page.edits);
   const projects = portfolio(page, pictures);
   const quotes = reviewsFor(page.path);
+  const chosen = chosenReviews(page.path);
   const bookable = isService(page.kind);
   const name = data.h1.replace(/ in (?:the )?(?:Denver(?: Area)?|Centennial|Greenwood Village)(?:, CO)?$/i, "");
   return (
@@ -172,14 +175,24 @@ export function ServicePage({ page, data, pictures, reviews, work, price, repair
         </section>
 
         <section className="service-reviews" id="gh-google-reviews">
-          <h2 id={data.review?.id}>{data.review?.text ?? "What our customers say on Google"}</h2>
-          <Quotes items={quotes.slice(0, 3)} />
-          <a className="review-profile" href={business.googleMaps} target="_blank" rel="noopener noreferrer">Read reviews on Google</a>
-          <details>
-            <summary>Show more</summary>
-            <Reviews page={page} reviews={reviews} />
-            <Quotes items={quotes.slice(3)} />
-          </details>
+          {chosen ? (
+            <>
+              <h2 id={data.review?.id}>What our customers say</h2>
+              <ServiceReviews {...chosen} />
+              <Reviews page={page} reviews={reviews} />
+            </>
+          ) : (
+            <>
+              <h2 id={data.review?.id}>{data.review?.text ?? "What our customers say on Google"}</h2>
+              <Quotes items={quotes.slice(0, 3)} />
+              <a className="review-profile" href={business.googleMaps} target="_blank" rel="noopener noreferrer">Read reviews on Google</a>
+              <details>
+                <summary>Show more</summary>
+                <Reviews page={page} reviews={reviews} />
+                <Quotes items={quotes.slice(3)} />
+              </details>
+            </>
+          )}
         </section>
 
         <details className="service-more">
