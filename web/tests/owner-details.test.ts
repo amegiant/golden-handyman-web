@@ -60,9 +60,9 @@ it("names the longest guarantee on general pages, both terms in the Denver FAQ a
   expect(copy("/privacy/")).toContain("normally within 30 days");
 });
 
-it("keeps the search listings and the home, Contact and service wording from before December 21, as the owner asked", () => {
+it("keeps the search listings and the Contact and service wording from before December 21, and the home wording of December 30, as the owner asked", () => {
   for (const [path, title, words] of [
-    ["/", "Handyman Services in Denver, CO | Tim Golden Hands", "Need a drywall patch, a TV mounted or furniture assembled?"],
+    ["/", "Handyman Services in Denver, CO | Tim Golden Hands", "Looking for a handyman in Denver? We patch drywall, mount TVs"],
     ["/handyman-denver/", "Denver Handyman Services | Home, Rental & Office Repairs", "Handyman"],
     ["/services/", "Denver Handyman Services | Tim Golden Hands", "Handyman"],
     ["/contact/", "Contact Tim Golden Hands | Denver Handyman", "Before you contact Tim Golden Hands"],
@@ -71,6 +71,17 @@ it("keeps the search listings and the home, Contact and service wording from bef
     expect(getPage(path)!.title).toBe(title);
     expect(copy(path)).toContain(words);
   }
+});
+
+it("shows the three home texts that the owner approved on December 30, 2026", () => {
+  const home = copy("/");
+  for (const words of [
+    "Looking for a handyman in Denver? We patch drywall, mount TVs, assemble furniture and handle repairs in homes, rentals, offices and shops. Send photos or a list of jobs for an estimate.",
+    "Handyman services for Denver area homes and businesses",
+    "Tim Golden Hands is a Denver handyman company with 10 years of experience and 8,000+ clients. Our workmanship is guaranteed for up to 1 year, depending on the job.",
+  ]) expect(home.split(words)).toHaveLength(2);
+  expect(home).not.toContain("Meaningful improvements");
+  expect(getPage("/")!.heading).toBe("Handyman Services in Denver");
 });
 
 it("offers a contract for regular maintenance next to individual visits", () => {
